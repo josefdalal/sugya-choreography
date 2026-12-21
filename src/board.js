@@ -1,4 +1,4 @@
-// Board renderer: black sand disk, grooves left by the balls, link layer, balls, labels.
+// Board renderer: black sand disk, neon traces left by the balls, link layer, balls, labels.
 import { positionAt, isPresent, beatAt } from './motion.js';
 import { sub, norm, perp, mul, bentMid } from './geometry.js';
 
@@ -16,6 +16,9 @@ export class Board {
 
   setScene(scene, timeline, radii) {
     this.scene = scene; this.timeline = timeline; this.radii = radii;
+    // one hue per voice, spread evenly around the colour wheel
+    const solid = scene.voices.filter((v) => v.kind !== 'text');
+    this.hues = Object.fromEntries(solid.map((v, i) => [v.id, Math.round((i * 360) / solid.length + 15) % 360]));
     this.R = scene.board.radius_mm;
     const size = Math.ceil(this.R * 2 * SAND_RES);
     this.sand = document.createElement('canvas');
@@ -67,24 +70,22 @@ export class Board {
     c.restore();
   }
 
-  groove(a, b, r) {
+  // Trace of each ball: one neon line in the voice's own colour, partly transparent.
+  // Additive blending makes crossings and repeated passes glow brighter.
+  groove(a, b, r, id) {
     if (!this.opts.grooves) return;
+    const dx = b.x - a.x, dy = b.y - a.y;
+    if (Math.abs(dx) + Math.abs(dy) < 0.3) return;
     const c = this.trail.getContext('2d');
-    const d = sub(b, a);
-    if (Math.abs(d.x) + Math.abs(d.y) < 0.3) return;
-    const n = mul(perp(norm(d)), r * 0.55);
     const o = this.R;
-    c.lineWidth = 1.1;
-    c.strokeStyle = 'rgba(240,235,225,0.22)';
-    for (const s of [1, -1]) {
-      c.beginPath();
-      c.moveTo(o + a.x + n.x * s, o + a.y + n.y * s);
-      c.lineTo(o + b.x + n.x * s, o + b.y + n.y * s);
-      c.stroke();
-    }
-    c.lineWidth = r * 0.9;
-    c.strokeStyle = 'rgba(0,0,0,0.06)';
-    c.beginPath(); c.moveTo(o + a.x, o + a.y); c.lineTo(o + b.x, o + b.y); c.stroke();
+    const hue = this.hues?.[id] ?? 40;
+    c.save();
+    c.globalCompositeOperation = 'lighter';
+    c.lineCap = 'round';
+    c.beginPath(); c.moveTo(o + a.x, o + a.y); c.lineTo(o + b.x, o + b.y);
+    c.strokeStyle = `hsla(${hue},100%,60%,0.035)`; c.lineWidth = 14; c.stroke();
+    c.strokeStyle = `hsla(${hue},100%,65%,0.16)`; c.lineWidth = 3; c.stroke();
+    c.restore();
   }
 
   applyRake(t) {
@@ -109,7 +110,7 @@ export class Board {
     for (let s = step; s <= until; s += step) {
       for (const id of ids) {
         const p = positionAt(this.timeline, id, s);
-        if (this.visible[id]) this.groove(prev[id], p, this.radii[id]);
+        if (this.visible[id]) this.groove(prev[id], p, this.radii[id], id);
         prev[id] = p;
       }
     }
@@ -124,7 +125,7 @@ export class Board {
     if (t < this.timeline.rakeStart) {
       for (const v of this.scene.voices) {
         const p = positionAt(this.timeline, v.id, t);
-        if (this.visible[v.id]) this.groove(this.lastPos[v.id], p, this.radii[v.id]);
+        if (this.visible[v.id]) this.groove(this.lastPos[v.id], p, this.radii[v.id], v.id);
         this.lastPos[v.id] = p;
       }
     }
@@ -197,7 +198,7 @@ export class Board {
       }
       if (speaking) {
         ctx.beginPath(); ctx.arc(p.x, p.y, r + 7 * this.dpr, 0, Math.PI * 2);
-        ctx.strokeStyle = 'rgba(255,255,255,0.6)'; ctx.lineWidth = 1 * this.dpr; ctx.stroke();
+        ctx.strokeStyle = `hsla(${this.hues?.[v.id] ?? 40},100%,65%,0.85)`; ctx.lineWidth = 1.5 * this.dpr; ctx.stroke();
       }
       if (this.opts.labels && here) {
         ctx.font = `${12 * this.dpr}px system-ui, "Segoe UI", Arial, sans-serif`;
