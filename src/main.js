@@ -206,11 +206,14 @@ $('#path-save').addEventListener('click', () => {
   save(); stopEditing(); rebuild();
 });
 
+// Downloads are blocked inside some embedded viewers, so the JSON is also copied to the clipboard.
 function download(name, obj) {
+  const text = JSON.stringify(obj, null, 1);
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 1)], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([text], { type: 'application/json' }));
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  navigator.clipboard?.writeText(text).catch(() => {});
 }
 $('#export-lib').addEventListener('click', () => download('motion-library.json',
   { format: 'sugya-choreography/library@1', grammar: state.grammar, paths: state.paths, sizeCfg: state.sizeCfg }));
