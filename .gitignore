@@ -2,6 +2,12 @@
 girsology_resources/
 girsology_resources-*/
 girsology_resources*.zip
+
+# The seminar paper and other private documents stay local.
+*.docx
+*.doc
+*.pdf
+~$*
 *.zip
 girsology/
 vendor/
