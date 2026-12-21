@@ -17,7 +17,8 @@ const FUNCTION_HUE = { doctrine: 60, announce: 330, recurring: 290, heard: 250, 
 const FUNCTION_HE = {};
 
 const ent = await (await fetch('data/entities/bat-kol/entity.json')).json();
-let findings = [];
+let findings = [], decisions = null;
+try { decisions = await (await fetch('data/decisions.json')).json(); } catch {}
 try { findings = await (await fetch('data/entities/bat-kol/findings.json')).json(); } catch {}
 for (const x of [...ent.events, ...ent.mentions]) FUNCTION_HE[x.function] = x.function_he;
 
@@ -181,7 +182,7 @@ canvas.addEventListener('mousemove', (e) => {
   tip.innerHTML = it.coded
     ? `<b>${esc(x.masechet_he)} ${esc(x.daf)}</b> · ${x.batKolIs === 'agent' ? 'בת קול ← ' + esc(x.counterpart) : esc(x.counterpart) + ' ← בת קול'}<br>
        ${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(STANCE_LABELS[x.stance] || x.stance)} · ${esc(x.outcome)}<br>
-       <span class="s">${esc(ringLabel(ringKey(x)))} · תפקיד (שלנו): ${esc(x.function_he)}${x.parallelGroup ? ' · מקבילה ' + x.parallelGroup : ''}</span><br>${esc(x.cue || x.text)}<br><span class="s">לחיצה פותחת את הסצנה</span>`
+       ${x.proposed ? `<span class="s">הערת המקודד: ${esc(x.proposed)}</span><br>` : ''}<span class="s">${esc(ringLabel(ringKey(x)))} · תפקיד (שלנו): ${esc(x.function_he)}${x.parallelGroup ? ' · מקבילה ' + x.parallelGroup : ''}</span><br>${esc(x.cue || x.text)}<br><span class="s">לחיצה פותחת את הסצנה</span>`
     : `<b>${esc(x.masechet_he)} ${esc(x.daf)}</b> · לא קודדה כצד<br><span class="s">תפקיד (שלנו): ${esc(x.function_he)}${x.parallelGroup ? ' · מקבילה ' + x.parallelGroup : ''}</span><br>${esc(x.text)}`;
   tip.hidden = false;
   const tx = e.clientX - r.left, ty = e.clientY - r.top;
@@ -220,7 +221,8 @@ function renderSide() {
     <ul class="ev">${E.map((x) => `<li><a href="index.html#s=${x.scene}&m=dispute">${esc(x.masechet_he)} ${esc(x.daf)}</a> · ${x.batKolIs === 'agent' ? 'בת קול ← ' + esc(x.counterpart) : esc(x.counterpart) + ' ← בת קול'}<br><span class="s">${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(x.outcome)} · ${esc(x.function_he)}</span> ${esc(x.cue)}</li>`).join('')}</ul>
     <h2>הופעות שלא קודדו</h2>
     <ul class="ev">${M.map((x) => `<li><b>${esc(x.masechet_he)} ${esc(x.daf)}</b> <span class="s">${esc(x.function_he)}${x.parallelGroup ? ' · ' + x.parallelGroup : ''}</span><br>${esc(x.text)}</li>`).join('')}</ul>
-    <p class="note">${esc(ent.sources.coded)} ${esc(ent.sources.mentions)} שלנו: ${esc(ent.sources.ours)}</p>`;
+    <p class="note">${esc(ent.sources.coded)} ${esc(ent.sources.mentions)} שלנו: ${esc(ent.sources.ours)}</p>
+    ${decisions ? `<h2>יומן ההחלטות</h2><p>${esc(decisions.principle)}</p><ul class="ev">${decisions.decisions.map((d) => `<li><b>${d.id}</b> ${esc(d.what)}<br><span class="s">למה: ${esc(d.why)} · נשמר: ${esc(d.keeps)} · <bdi>${esc(d.code)}</bdi></span></li>`).join('')}</ul><p class="dl"><a href="data/decisions.json">decisions.json</a></p>` : ''}`;
 }
 
 geo = layout(); draw(); renderSide();

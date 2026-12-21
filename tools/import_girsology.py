@@ -84,11 +84,21 @@ def infer_eras(voices, beats):
                     if v["id"] in (b["speaker"], *b["to"]) and x != v["id"]]
         known = sorted((p["era"], p["generation"]) for p in partners if p.get("generation"))
         if known:
+            v["data"] = {"era": v["era"], "generation": v.get("generation")}  # as the data has it
             v["era"], v["generation"] = known[len(known) // 2]
-            v["inferred"] = "era and generation from the sages it interacts with"
+            v["inferred"] = "D3: era and generation from the sages it interacts with (median)"
+            v["decisions"] = [*v.get("decisions", []), "D3"]
 
 
 def voice_for(party, ptype, auth):
+    """One party string of an edge -> a voice. The party string is kept as it was (D2, D13)."""
+    v = _voice_for(party, ptype, auth)
+    v["party"] = party
+    v["partyType"] = ptype
+    return v
+
+
+def _voice_for(party, ptype, auth):
     if party == "stam:gemara":
         return {"id": "stam", "name_he": "סתמא דגמרא", "era": "stam", "kind": "anonymous"}
     if party.startswith("text:"):
@@ -96,20 +106,22 @@ def voice_for(party, ptype, auth):
         return {"id": "t_" + name.replace(" ", "_").replace(":", "_"), "name_he": name, "era": "text", "kind": "text"}
     if party.startswith("unnamed:"):
         name = party[8:]
-        kind = "heavenly" if name in OUTSIDE_TIME else "unnamed"
-        return {"id": "u_" + name.replace(" ", "_"), "name_he": name, "era": "other", "kind": kind}
-    if party in OUTSIDE_TIME:  # Eliyahu, a Bat Kol: voices that stand outside the generations
-        return {"id": "u_" + party.replace(" ", "_"), "name_he": party, "era": "other", "kind": "heavenly"}
+        kind = "heavenly" if name in OUTSIDE_TIME else "unnamed"  # D4
+        return {"id": "u_" + name.replace(" ", "_"), "name_he": name, "era": "other", "kind": kind,
+                **({"decisions": ["D4"]} if kind == "heavenly" else {})}
+    if party in OUTSIDE_TIME:  # D4: Eliyahu, God: voices that stand outside the generations
+        return {"id": "u_" + party.replace(" ", "_"), "name_he": party, "era": "other", "kind": "heavenly", "decisions": ["D4"]}
+    # D2: identity by name against the daf's own name markers; a failure stays a failure
     key = norm_name(party)
-    a = auth.get(key)
+    a, match = auth.get(key), "exact"
     if not a:  # "חנינא בן דוסא" on the daf as "רבי חנינא בן דוסא"
-        a = auth.get("רבי " + key)
+        a, match = auth.get("רבי " + key), "with-rabbi"
     if not a:  # "רבי אליעזר" -> the one marker named "רבי אליעזר בן הורקנוס" on these dafs
         longer = [k for k in auth if k.startswith(key + " ")]
-        a = auth[longer[0]] if len(longer) == 1 else None
+        a, match = (auth[longer[0]], "prefix:" + longer[0]) if len(longer) == 1 else (None, "none")
     v = {"id": "a%d" % a["authorityId"] if a else "p_" + party.replace(" ", "_"),
          "name_he": party.replace("ר׳ ", "רבי "), "kind": "group" if ptype == "group" else "sage",
-         "era": a["era"] if a else "other"}
+         "era": a["era"] if a else "other", "match": match, "decisions": ["D2"]}
     if a:
         v.update({"authorityId": a["authorityId"], "name_en": a["name_en"], "generation": a["generation"]})
     return v
@@ -151,16 +163,22 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
     for m in sug.get("moves", []):
         moves.setdefault((m["segmentId"], m["actor"]), m["role"])
 
-    voices, beats = {}, []
+    voices, beats, outside = {}, [], 0
     for i, e in enumerate(sug["edges"]):
         sids = [s for s in e.get("segmentIds", []) if s in segs]
         if not sids:
+            outside += 1  # D1: not in this window; counted, and still in Waxman's file
             continue
         sid = sids[-1]
         ids = []
         for party in (e["agent"], e["patient"]):
             v = voice_for(party, ptypes.get(party), auth)
-            voices.setdefault(v["id"], v)
+            if v["id"] in voices:  # one voice, several spellings: keep every spelling
+                prev = voices[v["id"]]
+                if party != prev["party"] and party not in prev.get("aliases", []):
+                    prev.setdefault("aliases", []).append(party)
+            else:
+                voices[v["id"]] = v
             ids.append(v["id"])
         beats.append({
             "id": f"e{i}",
@@ -175,6 +193,8 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
             "about": e.get("about", ""),
             "text": segs[sid]["he"],
             "coding": "girsology",
+            **({"proposed": e["proposedPredicate"]} if e.get("proposedPredicate") else {}),
+            "source": {"edgeIndex": i, "edge": e},  # D1: the whole edge, every field
         })
 
     infer_eras(voices, beats)
@@ -185,6 +205,18 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
         "source": {
             "masechet": masechet, "sugya": sugya, "segments": [from_seg, to_seg],
             "drivingQuestion": sug.get("drivingQuestion"), "outcome": sug.get("outcome"),
+            # D1: what the board does not show is kept here, as Waxman has it
+            "waxman": {
+                **{k: sug.get(k) for k in ("v", "sugyaId", "tractate", "division", "startRef", "endRef", "dafs",
+                                           "drivingQuestion", "outcome", "outcomeNote", "continuesQuestionOf",
+                                           "analysisChanges", "assemblyLine", "distinctionTests", "positions",
+                                           "principlesInvoked", "unresolved", "measured", "contract")},
+                "extras": sug.get("extras", []),  # edges with no place in the text
+                "parties": sug.get("parties", []),
+                "segments": [s for s in sug["segments"] if in_range(s["id"])],
+                "moves": [m for m in sug.get("moves", []) if in_range(m["segmentId"])],
+                "outsideWindow": {"edges": outside, "segments": len(sug["segments"]) - len(segs)},
+            },
             "credit": "Interactions (who to whom, predicate, stance), segments and name references: "
                       "Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
             "url": f"https://www.girsology.com/{masechet}/{dafs[0]}" if dafs else "",
@@ -193,6 +225,8 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
         "voices": sorted(voices.values(), key=lambda v: v["id"]),
         "beats": beats,
         "links": [],
+        "decisions": ["D1", "D2", *(["D3"] if any(v.get("inferred") for v in voices.values()) else []),
+                      *(["D4"] if any(v["kind"] == "heavenly" for v in voices.values()) else []), "D13"],
     }
     if old.get("readings"):  # hand-written "what to look for" per reading is kept on re-import
         scene["readings"] = old["readings"]

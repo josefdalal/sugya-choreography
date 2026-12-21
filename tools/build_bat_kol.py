@@ -170,6 +170,8 @@ def main():
                     "generationInferred": bool(ov.get("inferred")),
                     "cue": b.get("cue", ""), "about": b.get("about", ""),
                     "function": fkey, "function_he": fhe, "outcome": outcome,
+                    "edgeIndex": b["source"]["edgeIndex"], "proposed": b.get("proposed", ""),
+                    "decisions": "D1 D5 D6 D7 D8",
                     "_ctx": context(txt),
                 })
                 n_events += 1
@@ -190,6 +192,7 @@ def main():
                 "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": mas,
                 "masechet_he": MASECHET_HE.get(mas, mas), "daf": seg.split(".")[1], "segment": seg,
                 "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
+                "fullText": txt, "decisions": "D6 D7",
             })
 
     for c, seg, txt in extra_mentions:
@@ -198,6 +201,7 @@ def main():
             "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": c["masechet"],
             "masechet_he": MASECHET_HE.get(c["masechet"], c["masechet"]), "daf": seg.split(".")[1], "segment": seg,
             "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
+            "fullText": txt, "decisions": "D5 D6 D7",
         })
     group_parallels(events + mentions)
     for x in events + mentions:
@@ -212,6 +216,7 @@ def main():
         "format": "sugya-choreography/entity@1",
         "id": "bat-kol", "name_he": "בת קול", "aliases": ["בת קול", "בת קלא", "ברת קלא"],
         "kind": "heavenly",
+        "decisions": "see data/decisions.json (D1-D13)",
         "note": "Treated as an entity and as a phenomenon: one node across the corpus, made of events.",
         "sources": {
             "coded": "Waxman's mi va-mi edges in which Bat Kol is a party (Girsology). Used as is.",

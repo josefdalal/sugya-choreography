@@ -11,6 +11,1099 @@
   ],
   "drivingQuestion": "Did R' Elazar b. R' Yosei say askara comes only for slander, or also for slander?",
   "outcome": "resolved",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "shabbat.sugya167",
+   "tractate": "Shabbat",
+   "division": "gemara",
+   "startRef": "33a",
+   "endRef": "34a",
+   "dafs": [
+    "33a",
+    "33b",
+    "34a"
+   ],
+   "drivingQuestion": "Did R' Elazar b. R' Yosei say askara comes only for slander, or also for slander?",
+   "outcome": "resolved",
+   "outcomeNote": "the dilemma is resolved (שמע מינה): R' Elazar b. R' Yosei held askara comes also for slander; the rest is aggadic narrative",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "ר׳ חנן בר רבא",
+     "claim": "vulgar speech reverses a decree of seventy good years",
+     "basis": "ישעיה ט:טז"
+    },
+    {
+     "holder": "רב חסדא",
+     "claim": "Gehenna is deepened for the vulgar speaker",
+     "basis": "משלי כב:יד"
+    },
+    {
+     "holder": "רב נחמן בר יצחק",
+     "claim": "even one who hears vulgar speech and stays silent is punished; hidrokan is a sign of sin",
+     "basis": "משלי כב:יד"
+    },
+    {
+     "holder": "רב אושעיא",
+     "claim": "one who prepares for sin suffers wounds and hidrokan",
+     "basis": "משלי כ:ל"
+    },
+    {
+     "holder": "תנא קמא",
+     "claim": "askara comes for neglect of tithes",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ אלעזר בר׳ יוסי",
+     "claim": "askara comes for slander (also, per the resolution); in Yavne: for eating untithed food",
+     "basis": "תהלים סג:יב per Rava"
+    },
+    {
+     "holder": "ר׳ יהודה בר׳ אלעאי",
+     "claim": "askara ends in the mouth because the mouth completes speech",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ שמעון בן יוחאי",
+     "claim": "askara comes for dereliction of Torah study; Roman works are self-serving",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ גוריון",
+     "claim": "absent righteous men, schoolchildren are seized for the generation",
+     "basis": "שיר השירים א:ח"
+    },
+    {
+     "holder": "רב",
+     "claim": "Jacob established currency for Shechem",
+     "basis": "בראשית לג:יח"
+    },
+    {
+     "holder": "שמואל",
+     "claim": "Jacob established marketplaces",
+     "basis": "בראשית לג:יח"
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "Jacob established bathhouses",
+     "basis": "בראשית לג:יח"
+    }
+   ],
+   "principlesInvoked": [
+    "מדה כנגד מדה",
+    "צדיקים נתפסים על הדור",
+    "המנבל פיו"
+   ],
+   "unresolved": [
+    {
+     "issue": "steinsaltzHe witness empty (stCoverage 0.0) for every segment; punctuation witness unavailable, biurHe and en used instead",
+     "segmentIds": [
+      "shabbat.33a.8",
+      "shabbat.33a.9",
+      "shabbat.33a.10",
+      "shabbat.33a.11",
+      "shabbat.33a.12",
+      "shabbat.33a.13",
+      "shabbat.33a.14",
+      "shabbat.33b.1",
+      "shabbat.33b.2",
+      "shabbat.33b.3",
+      "shabbat.33b.4",
+      "shabbat.33b.5",
+      "shabbat.33b.6",
+      "shabbat.33b.7",
+      "shabbat.33b.8",
+      "shabbat.33b.9",
+      "shabbat.33b.10",
+      "shabbat.34a.1",
+      "shabbat.34a.2"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "whether the elder who mocks (34a.2) is the elder who testified about Ben Zakkai (34a.1); kept as separate unnamed parties",
+     "segmentIds": [
+      "shabbat.34a.1",
+      "shabbat.34a.2"
+     ],
+     "note": "biur 'אותו זקן' could imply identity"
+    },
+    {
+     "issue": "questions in 33b.8 are plural (אמרו ליה) — RSBY and his son; edges attached to RSBY only",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "Yehuda ben Gerim reported the words of all three; edges emitted only to R' Yehuda and RSBY (R' Yosei was silent)",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "RSBY's disparagement of farmers and burning them with his gaze (33b.7) not emitted as an edge: social.disparages rejected and no fitting predicate",
+     "segmentIds": [
+      "shabbat.33b.7"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "R' Ḥanan bar Rava's title: he/en read Rabbi, biurHe reads Rav; Rabba bar Sheila: biurHe reads רבא",
+     "segmentIds": [
+      "shabbat.33a.9"
+     ],
+     "note": ""
+    }
+   ],
+   "measured": {
+    "moves": 65,
+    "linked": 48,
+    "stated": 48,
+    "anchored": 65
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ישעיה ט:טז",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "proof that vulgar speech brings troubles"
+    },
+    {
+     "agent": "רב חסדא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי כב:יד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "Gehenna deepened for the vulgar speaker"
+    },
+    {
+     "agent": "רב נחמן בר יצחק",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי כב:יד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "even the silent listener is punished"
+    },
+    {
+     "agent": "רב אושעיא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי כ:ל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "one who prepares himself for sin suffers wounds and hidrokan"
+    },
+    {
+     "agent": "רב נחמן בר יצחק",
+     "predicate": "align.agrees_with",
+     "patient": "רב אושעיא",
+     "stance": "implicit",
+     "certainty": "inferred",
+     "cueHe": "סימן לעבירה הדרוקן",
+     "about": "whether hidrokan is linked to sin"
+    },
+    {
+     "agent": "שמואל הקטן",
+     "predicate": "social.said_to",
+     "patient": "unnamed:רבונו של עולם",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר רבונו של עולם",
+     "about": ""
+    },
+    {
+     "agent": "רבא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים סג:יב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "מאי קראה",
+     "about": "verse for askara as punishment for slander"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תא שמע",
+     "about": "baraita of the Yavne vineyard"
+    },
+    {
+     "agent": "ר׳ אלעזר בר׳ יוסי",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "נענה",
+     "about": "why askara begins in the bowels and ends in the mouth"
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ אלעזר בר׳ יוסי",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "נענה",
+     "about": "why askara begins in the bowels and ends in the mouth"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "ר׳ גוריון",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "כדרבי גוריון דאמר רבי גוריון",
+     "about": "the righteous, or else schoolchildren, are seized for the generation"
+    },
+    {
+     "agent": "ר׳ יצחק בר זעירי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שיר השירים א:ח",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "מאי קראה",
+     "about": "verse for children seized in place of the shepherds"
+    },
+    {
+     "agent": "יהודה בן גרים",
+     "predicate": "social.was_present_with",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ויתיב יהודה בן גרים גבייהו",
+     "about": ""
+    },
+    {
+     "agent": "יהודה בן גרים",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "סיפר דבריהם",
+     "about": ""
+    },
+    {
+     "agent": "יהודה בן גרים",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "סיפר דבריהם",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.appointed",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "יהודה שעילה יתעלה",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ יוסי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "יוסי ששתק יגלה לציפורי",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שמעון שגינה יהרג",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לבריה",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "מאן לודעיה לבר יוחי",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "להחריב עולמי יצאתם",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "להחריב עולמי יצאתם",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "צאו ממערתכם",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו בני",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כ:ח",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "כנגד זכור",
+     "about": "zachor"
+    },
+    {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ה:יב",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "כנגד שמור",
+     "about": "shamor"
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לבריה",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "social.served",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "עייליה לבי בני הוה קא אריך ליה לבישריה",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו אוי לי",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ פנחס בן יאיר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו אשריך",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:בראשית לג:יח",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": "one saved by a miracle should repair something for others, as Jacob did"
+    },
+    {
+     "agent": "שמואל",
+     "predicate": "align.disputes_with",
+     "patient": "רב",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "ושמואל אמר",
+     "about": "what Jacob established for the city in 'ויחן את פני העיר'"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "align.disputes_with",
+     "patient": "שמואל",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "ורבי יוחנן אמר",
+     "about": "what Jacob established for the city in 'ויחן את פני העיר'"
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.interacts_with",
+     "patient": "unnamed:elder who mocked",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "יהב ביה עיניה ונח נפשיה",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.interacts_with",
+     "patient": "יהודה בן גרים",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "נתן בו עיניו ועשהו גל של עצמות",
+     "about": ""
+    }
+   ],
+   "parties": [
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "ר׳ חנן בר רבא",
+     "type": "sage"
+    },
+    {
+     "id": "רבה בר שילא",
+     "type": "sage"
+    },
+    {
+     "id": "רב חסדא",
+     "type": "sage"
+    },
+    {
+     "id": "רב נחמן בר יצחק",
+     "type": "sage"
+    },
+    {
+     "id": "רב אושעיא",
+     "type": "sage"
+    },
+    {
+     "id": "שמואל הקטן",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:רבונו של עולם",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אביי",
+     "type": "sage"
+    },
+    {
+     "id": "רבא",
+     "type": "sage"
+    },
+    {
+     "id": "תנא קמא",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ אלעזר בר׳ יוסי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יהושע בן לוי",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:questioner at Yavne",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רבותינו",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ יהודה בר׳ אלעאי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון בן יוחאי",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:the Sages present at Yavne",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ גוריון",
+     "type": "sage"
+    },
+    {
+     "id": "רב יוסף בר׳ שמעיה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יצחק בר זעירי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון בן נזירא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוסי",
+     "type": "sage"
+    },
+    {
+     "id": "יהודה בן גרים",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:the Roman government",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ אלעזר בר׳ שמעון",
+     "type": "sage"
+    },
+    {
+     "id": "אליהו",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:elder with myrtle bundles",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ פנחס בן יאיר",
+     "type": "sage"
+    },
+    {
+     "id": "רב",
+     "type": "sage"
+    },
+    {
+     "id": "שמואל",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:townspeople",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:elder who testified to purity",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ יוחנן בן זכאי",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:elder who mocked",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "text:ישעיה ט:טז",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי כב:יד",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי כ:ל",
+     "type": "text"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים סג:יב",
+     "type": "text"
+    },
+    {
+     "id": "text:שיר השירים א:ח",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כ:ח",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים ה:יב",
+     "type": "text"
+    },
+    {
+     "id": "text:בראשית לג:יח",
+     "type": "text"
+    }
+   ],
+   "segments": [
+    {
+     "id": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "he": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
+     "en": "In this baraita Rabbi Yehuda is described as head of the speakers in every place. The Gemara asks: «And why did they call him head of the speakers in every place?» The Gemara relates that this resulted due to an incident that took place «when Rabbi Yehuda and Rabbi Yosei and Rabbi Shimon were sitting, and Yehuda, son of converts, sat beside them. Rabbi Yehuda opened and said: How pleasant are the actions of this nation,» the Romans, as «they established marketplaces, established bridges,» and «established bathhouses. Rabbi Yosei was silent. Rabbi Shimon ben Yoḥai responded and said: Everything that they established, they established only for their own purposes. They established marketplaces, to place prostitutes in them; bathhouses, to pamper themselves;» and «bridges, to collect taxes from» all who pass over «them. Yehuda, son of converts, went and related their statements» to his household, «and» those statements continued to spread until «they were heard by the monarchy. They» ruled and «said: Yehuda, who elevated» the Roman regime, «shall be elevated» and appointed as head of the Sages, the head of the speakers in every place. «Yosei, who remained silent, shall be exiled» from his home in Judea as punishment, and sent «to» the city of «Tzippori» in the Galilee. «And Shimon, who denounced» the government, «shall be killed.»"
+    },
+    {
+     "id": "shabbat.33b.6",
+     "daf": "33b",
+     "sentenceId": 5,
+     "he": "אֲזַל הוּא וּבְרֵיהּ, טְשׁוֹ בֵּי מִדְרְשָׁא. כׇּל יוֹמָא הֲוָה מַתְיָא לְהוּ דְּבֵיתְהוּ רִיפְתָּא וְכוּזָא דְמַיָּא וְכָרְכִי. כִּי תְּקֵיף גְּזֵירְתָא אֲמַר לֵיהּ לִבְרֵיהּ: נָשִׁים דַּעְתָּן קַלָּה עֲלֵיהֶן, דִילְמָא מְצַעֲרִי לַהּ וּמְגַלְּיָא לַן. אֲזַלוּ טְשׁוֹ בִּמְעָרְתָּא. אִיתְרְחִישׁ נִיסָּא אִיבְּרִי לְהוּ חָרוּבָא וְעֵינָא דְמַיָּא, וַהֲווֹ מַשְׁלְחִי מָנַיְיהוּ וַהֲווֹ יָתְבִי עַד צַוְּארַיְיהוּ בְּחָלָא. כּוּלֵּי יוֹמָא גָּרְסִי. בְּעִידָּן צַלּוֹיֵי לָבְשִׁי מִיכַּסּוּ וּמְצַלּוּ, וַהֲדַר מַשְׁלְחִי מָנַיְיהוּ כִּי הֵיכִי דְּלָא לִיבְלוּ. אִיתִּיבוּ תְּרֵיסַר שְׁנֵי בִּמְעָרְתָּא. אֲתָא אֵלִיָּהוּ וְקָם אַפִּיתְחָא דִמְעָרְתָּא, אֲמַר: מַאן לוֹדְעֵיהּ לְבַר יוֹחַי דְּמִית קֵיסָר וּבְטִיל גְּזֵירְתֵיהּ.",
+     "en": "Rabbi Shimon bar Yoḥai «and his son,» Rabbi Elazar, «went» and «hid in the study hall. Every day» Rabbi Shimon’s «wife would bring them bread and a jug of water and they would eat. When the decree intensified,» Rabbi Shimon «said to his son: Women are easily impressionable» and, therefore, there is room for concern «lest» the authorities «torture her and she reveal our» whereabouts. «They went and they hid in a cave. A miracle occurred» and «a carob» tree «was created for them as well as a spring of water. They would remove their clothes and sit» covered «in sand up to their necks». «They would study» Torah «all day» in that manner. «At the time of prayer, they would dress, cover themselves, and pray, and they would again remove their clothes afterward so that they would not become tattered. They sat in the cave for twelve years. Elijah» the Prophet «came and stood at the entrance to the cave» and «said: Who will inform bar Yoḥai that» the «emperor died and his decree has been abrogated?»"
+    },
+    {
+     "id": "shabbat.33b.7",
+     "daf": "33b",
+     "sentenceId": 6,
+     "he": "נְפַקוּ, חֲזוֹ אִינָשֵׁי דְּקָא כָּרְבִי וְזָרְעִי, אָמְרִין: מַנִּיחִין חַיֵּי עוֹלָם וְעוֹסְקִין בְּחַיֵּי שָׁעָה. כׇּל מָקוֹם שֶׁנּוֹתְנִין עֵינֵיהֶן מִיָּד נִשְׂרָף. יָצְתָה בַּת קוֹל וְאָמְרָה לָהֶם: לְהַחֲרִיב עוֹלָמִי יְצָאתֶם?! חִיזְרוּ לִמְעָרַתְכֶם! הֲדוּר אֲזוּל אִיתִּיבוּ תְּרֵיסַר יַרְחֵי שַׁתָּא. אָמְרִי: מִשְׁפַּט רְשָׁעִים בְּגֵיהִנָּם שְׁנֵים עָשָׂר חֹדֶשׁ. יָצְתָה בַּת קוֹל וְאָמְרָה: צְאוּ מִמְּעָרַתְכֶם! נְפַקוּ. כָּל הֵיכָא דַּהֲוָה מָחֵי רַבִּי אֶלְעָזָר, הֲוָה מַסֵּי רַבִּי שִׁמְעוֹן. אָמַר לוֹ: בְּנִי, דַּי לָעוֹלָם אֲנִי וְאַתָּה.",
+     "en": "«They emerged» from the cave, and «saw people who were plowing and sowing.» Rabbi Shimon bar Yoḥai «said:» These people «abandon eternal life» of Torah study «and engage in temporal life» for their own sustenance. The Gemara relates that «every place that» Rabbi Shimon and his son Rabbi Elazar «directed their eyes was immediately burned. A Divine Voice emerged and said to them:» Did «you emerge» from the cave in order «to destroy My world? Return to your cave. They again went» and «sat» there «for twelve months. They said: The judgment of the wicked in Gehenna lasts» for «twelve months.» Surely their sin was atoned in that time. «A Divine Voice emerged and said» to them: «Emerge from your cave. They emerged. Everywhere that Rabbi Elazar would strike, Rabbi Shimon would heal.» Rabbi Shimon «said to» Rabbi Elazar: «My son, you and I suffice for the» entire «world,» as the two of us are engaged in the proper study of Torah."
+    },
+    {
+     "id": "shabbat.33b.8",
+     "daf": "33b",
+     "sentenceId": 7,
+     "he": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
+     "en": "«As the sun was setting on Shabbat eve, they saw an elderly man who was holding two bundles of myrtle branches and running at twilight. They said to him: Why do you have these? He said to them: In honor of Shabbat.» They said to him: «And let one suffice.» He answered them: «One» is «corresponding to: “Remember» the Shabbat day, to keep it holy” (Exodus 20:8), «and» one is «corresponding to: “Observe» the Shabbat day, to keep it holy” (Deuteronomy 5:12). Rabbi Shimon «said to his son: See how beloved the mitzvot are to Israel. Their minds were» put «at ease» and they were no longer as upset that people were not engaged in Torah study."
+    },
+    {
+     "id": "shabbat.33b.9",
+     "daf": "33b",
+     "sentenceId": 8,
+     "he": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
+     "en": "«Rabbi Pineḥas ben Ya’ir,» Rabbi Shimon’s «son-in-law», «heard and went out to» greet «him. He brought him into the bathhouse and» began «tending to his flesh. He saw that» Rabbi Shimon «had cracks in» the skin on «his body. He was crying, and the tears fell from his eyes and caused» Rabbi Shimon «pain.» Rabbi Pineḥas «said to» Rabbi Shimon, his father-in-law: «Woe is me, that I have seen you like this.» Rabbi Shimon «said to him: Happy are you that you have seen me like this, as had you not seen me like this, you would not have found in me this» prominence in Torah, «as» the Gemara relates: «At first, when Rabbi Shimon ben Yoḥai would raise a difficulty, Rabbi Pineḥas ben Ya’ir would respond» to his question with «twelve answers. Ultimately, when Rabbi Pineḥas ben Ya’ir would raise a difficulty», «Rabbi Shimon ben Yoḥai would respond» with «twenty-four answers.»"
+    }
+   ],
+   "moves": [
+    {
+     "ord": 37,
+     "i": 37,
+     "role": "probe.question.reason",
+     "actor": "stam:gemara",
+     "cueHe": "ואמאי קרו ליה",
+     "off": 0,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "why R' Yehuda is called head of the speakers",
+     "parent": 21,
+     "depth": 2,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_reason_of",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "why R' Yehuda is called head of the speakers everywhere",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 38,
+     "i": 38,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "דיתבי רבי יהודה ורבי יוסי ורבי שמעון",
+     "off": 59,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "the three sat with Yehuda ben Gerim",
+     "parent": 37,
+     "depth": 3,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 39,
+     "i": 39,
+     "role": "assert.narrative",
+     "actor": "ר׳ יהודה בר׳ אלעאי",
+     "cueHe": "פתח רבי יהודה ואמר",
+     "off": 167,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "praises Roman works",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 40,
+     "i": 40,
+     "role": "assert.narrative",
+     "actor": "ר׳ יוסי",
+     "cueHe": "רבי יוסי שתק",
+     "off": 311,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "silence",
+     "parent": 39,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.falls_silent",
+     "target": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "direct_address",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 41,
+     "i": 41,
+     "role": "assert.narrative",
+     "actor": "ר׳ שמעון בן יוחאי",
+     "cueHe": "נענה רבי שמעון בן יוחאי ואמר",
+     "off": 333,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "condemns Roman works as self-serving",
+     "parent": 39,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "align.disputes_with",
+     "target": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "direct_address",
+     "about": "whether the Romans' public works deserve praise",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 42,
+     "i": 42,
+     "role": "assert.narrative",
+     "actor": "יהודה בן גרים",
+     "cueHe": "הלך יהודה בן גרים וסיפר",
+     "off": 569,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "the words reach the government",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 43,
+     "i": 43,
+     "role": "assert.narrative",
+     "actor": "unnamed:the Roman government",
+     "cueHe": "אמרו יהודה שעילה יתעלה",
+     "off": 647,
+     "segmentId": "shabbat.33b.5",
+     "daf": "33b",
+     "sentenceId": 4,
+     "summary": "Yehuda elevated, Yosei exiled, Shimon condemned; explains the title",
+     "parent": 37,
+     "depth": 3,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 44,
+     "i": 44,
+     "role": "assert.narrative",
+     "actor": "ר׳ שמעון בן יוחאי",
+     "cueHe": "אזל הוא ובריה טשו בי מדרשא",
+     "off": 0,
+     "segmentId": "shabbat.33b.6",
+     "daf": "33b",
+     "sentenceId": 5,
+     "summary": "RSBY and son hide in the study hall then a cave for twelve years",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 45,
+     "i": 45,
+     "role": "assert.narrative",
+     "actor": "אליהו",
+     "cueHe": "אתא אליהו",
+     "off": 605,
+     "segmentId": "shabbat.33b.6",
+     "daf": "33b",
+     "sentenceId": 5,
+     "summary": "Elijah announces the emperor's death",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 46,
+     "i": 46,
+     "role": "assert.narrative",
+     "actor": "ר׳ שמעון בן יוחאי",
+     "cueHe": "נפקו חזו אינשי",
+     "off": 0,
+     "segmentId": "shabbat.33b.7",
+     "daf": "33b",
+     "sentenceId": 6,
+     "summary": "they burn the world with their gaze",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 47,
+     "i": 47,
+     "role": "assert.narrative",
+     "actor": "unnamed:בת קול",
+     "cueHe": "יצתה בת קול ואמרה להם להחריב עולמי",
+     "off": 170,
+     "segmentId": "shabbat.33b.7",
+     "daf": "33b",
+     "sentenceId": 6,
+     "summary": "sent back to the cave",
+     "parent": 46,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 48,
+     "i": 48,
+     "role": "assert.narrative",
+     "actor": "unnamed:בת קול",
+     "cueHe": "יצתה בת קול ואמרה צאו ממערתכם",
+     "off": 377,
+     "segmentId": "shabbat.33b.7",
+     "daf": "33b",
+     "sentenceId": 6,
+     "summary": "released after twelve months",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 49,
+     "i": 49,
+     "role": "assert.narrative",
+     "actor": "ר׳ שמעון בן יוחאי",
+     "cueHe": "בהדי פניא דמעלי שבתא",
+     "off": 0,
+     "segmentId": "shabbat.33b.8",
+     "daf": "33b",
+     "sentenceId": 7,
+     "summary": "the elder with two myrtle bundles; RSBY's mind is set at ease",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 50,
+     "i": 50,
+     "role": "assert.narrative",
+     "actor": "ר׳ פנחס בן יאיר",
+     "cueHe": "שמע רבי פנחס בן יאיר",
+     "off": 0,
+     "segmentId": "shabbat.33b.9",
+     "daf": "33b",
+     "sentenceId": 8,
+     "summary": "RPBY weeps over RSBY's body; RSBY tells him his Torah grew",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 51,
+     "i": 51,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "דמעיקרא כי הוה מקשי",
+     "off": 393,
+     "segmentId": "shabbat.33b.9",
+     "daf": "33b",
+     "sentenceId": 8,
+     "summary": "12 answers before, 24 after",
+     "parent": 50,
+     "depth": 1,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 62,
+    "segments": 14
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/shabbat/33b"
  },
@@ -23,96 +1116,154 @@
    "name_he": "רבי יוסי",
    "kind": "sage",
    "era": "tanna",
+   "match": "prefix:רבי יוסי בן חלפתא",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1657,
    "name_en": "Rabbi Yosei",
-   "generation": 5
+   "generation": 5,
+   "party": "ר׳ יוסי",
+   "partyType": "sage"
   },
   {
    "id": "a20470",
    "name_he": "יהודה בן גרים",
    "kind": "sage",
    "era": "unknown",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 20470,
    "name_en": "Yehoshua ben Levi",
-   "generation": null
+   "generation": null,
+   "party": "יהודה בן גרים",
+   "partyType": "unnamed_person"
   },
   {
    "id": "a2508",
    "name_he": "רבי פנחס בן יאיר",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2508,
    "name_en": "Rabbi Pineḥas ben Ya’ir",
-   "generation": null
+   "generation": null,
+   "party": "ר׳ פנחס בן יאיר",
+   "partyType": "sage"
   },
   {
    "id": "a2830",
    "name_he": "רבי שמעון בן יוחאי",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2830,
    "name_en": "Rabbi Shimon ben Yoḥai",
-   "generation": 5
+   "generation": 5,
+   "party": "ר׳ שמעון בן יוחאי",
+   "partyType": "sage"
   },
   {
    "id": "p_ר׳_אלעזר_בר׳_שמעון",
    "name_he": "רבי אלעזר ברבי שמעון",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "ר׳ אלעזר בר׳ שמעון",
+   "partyType": "sage"
   },
   {
    "id": "p_ר׳_יהודה_בר׳_אלעאי",
    "name_he": "רבי יהודה ברבי אלעאי",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "ר׳ יהודה בר׳ אלעאי",
+   "partyType": "sage"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_ברייתא",
    "name_he": "ברייתא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ברייתא",
+   "partyType": "text"
   },
   {
    "id": "t_דברים_ה_יב",
    "name_he": "דברים ה:יב",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:דברים ה:יב",
+   "partyType": "text"
   },
   {
    "id": "t_שמות_כ_ח",
    "name_he": "שמות כ:ח",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:שמות כ:ח",
+   "partyType": "text"
   },
   {
    "id": "u_elder_with_myrtle_bundles",
    "name_he": "elder with myrtle bundles",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:elder with myrtle bundles",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_the_Roman_government",
    "name_he": "the Roman government",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:the Roman government",
+   "partyType": "group"
   },
   {
    "id": "u_אליהו",
    "name_he": "אליהו",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "אליהו",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   }
  ],
  "beats": [
@@ -130,7 +1281,23 @@
    "cue": "ואמאי קרו ליה",
    "about": "why R' Yehuda is called head of the speakers everywhere",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 46,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_reason_of",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "ואמאי קרו ליה",
+     "about": "why R' Yehuda is called head of the speakers everywhere",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e47",
@@ -146,7 +1313,23 @@
    "cue": "ויתיב יהודה בן גרים גבייהו",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 47,
+    "edge": {
+     "agent": "יהודה בן גרים",
+     "predicate": "social.was_present_with",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ויתיב יהודה בן גרים גבייהו",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e48",
@@ -162,7 +1345,23 @@
    "cue": "רבי יוסי שתק",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 48,
+    "edge": {
+     "agent": "ר׳ יוסי",
+     "predicate": "respond.falls_silent",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "רבי יוסי שתק",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e49",
@@ -178,7 +1377,23 @@
    "cue": "נענה רבי שמעון בן יוחאי ואמר",
    "about": "whether the Romans' public works deserve praise",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 49,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "נענה רבי שמעון בן יוחאי ואמר",
+     "about": "whether the Romans' public works deserve praise",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e50",
@@ -194,7 +1409,23 @@
    "cue": "סיפר דבריהם",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 50,
+    "edge": {
+     "agent": "יהודה בן גרים",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "סיפר דבריהם",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e51",
@@ -210,7 +1441,23 @@
    "cue": "סיפר דבריהם",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 51,
+    "edge": {
+     "agent": "יהודה בן גרים",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "סיפר דבריהם",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e52",
@@ -226,7 +1473,23 @@
    "cue": "יהודה שעילה יתעלה",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 52,
+    "edge": {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.appointed",
+     "patient": "ר׳ יהודה בר׳ אלעאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "יהודה שעילה יתעלה",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e53",
@@ -242,7 +1505,24 @@
    "cue": "יוסי ששתק יגלה לציפורי",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "social.sentences — «יגלה לציפורי / יהרג» — an authority decrees a punishment upon a person; rebuked is verbal reproach and appointed is elevation, neither covers a penal decree",
+   "source": {
+    "edgeIndex": 53,
+    "edge": {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ יוסי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "יוסי ששתק יגלה לציפורי",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": "social.sentences — «יגלה לציפורי / יהרג» — an authority decrees a punishment upon a person; rebuked is verbal reproach and appointed is elevation, neither covers a penal decree"
+    }
+   }
   },
   {
    "id": "e54",
@@ -258,7 +1538,24 @@
    "cue": "שמעון שגינה יהרג",
    "about": "",
    "text": "וְאַמַּאי קָרוּ לֵיהּ ״רֹאשׁ הַמְדַבְּרִים בְּכָל מָקוֹם״? דְּיָתְבִי רַבִּי יְהוּדָה וְרַבִּי יוֹסֵי וְרַבִּי שִׁמְעוֹן, וְיָתֵיב יְהוּדָה בֶּן גֵּרִים גַּבַּיְיהוּ. פָּתַח רַבִּי יְהוּדָה וְאָמַר: כַּמָּה נָאִים מַעֲשֵׂיהֶן שֶׁל אוּמָּה זוֹ: תִּקְּנוּ שְׁוָוקִים, תִּקְּנוּ גְּשָׁרִים, תִּקְנוּ מֶרְחֲצָאוֹת. רַבִּי יוֹסֵי שָׁתַק. נַעֲנָה רַבִּי שִׁמְעוֹן בֶּן יוֹחַאי וְאָמַר: כׇּל מַה שֶּׁתִּקְּנוּ, לֹא תִּקְּנוּ אֶלָּא לְצוֹרֶךְ עַצְמָן. תִּקְּנוּ שְׁוָוקִין — לְהוֹשִׁיב בָּהֶן זוֹנוֹת, מֶרְחֲצָאוֹת — לְעַדֵּן בָּהֶן עַצְמָן, גְּשָׁרִים — לִיטּוֹל מֵהֶן מֶכֶס. הָלַךְ יְהוּדָה בֶּן גֵּרִים וְסִיפֵּר דִּבְרֵיהֶם, וְנִשְׁמְעוּ לַמַּלְכוּת. אָמְרוּ: יְהוּדָה שֶׁעִילָּה — יִתְעַלֶּה. יוֹסֵי שֶׁשָּׁתַק — יִגְלֶה לְצִיפּוֹרִי. שִׁמְעוֹן שֶׁגִּינָּה — יֵהָרֵג.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "social.sentences — «יגלה לציפורי / יהרג» — an authority decrees a punishment upon a person; rebuked is verbal reproach and appointed is elevation, neither covers a penal decree",
+   "source": {
+    "edgeIndex": 54,
+    "edge": {
+     "agent": "unnamed:the Roman government",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שמעון שגינה יהרג",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.5"
+     ],
+     "proposedPredicate": "social.sentences — «יגלה לציפורי / יהרג» — an authority decrees a punishment upon a person; rebuked is verbal reproach and appointed is elevation, neither covers a penal decree"
+    }
+   }
   },
   {
    "id": "e55",
@@ -274,7 +1571,23 @@
    "cue": "אמר ליה לבריה",
    "about": "",
    "text": "אֲזַל הוּא וּבְרֵיהּ, טְשׁוֹ בֵּי מִדְרְשָׁא. כׇּל יוֹמָא הֲוָה מַתְיָא לְהוּ דְּבֵיתְהוּ רִיפְתָּא וְכוּזָא דְמַיָּא וְכָרְכִי. כִּי תְּקֵיף גְּזֵירְתָא אֲמַר לֵיהּ לִבְרֵיהּ: נָשִׁים דַּעְתָּן קַלָּה עֲלֵיהֶן, דִילְמָא מְצַעֲרִי לַהּ וּמְגַלְּיָא לַן. אֲזַלוּ טְשׁוֹ בִּמְעָרְתָּא. אִיתְרְחִישׁ נִיסָּא אִיבְּרִי לְהוּ חָרוּבָא וְעֵינָא דְמַיָּא, וַהֲווֹ מַשְׁלְחִי מָנַיְיהוּ וַהֲווֹ יָתְבִי עַד צַוְּארַיְיהוּ בְּחָלָא. כּוּלֵּי יוֹמָא גָּרְסִי. בְּעִידָּן צַלּוֹיֵי לָבְשִׁי מִיכַּסּוּ וּמְצַלּוּ, וַהֲדַר מַשְׁלְחִי מָנַיְיהוּ כִּי הֵיכִי דְּלָא לִיבְלוּ. אִיתִּיבוּ תְּרֵיסַר שְׁנֵי בִּמְעָרְתָּא. אֲתָא אֵלִיָּהוּ וְקָם אַפִּיתְחָא דִמְעָרְתָּא, אֲמַר: מַאן לוֹדְעֵיהּ לְבַר יוֹחַי דְּמִית קֵיסָר וּבְטִיל גְּזֵירְתֵיהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 55,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לבריה",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e56",
@@ -290,7 +1603,23 @@
    "cue": "מאן לודעיה לבר יוחי",
    "about": "",
    "text": "אֲזַל הוּא וּבְרֵיהּ, טְשׁוֹ בֵּי מִדְרְשָׁא. כׇּל יוֹמָא הֲוָה מַתְיָא לְהוּ דְּבֵיתְהוּ רִיפְתָּא וְכוּזָא דְמַיָּא וְכָרְכִי. כִּי תְּקֵיף גְּזֵירְתָא אֲמַר לֵיהּ לִבְרֵיהּ: נָשִׁים דַּעְתָּן קַלָּה עֲלֵיהֶן, דִילְמָא מְצַעֲרִי לַהּ וּמְגַלְּיָא לַן. אֲזַלוּ טְשׁוֹ בִּמְעָרְתָּא. אִיתְרְחִישׁ נִיסָּא אִיבְּרִי לְהוּ חָרוּבָא וְעֵינָא דְמַיָּא, וַהֲווֹ מַשְׁלְחִי מָנַיְיהוּ וַהֲווֹ יָתְבִי עַד צַוְּארַיְיהוּ בְּחָלָא. כּוּלֵּי יוֹמָא גָּרְסִי. בְּעִידָּן צַלּוֹיֵי לָבְשִׁי מִיכַּסּוּ וּמְצַלּוּ, וַהֲדַר מַשְׁלְחִי מָנַיְיהוּ כִּי הֵיכִי דְּלָא לִיבְלוּ. אִיתִּיבוּ תְּרֵיסַר שְׁנֵי בִּמְעָרְתָּא. אֲתָא אֵלִיָּהוּ וְקָם אַפִּיתְחָא דִמְעָרְתָּא, אֲמַר: מַאן לוֹדְעֵיהּ לְבַר יוֹחַי דְּמִית קֵיסָר וּבְטִיל גְּזֵירְתֵיהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 56,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "מאן לודעיה לבר יוחי",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e57",
@@ -306,7 +1635,23 @@
    "cue": "להחריב עולמי יצאתם",
    "about": "",
    "text": "נְפַקוּ, חֲזוֹ אִינָשֵׁי דְּקָא כָּרְבִי וְזָרְעִי, אָמְרִין: מַנִּיחִין חַיֵּי עוֹלָם וְעוֹסְקִין בְּחַיֵּי שָׁעָה. כׇּל מָקוֹם שֶׁנּוֹתְנִין עֵינֵיהֶן מִיָּד נִשְׂרָף. יָצְתָה בַּת קוֹל וְאָמְרָה לָהֶם: לְהַחֲרִיב עוֹלָמִי יְצָאתֶם?! חִיזְרוּ לִמְעָרַתְכֶם! הֲדוּר אֲזוּל אִיתִּיבוּ תְּרֵיסַר יַרְחֵי שַׁתָּא. אָמְרִי: מִשְׁפַּט רְשָׁעִים בְּגֵיהִנָּם שְׁנֵים עָשָׂר חֹדֶשׁ. יָצְתָה בַּת קוֹל וְאָמְרָה: צְאוּ מִמְּעָרַתְכֶם! נְפַקוּ. כָּל הֵיכָא דַּהֲוָה מָחֵי רַבִּי אֶלְעָזָר, הֲוָה מַסֵּי רַבִּי שִׁמְעוֹן. אָמַר לוֹ: בְּנִי, דַּי לָעוֹלָם אֲנִי וְאַתָּה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 57,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "להחריב עולמי יצאתם",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e58",
@@ -322,7 +1667,23 @@
    "cue": "להחריב עולמי יצאתם",
    "about": "",
    "text": "נְפַקוּ, חֲזוֹ אִינָשֵׁי דְּקָא כָּרְבִי וְזָרְעִי, אָמְרִין: מַנִּיחִין חַיֵּי עוֹלָם וְעוֹסְקִין בְּחַיֵּי שָׁעָה. כׇּל מָקוֹם שֶׁנּוֹתְנִין עֵינֵיהֶן מִיָּד נִשְׂרָף. יָצְתָה בַּת קוֹל וְאָמְרָה לָהֶם: לְהַחֲרִיב עוֹלָמִי יְצָאתֶם?! חִיזְרוּ לִמְעָרַתְכֶם! הֲדוּר אֲזוּל אִיתִּיבוּ תְּרֵיסַר יַרְחֵי שַׁתָּא. אָמְרִי: מִשְׁפַּט רְשָׁעִים בְּגֵיהִנָּם שְׁנֵים עָשָׂר חֹדֶשׁ. יָצְתָה בַּת קוֹל וְאָמְרָה: צְאוּ מִמְּעָרַתְכֶם! נְפַקוּ. כָּל הֵיכָא דַּהֲוָה מָחֵי רַבִּי אֶלְעָזָר, הֲוָה מַסֵּי רַבִּי שִׁמְעוֹן. אָמַר לוֹ: בְּנִי, דַּי לָעוֹלָם אֲנִי וְאַתָּה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 58,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "להחריב עולמי יצאתם",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e59",
@@ -338,7 +1699,23 @@
    "cue": "צאו ממערתכם",
    "about": "",
    "text": "נְפַקוּ, חֲזוֹ אִינָשֵׁי דְּקָא כָּרְבִי וְזָרְעִי, אָמְרִין: מַנִּיחִין חַיֵּי עוֹלָם וְעוֹסְקִין בְּחַיֵּי שָׁעָה. כׇּל מָקוֹם שֶׁנּוֹתְנִין עֵינֵיהֶן מִיָּד נִשְׂרָף. יָצְתָה בַּת קוֹל וְאָמְרָה לָהֶם: לְהַחֲרִיב עוֹלָמִי יְצָאתֶם?! חִיזְרוּ לִמְעָרַתְכֶם! הֲדוּר אֲזוּל אִיתִּיבוּ תְּרֵיסַר יַרְחֵי שַׁתָּא. אָמְרִי: מִשְׁפַּט רְשָׁעִים בְּגֵיהִנָּם שְׁנֵים עָשָׂר חֹדֶשׁ. יָצְתָה בַּת קוֹל וְאָמְרָה: צְאוּ מִמְּעָרַתְכֶם! נְפַקוּ. כָּל הֵיכָא דַּהֲוָה מָחֵי רַבִּי אֶלְעָזָר, הֲוָה מַסֵּי רַבִּי שִׁמְעוֹן. אָמַר לוֹ: בְּנִי, דַּי לָעוֹלָם אֲנִי וְאַתָּה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 59,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "צאו ממערתכם",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e60",
@@ -354,7 +1731,23 @@
    "cue": "אמר לו בני",
    "about": "",
    "text": "נְפַקוּ, חֲזוֹ אִינָשֵׁי דְּקָא כָּרְבִי וְזָרְעִי, אָמְרִין: מַנִּיחִין חַיֵּי עוֹלָם וְעוֹסְקִין בְּחַיֵּי שָׁעָה. כׇּל מָקוֹם שֶׁנּוֹתְנִין עֵינֵיהֶן מִיָּד נִשְׂרָף. יָצְתָה בַּת קוֹל וְאָמְרָה לָהֶם: לְהַחֲרִיב עוֹלָמִי יְצָאתֶם?! חִיזְרוּ לִמְעָרַתְכֶם! הֲדוּר אֲזוּל אִיתִּיבוּ תְּרֵיסַר יַרְחֵי שַׁתָּא. אָמְרִי: מִשְׁפַּט רְשָׁעִים בְּגֵיהִנָּם שְׁנֵים עָשָׂר חֹדֶשׁ. יָצְתָה בַּת קוֹל וְאָמְרָה: צְאוּ מִמְּעָרַתְכֶם! נְפַקוּ. כָּל הֵיכָא דַּהֲוָה מָחֵי רַבִּי אֶלְעָזָר, הֲוָה מַסֵּי רַבִּי שִׁמְעוֹן. אָמַר לוֹ: בְּנִי, דַּי לָעוֹלָם אֲנִי וְאַתָּה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 60,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו בני",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e61",
@@ -370,7 +1763,23 @@
    "cue": "אמרו ליה הני למה לך",
    "about": "why he holds two myrtle bundles",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 61,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "inquire.asks",
+     "patient": "unnamed:elder with myrtle bundles",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו ליה הני למה לך",
+     "about": "why he holds two myrtle bundles",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e62",
@@ -386,7 +1795,23 @@
    "cue": "אמר להו לכבוד שבת",
    "about": "in honor of Shabbat",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 62,
+    "edge": {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "respond.answers",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר להו לכבוד שבת",
+     "about": "in honor of Shabbat",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e63",
@@ -402,7 +1827,23 @@
    "cue": "ותיסגי לך בחד",
    "about": "one bundle should suffice",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 63,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "challenge.raises_difficulty_against",
+     "patient": "unnamed:elder with myrtle bundles",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "ותיסגי לך בחד",
+     "about": "one bundle should suffice",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e64",
@@ -418,7 +1859,23 @@
    "cue": "חד כנגד זכור וחד כנגד שמור",
    "about": "one for zachor and one for shamor",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 64,
+    "edge": {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "respond.answers",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "חד כנגד זכור וחד כנגד שמור",
+     "about": "one for zachor and one for shamor",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e65",
@@ -434,7 +1891,23 @@
    "cue": "כנגד זכור",
    "about": "zachor",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 65,
+    "edge": {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כ:ח",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "כנגד זכור",
+     "about": "zachor",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e66",
@@ -450,7 +1923,23 @@
    "cue": "כנגד שמור",
    "about": "shamor",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 66,
+    "edge": {
+     "agent": "unnamed:elder with myrtle bundles",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ה:יב",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "כנגד שמור",
+     "about": "shamor",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e67",
@@ -466,7 +1955,23 @@
    "cue": "אמר ליה לבריה",
    "about": "",
    "text": "בַּהֲדֵי פַּנְיָא דְּמַעֲלֵי שַׁבְּתָא חֲזוֹ הָהוּא סָבָא דַּהֲוָה נָקֵיט תְּרֵי מַדָּאנֵי אָסָא וְרָהֵיט בֵּין הַשְּׁמָשׁוֹת. אֲמַרוּ לֵיהּ: הָנֵי לְמָה לָךְ? אֲמַר לְהוּ: לִכְבוֹד שַׁבָּת. וְתִיסְגֵּי לָךְ בְּחַד! — חַד כְּנֶגֶד ״זָכוֹר״ וְחַד כְּנֶגֶד ״שָׁמוֹר״. אֲמַר לֵיהּ לִבְרֵיהּ: חֲזִי כַּמָּה חֲבִיבִין מִצְוֹת עַל יִשְׂרָאֵל. אִיְּתִיבָה דַּעְתַּיְיהוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 67,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בר׳ שמעון",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לבריה",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.8"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e68",
@@ -482,7 +1987,23 @@
    "cue": "עייליה לבי בני הוה קא אריך ליה לבישריה",
    "about": "",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 68,
+    "edge": {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "social.served",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "עייליה לבי בני הוה קא אריך ליה לבישריה",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e69",
@@ -498,7 +2019,23 @@
    "cue": "אמר לו אוי לי",
    "about": "",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 69,
+    "edge": {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "social.said_to",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו אוי לי",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e70",
@@ -514,7 +2051,23 @@
    "cue": "אמר לו אשריך",
    "about": "",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 70,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ פנחס בן יאיר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו אשריך",
+     "about": "",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e71",
@@ -530,7 +2083,23 @@
    "cue": "כי הוה מקשי רבי שמעון בן יוחי קושיא",
    "about": "habitual: before the cave RSBY posed difficulties to RPBY",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 71,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "challenge.raises_difficulty_against",
+     "patient": "ר׳ פנחס בן יאיר",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כי הוה מקשי רבי שמעון בן יוחי קושיא",
+     "about": "habitual: before the cave RSBY posed difficulties to RPBY",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e72",
@@ -546,7 +2115,23 @@
    "cue": "הוה מפרק ליה",
    "about": "habitual: twelve answers",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 72,
+    "edge": {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "respond.answers",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוה מפרק ליה",
+     "about": "habitual: twelve answers",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e73",
@@ -562,7 +2147,23 @@
    "cue": "כי הוה מקשי רבי פנחס בן יאיר קושיא",
    "about": "habitual: after the cave RPBY posed difficulties to RSBY",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 73,
+    "edge": {
+     "agent": "ר׳ פנחס בן יאיר",
+     "predicate": "challenge.raises_difficulty_against",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כי הוה מקשי רבי פנחס בן יאיר קושיא",
+     "about": "habitual: after the cave RPBY posed difficulties to RSBY",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e74",
@@ -578,10 +2179,32 @@
    "cue": "הוה מפרק ליה",
    "about": "habitual: twenty-four answers",
    "text": "שְׁמַע רַבִּי פִּנְחָס בֶּן יָאִיר חַתְנֵיהּ וּנְפַק לְאַפֵּיהּ. עַיְּילֵיהּ לְבֵי בָנֵי, הֲוָה קָא אָרֵיךְ לֵיהּ לְבִישְׂרֵיהּ. חֲזָא דַּהֲוָה בֵּיהּ פִּילֵי בְּגוּפֵיהּ. הֲוָה קָא בָכֵי וְקָא נָתְרָן דִּמְעָת עֵינֵיהּ וְקָמְצַוְּחָא לֵיהּ. אָמַר לוֹ: אוֹי לִי שֶׁרְאִיתִיךָ בְּכָךְ. אָמַר לוֹ: אַשְׁרֶיךָ שֶׁרְאִיתַנִי בְּכָךְ, שֶׁאִילְמָלֵא לֹא רְאִיתַנִי בְּכָךְ — לֹא מָצָאתָ בִּי כָּךְ. דְּמֵעִיקָּרָא כִּי הֲוָה מַקְשֵׁי רַבִּי שִׁמְעוֹן בֶּן יוֹחַי קוּשְׁיָא, הֲוָה מְפָרֵק לֵיהּ רַבִּי פִּנְחָס בֶּן יָאִיר תְּרֵיסַר פֵּירוּקֵי. לְסוֹף, כִּי הֲוָה מַקְשֵׁי רַבִּי פִּנְחָס בֶּן יָאִיר קוּשְׁיָא — הֲוָה מְפָרֵק לֵיהּ רַבִּי שִׁמְעוֹן בֶּן יוֹחַי עֶשְׂרִין וְאַרְבְּעָה פֵּירוּקֵי.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 74,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "respond.answers",
+     "patient": "ר׳ פנחס בן יאיר",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוה מפרק ליה",
+     "about": "habitual: twenty-four answers",
+     "segmentIds": [
+      "shabbat.33b.9"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D4",
+  "D13"
+ ],
  "entity": "bat-kol",
  "window": {
   "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",

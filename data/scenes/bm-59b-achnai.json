@@ -11,6 +11,1165 @@
   ],
   "drivingQuestion": "",
   "outcome": "resolved",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "bava_metzia.sugya240",
+   "tractate": "Bava Metzia",
+   "division": "gemara",
+   "startRef": "58b",
+   "endRef": "59b",
+   "dafs": [
+    "58b",
+    "59a",
+    "59b"
+   ],
+   "drivingQuestion": "",
+   "outcome": "resolved",
+   "outcomeNote": "Mostly aggadic series; local difficulties (R' Ḥanina's wording, Rav vs the proverb, the convert baraita) are each resolved.",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "תנא קמא",
+     "claim": "'lo tonu' in Lev 25:17 refers to verbal mistreatment",
+     "basis": "ויקרא כה:יד already covers monetary ona'a"
+    },
+    {
+     "holder": "ר׳ שמעון בן יוחאי",
+     "claim": "verbal ona'a is graver, since 'fear your God' is stated of it",
+     "basis": "ויקרא כה:יז"
+    },
+    {
+     "holder": "ר׳ אלעזר",
+     "claim": "verbal ona'a is graver as it affects the person's body",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ שמואל בר נחמני",
+     "claim": "verbal ona'a is graver as it admits no restitution",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ חנינא",
+     "claim": "three who descend to Gehenna never ascend, including one who shames another publicly",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ אליעזר",
+     "claim": "a segmented oven with sand between is pure",
+     "basis": ""
+    },
+    {
+     "holder": "חכמים",
+     "claim": "such an oven is impure; halakha follows the majority, not a bat kol",
+     "basis": "דברים ל:יב; שמות כג:ב"
+    },
+    {
+     "holder": "ר׳ נתן",
+     "claim": "do not reproach another with a defect you share",
+     "basis": "שמות כב:כ"
+    }
+   ],
+   "principlesInvoked": [
+    "אונאת דברים",
+    "דבר המסור ללב",
+    "אחרי רבים להטות",
+    "לא בשמים היא",
+    "מום שבך אל תאמר לחברך"
+   ],
+   "unresolved": [
+    {
+     "issue": "biurHe empty and stCoverage 0 for all segments; roles and cues rest on `he` and the English elucidation only",
+     "segmentIds": [
+      "bava_metzia.58b.7",
+      "bava_metzia.59b.15"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "who answers Rav Pappa's difficulty (לא קשיא) — plausibly Abaye, but the Hebrew names no one; assigned to stam:gemara",
+     "segmentIds": [
+      "bava_metzia.59a.6"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "asks_source_from on 59a.3 names רב as patient though the dictum carries three alternative attributions",
+     "segmentIds": [
+      "bava_metzia.59a.3"
+     ],
+     "note": ""
+    }
+   ],
+   "measured": {
+    "moves": 75,
+    "linked": 45,
+    "stated": 42,
+    "anchored": 75
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "תנא קמא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כה:יד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כשהוא אומר",
+     "about": ""
+    },
+    {
+     "agent": "תנא קמא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:איוב ד:ו",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כדרך שאמרו לו חביריו לאיוב",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ יהודה",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כה:יז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "נאמר בו",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כה:יז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שזה נאמר בו",
+     "about": ""
+    },
+    {
+     "agent": "רב חנא בר ביזנא",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ שמעון חסידא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רב חנא בר ביזנא אמר רבי שמעון חסידא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ שמעון בן יוחאי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רבי יוחנן משום רבי שמעון בן יוחאי",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אלעזר",
+     "predicate": "transmit.cites_source",
+     "patient": "text:איכה ג:ח",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אלעזר",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים לט:יג",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "רב",
+     "predicate": "transmit.cites_source",
+     "patient": "text:מלכים א כא:כה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "רב חסדא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:עמוס ז:ז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אלעזר",
+     "predicate": "transmit.cites_source",
+     "patient": "text:עמוס ז:ז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אבהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:עמוס ז:ז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אבהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ירמיהו ו:ז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אבהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ישעיהו סה:ג",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": ""
+    },
+    {
+     "agent": "רב יהודה",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים קמז:יד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "רב חיננא בר פפא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שופטים ו:ג",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "רב חיננא בר פפא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שופטים ו:ד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "וכתיב",
+     "about": ""
+    },
+    {
+     "agent": "רב חיננא בר פפא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שופטים ו:ו",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "וכתיב",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ חלבו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:בראשית יב:טז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "רבא",
+     "predicate": "social.said_to",
+     "patient": "בני מחוזא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "דאמר להו רבא לבני מחוזא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ אליעזר",
+     "predicate": "align.disputes_with",
+     "patient": "חכמים",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "רבי אליעזר מטהר, וחכמים מטמאין",
+     "about": "whether an oven cut into segments with sand between them is susceptible to impurity"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ יהושע",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ל:יב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "לא בשמים היא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ ירמיה",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כג:ב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שכבר כתבת",
+     "about": ""
+    },
+    {
+     "agent": "חכמים",
+     "predicate": "social.rebuked",
+     "patient": "ר׳ אליעזר",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "ונמנו עליו וברכוהו",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ עקיבא",
+     "predicate": "social.sat_before",
+     "patient": "ר׳ אליעזר",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "וישב לפניו ברחוק ארבע אמות",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": ""
+    },
+    {
+     "agent": "אימא שלום",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אליעזר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרה ליה: קום",
+     "about": ""
+    },
+    {
+     "agent": "אימא שלום",
+     "predicate": "transmit.transmits_from",
+     "patient": "unnamed:בית אבי אבא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כך מקובלני מבית אבי אבא",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כב:כ",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיבי",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא יט:לג",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיבי",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כה:יז",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיבי",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כג:ט",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיבי",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כב:כד",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיבי",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנינא",
+     "about": ""
+    }
+   ],
+   "parties": [
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    },
+    {
+     "id": "תנא קמא",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ יהודה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון בן יוחאי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אלעזר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמואל בר נחמני",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:התנא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רב נחמן בר יצחק",
+     "type": "sage"
+    },
+    {
+     "id": "אביי",
+     "type": "sage"
+    },
+    {
+     "id": "רב דימי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ חנינא",
+     "type": "sage"
+    },
+    {
+     "id": "רבה בר בר חנה",
+     "type": "sage"
+    },
+    {
+     "id": "רבא",
+     "type": "sage"
+    },
+    {
+     "id": "מר זוטרא בר טוביה",
+     "type": "sage"
+    },
+    {
+     "id": "רב",
+     "type": "sage"
+    },
+    {
+     "id": "רב חנא בר ביזנא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון חסידא",
+     "type": "sage"
+    },
+    {
+     "id": "רב חיננא בריה דרב אידי",
+     "type": "sage"
+    },
+    {
+     "id": "רב פפא",
+     "type": "sage"
+    },
+    {
+     "id": "רב חסדא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אבהו",
+     "type": "sage"
+    },
+    {
+     "id": "רב יהודה",
+     "type": "sage"
+    },
+    {
+     "id": "רב חיננא בר פפא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ חלבו",
+     "type": "sage"
+    },
+    {
+     "id": "בני מחוזא",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ אליעזר",
+     "type": "sage"
+    },
+    {
+     "id": "חכמים",
+     "type": "group"
+    },
+    {
+     "id": "שמואל",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יהושע",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ ירמיה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ נתן",
+     "type": "sage"
+    },
+    {
+     "id": "אליהו",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ עקיבא",
+     "type": "sage"
+    },
+    {
+     "id": "רבן גמליאל",
+     "type": "sage"
+    },
+    {
+     "id": "אימא שלום",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:בית אבי אבא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "text:ויקרא כה:יז",
+     "type": "text"
+    },
+    {
+     "id": "text:ויקרא כה:יד",
+     "type": "text"
+    },
+    {
+     "id": "text:איוב ד:ו",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים לה:טו",
+     "type": "text"
+    },
+    {
+     "id": "text:בראשית לח:כה",
+     "type": "text"
+    },
+    {
+     "id": "text:איכה ג:ח",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים לט:יג",
+     "type": "text"
+    },
+    {
+     "id": "text:מלכים א כא:כה",
+     "type": "text"
+    },
+    {
+     "id": "text:עמוס ז:ז",
+     "type": "text"
+    },
+    {
+     "id": "text:ירמיהו ו:ז",
+     "type": "text"
+    },
+    {
+     "id": "text:ישעיהו סה:ג",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים קמז:יד",
+     "type": "text"
+    },
+    {
+     "id": "text:שופטים ו:ג",
+     "type": "text"
+    },
+    {
+     "id": "text:שופטים ו:ד",
+     "type": "text"
+    },
+    {
+     "id": "text:שופטים ו:ו",
+     "type": "text"
+    },
+    {
+     "id": "text:בראשית יב:טז",
+     "type": "text"
+    },
+    {
+     "id": "text:כלים ה:י",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים ל:יב",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כג:ב",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כב:כ",
+     "type": "text"
+    },
+    {
+     "id": "text:ויקרא יט:לג",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כג:ט",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כב:כד",
+     "type": "text"
+    }
+   ],
+   "segments": [
+    {
+     "id": "bava_metzia.59a.12",
+     "daf": "59a",
+     "sentenceId": 11,
+     "he": "תְּנַן הָתָם: חֲתָכוֹ חוּלְיוֹת, וְנָתַן חוֹל בֵּין חוּלְיָא לְחוּלְיָא – רַבִּי אֱלִיעֶזֶר מְטַהֵר, וַחֲכָמִים מְטַמְּאִין.",
+     "en": "§ Apropos the topic of verbal mistreatment, «we learned» in a mishna «there» (Kelim 5:10): If «one cut» an earthenware oven widthwise «into segments, and placed sand between each and every segment, Rabbi Eliezer deems it ritually pure.» Because of the sand, its legal status is not that of a complete vessel, and therefore it is not susceptible to ritual impurity. «And the Rabbis deem it ritually impure,» as it is functionally a complete oven."
+    },
+    {
+     "id": "bava_metzia.59b.1",
+     "daf": "59b",
+     "sentenceId": 0,
+     "he": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
+     "en": "«And this is» known as «the oven of akhnai.» The Gemara asks: «What» is the relevance of «akhnai,» a snake, in this context? «Rav Yehuda said» that «Shmuel said:» It is characterized in that manner due to the fact «that» the Rabbis «surrounded» it «with» their «statements like this snake,» which often forms a coil when at rest, «and deemed it impure.» The Sages «taught: On that day,» when they discussed this matter, «Rabbi Eliezer answered all» possible «answers in the world» to support his opinion, «but» the Rabbis «did not accept» his explanations «from him.»"
+    },
+    {
+     "id": "bava_metzia.59b.2",
+     "daf": "59b",
+     "sentenceId": 1,
+     "he": "אָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – חָרוּב זֶה יוֹכִיחַ. נֶעֱקַר חָרוּב מִמְּקוֹמוֹ מֵאָה אַמָּה, וְאָמְרִי לַהּ: אַרְבַּע מֵאוֹת אַמָּה. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מִן הֶחָרוּב. חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – אַמַּת הַמַּיִם יוֹכִיחוּ. חָזְרוּ אַמַּת הַמַּיִם לַאֲחוֹרֵיהֶם. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מֵאַמַּת הַמַּיִם.",
+     "en": "After failing to convince the Rabbis logically, Rabbi Eliezer «said to them: If» the «halakha» is «in accordance with my» opinion, «this carob» tree «will prove» it. The «carob» tree «was uprooted from its place one hundred cubits, and some say four hundred cubits.» The Rabbis «said to him: One does not cite» halakhic «proof from the carob» tree. Rabbi Eliezer «then said to them: If» the «halakha» is «in accordance with my» opinion, «the stream will prove» it. The water in «the stream turned backward» and began flowing in the opposite direction. «They said to him: One does not cite» halakhic «proof from a stream.»"
+    },
+    {
+     "id": "bava_metzia.59b.3",
+     "daf": "59b",
+     "sentenceId": 2,
+     "he": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – כּוֹתְלֵי בֵּית הַמִּדְרָשׁ יוֹכִיחוּ. הִטּוּ כּוֹתְלֵי בֵּית הַמִּדְרָשׁ לִיפּוֹל. גָּעַר בָּהֶם רַבִּי יְהוֹשֻׁעַ, אָמַר לָהֶם: אִם תַּלְמִידֵי חֲכָמִים מְנַצְּחִים זֶה אֶת זֶה בַּהֲלָכָה, אַתֶּם מָה טִיבְכֶם? לֹא נָפְלוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי יְהוֹשֻׁעַ, וְלֹא זָקְפוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי אֱלִיעֶזֶר, וַעֲדַיִן מַטִּין וְעוֹמְדִין.",
+     "en": "Rabbi Eliezer «then said to them: If» the «halakha» is «in accordance with my» opinion, «the walls of the study hall will prove» it. «The walls of the study hall leaned» inward and began «to fall. Rabbi Yehoshua scolded» the walls and «said to them: If Torah scholars are contending» with «each other in» matters of «halakha, what» is the «nature» of «your» involvement in this dispute? The Gemara relates: The walls «did not fall because of» the «deference» due «Rabbi Yehoshua, but they did not straighten because of» the «deference» due «Rabbi Eliezer, and they still remain leaning.»"
+    },
+    {
+     "id": "bava_metzia.59b.4",
+     "daf": "59b",
+     "sentenceId": 3,
+     "he": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – מִן הַשָּׁמַיִם יוֹכִיחוּ. יָצָאתָה בַּת קוֹל וְאָמְרָה: מָה לָכֶם אֵצֶל רַבִּי אֱלִיעֶזֶר, שֶׁהֲלָכָה כְּמוֹתוֹ בְּכׇל מָקוֹם.",
+     "en": "Rabbi Eliezer «then said to them: If» the «halakha» is «in accordance with my» opinion, «Heaven will prove» it. «A Divine Voice emerged» from Heaven «and said: Why are you» differing «with Rabbi Eliezer, as» the «halakha» is «in accordance with» his opinion «in every place» that he expresses an opinion?"
+    },
+    {
+     "id": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "he": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
+     "en": "«Rabbi Yehoshua stood on his feet and said:» It is written: «“It is not in heaven”» (Deuteronomy 30:12). The Gemara asks: «What» is the relevance of the phrase «“It is not in heaven”» in this context? «Rabbi Yirmeya says:» Since «the Torah was already given at Mount Sinai, we do not regard a Divine Voice, as You already wrote at Mount Sinai, in the Torah: “After a majority to incline”» (Exodus 23:2). Since the majority of Rabbis disagreed with Rabbi Eliezer’s opinion, the halakha is not ruled in accordance with his opinion. The Gemara relates: Years after, «Rabbi Natan encountered Elijah» the prophet and «said to him: What did the Holy One, Blessed be He, do at that time,» when Rabbi Yehoshua issued his declaration? Elijah «said to him:» The Holy One, Blessed be He, «smiled and said: My children have triumphed over Me; My children have triumphed over Me.»"
+    }
+   ],
+   "moves": [
+    {
+     "ord": 38,
+     "i": 38,
+     "role": "assert.citation",
+     "actor": "stam:gemara",
+     "cueHe": "תנן התם: חתכו חוליות",
+     "off": 0,
+     "segmentId": "bava_metzia.59a.12",
+     "daf": "59a",
+     "sentenceId": 11,
+     "summary": "mishna Kelim: R' Eliezer vs the Sages on the segmented oven",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.cites_source",
+     "target": "text:כלים ה:י",
+     "stance": "editorial",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 39,
+     "i": 39,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "מאי עכנאי",
+     "off": 35,
+     "segmentId": "bava_metzia.59b.1",
+     "daf": "59b",
+     "sentenceId": 0,
+     "summary": "why 'akhnai'?",
+     "parent": 38,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_meaning_of",
+     "target": "text:כלים ה:י",
+     "stance": "editorial",
+     "about": "why it is called the oven of akhnai",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 40,
+     "i": 40,
+     "role": "respond.answer",
+     "actor": "רב יהודה",
+     "cueHe": "אמר רב יהודה אמר שמואל",
+     "off": 50,
+     "segmentId": "bava_metzia.59b.1",
+     "daf": "59b",
+     "sentenceId": 0,
+     "summary": "they surrounded it with words like a snake",
+     "parent": 39,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.transmits_from",
+     "target": "שמואל",
+     "stance": "reported",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 41,
+     "i": 41,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "תנא: באותו היום",
+     "off": 145,
+     "segmentId": "bava_metzia.59b.1",
+     "daf": "59b",
+     "sentenceId": 0,
+     "summary": "baraita: R' Eliezer offered every answer and was not accepted",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 42,
+     "i": 42,
+     "role": "adduce.proof",
+     "actor": "ר׳ אליעזר",
+     "cueHe": "אמר להם: אם הלכה כמותי – חרוב זה יוכיח",
+     "off": 0,
+     "segmentId": "bava_metzia.59b.2",
+     "daf": "59b",
+     "sentenceId": 1,
+     "summary": "the carob uproots itself",
+     "parent": 41,
+     "depth": 1,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 43,
+     "i": 43,
+     "role": "probe.attack",
+     "actor": "חכמים",
+     "cueHe": "אמרו לו: אין מביאין ראיה מן החרוב",
+     "off": 139,
+     "segmentId": "bava_metzia.59b.2",
+     "daf": "59b",
+     "sentenceId": 1,
+     "summary": "no proof from a carob",
+     "parent": 42,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": true,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 44,
+     "i": 44,
+     "role": "adduce.proof",
+     "actor": "ר׳ אליעזר",
+     "cueHe": "חזר ואמר להם: אם הלכה כמותי – אמת המים יוכיחו",
+     "off": 189,
+     "segmentId": "bava_metzia.59b.2",
+     "daf": "59b",
+     "sentenceId": 1,
+     "summary": "the stream flows backward",
+     "parent": 41,
+     "depth": 1,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 45,
+     "i": 45,
+     "role": "probe.attack",
+     "actor": "חכמים",
+     "cueHe": "אמרו לו: אין מביאין ראיה מאמת המים",
+     "off": 300,
+     "segmentId": "bava_metzia.59b.2",
+     "daf": "59b",
+     "sentenceId": 1,
+     "summary": "no proof from a stream",
+     "parent": 44,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": true,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 46,
+     "i": 46,
+     "role": "adduce.proof",
+     "actor": "ר׳ אליעזר",
+     "cueHe": "חזר ואמר להם: אם הלכה כמותי – כותלי בית המדרש יוכיחו",
+     "off": 0,
+     "segmentId": "bava_metzia.59b.3",
+     "daf": "59b",
+     "sentenceId": 2,
+     "summary": "the walls lean",
+     "parent": 41,
+     "depth": 1,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 47,
+     "i": 47,
+     "role": "probe.attack",
+     "actor": "ר׳ יהושע",
+     "cueHe": "גער בהם רבי יהושע",
+     "off": 129,
+     "segmentId": "bava_metzia.59b.3",
+     "daf": "59b",
+     "sentenceId": 2,
+     "summary": "R' Yehoshua rebukes the walls; they remain leaning",
+     "parent": 46,
+     "depth": 2,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": true,
+     "predicate": "challenge.rejects_proposal_of",
+     "target": "ר׳ אליעזר",
+     "stance": "reported",
+     "about": "the walls have no standing to decide a dispute between scholars",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 48,
+     "i": 48,
+     "role": "adduce.proof",
+     "actor": "ר׳ אליעזר",
+     "cueHe": "חזר ואמר להם: אם הלכה כמותי – מן השמים יוכיחו",
+     "off": 0,
+     "segmentId": "bava_metzia.59b.4",
+     "daf": "59b",
+     "sentenceId": 3,
+     "summary": "appeals to Heaven",
+     "parent": 41,
+     "depth": 1,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 49,
+     "i": 49,
+     "role": "assert.statement",
+     "actor": "unnamed:בת קול",
+     "cueHe": "יצאתה בת קול ואמרה",
+     "off": 72,
+     "segmentId": "bava_metzia.59b.4",
+     "daf": "59b",
+     "sentenceId": 3,
+     "summary": "the halakha follows R' Eliezer everywhere",
+     "parent": 48,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 50,
+     "i": 50,
+     "role": "probe.attack",
+     "actor": "ר׳ יהושע",
+     "cueHe": "עמד רבי יהושע על רגליו ואמר",
+     "off": 0,
+     "segmentId": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "summary": "'it is not in heaven'",
+     "parent": 49,
+     "depth": 3,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 51,
+     "i": 51,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "מאי ״לא בשמים היא״",
+     "off": 70,
+     "segmentId": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "summary": "what does that mean here?",
+     "parent": 50,
+     "depth": 4,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_meaning_of",
+     "target": "ר׳ יהושע",
+     "stance": "editorial",
+     "about": "what R' Yehoshua meant by 'it is not in heaven'",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 52,
+     "i": 52,
+     "role": "respond.answer",
+     "actor": "ר׳ ירמיה",
+     "cueHe": "אמר רבי ירמיה",
+     "off": 100,
+     "segmentId": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "summary": "Torah was given at Sinai: follow the majority, ignore a bat kol",
+     "parent": 51,
+     "depth": 5,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "interpret.interprets",
+     "target": "ר׳ יהושע",
+     "stance": "reported",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 53,
+     "i": 53,
+     "role": "probe.question",
+     "actor": "ר׳ נתן",
+     "cueHe": "אשכחיה רבי נתן לאליהו",
+     "off": 277,
+     "segmentId": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "summary": "what did God do at that hour?",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks",
+     "target": "אליהו",
+     "stance": "direct_address",
+     "about": "what God did at that hour",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 54,
+     "i": 54,
+     "role": "respond.answer",
+     "actor": "אליהו",
+     "cueHe": "אמר ליה: קא חייך",
+     "off": 388,
+     "segmentId": "bava_metzia.59b.5",
+     "daf": "59b",
+     "sentenceId": 4,
+     "summary": "He smiled: my children have triumphed over Me",
+     "parent": 53,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.answers",
+     "target": "ר׳ נתן",
+     "stance": "direct_address",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 75,
+    "segments": 29
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/bava_metzia/59a"
  },
@@ -23,104 +1182,171 @@
    "name_he": "רב יהודה",
    "kind": "sage",
    "era": "amora",
+   "match": "prefix:רב יהודה בר יחזקאל",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1394,
    "name_en": "Rav Yehuda bar Yeḥezkel",
-   "generation": 2
+   "generation": 2,
+   "party": "רב יהודה",
+   "partyType": "sage"
   },
   {
    "id": "a1527",
    "name_he": "רבי יהושע",
    "kind": "sage",
    "era": "tanna",
+   "match": "prefix:רבי יהושע בן חנניה",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1527,
    "name_en": "Rabbi Yehoshua ben Ḥananya",
-   "generation": 2
+   "generation": 2,
+   "party": "ר׳ יהושע",
+   "partyType": "sage"
   },
   {
    "id": "a1952",
    "name_he": "רבי ירמיה",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1952,
    "name_en": "Rabbi Yirmeya bar Taḥlifa II",
-   "generation": 3
+   "generation": 3,
+   "party": "ר׳ ירמיה",
+   "partyType": "sage"
   },
   {
    "id": "a2330",
    "name_he": "רבי נתן",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2330,
    "name_en": "Rabbi Natan I",
-   "generation": 5
+   "generation": 5,
+   "party": "ר׳ נתן",
+   "partyType": "sage"
   },
   {
    "id": "a2763",
    "name_he": "שמואל",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2763,
    "name_en": "Shmuel II",
-   "generation": 1
+   "generation": 1,
+   "party": "שמואל",
+   "partyType": "sage"
   },
   {
    "id": "a417",
    "name_he": "רבי אליעזר",
    "kind": "sage",
    "era": "tanna",
+   "match": "prefix:רבי אליעזר בן הורקנוס",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 417,
    "name_en": "Rabbi Eliezer ben Hyrcanus",
-   "generation": 3
+   "generation": 3,
+   "party": "ר׳ אליעזר",
+   "partyType": "sage"
   },
   {
    "id": "p_חכמים",
    "name_he": "חכמים",
    "kind": "group",
    "era": "tanna",
+   "match": "none",
+   "decisions": [
+    "D2",
+    "D3"
+   ],
+   "party": "חכמים",
+   "partyType": "group",
+   "data": {
+    "era": "other",
+    "generation": null
+   },
    "generation": 3,
-   "inferred": "era and generation from the sages it interacts with"
+   "inferred": "D3: era and generation from the sages it interacts with (median)"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_ברייתא",
    "name_he": "ברייתא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ברייתא",
+   "partyType": "text"
   },
   {
    "id": "t_דברים_ל_יב",
    "name_he": "דברים ל:יב",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:דברים ל:יב",
+   "partyType": "text"
   },
   {
    "id": "t_כלים_ה_י",
    "name_he": "כלים ה:י",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:כלים ה:י",
+   "partyType": "text"
   },
   {
    "id": "t_שמות_כג_ב",
    "name_he": "שמות כג:ב",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:שמות כג:ב",
+   "partyType": "text"
   },
   {
    "id": "u_אליהו",
    "name_he": "אליהו",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "אליהו",
+   "partyType": "sage"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   }
  ],
  "beats": [
@@ -138,7 +1364,23 @@
    "cue": "תנן התם",
    "about": "",
    "text": "תְּנַן הָתָם: חֲתָכוֹ חוּלְיוֹת, וְנָתַן חוֹל בֵּין חוּלְיָא לְחוּלְיָא – רַבִּי אֱלִיעֶזֶר מְטַהֵר, וַחֲכָמִים מְטַמְּאִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 51,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:כלים ה:י",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנן התם",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59a.12"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e52",
@@ -154,7 +1396,23 @@
    "cue": "רבי אליעזר מטהר, וחכמים מטמאין",
    "about": "whether an oven cut into segments with sand between them is susceptible to impurity",
    "text": "תְּנַן הָתָם: חֲתָכוֹ חוּלְיוֹת, וְנָתַן חוֹל בֵּין חוּלְיָא לְחוּלְיָא – רַבִּי אֱלִיעֶזֶר מְטַהֵר, וַחֲכָמִים מְטַמְּאִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 52,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "align.disputes_with",
+     "patient": "חכמים",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "רבי אליעזר מטהר, וחכמים מטמאין",
+     "about": "whether an oven cut into segments with sand between them is susceptible to impurity",
+     "segmentIds": [
+      "bava_metzia.59a.12"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e53",
@@ -170,7 +1428,23 @@
    "cue": "מאי עכנאי",
    "about": "why it is called the oven of akhnai",
    "text": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 53,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_meaning_of",
+     "patient": "text:כלים ה:י",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מאי עכנאי",
+     "about": "why it is called the oven of akhnai",
+     "segmentIds": [
+      "bava_metzia.59b.1"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e54",
@@ -186,7 +1460,23 @@
    "cue": "אמר רב יהודה אמר שמואל",
    "about": "",
    "text": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 54,
+    "edge": {
+     "agent": "רב יהודה",
+     "predicate": "transmit.transmits_from",
+     "patient": "שמואל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רב יהודה אמר שמואל",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.1"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e55",
@@ -202,7 +1492,23 @@
    "cue": "שהקיפוהו דברים כעכנא זו",
    "about": "",
    "text": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 55,
+    "edge": {
+     "agent": "שמואל",
+     "predicate": "interpret.glosses_term_of",
+     "patient": "text:כלים ה:י",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "שהקיפוהו דברים כעכנא זו",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.1"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e56",
@@ -218,7 +1524,23 @@
    "cue": "תנא",
    "about": "",
    "text": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 56,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.1"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e57",
@@ -234,7 +1556,23 @@
    "cue": "ולא קיבלו הימנו",
    "about": "",
    "text": "וְזֶה הוּא תַּנּוּר שֶׁל עַכְנַאי. מַאי עַכְנַאי? אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שֶׁהִקִּיפוּ[הוּ] דְּבָרִים כְּעַכְנָא זוֹ, וְטִמְּאוּהוּ. תָּנָא: בְּאוֹתוֹ הַיּוֹם הֵשִׁיב רַבִּי אֱלִיעֶזֶר כׇּל תְּשׁוּבוֹת שֶׁבָּעוֹלָם, וְלֹא קִיבְּלוּ הֵימֶנּוּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 57,
+    "edge": {
+     "agent": "חכמים",
+     "predicate": "challenge.rejects_proposal_of",
+     "patient": "ר׳ אליעזר",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "ולא קיבלו הימנו",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.1"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e58",
@@ -250,7 +1588,24 @@
    "cue": "אם הלכה כמותי",
    "about": "whether the halakha follows R' Eliezer on the akhnai oven",
    "text": "אָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – חָרוּב זֶה יוֹכִיחַ. נֶעֱקַר חָרוּב מִמְּקוֹמוֹ מֵאָה אַמָּה, וְאָמְרִי לַהּ: אַרְבַּע מֵאוֹת אַמָּה. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מִן הֶחָרוּב. חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – אַמַּת הַמַּיִם יוֹכִיחוּ. חָזְרוּ אַמַּת הַמַּיִם לַאֲחוֹרֵיהֶם. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מֵאַמַּת הַמַּיִם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument",
+   "source": {
+    "edgeIndex": 58,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "challenge.challenges",
+     "patient": "חכמים",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אם הלכה כמותי",
+     "about": "whether the halakha follows R' Eliezer on the akhnai oven",
+     "segmentIds": [
+      "bava_metzia.59b.2"
+     ],
+     "proposedPredicate": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument"
+    }
+   }
   },
   {
    "id": "e59",
@@ -266,7 +1621,23 @@
    "cue": "אמרו לו: אין מביאין ראיה",
    "about": "",
    "text": "אָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – חָרוּב זֶה יוֹכִיחַ. נֶעֱקַר חָרוּב מִמְּקוֹמוֹ מֵאָה אַמָּה, וְאָמְרִי לַהּ: אַרְבַּע מֵאוֹת אַמָּה. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מִן הֶחָרוּב. חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – אַמַּת הַמַּיִם יוֹכִיחוּ. חָזְרוּ אַמַּת הַמַּיִם לַאֲחוֹרֵיהֶם. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מֵאַמַּת הַמַּיִם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 59,
+    "edge": {
+     "agent": "חכמים",
+     "predicate": "challenge.rejects_proposal_of",
+     "patient": "ר׳ אליעזר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו לו: אין מביאין ראיה",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e60",
@@ -282,7 +1653,24 @@
    "cue": "אם הלכה כמותי",
    "about": "whether the halakha follows R' Eliezer on the akhnai oven",
    "text": "אָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – חָרוּב זֶה יוֹכִיחַ. נֶעֱקַר חָרוּב מִמְּקוֹמוֹ מֵאָה אַמָּה, וְאָמְרִי לַהּ: אַרְבַּע מֵאוֹת אַמָּה. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מִן הֶחָרוּב. חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – אַמַּת הַמַּיִם יוֹכִיחוּ. חָזְרוּ אַמַּת הַמַּיִם לַאֲחוֹרֵיהֶם. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מֵאַמַּת הַמַּיִם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument",
+   "source": {
+    "edgeIndex": 60,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "challenge.challenges",
+     "patient": "חכמים",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אם הלכה כמותי",
+     "about": "whether the halakha follows R' Eliezer on the akhnai oven",
+     "segmentIds": [
+      "bava_metzia.59b.2"
+     ],
+     "proposedPredicate": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument"
+    }
+   }
   },
   {
    "id": "e61",
@@ -298,7 +1686,23 @@
    "cue": "אמרו לו: אין מביאין ראיה",
    "about": "",
    "text": "אָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – חָרוּב זֶה יוֹכִיחַ. נֶעֱקַר חָרוּב מִמְּקוֹמוֹ מֵאָה אַמָּה, וְאָמְרִי לַהּ: אַרְבַּע מֵאוֹת אַמָּה. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מִן הֶחָרוּב. חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – אַמַּת הַמַּיִם יוֹכִיחוּ. חָזְרוּ אַמַּת הַמַּיִם לַאֲחוֹרֵיהֶם. אָמְרוּ לוֹ: אֵין מְבִיאִין רְאָיָה מֵאַמַּת הַמַּיִם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 61,
+    "edge": {
+     "agent": "חכמים",
+     "predicate": "challenge.rejects_proposal_of",
+     "patient": "ר׳ אליעזר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו לו: אין מביאין ראיה",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e62",
@@ -314,7 +1718,24 @@
    "cue": "אם הלכה כמותי",
    "about": "whether the halakha follows R' Eliezer on the akhnai oven",
    "text": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – כּוֹתְלֵי בֵּית הַמִּדְרָשׁ יוֹכִיחוּ. הִטּוּ כּוֹתְלֵי בֵּית הַמִּדְרָשׁ לִיפּוֹל. גָּעַר בָּהֶם רַבִּי יְהוֹשֻׁעַ, אָמַר לָהֶם: אִם תַּלְמִידֵי חֲכָמִים מְנַצְּחִים זֶה אֶת זֶה בַּהֲלָכָה, אַתֶּם מָה טִיבְכֶם? לֹא נָפְלוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי יְהוֹשֻׁעַ, וְלֹא זָקְפוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי אֱלִיעֶזֶר, וַעֲדַיִן מַטִּין וְעוֹמְדִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument",
+   "source": {
+    "edgeIndex": 62,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "challenge.challenges",
+     "patient": "חכמים",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אם הלכה כמותי",
+     "about": "whether the halakha follows R' Eliezer on the akhnai oven",
+     "segmentIds": [
+      "bava_metzia.59b.3"
+     ],
+     "proposedPredicate": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument"
+    }
+   }
   },
   {
    "id": "e63",
@@ -330,7 +1751,23 @@
    "cue": "גער בהם רבי יהושע",
    "about": "the walls have no standing to decide a dispute between scholars",
    "text": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – כּוֹתְלֵי בֵּית הַמִּדְרָשׁ יוֹכִיחוּ. הִטּוּ כּוֹתְלֵי בֵּית הַמִּדְרָשׁ לִיפּוֹל. גָּעַר בָּהֶם רַבִּי יְהוֹשֻׁעַ, אָמַר לָהֶם: אִם תַּלְמִידֵי חֲכָמִים מְנַצְּחִים זֶה אֶת זֶה בַּהֲלָכָה, אַתֶּם מָה טִיבְכֶם? לֹא נָפְלוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי יְהוֹשֻׁעַ, וְלֹא זָקְפוּ מִפְּנֵי כְבוֹדוֹ שֶׁל רַבִּי אֱלִיעֶזֶר, וַעֲדַיִן מַטִּין וְעוֹמְדִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 63,
+    "edge": {
+     "agent": "ר׳ יהושע",
+     "predicate": "challenge.rejects_proposal_of",
+     "patient": "ר׳ אליעזר",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "גער בהם רבי יהושע",
+     "about": "the walls have no standing to decide a dispute between scholars",
+     "segmentIds": [
+      "bava_metzia.59b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e64",
@@ -346,7 +1783,24 @@
    "cue": "אם הלכה כמותי",
    "about": "whether the halakha follows R' Eliezer on the akhnai oven",
    "text": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – מִן הַשָּׁמַיִם יוֹכִיחוּ. יָצָאתָה בַּת קוֹל וְאָמְרָה: מָה לָכֶם אֵצֶל רַבִּי אֱלִיעֶזֶר, שֶׁהֲלָכָה כְּמוֹתוֹ בְּכׇל מָקוֹם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "proposed": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument",
+   "source": {
+    "edgeIndex": 64,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "challenge.challenges",
+     "patient": "חכמים",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אם הלכה כמותי",
+     "about": "whether the halakha follows R' Eliezer on the akhnai oven",
+     "segmentIds": [
+      "bava_metzia.59b.4"
+     ],
+     "proposedPredicate": "challenge.invokes_sign_against — «אם הלכה כמותי – X יוכיח» — a sage adduces a miraculous sign, not a source or argument, as proof of his ruling against his opponents; objects_to requires a cited source and raises_difficulty_against an argument"
+    }
+   }
   },
   {
    "id": "e65",
@@ -362,7 +1816,23 @@
    "cue": "שהלכה כמותו בכל מקום",
    "about": "",
    "text": "חָזַר וְאָמַר לָהֶם: אִם הֲלָכָה כְּמוֹתִי – מִן הַשָּׁמַיִם יוֹכִיחוּ. יָצָאתָה בַּת קוֹל וְאָמְרָה: מָה לָכֶם אֵצֶל רַבִּי אֱלִיעֶזֶר, שֶׁהֲלָכָה כְּמוֹתוֹ בְּכׇל מָקוֹם.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 65,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "align.rules_like",
+     "patient": "ר׳ אליעזר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "שהלכה כמותו בכל מקום",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.4"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e66",
@@ -378,7 +1848,23 @@
    "cue": "לא בשמים היא",
    "about": "a Heavenly Voice cannot decide halakha, the Torah is not in heaven",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 66,
+    "edge": {
+     "agent": "ר׳ יהושע",
+     "predicate": "challenge.objects_to",
+     "patient": "unnamed:בת קול",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "לא בשמים היא",
+     "about": "a Heavenly Voice cannot decide halakha, the Torah is not in heaven",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e67",
@@ -394,7 +1880,23 @@
    "cue": "לא בשמים היא",
    "about": "",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 67,
+    "edge": {
+     "agent": "ר׳ יהושע",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ל:יב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "לא בשמים היא",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e68",
@@ -410,7 +1912,23 @@
    "cue": "מאי ״לא בשמים היא״",
    "about": "what R' Yehoshua meant by 'it is not in heaven'",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 68,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_meaning_of",
+     "patient": "ר׳ יהושע",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מאי ״לא בשמים היא״",
+     "about": "what R' Yehoshua meant by 'it is not in heaven'",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e69",
@@ -426,7 +1944,23 @@
    "cue": "אמר רבי ירמיה: שכבר ניתנה תורה",
    "about": "",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 69,
+    "edge": {
+     "agent": "ר׳ ירמיה",
+     "predicate": "interpret.interprets",
+     "patient": "ר׳ יהושע",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רבי ירמיה: שכבר ניתנה תורה",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e70",
@@ -442,7 +1976,23 @@
    "cue": "שכבר כתבת",
    "about": "",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 70,
+    "edge": {
+     "agent": "ר׳ ירמיה",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כג:ב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שכבר כתבת",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e71",
@@ -458,7 +2008,23 @@
    "cue": "אשכחיה רבי נתן לאליהו, אמר ליה",
    "about": "what God did at that hour",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 71,
+    "edge": {
+     "agent": "ר׳ נתן",
+     "predicate": "inquire.asks",
+     "patient": "אליהו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אשכחיה רבי נתן לאליהו, אמר ליה",
+     "about": "what God did at that hour",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e72",
@@ -474,10 +2040,33 @@
    "cue": "אמר ליה: קא חייך",
    "about": "",
    "text": "עָמַד רַבִּי יְהוֹשֻׁעַ עַל רַגְלָיו וְאָמַר: ״לֹא בַשָּׁמַיִם הִיא!״ מַאי ״לֹא בַּשָּׁמַיִם הִיא״? אָמַר רַבִּי יִרְמְיָה: שֶׁכְּבָר נִתְּנָה תּוֹרָה מֵהַר סִינַי, אֵין אָנוּ מַשְׁגִּיחִין בְּבַת קוֹל, שֶׁכְּבָר כָּתַבְתָּ בְּהַר סִינַי בַּתּוֹרָה ״אַחֲרֵי רַבִּים לְהַטֹּת״. אַשְׁכְּחֵיהּ רַבִּי נָתָן לְאֵלִיָּהוּ, אֲמַר לֵיהּ: מַאי עָבֵיד קוּדְשָׁא בְּרִיךְ הוּא בְּהַהִיא שַׁעְתָּא? אֲמַר לֵיהּ: קָא חָיֵיךְ וְאָמַר, ״נִצְּחוּנִי בָּנַי! נִצְּחוּנִי בָּנַי!״",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 72,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "respond.answers",
+     "patient": "ר׳ נתן",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: קא חייך",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.59b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D13"
+ ],
  "readings": {
   "time": "מה לחפש: רבי אליעזר ורבי יהושע באותן טבעות התנאים, והחכמים עמם (הדור שלהם משוער, לפי מי שהם מתווכחים איתו). בת הקול ואליהו מחוץ לזמן. בטבעות החיצוניות, של האמוראים, רב יהודה ושמואל מוסרים ורבי ירמיה מפרש: הסוגיה כולה מסופרת מבחוץ.",
   "network": "מה לחפש: רבי אליעזר נמשך אל החכמים בשרשרת של קושיות ודחיות, ורבי יהושע מושך את בת הקול אל תוך הרשת דרך הדחייה שלו.",

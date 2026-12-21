@@ -11,6 +11,1426 @@
   ],
   "drivingQuestion": "",
   "outcome": "not_dialectical",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "taanit.sugya099",
+   "tractate": "Taanit",
+   "division": "gemara",
+   "startRef": "23a",
+   "endRef": "25b",
+   "dafs": [
+    "23a",
+    "23b",
+    "24a",
+    "24b",
+    "25a",
+    "25b"
+   ],
+   "drivingQuestion": "",
+   "outcome": "not_dialectical",
+   "outcomeNote": "Predominantly narrative aggada; short dialectical exchanges (the High Priest's prayer, Levi's lameness, the cedar objection, two/three handbreadths) are each resolved.",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "חוני המעגל",
+     "claim": "one does not pray over an excess of good",
+     "basis": "received tradition (כך מקובלני)"
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "individuals are bound by a communal fast even without accepting it the evening before",
+     "basis": "אנן בתרייהו גרירנן"
+    },
+    {
+     "holder": "ר׳ אלעזר",
+     "claim": "one should never cast harsh words toward Heaven",
+     "basis": "Levi was lamed"
+    },
+    {
+     "holder": "ר׳ חייא בר לולייני",
+     "claim": "the righteous are compared to palm and cedar so as to regrow and bear fruit",
+     "basis": "תהלים צב:יג"
+    },
+    {
+     "holder": "רבה בר הונא",
+     "claim": "there are ten species of cedar",
+     "basis": "ישעיהו מא:יט"
+    },
+    {
+     "holder": "ר׳ מאיר",
+     "claim": "a fast ends when rain penetrates the depth of a plow's bend",
+     "basis": ""
+    },
+    {
+     "holder": "חכמים",
+     "claim": "one, two or three handbreadths by soil type (dry, average, worked)",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ שמעון בן אלעזר",
+     "claim": "each handbreadth of rain draws three handbreadths from the deep (two in unworked soil)",
+     "basis": "ברייתא"
+    }
+   ],
+   "principlesInvoked": [
+    "אין מתפללין על רוב הטובה",
+    "אנן בתרייהו גרירנן",
+    "לעולם אל יטיח אדם דברים כלפי מעלה",
+    "מיהב יהבי מישקל לא שקלי",
+    "אין מגדלין בהמה דקה בארץ ישראל"
+   ],
+   "unresolved": [
+    {
+     "issue": "biurHe is empty for every segment of this sugya; discourse-move labels rest on the Aramaic cues and the English elucidation only",
+     "segmentIds": [],
+     "note": "stCoverage is high (0.94-1.0) throughout"
+    },
+    {
+     "issue": "who says 'אמרו לו רבי כשם שהתפללת' — the students or the people",
+     "segmentIds": [
+      "taanit.23a.7"
+     ],
+     "note": "Hebrew omits תלמידיו; attributed to the students by continuity"
+    },
+    {
+     "issue": "whether 'דכתיב ממעמקים' is R' Zerika's citation or the stam's gloss inside his account",
+     "segmentIds": [
+      "taanit.23b.10"
+     ],
+     "note": "attributed to R' Zerika, certainty strong"
+    },
+    {
+     "issue": "whether R' Elazar (25a.17, 25b.8) is R' Elazar ben Pedat",
+     "segmentIds": [
+      "taanit.25a.17",
+      "taanit.25b.8"
+     ],
+     "note": "kept as distinct id"
+    },
+    {
+     "issue": "the Ḥoni narrative opens mid-story; its start (the circle, first prayer) is in the previous unit",
+     "segmentIds": [
+      "taanit.23a.5"
+     ],
+     "note": "first move points to outside"
+    }
+   ],
+   "measured": {
+    "moves": 142,
+    "linked": 87,
+    "stated": 87,
+    "anchored": 141
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "שמעון בן שטח",
+     "predicate": "social.rebuked",
+     "patient": "חוני המעגל",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אלמלא חוני אתה גוזרני עליך נידוי",
+     "about": "Ḥoni's oath not to move until rain fell risked desecrating God's name"
+    },
+    {
+     "agent": "שמעון בן שטח",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי כג:כה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ועליך הכתוב אומר",
+     "about": "applied to Ḥoni as a favored son"
+    },
+    {
+     "agent": "שמעון בן שטח",
+     "predicate": "social.praised",
+     "patient": "חוני המעגל",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "ועליך הכתוב אומר",
+     "about": "Ḥoni as a son who nags his Father and gets his way"
+    },
+    {
+     "agent": "בני לשכת הגזית",
+     "predicate": "social.praised",
+     "patient": "חוני המעגל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "מה שלחו בני לשכת הגזית לחוני המעגל",
+     "about": "the Sanhedrin's verse-message praising Ḥoni's prayer"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים קכו:א",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "על מקרא זה",
+     "about": "the verse that troubled Ḥoni"
+    },
+    {
+     "agent": "חוני המעגל",
+     "predicate": "social.said_to",
+     "patient": "רבנן",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר להו אנא ניהו",
+     "about": "his identity; they did not believe him"
+    },
+    {
+     "agent": "רבנן",
+     "predicate": "social.sent_to",
+     "patient": "אבא חלקיה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שדור רבנן זוגא דרבנן לגביה",
+     "about": "sending a pair of scholars to ask him to pray for rain"
+    },
+    {
+     "agent": "אבא חלקיה",
+     "predicate": "social.said_to",
+     "patient": "unnamed:זוגא דרבנן",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר להו ברוך המקום",
+     "about": "God spared them from needing Abba Ḥilkiyya"
+    },
+    {
+     "agent": "רבנן",
+     "predicate": "social.sent_to",
+     "patient": "חנן הנחבא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוו משדרי רבנן ינוקי דבי רב לגביה",
+     "about": "sending schoolchildren to ask him for rain"
+    },
+    {
+     "agent": "unnamed:ינוקי דבי רב",
+     "predicate": "social.said_to",
+     "patient": "חנן הנחבא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "ואמרו ליה אבא אבא הב לן מיטרא",
+     "about": "their plea for rain"
+    },
+    {
+     "agent": "חנן הנחבא",
+     "predicate": "social.said_to",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לפני הקדוש ברוך הוא",
+     "about": "prayer on behalf of the children"
+    },
+    {
+     "agent": "ר׳ זריקא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים קל:א",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "דכתיב",
+     "about": "warrant for praying from a low place"
+    },
+    {
+     "agent": "ר׳ מני",
+     "predicate": "social.said_to",
+     "patient": "ר׳ יונה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אישתטח על קברא דאבוה אמר ליה",
+     "about": "complaint at his father's grave about persecution"
+    },
+    {
+     "agent": "דבי נשיאה",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ מני",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוו קא מצערי ליה",
+     "about": "persecution of R' Mani"
+    },
+    {
+     "agent": "ר׳ מני",
+     "predicate": "social.sat_before",
+     "patient": "ר׳ יצחק בן אלישיב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוה שכיח קמיה",
+     "about": "R' Mani's frequenting his master"
+    },
+    {
+     "agent": "ר׳ מני",
+     "predicate": "social.said_to",
+     "patient": "ר׳ יצחק בן אלישיב",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה עתירי דבי חמי קא מצערו לי",
+     "about": "complaints about his in-laws and his wife"
+    },
+    {
+     "agent": "unnamed:תרי תלמידי",
+     "predicate": "social.sat_before",
+     "patient": "ר׳ יצחק בן אלישיב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דהוו קמיה",
+     "about": "two students who sat before him"
+    },
+    {
+     "agent": "unnamed:תרי תלמידי",
+     "predicate": "social.said_to",
+     "patient": "ר׳ יצחק בן אלישיב",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו ליה ניבעי מר רחמי עלן",
+     "about": "request that he pray they become wise"
+    },
+    {
+     "agent": "ר׳ יוסי בר אבין",
+     "predicate": "social.sat_before",
+     "patient": "ר׳ יוסי דמן יוקרת",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הוה שכיח קמיה",
+     "about": "study with R' Yosei of Yokrat"
+    },
+    {
+     "agent": "ר׳ יוסי בר אבין",
+     "predicate": "social.came_before",
+     "patient": "רב אשי",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ואתא לקמיה דרב אשי",
+     "about": "leaving his master to study with Rav Ashi"
+    },
+    {
+     "agent": "רב אשי",
+     "predicate": "transmit.transmits_from",
+     "patient": "שמואל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שמעיה דקא גריס אמר שמואל",
+     "about": "the fish dried a sela's width on Shabbat"
+    },
+    {
+     "agent": "ר׳ יוסי דמן יוקרת",
+     "predicate": "social.rebuked",
+     "patient": "unnamed:בריה דר׳ יוסי דמן יוקרת",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לו בני אתה הטרחת את קונך",
+     "about": "troubling the Creator to make the fig bear out of season"
+    },
+    {
+     "agent": "ר׳ יוסי דמן יוקרת",
+     "predicate": "social.rebuked",
+     "patient": "unnamed:ברתיה דר׳ יוסי דמן יוקרת",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לה בתי קא מצערת להו לברייתא",
+     "about": "her beauty causing people to stumble"
+    },
+    {
+     "agent": "unnamed:ברתיה דאלעזר איש בירתא",
+     "predicate": "social.said_to",
+     "patient": "אלעזר איש בירתא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרה ליה בא וראה מה עשה לך אוהבך",
+     "about": "the miraculously filled granary"
+    },
+    {
+     "agent": "אושעיא זעירא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:במדבר טו:כד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "תנא להו",
+     "about": "the leaders are the congregation's eyes"
+    },
+    {
+     "agent": "unnamed:עבדי דבי נשיאה",
+     "predicate": "social.interacts_with",
+     "patient": "אושעיא זעירא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ורמו ליה סודרא בצואריה וקא מצערו ליה",
+     "about": "tormenting him for his implied insult of the Nasi's house"
+    },
+    {
+     "agent": "unnamed:בני מאתיה דאושעיא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:עבדי דבי נשיאה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו להו בני מאתיה שבקיה",
+     "about": "let him be; his actions are for Heaven's sake"
+    },
+    {
+     "agent": "רב כהנא בריה דרב נחוניא",
+     "predicate": "social.served",
+     "patient": "רב יהודה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שמעיה",
+     "about": "Rav Kahana as Rav Yehuda's attendant"
+    },
+    {
+     "agent": "רבנן",
+     "predicate": "social.said_to",
+     "patient": "רב כהנא בריה דרב נחוניא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו ליה רבנן לרב כהנא",
+     "about": "request that he route Rav Yehuda past the market"
+    },
+    {
+     "agent": "רב יהודה",
+     "predicate": "social.said_to",
+     "patient": "רב כהנא בריה דרב נחוניא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לשמעיה שלוף לי מסאניי",
+     "about": "instruction to remove his shoes"
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "social.said_to",
+     "patient": "רב יהודה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אתא אליהו ואמר ליה",
+     "about": "God's warning not to remove the other shoe"
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "transmit.transmits_from",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר הקדוש ברוך הוא",
+     "about": "God's threat to destroy the world if the other shoe were removed"
+    },
+    {
+     "agent": "רב מרי ברה דבת שמואל",
+     "predicate": "social.said_to",
+     "patient": "unnamed:כולי עלמא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמינא להו מהא לא תיזבנון",
+     "about": "not to buy produce of miracles"
+    },
+    {
+     "agent": "רבא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:בני הגרוניא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר להו ביתו כולי עלמא בתעניתייכו",
+     "about": "continue fasting; report dreams"
+    },
+    {
+     "agent": "איפרא הורמיז",
+     "predicate": "social.sent_to",
+     "patient": "רבא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שלחה ליה לרבא",
+     "about": "request that he pray for rain in Tammuz"
+    },
+    {
+     "agent": "רבא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים מד:ב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אלהים באזנינו שמענו",
+     "about": "what the fathers told of God's deeds"
+    },
+    {
+     "agent": "unnamed:אבוה דרבא",
+     "predicate": "social.rebuked",
+     "patient": "רבא",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "מי איכא דמיטרח קמי שמיא כולי האי",
+     "about": "troubling Heaven to bring rain out of season"
+    },
+    {
+     "agent": "ר׳ חנינא בן דוסא",
+     "predicate": "social.said_to",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לפניו רבונו של עולם",
+     "about": "prayers stopping and restarting the rain"
+    },
+    {
+     "agent": "רב יוסף",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דתנן",
+     "about": "the High Priest's short prayer in the outer chamber"
+    },
+    {
+     "agent": "רבין בר אדא",
+     "predicate": "transmit.transmits_from",
+     "patient": "רב יהודה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דאמרי תרוייהו משמיה דרב יהודה",
+     "about": "the wording of the High Priest's prayer"
+    },
+    {
+     "agent": "רבא בר אדא",
+     "predicate": "transmit.transmits_from",
+     "patient": "רב יהודה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דאמרי תרוייהו משמיה דרב יהודה",
+     "about": "the wording of the High Priest's prayer"
+    },
+    {
+     "agent": "רבין בר אדא",
+     "predicate": "align.agrees_with",
+     "patient": "רבא בר אדא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דאמרי תרוייהו",
+     "about": "both transmit the same wording of the High Priest's prayer"
+    },
+    {
+     "agent": "רב אחא בריה דרבא",
+     "predicate": "transmit.transmits_from",
+     "patient": "רב יהודה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "מסיים משמיה דרב יהודה",
+     "about": "the conclusion of the High Priest's prayer"
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.praised",
+     "patient": "ר׳ חנינא בן דוסא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "בת קול יוצאת ואומרת",
+     "about": "the world is sustained in his merit though he subsists on carobs"
+    },
+    {
+     "agent": "unnamed:שיבבתא בישתא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:דביתהו דר׳ חנינא בן דוסא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרה לה פלניתא פלניתא",
+     "about": "her bread is burning"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": "a tannaitic supplement to the R' Ḥanina ben Dosa story"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": "a tannaitic supplement to the R' Ḥanina ben Dosa story"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": "a tannaitic supplement to the R' Ḥanina ben Dosa story"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנא",
+     "about": "a tannaitic supplement to the R' Ḥanina ben Dosa story"
+    },
+    {
+     "agent": "ר׳ חנינא בן דוסא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:דביתהו דר׳ חנינא בן דוסא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לה",
+     "about": "the defective table in the World-to-Come; not eating the found chickens' eggs"
+    },
+    {
+     "agent": "unnamed:שכני ר׳ חנינא בן דוסא",
+     "predicate": "social.said_to",
+     "patient": "ר׳ חנינא בן דוסא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרו ליה קא מפסדן",
+     "about": "complaint that his goats cause damage"
+    },
+    {
+     "agent": "איכו",
+     "predicate": "social.came_before",
+     "patient": "ר׳ חנינא בן דוסא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אתיא לקמיה",
+     "about": "her beams too short for her house"
+    },
+    {
+     "agent": "רבנן",
+     "predicate": "social.was_present_with",
+     "patient": "ר׳ אלעזר בן פדת",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "אזול רבנן לשיולי ביה",
+     "about": "visiting him when he was ill"
+    },
+    {
+     "agent": "ר׳ אלעזר בן פדת",
+     "predicate": "social.said_to",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "ואמרי ליה עד מתי אצטער",
+     "about": "how long he must suffer poverty; declining recreation of the world"
+    },
+    {
+     "agent": "הקדוש ברוך הוא",
+     "predicate": "social.said_to",
+     "patient": "ר׳ אלעזר בן פדת",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "ואמר לי אלעזר בני",
+     "about": "offer to recreate the world; the reward of thirteen rivers of balsam"
+    },
+    {
+     "agent": "לוי",
+     "predicate": "social.said_to",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לפניו רבונו של עולם",
+     "about": "harsh reproach that God has no mercy on His children"
+    },
+    {
+     "agent": "ר׳ חייא בר לולייני",
+     "predicate": "social.said_to",
+     "patient": "הקדוש ברוך הוא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר לפניו רבונו של עולם",
+     "about": "that rain be given to Israel rather than Ammon and Moab"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והתניא",
+     "about": "palms and cedars do not regrow when cut"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "רבה בר הונא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "כדרבה בר הונא דאמר",
+     "about": "there are ten species of cedar"
+    },
+    {
+     "agent": "רבה בר הונא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ישעיהו מא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "the species called cedar"
+    },
+    {
+     "agent": "ר׳ אליעזר",
+     "predicate": "social.rebuked",
+     "patient": "unnamed:הציבור",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "אמר להם תקנתם קברים לעצמכם",
+     "about": "leaving after the last fast as though resigned"
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.praised",
+     "patient": "ר׳ עקיבא",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "יצתה בת קול ואמרה",
+     "about": "he was answered because he forgives, not because he is greater"
+    },
+    {
+     "agent": "ר׳ מאיר",
+     "predicate": "align.disputes_with",
+     "patient": "חכמים",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "דברי רבי מאיר וחכמים אומרים",
+     "about": "how deep rain must penetrate the soil for the community to end its fast"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תניא",
+     "about": "R' Shimon ben Elazar on the deep rising"
+    },
+    {
+     "agent": "ר׳ אלעזר",
+     "predicate": "transmit.cites_source",
+     "patient": "text:תהלים מב:ח",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "the deeps call to one another at the water libation"
+    },
+    {
+     "agent": "רבה",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שיר השירים ב:יב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "the angel Ridya and the libations"
+    }
+   ],
+   "parties": [
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "text:איוב כב:כח-ל",
+     "type": "text"
+    },
+    {
+     "id": "text:במדבר טו:כד",
+     "type": "text"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    },
+    {
+     "id": "text:ישעיהו מא:יט",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי כג:כה",
+     "type": "text"
+    },
+    {
+     "id": "text:משנה",
+     "type": "text"
+    },
+    {
+     "id": "text:שיר השירים ב:יב",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים מב:ח",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים מד:ב",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים צב:יג",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים קכו:א",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים קל:א",
+     "type": "text"
+    },
+    {
+     "id": "unnamed:אבוה דרבא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:אנשי רבה",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:אנשי ר׳ חמא בר חנינא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:בני ביתיה דחוני",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:בני הגרוניא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:בני מאתיה דאושעיא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:בעל התרנגולין",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:בר בריה דההוא גברא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:בריה דר׳ יוסי דמן יוקרת",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ברתיה דאלעזר איש בירתא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ברתיה דר׳ חנינא בן דוסא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ברתיה דר׳ יוסי דמן יוקרת",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:גבאי צדקה",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:דביתהו דר׳ חנינא בן דוסא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ההוא גברא דכריא בהוצא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ההוא גברא דנטע חרובא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:הציבור",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:זוגא דרבנן",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:ינוקי דבי רב",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:כולי עלמא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:כנופיא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:עבדי דבי נשיאה",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:שיבבתא בישתא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:שכני ר׳ חנינא בן דוסא",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:שליח ציבור",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:תרי תלמידי",
+     "type": "group"
+    },
+    {
+     "id": "אבא חלקיה",
+     "type": "sage"
+    },
+    {
+     "id": "אושעיא זעירא",
+     "type": "sage"
+    },
+    {
+     "id": "איכו",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אילפא",
+     "type": "sage"
+    },
+    {
+     "id": "איפרא הורמיז",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אליהו",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אלעזר איש בירתא",
+     "type": "sage"
+    },
+    {
+     "id": "בני לשכת הגזית",
+     "type": "group"
+    },
+    {
+     "id": "דבי נשיאה",
+     "type": "group"
+    },
+    {
+     "id": "הקדוש ברוך הוא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "חוני המעגל",
+     "type": "sage"
+    },
+    {
+     "id": "חכמים",
+     "type": "group"
+    },
+    {
+     "id": "חנן הנחבא",
+     "type": "sage"
+    },
+    {
+     "id": "לוי",
+     "type": "sage"
+    },
+    {
+     "id": "פלימו",
+     "type": "sage"
+    },
+    {
+     "id": "רב",
+     "type": "sage"
+    },
+    {
+     "id": "רב אחא בריה דרבא",
+     "type": "sage"
+    },
+    {
+     "id": "רב אשי",
+     "type": "sage"
+    },
+    {
+     "id": "רב הונא",
+     "type": "sage"
+    },
+    {
+     "id": "רב חסדא",
+     "type": "sage"
+    },
+    {
+     "id": "רב יהודה",
+     "type": "sage"
+    },
+    {
+     "id": "רב יוסף",
+     "type": "sage"
+    },
+    {
+     "id": "רב כהנא בריה דרב נחוניא",
+     "type": "sage"
+    },
+    {
+     "id": "רב מרי ברה דבת שמואל",
+     "type": "sage"
+    },
+    {
+     "id": "רב נחמן",
+     "type": "sage"
+    },
+    {
+     "id": "רב נחמן בר אושפזתי",
+     "type": "sage"
+    },
+    {
+     "id": "רב ספרא",
+     "type": "sage"
+    },
+    {
+     "id": "רב פנחס",
+     "type": "sage"
+    },
+    {
+     "id": "רב פפא",
+     "type": "sage"
+    },
+    {
+     "id": "רבא",
+     "type": "sage"
+    },
+    {
+     "id": "רבא בר אדא",
+     "type": "sage"
+    },
+    {
+     "id": "רבה",
+     "type": "sage"
+    },
+    {
+     "id": "רבה בר הונא",
+     "type": "sage"
+    },
+    {
+     "id": "רבי",
+     "type": "sage"
+    },
+    {
+     "id": "רבין בר אדא",
+     "type": "sage"
+    },
+    {
+     "id": "רבנן",
+     "type": "group"
+    },
+    {
+     "id": "ריש לקיש",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אילפי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אליעזר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אלעזר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אלעזר בן פדת",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אלעזר מהגרוניא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ זריקא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ חייא בר לולייני",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ חמא בר חנינא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ חנינא בן דוסא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יהודה נשיאה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יהושע בן לוי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יונה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוסי בר אבין",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוסי דמן יוקרת",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יצחק בן אלישיב",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ מאיר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ מני",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ עקיבא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון בן אלעזר",
+     "type": "sage"
+    },
+    {
+     "id": "שבור מלכא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "שמואל",
+     "type": "sage"
+    },
+    {
+     "id": "שמעון בן שטח",
+     "type": "sage"
+    },
+    {
+     "id": "תלמידי חוני",
+     "type": "group"
+    }
+   ],
+   "segments": [
+    {
+     "id": "taanit.25b.3",
+     "daf": "25b",
+     "sentenceId": 2,
+     "he": "הָכָא בְּמַאי עָסְקִינַן בִּשְׁאָר מִינֵי אֲרָזִים, כִּדְרַבָּה בַּר הוּנָא. דְּאָמַר רַבָּה בַּר הוּנָא: עֲשָׂרָה מִינֵי אֲרָזִים הֵן, שֶׁנֶּאֱמַר: ״אֶתֵּן בַּמִּדְבָּר אֶרֶז שִׁטָּה וַהֲדַס וְגוֹ׳״.",
+     "en": "The Gemara answers: «With what are we dealing here? With other species of cedars.» This is «in accordance with» the opinion of «Rabba bar Huna, as Rabba bar Huna said: There are ten species of cedars, as it is stated: “I will plant in the wilderness the cedar, the acacia tree and myrtle» and the oil tree; I will set in the desert cypress, the plane tree and the larch together” (Isaiah 41:19). The seven species mentioned in this verse are all called cedars, as are three additional species."
+    },
+    {
+     "id": "taanit.25b.4",
+     "daf": "25b",
+     "sentenceId": 3,
+     "he": "תָּנוּ רַבָּנַן: מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁגָּזַר שְׁלֹשׁ עֶשְׂרֵה תַּעֲנִיּוֹת עַל הַצִּבּוּר וְלֹא יָרְדוּ גְּשָׁמִים, בָּאַחֲרוֹנָה הִתְחִילוּ הַצִּבּוּר לָצֵאת. אָמַר לָהֶם: תִּקַּנְתֶּם קְבָרִים לְעַצְמְכֶם?! גָּעוּ כׇּל הָעָם בִּבְכִיָּה, וְיָרְדוּ גְּשָׁמִים.",
+     "en": "«The Sages taught: An incident» occurred «involving Rabbi Eliezer, who decreed» a complete cycle of «thirteen fasts upon the congregation, but rain did not fall. At» the end of «the last» fast, «the congregation began to exit» the synagogue. «He said to them: Have you prepared graves for yourselves?» If rain does not fall, we will all die of hunger. «All the people burst into tears, and rain fell.»"
+    },
+    {
+     "id": "taanit.25b.5",
+     "daf": "25b",
+     "sentenceId": 4,
+     "he": "שׁוּב מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁיָּרַד לִפְנֵי הַתֵּיבָה, וְאָמַר עֶשְׂרִים וְאַרְבַּע בְּרָכוֹת וְלֹא נַעֲנָה. יָרַד רַבִּי עֲקִיבָא אַחֲרָיו וְאָמַר: ״אָבִינוּ מַלְכֵּנוּ אֵין לָנוּ מֶלֶךְ אֶלָּא אָתָּה. אָבִינוּ מַלְכֵּנוּ, לְמַעַנְךָ רַחֵם עָלֵינוּ״, וְיָרְדוּ גְּשָׁמִים. הֲווֹ מְרַנְּנִי רַבָּנַן, יָצְתָה בַּת קוֹל וְאָמְרָה: לֹא מִפְּנֵי שֶׁזֶּה גָּדוֹל מִזֶּה, אֶלָּא שֶׁזֶּה מַעֲבִיר עַל מִידּוֹתָיו, וְזֶה אֵינוֹ מַעֲבִיר עַל מִדּוֹתָיו.",
+     "en": "There was «another incident involving» Rabbi Eliezer, «who descended» to serve as prayer leader «before the ark» on a fast day. «And he recited twenty-four blessings, but he was not answered. Rabbi Akiva descended before the ark» after him «and said: Our Father, our King, we have no king other» than «You. Our Father, our King, for Your sake, have mercy on us. And rain» immediately «fell. The Sages were whispering» among themselves that Rabbi Akiva was answered while his teacher, Rabbi Eliezer, was not. «A Divine Voice emerged and said:» It is «not because this» Sage, Rabbi Akiva, «is greater than that one,» Rabbi Eliezer, «but that this one is forgiving, and that one is not forgiving.» God responded to Rabbi Akiva’s forgiving nature in kind by sending rain."
+    },
+    {
+     "id": "taanit.25b.6",
+     "daf": "25b",
+     "sentenceId": 5,
+     "he": "תָּנוּ רַבָּנַן: עַד מָתַי יְהוּ הַגְּשָׁמִים יוֹרְדִין וְהַצִּבּוּר פּוֹסְקִין מִתַּעֲנִיתָם? כִּמְלֹא בֶּרֶךְ הַמַּחֲרֵישָׁה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בַּחֲרֵבָה טֶפַח, בְּבֵינוֹנִית טִפְחַיִים, בַּעֲבוּדָה שְׁלֹשָׁה טְפָחִים.",
+     "en": "§ «The Sages taught» in a baraita: «How much rain must fall for the community to cease their fast» for rain? If the rain penetrates the soil «by the full» depth of the blade of «a plow» until the spot where it «bends,» they may cease fasting; this is «the statement of Rabbi Meir. And the Rabbis say» a different measurement: If the earth is completely «dry,» the soil must become moist to the depth of a single «handbreadth.» For «average» soil, they must wait until the moisture reaches a depth of «two handbreadths.» If it is «worked» soil, i.e., soil that has been plowed, the moisture must reach to a depth of «three handbreadths.»"
+    },
+    {
+     "id": "taanit.25b.7",
+     "daf": "25b",
+     "sentenceId": 6,
+     "he": "תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: אֵין לְךָ טֶפַח מִלְּמַעְלָה, שֶׁאֵין תְּהוֹם יוֹצֵא לִקְרָאתוֹ שְׁלֹשָׁה טְפָחִים. וְהָא תַּנְיָא טִפְחַיִים! לָא קַשְׁיָא: כָּאן בַּעֲבוּדָה, כָּאן בְּשֶׁאֵינָהּ עֲבוּדָה.",
+     "en": "«It is taught» in a baraita that «Rabbi Shimon ben Elazar says: There is no handbreadth» of rain «from above toward which» the water of «the deep does not rise three handbreadths.» The Gemara raises an objection: «But isn’t it taught» in another baraita that the water of the deep rises «two handbreadths?» The Gemara explains: This is «not difficult. Here,» in first baraita, it is referring «to worked» land, which water penetrates faster, whereas «there,» in the second baraita, it is referring «to unworked» land, which water does not penetrate as easily, and therefore the water of the deep rises only two handbreadths."
+    }
+   ],
+   "moves": [
+    {
+     "ord": 128,
+     "i": 128,
+     "role": "respond.answer",
+     "actor": "stam:gemara",
+     "cueHe": "הכא במאי עסקינן בשאר מיני ארזים",
+     "off": 0,
+     "segmentId": "taanit.25b.3",
+     "daf": "25b",
+     "sentenceId": 2,
+     "summary": "The baraita speaks of other cedar species.",
+     "parent": 127,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.defends_position_of",
+     "target": "ר׳ חייא בר לולייני",
+     "stance": "editorial",
+     "about": "his cedar exposition survives the baraita",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 129,
+     "i": 129,
+     "role": "adduce.proof",
+     "actor": "stam:gemara",
+     "cueHe": "דאמר רבה בר הונא עשרה מיני ארזים הן",
+     "off": 77,
+     "segmentId": "taanit.25b.3",
+     "daf": "25b",
+     "sentenceId": 2,
+     "summary": "Rabba bar Huna: ten species of cedar, per Isaiah 41:19.",
+     "parent": 128,
+     "depth": 3,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 130,
+     "i": 130,
+     "role": "assert.citation",
+     "actor": "stam:gemara",
+     "cueHe": "תנו רבנן מעשה ברבי אליעזר שגזר שלש עשרה תעניות",
+     "off": 0,
+     "segmentId": "taanit.25b.4",
+     "daf": "25b",
+     "sentenceId": 3,
+     "summary": "R' Eliezer's thirteen fasts; his rebuke brings tears and rain.",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.cites_source",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "R' Eliezer's and R' Akiva's fasts",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 131,
+     "i": 131,
+     "role": "assert.citation",
+     "actor": "stam:gemara",
+     "cueHe": "שוב מעשה ברבי אליעזר שירד לפני התיבה",
+     "off": 0,
+     "segmentId": "taanit.25b.5",
+     "daf": "25b",
+     "sentenceId": 4,
+     "summary": "R' Akiva is answered where R' Eliezer was not; a Divine Voice explains: he is forgiving.",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 132,
+     "i": 132,
+     "role": "assert.citation",
+     "actor": "stam:gemara",
+     "cueHe": "תנו רבנן עד מתי יהו הגשמים יורדין",
+     "off": 0,
+     "segmentId": "taanit.25b.6",
+     "daf": "25b",
+     "sentenceId": 5,
+     "summary": "How much rain ends a communal fast?",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.cites_source",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "how much rain ends a communal fast",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 133,
+     "i": 133,
+     "role": "assert.statement",
+     "actor": "ר׳ מאיר",
+     "cueHe": "כמלא ברך המחרישה דברי רבי מאיר",
+     "off": 95,
+     "segmentId": "taanit.25b.6",
+     "daf": "25b",
+     "sentenceId": 5,
+     "summary": "R' Meir: the depth of a plow's bend.",
+     "parent": 132,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 134,
+     "i": 134,
+     "role": "assert.statement",
+     "actor": "חכמים",
+     "cueHe": "וחכמים אומרים בחרבה טפח",
+     "off": 152,
+     "segmentId": "taanit.25b.6",
+     "daf": "25b",
+     "sentenceId": 5,
+     "summary": "Rabbis: one, two, or three handbreadths by soil type.",
+     "parent": 132,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 135,
+     "i": 135,
+     "role": "assert.citation",
+     "actor": "ר׳ שמעון בן אלעזר",
+     "cueHe": "תניא רבי שמעון בן אלעזר אומר אין לך טפח מלמעלה",
+     "off": 0,
+     "segmentId": "taanit.25b.7",
+     "daf": "25b",
+     "sentenceId": 6,
+     "summary": "R' Shimon ben Elazar: each handbreadth from above draws three from the deep.",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 136,
+     "i": 136,
+     "role": "probe.attack.contradiction",
+     "actor": "stam:gemara",
+     "cueHe": "והא תניא טפחיים",
+     "off": 134,
+     "segmentId": "taanit.25b.7",
+     "daf": "25b",
+     "sentenceId": 6,
+     "summary": "But a baraita says two handbreadths!",
+     "parent": 135,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "challenge.contradicts",
+     "target": "ר׳ שמעון בן אלעזר",
+     "stance": "editorial",
+     "about": "whether the deep rises three or two handbreadths",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 137,
+     "i": 137,
+     "role": "respond.answer",
+     "actor": "stam:gemara",
+     "cueHe": "לא קשיא כאן בעבודה כאן בשאינה עבודה",
+     "off": 161,
+     "segmentId": "taanit.25b.7",
+     "daf": "25b",
+     "sentenceId": 6,
+     "summary": "Worked versus unworked soil.",
+     "parent": 136,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.resolves_contradiction",
+     "target": "ר׳ שמעון בן אלעזר",
+     "stance": "editorial",
+     "about": "worked versus unworked soil",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 139,
+    "segments": 85
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/taanit/25b"
  },
@@ -23,83 +1443,143 @@
    "name_he": "רבי מאיר",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2068,
    "name_en": "Rabbi Meir",
-   "generation": 5
+   "generation": 5,
+   "party": "ר׳ מאיר",
+   "partyType": "sage"
   },
   {
    "id": "a2465",
    "name_he": "רבי עקיבא",
    "kind": "sage",
    "era": "tanna",
+   "match": "prefix:רבי עקיבא בן יוסף",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2465,
    "name_en": "Rabbi Akiva I",
-   "generation": 4
+   "generation": 4,
+   "party": "ר׳ עקיבא",
+   "partyType": "sage"
   },
   {
    "id": "a2846",
    "name_he": "רבי שמעון בן אלעזר",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2846,
    "name_en": "Rabbi Shmvn ben Lzr",
-   "generation": 6
+   "generation": 6,
+   "party": "ר׳ שמעון בן אלעזר",
+   "partyType": "sage"
   },
   {
    "id": "p_חכמים",
    "name_he": "חכמים",
    "kind": "group",
    "era": "tanna",
+   "match": "none",
+   "decisions": [
+    "D2",
+    "D3"
+   ],
+   "party": "חכמים",
+   "partyType": "group",
+   "data": {
+    "era": "other",
+    "generation": null
+   },
    "generation": 5,
-   "inferred": "era and generation from the sages it interacts with"
+   "inferred": "D3: era and generation from the sages it interacts with (median)"
   },
   {
    "id": "p_רבה_בר_הונא",
    "name_he": "רבה בר הונא",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "רבה בר הונא",
+   "partyType": "sage"
   },
   {
    "id": "p_ר׳_אליעזר",
    "name_he": "רבי אליעזר",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "ר׳ אליעזר",
+   "partyType": "sage"
   },
   {
    "id": "p_ר׳_חייא_בר_לולייני",
    "name_he": "רבי חייא בר לולייני",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "ר׳ חייא בר לולייני",
+   "partyType": "sage"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_ברייתא",
    "name_he": "ברייתא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ברייתא",
+   "partyType": "text"
   },
   {
    "id": "t_ישעיהו_מא_יט",
    "name_he": "ישעיהו מא:יט",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ישעיהו מא:יט",
+   "partyType": "text"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_הציבור",
    "name_he": "הציבור",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:הציבור",
+   "partyType": "group"
   }
  ],
  "beats": [
@@ -117,7 +1597,23 @@
    "cue": "הכא במאי עסקינן",
    "about": "the baraita refers to other species of cedar",
    "text": "הָכָא בְּמַאי עָסְקִינַן בִּשְׁאָר מִינֵי אֲרָזִים, כִּדְרַבָּה בַּר הוּנָא. דְּאָמַר רַבָּה בַּר הוּנָא: עֲשָׂרָה מִינֵי אֲרָזִים הֵן, שֶׁנֶּאֱמַר: ״אֶתֵּן בַּמִּדְבָּר אֶרֶז שִׁטָּה וַהֲדַס וְגוֹ׳״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 137,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "interpret.establishes_case_of",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "הכא במאי עסקינן",
+     "about": "the baraita refers to other species of cedar",
+     "segmentIds": [
+      "taanit.25b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e138",
@@ -133,7 +1629,23 @@
    "cue": "הכא במאי עסקינן בשאר מיני ארזים",
    "about": "his cedar exposition survives the baraita",
    "text": "הָכָא בְּמַאי עָסְקִינַן בִּשְׁאָר מִינֵי אֲרָזִים, כִּדְרַבָּה בַּר הוּנָא. דְּאָמַר רַבָּה בַּר הוּנָא: עֲשָׂרָה מִינֵי אֲרָזִים הֵן, שֶׁנֶּאֱמַר: ״אֶתֵּן בַּמִּדְבָּר אֶרֶז שִׁטָּה וַהֲדַס וְגוֹ׳״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 138,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "respond.defends_position_of",
+     "patient": "ר׳ חייא בר לולייני",
+     "stance": "editorial",
+     "certainty": "strong",
+     "cueHe": "הכא במאי עסקינן בשאר מיני ארזים",
+     "about": "his cedar exposition survives the baraita",
+     "segmentIds": [
+      "taanit.25b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e139",
@@ -149,7 +1661,23 @@
    "cue": "כדרבה בר הונא דאמר",
    "about": "there are ten species of cedar",
    "text": "הָכָא בְּמַאי עָסְקִינַן בִּשְׁאָר מִינֵי אֲרָזִים, כִּדְרַבָּה בַּר הוּנָא. דְּאָמַר רַבָּה בַּר הוּנָא: עֲשָׂרָה מִינֵי אֲרָזִים הֵן, שֶׁנֶּאֱמַר: ״אֶתֵּן בַּמִּדְבָּר אֶרֶז שִׁטָּה וַהֲדַס וְגוֹ׳״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 139,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "רבה בר הונא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "כדרבה בר הונא דאמר",
+     "about": "there are ten species of cedar",
+     "segmentIds": [
+      "taanit.25b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e140",
@@ -165,7 +1693,23 @@
    "cue": "שנאמר",
    "about": "the species called cedar",
    "text": "הָכָא בְּמַאי עָסְקִינַן בִּשְׁאָר מִינֵי אֲרָזִים, כִּדְרַבָּה בַּר הוּנָא. דְּאָמַר רַבָּה בַּר הוּנָא: עֲשָׂרָה מִינֵי אֲרָזִים הֵן, שֶׁנֶּאֱמַר: ״אֶתֵּן בַּמִּדְבָּר אֶרֶז שִׁטָּה וַהֲדַס וְגוֹ׳״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 140,
+    "edge": {
+     "agent": "רבה בר הונא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ישעיהו מא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "the species called cedar",
+     "segmentIds": [
+      "taanit.25b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e141",
@@ -181,7 +1725,23 @@
    "cue": "תנו רבנן",
    "about": "R' Eliezer's and R' Akiva's fasts",
    "text": "תָּנוּ רַבָּנַן: מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁגָּזַר שְׁלֹשׁ עֶשְׂרֵה תַּעֲנִיּוֹת עַל הַצִּבּוּר וְלֹא יָרְדוּ גְּשָׁמִים, בָּאַחֲרוֹנָה הִתְחִילוּ הַצִּבּוּר לָצֵאת. אָמַר לָהֶם: תִּקַּנְתֶּם קְבָרִים לְעַצְמְכֶם?! גָּעוּ כׇּל הָעָם בִּבְכִיָּה, וְיָרְדוּ גְּשָׁמִים.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 141,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנו רבנן",
+     "about": "R' Eliezer's and R' Akiva's fasts",
+     "segmentIds": [
+      "taanit.25b.4"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e142",
@@ -197,7 +1757,24 @@
    "cue": "מעשה ברבי אליעזר",
    "about": "his thirteen fasts and prayer before the ark",
    "text": "שׁוּב מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁיָּרַד לִפְנֵי הַתֵּיבָה, וְאָמַר עֶשְׂרִים וְאַרְבַּע בְּרָכוֹת וְלֹא נַעֲנָה. יָרַד רַבִּי עֲקִיבָא אַחֲרָיו וְאָמַר: ״אָבִינוּ מַלְכֵּנוּ אֵין לָנוּ מֶלֶךְ אֶלָּא אָתָּה. אָבִינוּ מַלְכֵּנוּ, לְמַעַנְךָ רַחֵם עָלֵינוּ״, וְיָרְדוּ גְּשָׁמִים. הֲווֹ מְרַנְּנִי רַבָּנַן, יָצְתָה בַּת קוֹל וְאָמְרָה: לֹא מִפְּנֵי שֶׁזֶּה גָּדוֹל מִזֶּה, אֶלָּא שֶׁזֶּה מַעֲבִיר עַל מִידּוֹתָיו, וְזֶה אֵינוֹ מַעֲבִיר עַל מִדּוֹתָיו.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 142,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.reports_practice_of",
+     "patient": "ר׳ אליעזר",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מעשה ברבי אליעזר",
+     "about": "his thirteen fasts and prayer before the ark",
+     "segmentIds": [
+      "taanit.25b.4",
+      "taanit.25b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e143",
@@ -213,7 +1790,23 @@
    "cue": "אמר להם תקנתם קברים לעצמכם",
    "about": "leaving after the last fast as though resigned",
    "text": "תָּנוּ רַבָּנַן: מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁגָּזַר שְׁלֹשׁ עֶשְׂרֵה תַּעֲנִיּוֹת עַל הַצִּבּוּר וְלֹא יָרְדוּ גְּשָׁמִים, בָּאַחֲרוֹנָה הִתְחִילוּ הַצִּבּוּר לָצֵאת. אָמַר לָהֶם: תִּקַּנְתֶּם קְבָרִים לְעַצְמְכֶם?! גָּעוּ כׇּל הָעָם בִּבְכִיָּה, וְיָרְדוּ גְּשָׁמִים.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 143,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "social.rebuked",
+     "patient": "unnamed:הציבור",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "אמר להם תקנתם קברים לעצמכם",
+     "about": "leaving after the last fast as though resigned",
+     "segmentIds": [
+      "taanit.25b.4"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e144",
@@ -229,7 +1822,23 @@
    "cue": "ירד רבי עקיבא אחריו",
    "about": "R' Akiva's short prayer was answered",
    "text": "שׁוּב מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁיָּרַד לִפְנֵי הַתֵּיבָה, וְאָמַר עֶשְׂרִים וְאַרְבַּע בְּרָכוֹת וְלֹא נַעֲנָה. יָרַד רַבִּי עֲקִיבָא אַחֲרָיו וְאָמַר: ״אָבִינוּ מַלְכֵּנוּ אֵין לָנוּ מֶלֶךְ אֶלָּא אָתָּה. אָבִינוּ מַלְכֵּנוּ, לְמַעַנְךָ רַחֵם עָלֵינוּ״, וְיָרְדוּ גְּשָׁמִים. הֲווֹ מְרַנְּנִי רַבָּנַן, יָצְתָה בַּת קוֹל וְאָמְרָה: לֹא מִפְּנֵי שֶׁזֶּה גָּדוֹל מִזֶּה, אֶלָּא שֶׁזֶּה מַעֲבִיר עַל מִידּוֹתָיו, וְזֶה אֵינוֹ מַעֲבִיר עַל מִדּוֹתָיו.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 144,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.reports_practice_of",
+     "patient": "ר׳ עקיבא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "ירד רבי עקיבא אחריו",
+     "about": "R' Akiva's short prayer was answered",
+     "segmentIds": [
+      "taanit.25b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e145",
@@ -245,7 +1854,23 @@
    "cue": "יצתה בת קול ואמרה",
    "about": "he was answered because he forgives, not because he is greater",
    "text": "שׁוּב מַעֲשֶׂה בְּרַבִּי אֱלִיעֶזֶר שֶׁיָּרַד לִפְנֵי הַתֵּיבָה, וְאָמַר עֶשְׂרִים וְאַרְבַּע בְּרָכוֹת וְלֹא נַעֲנָה. יָרַד רַבִּי עֲקִיבָא אַחֲרָיו וְאָמַר: ״אָבִינוּ מַלְכֵּנוּ אֵין לָנוּ מֶלֶךְ אֶלָּא אָתָּה. אָבִינוּ מַלְכֵּנוּ, לְמַעַנְךָ רַחֵם עָלֵינוּ״, וְיָרְדוּ גְּשָׁמִים. הֲווֹ מְרַנְּנִי רַבָּנַן, יָצְתָה בַּת קוֹל וְאָמְרָה: לֹא מִפְּנֵי שֶׁזֶּה גָּדוֹל מִזֶּה, אֶלָּא שֶׁזֶּה מַעֲבִיר עַל מִידּוֹתָיו, וְזֶה אֵינוֹ מַעֲבִיר עַל מִדּוֹתָיו.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 145,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.praised",
+     "patient": "ר׳ עקיבא",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "יצתה בת קול ואמרה",
+     "about": "he was answered because he forgives, not because he is greater",
+     "segmentIds": [
+      "taanit.25b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e146",
@@ -261,7 +1886,23 @@
    "cue": "תנו רבנן",
    "about": "how much rain ends a communal fast",
    "text": "תָּנוּ רַבָּנַן: עַד מָתַי יְהוּ הַגְּשָׁמִים יוֹרְדִין וְהַצִּבּוּר פּוֹסְקִין מִתַּעֲנִיתָם? כִּמְלֹא בֶּרֶךְ הַמַּחֲרֵישָׁה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בַּחֲרֵבָה טֶפַח, בְּבֵינוֹנִית טִפְחַיִים, בַּעֲבוּדָה שְׁלֹשָׁה טְפָחִים.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 146,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנו רבנן",
+     "about": "how much rain ends a communal fast",
+     "segmentIds": [
+      "taanit.25b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e147",
@@ -277,7 +1918,23 @@
    "cue": "דברי רבי מאיר וחכמים אומרים",
    "about": "how deep rain must penetrate the soil for the community to end its fast",
    "text": "תָּנוּ רַבָּנַן: עַד מָתַי יְהוּ הַגְּשָׁמִים יוֹרְדִין וְהַצִּבּוּר פּוֹסְקִין מִתַּעֲנִיתָם? כִּמְלֹא בֶּרֶךְ הַמַּחֲרֵישָׁה, דִּבְרֵי רַבִּי מֵאִיר. וַחֲכָמִים אוֹמְרִים: בַּחֲרֵבָה טֶפַח, בְּבֵינוֹנִית טִפְחַיִים, בַּעֲבוּדָה שְׁלֹשָׁה טְפָחִים.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 147,
+    "edge": {
+     "agent": "ר׳ מאיר",
+     "predicate": "align.disputes_with",
+     "patient": "חכמים",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "דברי רבי מאיר וחכמים אומרים",
+     "about": "how deep rain must penetrate the soil for the community to end its fast",
+     "segmentIds": [
+      "taanit.25b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e148",
@@ -293,7 +1950,23 @@
    "cue": "תניא",
    "about": "R' Shimon ben Elazar on the deep rising",
    "text": "תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: אֵין לְךָ טֶפַח מִלְּמַעְלָה, שֶׁאֵין תְּהוֹם יוֹצֵא לִקְרָאתוֹ שְׁלֹשָׁה טְפָחִים. וְהָא תַּנְיָא טִפְחַיִים! לָא קַשְׁיָא: כָּאן בַּעֲבוּדָה, כָּאן בְּשֶׁאֵינָהּ עֲבוּדָה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 148,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תניא",
+     "about": "R' Shimon ben Elazar on the deep rising",
+     "segmentIds": [
+      "taanit.25b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e149",
@@ -309,7 +1982,23 @@
    "cue": "והא תניא טפחיים",
    "about": "whether the deep rises three or two handbreadths",
    "text": "תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: אֵין לְךָ טֶפַח מִלְּמַעְלָה, שֶׁאֵין תְּהוֹם יוֹצֵא לִקְרָאתוֹ שְׁלֹשָׁה טְפָחִים. וְהָא תַּנְיָא טִפְחַיִים! לָא קַשְׁיָא: כָּאן בַּעֲבוּדָה, כָּאן בְּשֶׁאֵינָהּ עֲבוּדָה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 149,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "challenge.contradicts",
+     "patient": "ר׳ שמעון בן אלעזר",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והא תניא טפחיים",
+     "about": "whether the deep rises three or two handbreadths",
+     "segmentIds": [
+      "taanit.25b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e150",
@@ -325,10 +2014,33 @@
    "cue": "לא קשיא כאן בעבודה כאן בשאינה עבודה",
    "about": "worked versus unworked soil",
    "text": "תַּנְיָא, רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: אֵין לְךָ טֶפַח מִלְּמַעְלָה, שֶׁאֵין תְּהוֹם יוֹצֵא לִקְרָאתוֹ שְׁלֹשָׁה טְפָחִים. וְהָא תַּנְיָא טִפְחַיִים! לָא קַשְׁיָא: כָּאן בַּעֲבוּדָה, כָּאן בְּשֶׁאֵינָהּ עֲבוּדָה.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 150,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "respond.resolves_contradiction",
+     "patient": "ר׳ שמעון בן אלעזר",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "לא קשיא כאן בעבודה כאן בשאינה עבודה",
+     "about": "worked versus unworked soil",
+     "segmentIds": [
+      "taanit.25b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D13"
+ ],
  "entity": "bat-kol",
  "window": {
   "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",

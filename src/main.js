@@ -31,6 +31,7 @@ const state = Object.assign({
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} };
 
 let index = [];
+let decisions = null;
 const cache = {};
 let base, scene, timeline, radii, visible;
 let t = 0, playing = false, speed = 1, lastFrame = null, openBeat = null;
@@ -120,6 +121,7 @@ function renderBeats() {
       <div class="role">${roleLabel(b.role)}${b.stance ? ' · ' + (STANCE_LABELS[b.stance] || b.stance) : ''} · ${motionLabel(b.motion || resolveMotion(b.role, state.grammar))}${tl ? '' : ' · מוסתר'}</div>
       <div class="gloss">${esc(b.cue || b.gloss || b.text.slice(0, 70))}</div>
       ${b.about ? `<div class="about">${esc(b.about)}</div>` : ''}
+      ${b.proposed ? `<div class="about" title="הערת המקודד: פועל שהוצע">הערת המקודד: ${esc(b.proposed)}</div>` : ''}
       <div class="edit">
         <select data-k="speaker">${opts(voiceOpts, b.speaker)}</select>
         <select data-k="to0">${opts([['', 'ללא נמען'], ...voiceOpts], b.to?.[0] || '')}</select>
@@ -173,7 +175,7 @@ function highlightBeat() {
 // ---------- legend tab
 function renderKey() {
   renderLegend($('#legend'), {
-    scene, grammar: state.grammar, hues: board.hues, focus: board.focus,
+    scene, grammar: state.grammar, hues: board.hues, focus: board.focus, decisions,
     onFocus: (id) => { board.focus = board.focus === id ? null : id; renderKey(); },
   });
 }
@@ -339,6 +341,7 @@ function frame(now) {
 
 // ---------- start
 index = await loadIndex();
+try { decisions = window.__DECISIONS__ || await (await fetch('data/decisions.json')).json(); } catch { decisions = null; }
 const groups = [...new Set(index.map((e) => e.group || ''))];
 $('#scene-select').innerHTML = groups.map((g) => `<optgroup label="${esc(g)}">${index.filter((e) => (e.group || '') === g)
   .map((e) => `<option value="${e.id}">${esc(e.title)}</option>`).join('')}</optgroup>`).join('');

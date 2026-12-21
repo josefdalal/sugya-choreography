@@ -11,6 +11,1043 @@
   ],
   "drivingQuestion": "May a court agent enter a debtor's house to take collateral, and are arrangements made for a debtor as in valuations?",
   "outcome": "resolved",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "bava_metzia.sugya473",
+   "tractate": "Bava Metzia",
+   "division": "gemara",
+   "startRef": "113a",
+   "endRef": "115a",
+   "dafs": [
+    "113a",
+    "113b",
+    "114a",
+    "114b",
+    "115a"
+   ],
+   "drivingQuestion": "May a court agent enter a debtor's house to take collateral, and are arrangements made for a debtor as in valuations?",
+   "outcome": "resolved",
+   "outcomeNote": "Shmuel's view is a tannaitic dispute; Elijah resolves that arrangements are made for a debtor; R' Yohanan upheld via Rav Adda bar Mattana's rereading.",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "שמואל",
+     "claim": "A court agent may seize outside but not enter to take collateral",
+     "basis": ""
+    },
+    {
+     "holder": "unnamed:תנא ברייתא א",
+     "claim": "A court agent stands outside like a creditor",
+     "basis": "דברים כד:יא"
+    },
+    {
+     "holder": "unnamed:תנא ברייתא ב",
+     "claim": "A court agent may enter and take collateral",
+     "basis": ""
+    },
+    {
+     "holder": "רבן שמעון בן גמליאל",
+     "claim": "After thirty days the collateral is sold in court",
+     "basis": "משנה"
+    },
+    {
+     "holder": "אביי",
+     "claim": "RSBG, R' Shimon, R' Yishmael and R' Akiva hold all Israel are princes",
+     "basis": "משנה שבת; ברייתא"
+    },
+    {
+     "holder": "בר פדא",
+     "claim": "No arrangements for consecration, a fortiori from a debtor",
+     "basis": "קל וחומר"
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "Arrangements are made for consecration",
+     "basis": "ויקרא כז:ב"
+    },
+    {
+     "holder": "אליהו",
+     "claim": "Arrangements are made for a debtor via makh/yamukh",
+     "basis": "ויקרא כז:ח; ויקרא כה:לה"
+    },
+    {
+     "holder": "רב ששת",
+     "claim": "Collateral taken must be returned; 'transgresses' refers to the latter clause",
+     "basis": ""
+    },
+    {
+     "holder": "רבא",
+     "claim": "Collateral taken at the time of the loan need not be returned; 'transgresses' refers to the first clause",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "Collateral once taken may be taken from the debtor's heirs",
+     "basis": ""
+    },
+    {
+     "holder": "רב אדא בר מתנא",
+     "claim": "R' Meir's baraita, reread, supports R' Yohanan",
+     "basis": "ברייתא"
+    }
+   ],
+   "principlesInvoked": [
+    "כל ישראל בני מלכים הן",
+    "קל וחומר",
+    "גזירה שוה מיכה מיכה",
+    "נדון בכבודו",
+    "ולך תהיה צדקה",
+    "תנאי היא"
+   ],
+   "unresolved": [
+    {
+     "issue": "biurHe and steinsaltzHe missing for every segment (stCoverage 0); roles and moves rest on he and en only",
+     "segmentIds": [
+      "bava_metzia.113a.7",
+      "bava_metzia.115a.7"
+     ],
+     "note": "whole sugya"
+    },
+    {
+     "issue": "Target of Rav Hagga's objection: English says the entire arrangement opinion; pointed at the emended baraita clause",
+     "segmentIds": [
+      "bava_metzia.113b.17"
+     ],
+     "note": "inferred"
+    },
+    {
+     "issue": "Whose premise the two a fortiori difficulties press on (bar Padda's kal vachomer vs the general rule)",
+     "segmentIds": [
+      "bava_metzia.114a.6",
+      "bava_metzia.114a.8"
+     ],
+     "note": "pointed at bar Padda's statement, inferred"
+    },
+    {
+     "issue": "Shmuel's opening statement comments on the preceding sugya's mishna",
+     "segmentIds": [
+      "bava_metzia.113a.7"
+     ],
+     "note": "respondsTo outside"
+    }
+   ],
+   "measured": {
+    "moves": 76,
+    "linked": 64,
+    "stated": 64,
+    "anchored": 76
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והתנן",
+     "about": ""
+    },
+    {
+     "agent": "רב יוסף",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:ו",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "לא יחבל ריחים ורכב",
+     "about": ""
+    },
+    {
+     "agent": "רב יוסף",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:יז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "לא תחבל בגד אלמנה",
+     "about": ""
+    },
+    {
+     "agent": "רב יוסף",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:י",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הא כתיב",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תא שמע",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דתניא",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:תנא ברייתא ב",
+     "predicate": "align.disputes_with",
+     "patient": "unnamed:תנא ברייתא א",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "תנאי היא",
+     "about": "whether an agent of the court may enter the debtor's house to take collateral"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "שמואל",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "כדשמואל. דאמר שמואל",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והתנן",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דתנן",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "אביי",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דאמר אביי",
+     "about": ""
+    },
+    {
+     "agent": "אביי",
+     "predicate": "transmit.attributes_position_to",
+     "patient": "רבן שמעון בן גמליאל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כולהו סבירא להו",
+     "about": ""
+    },
+    {
+     "agent": "אביי",
+     "predicate": "transmit.attributes_position_to",
+     "patient": "ר׳ שמעון",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כולהו סבירא להו",
+     "about": ""
+    },
+    {
+     "agent": "אביי",
+     "predicate": "transmit.attributes_position_to",
+     "patient": "ר׳ ישמעאל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כולהו סבירא להו",
+     "about": ""
+    },
+    {
+     "agent": "אביי",
+     "predicate": "transmit.attributes_position_to",
+     "patient": "ר׳ עקיבא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "כולהו סבירא להו",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה שבת קכו:",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דתנן",
+     "about": ""
+    },
+    {
+     "agent": "רבן שמעון בן גמליאל",
+     "predicate": "align.disputes_with",
+     "patient": "תנא קמא",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "רבן שמעון בן גמליאל מתיר",
+     "about": "whether raw arum may be moved on Shabbat"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משנה שבת קיא.",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דתנן",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון",
+     "predicate": "align.disputes_with",
+     "patient": "תנא קמא",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "רבי שמעון אומר",
+     "about": "whether only princes or all Jews may smear rose oil on wounds on Shabbat"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דתניא",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:תנא דברייתא",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ ישמעאל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ותנא משום רבי ישמעאל",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:תנא דברייתא",
+     "predicate": "transmit.transmits_from",
+     "patient": "ר׳ עקיבא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ותנא משום רבי עקיבא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ ישמעאל",
+     "predicate": "align.disputes_with",
+     "patient": "תנא קמא",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "כל ישראל ראוין לאותה איצטלא",
+     "about": "whether a debtor's costly cloak is stripped and sold for his debt"
+    },
+    {
+     "agent": "ר׳ עקיבא",
+     "predicate": "align.disputes_with",
+     "patient": "תנא קמא",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "כל ישראל ראוין לאותה איצטלא",
+     "about": "whether a debtor's costly cloak is stripped and sold for his debt"
+    },
+    {
+     "agent": "אביי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:יג",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "רבין",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דשלח רבין באגרתיה",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ ירמיה",
+     "predicate": "transmit.transmits_from",
+     "patient": "אילפא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ורבי ירמיה משמיה דאילפא",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "align.disputes_with",
+     "patient": "בר פדא",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "ורבי יוחנן אמר",
+     "about": "whether arrangements are made for one who vowed consecrated property to the Temple"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "align.disputes_with",
+     "patient": "אילפא",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "ורבי יוחנן אמר",
+     "about": "whether arrangements are made for one who vowed consecrated property to the Temple"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כז:ב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "נדר בערכך כתיב",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כז:ח",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אמר קרא",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:יג",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אמר קרא",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ח:י",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והכתיב",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כד:יג",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אמר קרא",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כז:ח",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "גבי ערכין כתיב",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ויקרא כה:לה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "גבי בעל חוב כתיב",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים כג:טו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "ר׳ שמעון בן יוחי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "דתניא, רבי שמעון בן יוחי אומר",
+     "about": ""
+    },
+    {
+     "agent": "ר׳ שמעון בן יוחי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:יחזקאל לד:לא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": ""
+    },
+    {
+     "agent": "אליהו",
+     "predicate": "social.said_to",
+     "patient": "רבה בר אבוה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: פשוט גלימך",
+     "about": ""
+    },
+    {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "רבה בר אבוה",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "שמע דקאמר",
+     "about": ""
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מיתיבי",
+     "about": ""
+    },
+    {
+     "agent": "text:ברייתא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי כ:טז",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "וכן הוא אומר",
+     "about": ""
+    }
+   ],
+   "parties": [
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "שמואל",
+     "type": "sage"
+    },
+    {
+     "id": "text:משנה",
+     "type": "text"
+    },
+    {
+     "id": "רב יוסף",
+     "type": "sage"
+    },
+    {
+     "id": "רב פפא בריה דרב נחמן",
+     "type": "sage"
+    },
+    {
+     "id": "רב פפא בריה דרב יוסף",
+     "type": "sage"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    },
+    {
+     "id": "unnamed:תנא ברייתא א",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:תנא ברייתא ב",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "text:דברים כד:ו",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כד:יז",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כד:י",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כד:יא",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כב:כה",
+     "type": "text"
+    },
+    {
+     "id": "unnamed:תנא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רב נחמן",
+     "type": "sage"
+    },
+    {
+     "id": "רבן שמעון בן גמליאל",
+     "type": "sage"
+    },
+    {
+     "id": "אביי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ שמעון",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ ישמעאל",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ עקיבא",
+     "type": "sage"
+    },
+    {
+     "id": "תנא קמא",
+     "type": "group"
+    },
+    {
+     "id": "text:משנה שבת קכו:",
+     "type": "text"
+    },
+    {
+     "id": "text:משנה שבת קיא.",
+     "type": "text"
+    },
+    {
+     "id": "unnamed:תנא דברייתא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רבא בר רבה",
+     "type": "sage"
+    },
+    {
+     "id": "רב חגא",
+     "type": "sage"
+    },
+    {
+     "id": "text:דברים כד:יג",
+     "type": "text"
+    },
+    {
+     "id": "רבין",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:רבותיו של רבין",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ יעקב",
+     "type": "sage"
+    },
+    {
+     "id": "בר פדא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ ירמיה",
+     "type": "sage"
+    },
+    {
+     "id": "אילפא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    },
+    {
+     "id": "text:ויקרא כז:ב",
+     "type": "text"
+    },
+    {
+     "id": "text:ויקרא כז:ח",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים ח:י",
+     "type": "text"
+    },
+    {
+     "id": "רבה בר אבוה",
+     "type": "sage"
+    },
+    {
+     "id": "אליהו",
+     "type": "sage"
+    },
+    {
+     "id": "text:ויקרא כה:לה",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כג:טו",
+     "type": "text"
+    },
+    {
+     "id": "ר׳ שמעון בן יוחי",
+     "type": "sage"
+    },
+    {
+     "id": "text:יחזקאל לד:לא",
+     "type": "text"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "text:דברים כד:יב",
+     "type": "text"
+    },
+    {
+     "id": "רב ששת",
+     "type": "sage"
+    },
+    {
+     "id": "רבא",
+     "type": "sage"
+    },
+    {
+     "id": "רב שיזבי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ מאיר",
+     "type": "sage"
+    },
+    {
+     "id": "רב אדא בר מתנא",
+     "type": "sage"
+    },
+    {
+     "id": "text:משלי כ:טז",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי ו:א",
+     "type": "text"
+    }
+   ],
+   "segments": [
+    {
+     "id": "bava_metzia.114b.2",
+     "daf": "114b",
+     "sentenceId": 1,
+     "he": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
+     "en": "The amora proceeded to ask Elijah a different question and «said to him: Is not the Master a priest? What is the reason» that «the Master» is «standing in a cemetery?» Elijah «said to him: Has the Master not studied» the mishnaic order of «Teharot? As it is taught» in a baraita: «Rabbi Shimon ben Yoḥai says» that «the graves of gentiles do not render» one «impure, as it is stated: “And you, My sheep, the sheep of My pasture, are man”» (Ezekiel 34:31), which teaches that «you,» i.e., the Jewish people, «are called “man,” but gentiles are not called “man.”» Since the Torah states with regard to ritual impurity imparted in a tent: “If a man dies in a tent” (Numbers 19:14), evidently impurity imparted by a tent does not apply to gentiles."
+    },
+    {
+     "id": "bava_metzia.114b.3",
+     "daf": "114b",
+     "sentenceId": 2,
+     "he": "אֲמַר לֵיהּ: בְּאַרְבְּעָה לָא מָצֵינָא, בְּשִׁיתָּא מָצֵינָא? אֲמַר לֵיהּ: וְאַמַּאי? אֲמַר לֵיהּ: דְּחִיקָא לִי מִילְּתָא. דַּבְרֵיהּ וְעַיְּילֵיהּ לְגַן עֵדֶן. אֲמַר לֵיהּ: פְּשׁוֹט גְּלִימָךְ, סְפִי שְׁקוֹל מֵהָנֵי טַרְפֵי. סְפָא שְׁקַל.",
+     "en": "Rabba bar Avuh «said to him:» How could I be familiar with that baraita? If «I cannot» be proficient «in» the more commonly studied «four» orders of the Mishna, «can I» be knowledgeable «in» all «six?» Elijah «said to him: Why» are you not learned in them all? Rabba bar Avuh «said to him: The matter» of a livelihood is «pressing for me,» and I am therefore unable to study properly. Elijah «led him and brought him into the Garden of Eden» and «said to him: Remove your cloak, gather up» and «take» some «of these leaves» lying around. Rabba Bar Avuh «gathered» them «up» and «took» them."
+    },
+    {
+     "id": "bava_metzia.114b.4",
+     "daf": "114b",
+     "sentenceId": 3,
+     "he": "כִּי הֲוָה נָפֵיק, שְׁמַע דְּקָאָמַר: מַאן קָא אָכֵיל לְעָלְמֵיהּ כְּרַבָּה בַּר אֲבוּהּ. נְפַץ שְׁדָנְהוּ. אֲפִילּוּ הָכִי אַתְיֵיהּ לִגְלִימֵיהּ, סְחַט גְּלִימָא רֵיחָא. זַבְּנֵיהּ בִּתְרֵיסַר אַלְפֵי דִּינָרֵי, פַּלְגִינְהוּ לְחַתְנָווֹתֵיהּ.",
+     "en": "«When» he «was exiting,» he «heard» a voice «that declared: Who» else «consumes his World»-to-Come «like Rabba bar Avuh,» who takes his merit of the next world for his use in the present one? «He spread» out his cloak and «threw away» the leaves. «Even so,» when he «brought his cloak» back, he discovered that «the cloak» had «absorbed» such a good «scent» from those leaves that he «sold it for twelve thousand dinars.» Since he knew that this was taken from his portion in the World-to-Come, he did not want to benefit from it himself, and he therefore «divided» the sum «among his sons-in-law.»"
+    },
+    {
+     "id": "bava_metzia.114b.5",
+     "daf": "114b",
+     "sentenceId": 4,
+     "he": "תָּנוּ רַבָּנַן: ״וְאִם אִישׁ עָנִי הוּא לֹא תִשְׁכַּב בַּעֲבֹטוֹ״, הָא עָשִׁיר – שְׁכַיב. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר: ״וְאִם אִישׁ עָנִי הוּא״ – לֹא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ. הָא עָשִׁיר – שְׁכַב וַעֲבוֹטוֹ אֶצְלְךָ.",
+     "en": "§ «The Sages taught» with regard to the verse: «“If he be a poor man, you shall not sleep with his collateral”» (Deuteronomy 24:12), «but» if he is «wealthy,» one may «lie down.» The Gemara asks: «What is» the tanna «saying? Rav Sheshet said» that «this» is what he «is saying: And if he be a poor man, you shall not sleep while his collateral is with you;» rather, you must restore it to him before the sun sets. «But» if he is «a wealthy» man, you may «lie down while his collateral is with you.»"
+    },
+    {
+     "id": "bava_metzia.114b.6",
+     "daf": "114b",
+     "sentenceId": 5,
+     "he": "תָּנוּ רַבָּנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאֵינוֹ חַיָּיב לְהַחְזִיר לוֹ, וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר, הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאִם מִשְׁכְּנוֹ – חַיָּיב לְהַחְזִיר לוֹ. וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ – אַסֵּיפָא.",
+     "en": "«The Sages taught:» One «who lends» money to «another is not permitted to take collateral from him, and is not obligated to return» it «to him, and transgresses all of these labels [shemot]» of prohibitions. The meaning of this baraita is unclear, and the Gemara asks: «What is» the tanna «saying? Rav Sheshet said: This» is what he «is saying:» One «who lends» money to «another is not permitted to take collateral from him, and if» he did «take collateral from him,» he is «obligated to return» it «to him.» As for the clause: «And» he «transgresses all of these labels» of prohibitions, this is referring «to the latter clause,» i.e., the case implicit in the baraita, where the creditor took collateral from the debtor and did not return it, and the baraita explains that such a person violates all of the Torah prohibitions that apply to this situation."
+    }
+   ],
+   "moves": [
+    {
+     "ord": 51,
+     "i": 51,
+     "role": "probe.question",
+     "actor": "רבה בר אבוה",
+     "cueHe": "אמר ליה: לאו כהן הוא מר",
+     "off": 0,
+     "segmentId": "bava_metzia.114b.2",
+     "daf": "114b",
+     "sentenceId": 1,
+     "summary": "Why is Elijah, a priest, in a cemetery?",
+     "parent": 50,
+     "depth": 2,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "challenge.raises_difficulty_against",
+     "target": "אליהו",
+     "stance": "direct_address",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 52,
+     "i": 52,
+     "role": "respond.answer",
+     "actor": "אליהו",
+     "cueHe": "אמר ליה: לא מתני מר טהרות",
+     "off": 79,
+     "segmentId": "bava_metzia.114b.2",
+     "daf": "114b",
+     "sentenceId": 1,
+     "summary": "Gentile graves do not transmit impurity (R' Shimon ben Yohai)",
+     "parent": 51,
+     "depth": 3,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.answers",
+     "target": "רבה בר אבוה",
+     "stance": "direct_address",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 53,
+     "i": 53,
+     "role": "assert.narrative",
+     "actor": "רבה בר אבוה",
+     "cueHe": "אמר ליה: בארבעה לא מצינא",
+     "off": 0,
+     "segmentId": "bava_metzia.114b.3",
+     "daf": "114b",
+     "sentenceId": 2,
+     "summary": "His poverty prevents study; Elijah brings him to Eden to gather leaves",
+     "parent": 52,
+     "depth": 4,
+     "stated": true,
+     "certainty": "inferred",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.answers",
+     "target": "אליהו",
+     "stance": "direct_address",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 54,
+     "i": 54,
+     "role": "assert.narrative",
+     "actor": "unnamed:בת קול",
+     "cueHe": "כי הוה נפיק",
+     "off": 0,
+     "segmentId": "bava_metzia.114b.4",
+     "daf": "114b",
+     "sentenceId": 3,
+     "summary": "A voice rebukes him; he discards the leaves but the cloak's scent sells for 12,000",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 55,
+     "i": 55,
+     "role": "assert.citation",
+     "actor": "text:ברייתא",
+     "cueHe": "תנו רבנן",
+     "off": 0,
+     "segmentId": "bava_metzia.114b.5",
+     "daf": "114b",
+     "sentenceId": 4,
+     "summary": "Baraita: poor man — do not sleep with his collateral; rich — may",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.cites_source",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 56,
+     "i": 56,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "מאי קאמר",
+     "off": 91,
+     "segmentId": "bava_metzia.114b.5",
+     "daf": "114b",
+     "sentenceId": 4,
+     "summary": "What does the baraita mean?",
+     "parent": 55,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_meaning_of",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 57,
+     "i": 57,
+     "role": "respond.answer",
+     "actor": "רב ששת",
+     "cueHe": "אמר רב ששת",
+     "off": 105,
+     "segmentId": "bava_metzia.114b.5",
+     "daf": "114b",
+     "sentenceId": 4,
+     "summary": "Do not sleep while his collateral is with you",
+     "parent": 56,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "interpret.interprets",
+     "target": "text:ברייתא",
+     "stance": "reported",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 58,
+     "i": 58,
+     "role": "assert.citation",
+     "actor": "text:ברייתא",
+     "cueHe": "תנו רבנן",
+     "off": 0,
+     "segmentId": "bava_metzia.114b.6",
+     "daf": "114b",
+     "sentenceId": 5,
+     "summary": "Baraita: lender may not take collateral, not obligated to return, transgresses all labels",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.cites_source",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 59,
+     "i": 59,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "מאי קאמר",
+     "off": 142,
+     "segmentId": "bava_metzia.114b.6",
+     "daf": "114b",
+     "sentenceId": 5,
+     "summary": "What does the baraita mean?",
+     "parent": 58,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_meaning_of",
+     "target": "text:ברייתא",
+     "stance": "editorial",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 60,
+     "i": 60,
+     "role": "respond.answer",
+     "actor": "רב ששת",
+     "cueHe": "אמר רב ששת",
+     "off": 156,
+     "segmentId": "bava_metzia.114b.6",
+     "daf": "114b",
+     "sentenceId": 5,
+     "summary": "If he took it he must return it; 'transgresses' refers to the latter clause",
+     "parent": 59,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "interpret.interprets",
+     "target": "text:ברייתא",
+     "stance": "reported",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 115,
+    "segments": 45
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/bava_metzia/114b"
  },
@@ -23,69 +1060,111 @@
    "name_he": "רבא",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2582,
    "name_en": "Rava",
-   "generation": 4
+   "generation": 4,
+   "party": "רבא",
+   "partyType": "sage"
   },
   {
    "id": "a2586",
    "name_he": "רבה בר אבוה",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2586,
    "name_en": "Rabba bar Avuh",
-   "generation": 2
+   "generation": 2,
+   "party": "רבה בר אבוה",
+   "partyType": "sage"
   },
   {
    "id": "a2938",
    "name_he": "רב ששת",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2938,
    "name_en": "Rav Sheshet",
-   "generation": 3
+   "generation": 3,
+   "party": "רב ששת",
+   "partyType": "sage"
   },
   {
    "id": "p_ר׳_שמעון_בן_יוחי",
    "name_he": "רבי שמעון בן יוחי",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "ר׳ שמעון בן יוחי",
+   "partyType": "sage"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_ברייתא",
    "name_he": "ברייתא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ברייתא",
+   "partyType": "text"
   },
   {
    "id": "t_דברים_כד_יב",
    "name_he": "דברים כד:יב",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:דברים כד:יב",
+   "partyType": "text"
   },
   {
    "id": "t_יחזקאל_לד_לא",
    "name_he": "יחזקאל לד:לא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:יחזקאל לד:לא",
+   "partyType": "text"
   },
   {
    "id": "u_אליהו",
    "name_he": "אליהו",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "אליהו",
+   "partyType": "sage"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   }
  ],
  "beats": [
@@ -103,7 +1182,23 @@
    "cue": "אמר ליה: לאו כהן הוא מר",
    "about": "",
    "text": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 94,
+    "edge": {
+     "agent": "רבה בר אבוה",
+     "predicate": "challenge.raises_difficulty_against",
+     "patient": "אליהו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: לאו כהן הוא מר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e95",
@@ -119,7 +1214,23 @@
    "cue": "אמר ליה: לא מתני מר טהרות",
    "about": "",
    "text": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 95,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "respond.answers",
+     "patient": "רבה בר אבוה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: לא מתני מר טהרות",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e96",
@@ -135,7 +1246,23 @@
    "cue": "דתניא, רבי שמעון בן יוחי אומר",
    "about": "",
    "text": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 96,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "transmit.cites_teaching_of",
+     "patient": "ר׳ שמעון בן יוחי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "דתניא, רבי שמעון בן יוחי אומר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e97",
@@ -151,7 +1278,23 @@
    "cue": "שנאמר",
    "about": "",
    "text": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 97,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:יחזקאל לד:לא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e98",
@@ -167,7 +1310,23 @@
    "cue": "אתם קרויין אדם",
    "about": "",
    "text": "אֲמַר לֵיהּ: לָאו כֹּהֵן הוּא מָר? מַאי טַעְמָא קָאֵי מָר בְּבֵית הַקְּבָרוֹת! אֲמַר לֵיהּ: לָא מַתְנֵי מָר טְהָרוֹת? דְּתַנְיָא, רַבִּי שִׁמְעוֹן בֶּן יוֹחַי אוֹמֵר: קִבְרֵיהֶן שֶׁל נׇכְרִים אֵין מְטַמְּאִין, שֶׁנֶּאֱמַר: ״וְאַתֵּן צֹאנִי צֹאן מַרְעִיתִי אָדָם אַתֶּם״. אַתֶּם קְרוּיִין ״אָדָם״, וְאֵין נׇכְרִים קְרוּיִין ״אָדָם״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 98,
+    "edge": {
+     "agent": "ר׳ שמעון בן יוחי",
+     "predicate": "interpret.interprets_verse",
+     "patient": "text:יחזקאל לד:לא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אתם קרויין אדם",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.2"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e99",
@@ -183,7 +1342,23 @@
    "cue": "אמר ליה: בארבעה לא מצינא",
    "about": "",
    "text": "אֲמַר לֵיהּ: בְּאַרְבְּעָה לָא מָצֵינָא, בְּשִׁיתָּא מָצֵינָא? אֲמַר לֵיהּ: וְאַמַּאי? אֲמַר לֵיהּ: דְּחִיקָא לִי מִילְּתָא. דַּבְרֵיהּ וְעַיְּילֵיהּ לְגַן עֵדֶן. אֲמַר לֵיהּ: פְּשׁוֹט גְּלִימָךְ, סְפִי שְׁקוֹל מֵהָנֵי טַרְפֵי. סְפָא שְׁקַל.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 99,
+    "edge": {
+     "agent": "רבה בר אבוה",
+     "predicate": "respond.answers",
+     "patient": "אליהו",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "אמר ליה: בארבעה לא מצינא",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e100",
@@ -199,7 +1374,23 @@
    "cue": "אמר ליה: ואמאי",
    "about": "",
    "text": "אֲמַר לֵיהּ: בְּאַרְבְּעָה לָא מָצֵינָא, בְּשִׁיתָּא מָצֵינָא? אֲמַר לֵיהּ: וְאַמַּאי? אֲמַר לֵיהּ: דְּחִיקָא לִי מִילְּתָא. דַּבְרֵיהּ וְעַיְּילֵיהּ לְגַן עֵדֶן. אֲמַר לֵיהּ: פְּשׁוֹט גְּלִימָךְ, סְפִי שְׁקוֹל מֵהָנֵי טַרְפֵי. סְפָא שְׁקַל.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 100,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "inquire.asks",
+     "patient": "רבה בר אבוה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: ואמאי",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e101",
@@ -215,7 +1406,23 @@
    "cue": "אמר ליה: דחיקא לי מילתא",
    "about": "",
    "text": "אֲמַר לֵיהּ: בְּאַרְבְּעָה לָא מָצֵינָא, בְּשִׁיתָּא מָצֵינָא? אֲמַר לֵיהּ: וְאַמַּאי? אֲמַר לֵיהּ: דְּחִיקָא לִי מִילְּתָא. דַּבְרֵיהּ וְעַיְּילֵיהּ לְגַן עֵדֶן. אֲמַר לֵיהּ: פְּשׁוֹט גְּלִימָךְ, סְפִי שְׁקוֹל מֵהָנֵי טַרְפֵי. סְפָא שְׁקַל.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 101,
+    "edge": {
+     "agent": "רבה בר אבוה",
+     "predicate": "respond.answers",
+     "patient": "אליהו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: דחיקא לי מילתא",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e102",
@@ -231,7 +1438,23 @@
    "cue": "אמר ליה: פשוט גלימך",
    "about": "",
    "text": "אֲמַר לֵיהּ: בְּאַרְבְּעָה לָא מָצֵינָא, בְּשִׁיתָּא מָצֵינָא? אֲמַר לֵיהּ: וְאַמַּאי? אֲמַר לֵיהּ: דְּחִיקָא לִי מִילְּתָא. דַּבְרֵיהּ וְעַיְּילֵיהּ לְגַן עֵדֶן. אֲמַר לֵיהּ: פְּשׁוֹט גְּלִימָךְ, סְפִי שְׁקוֹל מֵהָנֵי טַרְפֵי. סְפָא שְׁקַל.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 102,
+    "edge": {
+     "agent": "אליהו",
+     "predicate": "social.said_to",
+     "patient": "רבה בר אבוה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: פשוט גלימך",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.3"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e103",
@@ -247,7 +1470,23 @@
    "cue": "שמע דקאמר",
    "about": "",
    "text": "כִּי הֲוָה נָפֵיק, שְׁמַע דְּקָאָמַר: מַאן קָא אָכֵיל לְעָלְמֵיהּ כְּרַבָּה בַּר אֲבוּהּ. נְפַץ שְׁדָנְהוּ. אֲפִילּוּ הָכִי אַתְיֵיהּ לִגְלִימֵיהּ, סְחַט גְּלִימָא רֵיחָא. זַבְּנֵיהּ בִּתְרֵיסַר אַלְפֵי דִּינָרֵי, פַּלְגִינְהוּ לְחַתְנָווֹתֵיהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 103,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "רבה בר אבוה",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "שמע דקאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.4"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e104",
@@ -263,7 +1502,23 @@
    "cue": "תנו רבנן",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: ״וְאִם אִישׁ עָנִי הוּא לֹא תִשְׁכַּב בַּעֲבֹטוֹ״, הָא עָשִׁיר – שְׁכַיב. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר: ״וְאִם אִישׁ עָנִי הוּא״ – לֹא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ. הָא עָשִׁיר – שְׁכַב וַעֲבוֹטוֹ אֶצְלְךָ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 104,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנו רבנן",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e105",
@@ -279,7 +1534,23 @@
    "cue": "הא עשיר שכיב",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: ״וְאִם אִישׁ עָנִי הוּא לֹא תִשְׁכַּב בַּעֲבֹטוֹ״, הָא עָשִׁיר – שְׁכַיב. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר: ״וְאִם אִישׁ עָנִי הוּא״ – לֹא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ. הָא עָשִׁיר – שְׁכַב וַעֲבוֹטוֹ אֶצְלְךָ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 105,
+    "edge": {
+     "agent": "text:ברייתא",
+     "predicate": "interpret.infers_from",
+     "patient": "text:דברים כד:יב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "הא עשיר שכיב",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e106",
@@ -295,7 +1566,23 @@
    "cue": "מאי קאמר",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: ״וְאִם אִישׁ עָנִי הוּא לֹא תִשְׁכַּב בַּעֲבֹטוֹ״, הָא עָשִׁיר – שְׁכַיב. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר: ״וְאִם אִישׁ עָנִי הוּא״ – לֹא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ. הָא עָשִׁיר – שְׁכַב וַעֲבוֹטוֹ אֶצְלְךָ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 106,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_meaning_of",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מאי קאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e107",
@@ -311,7 +1598,23 @@
    "cue": "אמר רב ששת: הכי קאמר",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: ״וְאִם אִישׁ עָנִי הוּא לֹא תִשְׁכַּב בַּעֲבֹטוֹ״, הָא עָשִׁיר – שְׁכַיב. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר: ״וְאִם אִישׁ עָנִי הוּא״ – לֹא תִשְׁכַּב וַעֲבוֹטוֹ אֶצְלְךָ. הָא עָשִׁיר – שְׁכַב וַעֲבוֹטוֹ אֶצְלְךָ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 107,
+    "edge": {
+     "agent": "רב ששת",
+     "predicate": "interpret.interprets",
+     "patient": "text:ברייתא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רב ששת: הכי קאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.5"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e108",
@@ -327,7 +1630,23 @@
    "cue": "תנו רבנן",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאֵינוֹ חַיָּיב לְהַחְזִיר לוֹ, וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר, הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאִם מִשְׁכְּנוֹ – חַיָּיב לְהַחְזִיר לוֹ. וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ – אַסֵּיפָא.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 108,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תנו רבנן",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e109",
@@ -343,7 +1662,23 @@
    "cue": "מאי קאמר",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאֵינוֹ חַיָּיב לְהַחְזִיר לוֹ, וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר, הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאִם מִשְׁכְּנוֹ – חַיָּיב לְהַחְזִיר לוֹ. וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ – אַסֵּיפָא.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 109,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_meaning_of",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "מאי קאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e110",
@@ -359,7 +1694,23 @@
    "cue": "אמר רב ששת: הכי קאמר",
    "about": "",
    "text": "תָּנוּ רַבָּנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאֵינוֹ חַיָּיב לְהַחְזִיר לוֹ, וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר, הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאִם מִשְׁכְּנוֹ – חַיָּיב לְהַחְזִיר לוֹ. וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ – אַסֵּיפָא.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 110,
+    "edge": {
+     "agent": "רב ששת",
+     "predicate": "interpret.interprets",
+     "patient": "text:ברייתא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אמר רב ששת: הכי קאמר",
+     "about": "",
+     "segmentIds": [
+      "bava_metzia.114b.6"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e112",
@@ -375,10 +1726,33 @@
    "cue": "רבא אמר",
    "about": "how to read the baraita: whether collateral taken at the time of the loan must be returned and which clause 'transgresses all these labels' refers to",
    "text": "תָּנוּ רַבָּנַן: הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאֵינוֹ חַיָּיב לְהַחְזִיר לוֹ, וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ. מַאי קָאָמַר? אָמַר רַב שֵׁשֶׁת: הָכִי קָאָמַר, הַמַּלְוֶה אֶת חֲבֵירוֹ אֵינוֹ רַשַּׁאי לְמַשְׁכְּנוֹ, וְאִם מִשְׁכְּנוֹ – חַיָּיב לְהַחְזִיר לוֹ. וְעוֹבֵר בְּכׇל הַשֵּׁמוֹת הַלָּלוּ – אַסֵּיפָא.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 112,
+    "edge": {
+     "agent": "רבא",
+     "predicate": "align.disputes_with",
+     "patient": "רב ששת",
+     "stance": "implicit",
+     "certainty": "explicit",
+     "cueHe": "רבא אמר",
+     "about": "how to read the baraita: whether collateral taken at the time of the loan must be returned and which clause 'transgresses all these labels' refers to",
+     "segmentIds": [
+      "bava_metzia.114b.6",
+      "bava_metzia.114b.7"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D4",
+  "D13"
+ ],
  "entity": "bat-kol",
  "window": {
   "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",

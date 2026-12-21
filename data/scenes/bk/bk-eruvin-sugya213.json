@@ -11,6 +11,675 @@
   ],
   "drivingQuestion": "",
   "outcome": "not_dialectical",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "eruvin.sugya213",
+   "tractate": "Eruvin",
+   "division": "gemara",
+   "startRef": "54b",
+   "endRef": "55a",
+   "dafs": [
+    "54b",
+    "55a"
+   ],
+   "drivingQuestion": "",
+   "outcome": "not_dialectical",
+   "outcomeNote": "aggadic collection on Torah study; the one whose-view question resolves with אפילו תימא רבנן",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "תנא קמא",
+     "claim": "after his lesson Aaron sat to Moses' left",
+     "basis": "baraita"
+    },
+    {
+     "holder": "ר׳ יהודה",
+     "claim": "Aaron always returned to Moses' right",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ אליעזר",
+     "claim": "one must teach a student four times",
+     "basis": "Moses' order of teaching; kal vachomer"
+    },
+    {
+     "holder": "ר׳ עקיבא",
+     "claim": "one must teach until the student learns, until it is ordered in his mouth, and show reasons",
+     "basis": "Deut 31:19; Exod 21:1"
+    },
+    {
+     "holder": "רב חסדא",
+     "claim": "Torah is acquired only through mnemonic signs",
+     "basis": "Deut 31:19, אל תקרי שימה אלא סימנה"
+    },
+    {
+     "holder": "ר׳ אבהו",
+     "claim": "the source for signs is 'set up signposts'",
+     "basis": "Jer 31:20; Ezek 39:15"
+    },
+    {
+     "holder": "ר׳ אליעזר",
+     "claim": "the source is 'call understanding your kinswoman (מודע)'",
+     "basis": "Prov 7:4"
+    },
+    {
+     "holder": "רבא",
+     "claim": "Prov 7:4 means set fixed times for Torah",
+     "basis": "Prov 7:4"
+    },
+    {
+     "holder": "אבדימי בר חמא בר דוסא",
+     "claim": "one must pursue Torah even to heaven or across the sea",
+     "basis": "Deut 30:12-13"
+    },
+    {
+     "holder": "רבא",
+     "claim": "Torah is not found in the arrogant or the expansive-minded",
+     "basis": "Deut 30:12-13"
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "Torah is not found in the haughty nor in traveling merchants",
+     "basis": "Deut 30:12-13"
+    }
+   ],
+   "principlesInvoked": [
+    "קל וחומר",
+    "אל תקרי"
+   ],
+   "unresolved": [
+    {
+     "issue": "steinsaltzHe missing (stCoverage 0) for all segments; biurHe and en used",
+     "segmentIds": [
+      "eruvin.54b.11",
+      "eruvin.55a.3"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "whether R' Akiva's statements (54b.14-15) continue the baraita or stand alone",
+     "segmentIds": [
+      "eruvin.54b.14"
+     ],
+     "note": "treated as R' Akiva's own expositions"
+    },
+    {
+     "issue": "whether ומאי משמע (54b.24) is R' Abbahu's or the stam's",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "note": "assigned to stam"
+    },
+    {
+     "issue": "the link from Avdimi's dictum (והיינו) to the preceding material is not specified",
+     "segmentIds": [
+      "eruvin.55a.1"
+     ],
+     "note": "biur ties it to effort to retain Torah; pointer inferred"
+    }
+   ],
+   "measured": {
+    "moves": 29,
+    "linked": 23,
+    "stated": 23,
+    "anchored": 29
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "ר׳ עקיבא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים לא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "a teacher must teach until the student learns and until it is organized in his mouth"
+    },
+    {
+     "agent": "ר׳ עקיבא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:שמות כא:א",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "a teacher must show the student the reasons"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אמר מר",
+     "about": "requotes R' Yehuda's clause from the baraita"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "הא דתניא",
+     "about": "the baraita that the teacher walks in the middle, the greater student on his right"
+    },
+    {
+     "agent": "ר׳ פרידא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:תלמידו של ר׳ פרידא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: הב דעתיך ואתני לך",
+     "about": "pay attention and I will teach you again"
+    },
+    {
+     "agent": "רב חסדא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים לא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "Torah is acquired only through mnemonic signs"
+    },
+    {
+     "agent": "רב תחליפא ממערבא",
+     "predicate": "social.taught_before",
+     "patient": "ר׳ אבהו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרה קמיה דרבי אבהו",
+     "about": "recited Rav Chisda's teaching before R' Abbahu"
+    },
+    {
+     "agent": "ר׳ אבהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ירמיהו לא:כ",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "הציבי לך ציונים",
+     "about": "make signposts for the Torah"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:יחזקאל לט:טו",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": "ציון as a marker by a human bone"
+    },
+    {
+     "agent": "ר׳ אליעזר",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי ז:ד",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "רבי אליעזר אמר, מהכא",
+     "about": "make signs (מודעים) for the Torah"
+    },
+    {
+     "agent": "ר׳ אליעזר",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ אבהו",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "רבי אליעזר אמר, מהכא",
+     "about": "which verse is the source that Torah must be learned with mnemonic signs"
+    },
+    {
+     "agent": "רבא",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ אליעזר",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "רבא אמר",
+     "about": "whether ומודע in Prov 7:4 means mnemonic signs or appointed study times"
+    },
+    {
+     "agent": "רבא",
+     "predicate": "align.disputes_with",
+     "patient": "אבדימי בר חמא בר דוסא",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "רבא אמר",
+     "about": "the meaning of 'it is not in heaven … beyond the sea'"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "align.disputes_with",
+     "patient": "רבא",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "רבי יוחנן אמר",
+     "about": "the meaning of 'it is not in heaven … beyond the sea'"
+    }
+   ],
+   "parties": [
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    },
+    {
+     "id": "תנא קמא",
+     "type": "group"
+    },
+    {
+     "id": "ר׳ יהודה",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אליעזר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ עקיבא",
+     "type": "sage"
+    },
+    {
+     "id": "text:דברים לא:יט",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות כא:א",
+     "type": "text"
+    },
+    {
+     "id": "ר׳ פרידא",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:תלמידו של ר׳ פרידא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "הקדוש ברוך הוא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:מלאכים",
+     "type": "group"
+    },
+    {
+     "id": "רב חסדא",
+     "type": "sage"
+    },
+    {
+     "id": "רב תחליפא ממערבא",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ אבהו",
+     "type": "sage"
+    },
+    {
+     "id": "text:ירמיהו לא:כ",
+     "type": "text"
+    },
+    {
+     "id": "text:יחזקאל לט:טו",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי ז:ד",
+     "type": "text"
+    },
+    {
+     "id": "רבא",
+     "type": "sage"
+    },
+    {
+     "id": "אבדימי בר חמא בר דוסא",
+     "type": "sage"
+    },
+    {
+     "id": "text:דברים ל:יב",
+     "type": "text"
+    },
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    }
+   ],
+   "segments": [
+    {
+     "id": "eruvin.54b.20",
+     "daf": "54b",
+     "sentenceId": 19,
+     "he": "רַבִּי פְּרִידָא הֲוָה לֵיהּ הָהוּא תַּלְמִידָא דַּהֲוָה תָּנֵי לֵיהּ אַרְבַּע מְאָה זִימְנֵי וְגָמַר. יוֹמָא חַד בַּעְיוּהּ לְמִלְּתָא דְמִצְוָה. תְּנָא לֵיהּ וְלָא גְּמַר.",
+     "en": "Having discussed the importance of reviewing one’s Torah study, the Gemara relates that «Rabbi Perida had a certain student whom he would» have to «teach four hundred times, and» only then would he «learn» the material, as he was incapable of understanding it otherwise. «One day they requested» Rabbi Perida’s presence «for a mitzva matter» after the lesson. Rabbi Perida «taught» his student four hundred times as usual, «but» this time the student «did not» successfully «learn» the material."
+    },
+    {
+     "id": "eruvin.54b.21",
+     "daf": "54b",
+     "sentenceId": 20,
+     "he": "אֲמַר לֵיהּ: הָאִידָּנָא מַאי שְׁנָא? אֲמַר לֵיהּ: מִדְּהָהִיא שַׁעְתָּא דַּאֲמַר לֵיהּ לְמָר אִיכָּא מִילְּתָא דְּמִצְוָה — אַסְּחַאי לְדַעְתַּאי, וְכׇל שַׁעְתָּא אָמֵינָא: הַשְׁתָּא קָאֵי מָר, הַשְׁתָּא קָאֵי מָר. אֲמַר לֵיהּ: הַב דַּעְתָּיךְ וְאַתְנֵי לִיךְ. הֲדַר תְּנָא לֵיהּ אַרְבַּע מְאָה זִימְנֵי [אַחֲרִינֵי].",
+     "en": "Rabbi Perida «said to him: What is different now» that you are unable to grasp the lesson? «He said to him: From the time that they said to the Master» that «there is a mitzva matter» for which he is needed, «my mind was distracted» from the lesson «and every moment I said: Now the Master will get up, now the Master will get up» to go and perform the mitzva and he will not complete the lesson. Rabbi Perida «said to him: Pay attention» this time «and I will teach you,» and know that I will not leave until you have fully mastered the lesson. «He taught him again an additional four hundred times.»"
+    },
+    {
+     "id": "eruvin.54b.22",
+     "daf": "54b",
+     "sentenceId": 21,
+     "he": "נְפַקָא בַּת קָלָא וַאֲמַר לֵיהּ: נִיחָא לָיךְ דְּלִיסְפּוֹ לָךְ אַרְבַּע מְאָה שְׁנֵי, אוֹ דְּתִיזְכּוֹ אַתְּ וְדָרָךְ לְעָלְמָא דְּאָתֵי? אָמַר: דְּנִיזְכּוֹ אֲנָא וְדָרַיי לְעָלְמָא דְּאָתֵי. אָמַר לָהֶן הַקָּדוֹשׁ בָּרוּךְ הוּא: תְּנוּ לוֹ זוֹ וָזוֹ.",
+     "en": "Due to the merit of Rabbi Perida’s great devotion to his students, «a Divine Voice emerged and said to him:» Is it «preferable to you that four hundred years be added» to your life, «or that you and» the rest of «your generation» will «merit the World-to-Come? He said:» I prefer «that I and my generation merit the World-to-Come. The Holy One, Blessed be He, said» to the angels: «Give him both;» he shall live a very long life and he and the rest of his generation will merit the World-to-Come."
+    },
+    {
+     "id": "eruvin.54b.23",
+     "daf": "54b",
+     "sentenceId": 22,
+     "he": "אָמַר רַב חִסְדָּא: אֵין תּוֹרָה נִקְנֵית אֶלָּא בְּסִימָנִין, שֶׁנֶּאֱמַר: ״שִׂימָהּ בְּפִיהֶם״, אַל תִּקְרֵי ׳שִׂימָהּ׳, אֶלָּא ׳סַיְּמֶנָּהּ׳.",
+     "en": "The Gemara continues its discussion with regard to methods of Torah study: «Rav Ḥisda said: The Torah can be acquired only with» mnemonic «signs» that aid the memory, «as it is stated: “Put it in their mouths.” Do not read» the phrase as: «Put it [simah], but» rather as: «Its sign [simanah],» thus indicating that mnemonic signs aid in memorizing the material."
+    },
+    {
+     "id": "eruvin.54b.24",
+     "daf": "54b",
+     "sentenceId": 23,
+     "he": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
+     "en": "«Rav Taḥalifa of the West,» i.e., from Eretz Yisrael, «heard this» statement and «went» and «said it before Rabbi Abbahu,» who «said: You learn this» idea «from there; we learn it from here,» as the verse states: «“Set up signposts [tziyyunim] for yourself; establish you» markers” (Jeremiah 31:20), which is understood to mean: «Establish» mnemonic «signs for the Torah. And from where» may it be inferred «that this» term «tziyyun denotes a sign? As it is written» in a different verse: “And when they that pass through shall pass through the land, «and any sees a human bone, he shall set up a sign» [«tziyyun»] «by it”» (Ezekiel 39:15), i.e., a sign that there is a source of ritual impurity at that spot."
+    }
+   ],
+   "moves": [
+    {
+     "ord": 13,
+     "i": 13,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "רבי פרידא הוה ליה ההוא תלמידא",
+     "off": 0,
+     "segmentId": "eruvin.54b.20",
+     "daf": "54b",
+     "sentenceId": 19,
+     "summary": "R' Perida taught a student 400 times; once the student failed",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.reports_practice_of",
+     "target": "ר׳ פרידא",
+     "stance": "editorial",
+     "about": "R' Perida taught a slow student four hundred times",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 14,
+     "i": 14,
+     "role": "probe.question",
+     "actor": "ר׳ פרידא",
+     "cueHe": "אמר ליה: האידנא מאי שנא",
+     "off": 0,
+     "segmentId": "eruvin.54b.21",
+     "daf": "54b",
+     "sentenceId": 20,
+     "summary": "asks why this time is different",
+     "parent": 13,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks",
+     "target": "unnamed:תלמידו של ר׳ פרידא",
+     "stance": "direct_address",
+     "about": "why the student failed to learn this time",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 15,
+     "i": 15,
+     "role": "respond.answer",
+     "actor": "unnamed:תלמידו של ר׳ פרידא",
+     "cueHe": "אמר ליה: מדההיא שעתא",
+     "off": 38,
+     "segmentId": "eruvin.54b.21",
+     "daf": "54b",
+     "sentenceId": 20,
+     "summary": "he was distracted awaiting his teacher's departure",
+     "parent": 14,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.answers",
+     "target": "ר׳ פרידא",
+     "stance": "direct_address",
+     "about": "he was distracted expecting his teacher to leave for the mitzva",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 16,
+     "i": 16,
+     "role": "probe.question",
+     "actor": "unnamed:בת קול",
+     "cueHe": "נפקא בת קלא ואמר ליה",
+     "off": 0,
+     "segmentId": "eruvin.54b.22",
+     "daf": "54b",
+     "sentenceId": 21,
+     "summary": "offers R' Perida 400 years or the World-to-Come",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks",
+     "target": "ר׳ פרידא",
+     "stance": "direct_address",
+     "about": "whether he prefers four hundred added years or World-to-Come for himself and his generation",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 17,
+     "i": 17,
+     "role": "respond.answer",
+     "actor": "ר׳ פרידא",
+     "cueHe": "אמר: דניזכו אנא ודריי",
+     "off": 140,
+     "segmentId": "eruvin.54b.22",
+     "daf": "54b",
+     "sentenceId": 21,
+     "summary": "chooses the World-to-Come for himself and his generation",
+     "parent": 16,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "respond.answers",
+     "target": "unnamed:בת קול",
+     "stance": "direct_address",
+     "about": "chooses World-to-Come for himself and his generation",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 18,
+     "i": 18,
+     "role": "assert.narrative",
+     "actor": "הקדוש ברוך הוא",
+     "cueHe": "אמר להן הקדוש ברוך הוא: תנו לו זו וזו",
+     "off": 195,
+     "segmentId": "eruvin.54b.22",
+     "daf": "54b",
+     "sentenceId": 21,
+     "summary": "God grants both",
+     "parent": 17,
+     "depth": 2,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "social.said_to",
+     "target": "unnamed:מלאכים",
+     "stance": "direct_address",
+     "about": "give him both rewards",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 19,
+     "i": 19,
+     "role": "assert.exposition",
+     "actor": "רב חסדא",
+     "cueHe": "אמר רב חסדא: אין תורה נקנית אלא בסימנין",
+     "off": 0,
+     "segmentId": "eruvin.54b.23",
+     "daf": "54b",
+     "sentenceId": 22,
+     "summary": "Torah acquired only with mnemonic signs, from שימה/סימנה",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 20,
+     "i": 20,
+     "role": "assert.narrative",
+     "actor": "רב תחליפא ממערבא",
+     "cueHe": "שמעה רב תחליפא ממערבא",
+     "off": 0,
+     "segmentId": "eruvin.54b.24",
+     "daf": "54b",
+     "sentenceId": 23,
+     "summary": "Rav Tachalifa brings Rav Chisda's teaching before R' Abbahu",
+     "parent": 19,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "transmit.transmits_from",
+     "target": "רב חסדא",
+     "stance": "reported",
+     "about": "carried Rav Chisda's mnemonic-sign teaching to Eretz Yisrael",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 21,
+     "i": 21,
+     "role": "assert.exposition",
+     "actor": "ר׳ אבהו",
+     "cueHe": "אתון מהתם מתניתו לה, אנן מהכא מתנינן לה",
+     "off": 90,
+     "segmentId": "eruvin.54b.24",
+     "daf": "54b",
+     "sentenceId": 23,
+     "summary": "we derive it from 'set up signposts'",
+     "parent": 19,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "challenge.proposes_alternative_derivation",
+     "target": "רב חסדא",
+     "stance": "reported",
+     "about": "the scriptural source for mnemonic signs: Jeremiah's ציונים rather than Deut's שימה",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 22,
+     "i": 22,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "ומאי משמע דהאי ציון לישנא דסימנא הוא",
+     "off": 233,
+     "segmentId": "eruvin.54b.24",
+     "daf": "54b",
+     "sentenceId": 23,
+     "summary": "how do we know ציון means a sign",
+     "parent": 21,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_meaning_of",
+     "target": "ר׳ אבהו",
+     "stance": "editorial",
+     "about": "how ציון is known to mean a sign",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 23,
+     "i": 23,
+     "role": "respond.answer",
+     "actor": "stam:gemara",
+     "cueHe": "דכתיב: וראה עצם אדם",
+     "off": 293,
+     "segmentId": "eruvin.54b.24",
+     "daf": "54b",
+     "sentenceId": 23,
+     "summary": "Ezekiel's marker beside a human bone",
+     "parent": 22,
+     "depth": 3,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 23,
+    "segments": 13
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/eruvin/54b"
  },
@@ -23,90 +692,142 @@
    "name_he": "רב חסדא",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1345,
    "name_en": "Rav Ḥisda",
-   "generation": 3
+   "generation": 3,
+   "party": "רב חסדא",
+   "partyType": "sage"
   },
   {
    "id": "a2540",
    "name_he": "רבי פרידא",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2540,
    "name_en": "Rabbi Perida",
-   "generation": 1
+   "generation": 1,
+   "party": "ר׳ פרידא",
+   "partyType": "sage"
   },
   {
    "id": "a417",
    "name_he": "רבי אליעזר",
    "kind": "sage",
    "era": "tanna",
+   "match": "prefix:רבי אליעזר בן הורקנוס",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 417,
    "name_en": "Rabbi Eliezer ben Hyrcanus",
-   "generation": 3
+   "generation": 3,
+   "party": "ר׳ אליעזר",
+   "partyType": "sage"
   },
   {
    "id": "a92",
    "name_he": "רבי אבהו",
    "kind": "sage",
    "era": "amora",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 92,
    "name_en": "Rabbi Abbahu I",
-   "generation": 3
+   "generation": 3,
+   "party": "ר׳ אבהו",
+   "partyType": "sage"
   },
   {
    "id": "p_רב_תחליפא_ממערבא",
    "name_he": "רב תחליפא ממערבא",
    "kind": "sage",
-   "era": "other"
+   "era": "other",
+   "match": "none",
+   "decisions": [
+    "D2"
+   ],
+   "party": "רב תחליפא ממערבא",
+   "partyType": "sage"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_דברים_לא_יט",
    "name_he": "דברים לא:יט",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:דברים לא:יט",
+   "partyType": "text"
   },
   {
    "id": "t_יחזקאל_לט_טו",
    "name_he": "יחזקאל לט:טו",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:יחזקאל לט:טו",
+   "partyType": "text"
   },
   {
    "id": "t_ירמיהו_לא_כ",
    "name_he": "ירמיהו לא:כ",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ירמיהו לא:כ",
+   "partyType": "text"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_הקדוש_ברוך_הוא",
    "name_he": "הקדוש ברוך הוא",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "הקדוש ברוך הוא",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_מלאכים",
    "name_he": "מלאכים",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:מלאכים",
+   "partyType": "group"
   },
   {
    "id": "u_תלמידו_של_ר׳_פרידא",
    "name_he": "תלמידו של ר׳ פרידא",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:תלמידו של ר׳ פרידא",
+   "partyType": "unnamed_person"
   }
  ],
  "beats": [
@@ -124,7 +845,23 @@
    "cue": "רבי פרידא הוה ליה ההוא תלמידא",
    "about": "R' Perida taught a slow student four hundred times",
    "text": "רַבִּי פְּרִידָא הֲוָה לֵיהּ הָהוּא תַּלְמִידָא דַּהֲוָה תָּנֵי לֵיהּ אַרְבַּע מְאָה זִימְנֵי וְגָמַר. יוֹמָא חַד בַּעְיוּהּ לְמִלְּתָא דְמִצְוָה. תְּנָא לֵיהּ וְלָא גְּמַר.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 14,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.reports_practice_of",
+     "patient": "ר׳ פרידא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "רבי פרידא הוה ליה ההוא תלמידא",
+     "about": "R' Perida taught a slow student four hundred times",
+     "segmentIds": [
+      "eruvin.54b.20"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e15",
@@ -140,7 +877,23 @@
    "cue": "אמר ליה: האידנא מאי שנא",
    "about": "why the student failed to learn this time",
    "text": "אֲמַר לֵיהּ: הָאִידָּנָא מַאי שְׁנָא? אֲמַר לֵיהּ: מִדְּהָהִיא שַׁעְתָּא דַּאֲמַר לֵיהּ לְמָר אִיכָּא מִילְּתָא דְּמִצְוָה — אַסְּחַאי לְדַעְתַּאי, וְכׇל שַׁעְתָּא אָמֵינָא: הַשְׁתָּא קָאֵי מָר, הַשְׁתָּא קָאֵי מָר. אֲמַר לֵיהּ: הַב דַּעְתָּיךְ וְאַתְנֵי לִיךְ. הֲדַר תְּנָא לֵיהּ אַרְבַּע מְאָה זִימְנֵי [אַחֲרִינֵי].",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 15,
+    "edge": {
+     "agent": "ר׳ פרידא",
+     "predicate": "inquire.asks",
+     "patient": "unnamed:תלמידו של ר׳ פרידא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: האידנא מאי שנא",
+     "about": "why the student failed to learn this time",
+     "segmentIds": [
+      "eruvin.54b.21"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e16",
@@ -156,7 +909,23 @@
    "cue": "אמר ליה: מדההיא שעתא",
    "about": "he was distracted expecting his teacher to leave for the mitzva",
    "text": "אֲמַר לֵיהּ: הָאִידָּנָא מַאי שְׁנָא? אֲמַר לֵיהּ: מִדְּהָהִיא שַׁעְתָּא דַּאֲמַר לֵיהּ לְמָר אִיכָּא מִילְּתָא דְּמִצְוָה — אַסְּחַאי לְדַעְתַּאי, וְכׇל שַׁעְתָּא אָמֵינָא: הַשְׁתָּא קָאֵי מָר, הַשְׁתָּא קָאֵי מָר. אֲמַר לֵיהּ: הַב דַּעְתָּיךְ וְאַתְנֵי לִיךְ. הֲדַר תְּנָא לֵיהּ אַרְבַּע מְאָה זִימְנֵי [אַחֲרִינֵי].",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 16,
+    "edge": {
+     "agent": "unnamed:תלמידו של ר׳ פרידא",
+     "predicate": "respond.answers",
+     "patient": "ר׳ פרידא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: מדההיא שעתא",
+     "about": "he was distracted expecting his teacher to leave for the mitzva",
+     "segmentIds": [
+      "eruvin.54b.21"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e17",
@@ -172,7 +941,23 @@
    "cue": "אמר ליה: הב דעתיך ואתני לך",
    "about": "pay attention and I will teach you again",
    "text": "אֲמַר לֵיהּ: הָאִידָּנָא מַאי שְׁנָא? אֲמַר לֵיהּ: מִדְּהָהִיא שַׁעְתָּא דַּאֲמַר לֵיהּ לְמָר אִיכָּא מִילְּתָא דְּמִצְוָה — אַסְּחַאי לְדַעְתַּאי, וְכׇל שַׁעְתָּא אָמֵינָא: הַשְׁתָּא קָאֵי מָר, הַשְׁתָּא קָאֵי מָר. אֲמַר לֵיהּ: הַב דַּעְתָּיךְ וְאַתְנֵי לִיךְ. הֲדַר תְּנָא לֵיהּ אַרְבַּע מְאָה זִימְנֵי [אַחֲרִינֵי].",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 17,
+    "edge": {
+     "agent": "ר׳ פרידא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:תלמידו של ר׳ פרידא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה: הב דעתיך ואתני לך",
+     "about": "pay attention and I will teach you again",
+     "segmentIds": [
+      "eruvin.54b.21"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e18",
@@ -188,7 +973,23 @@
    "cue": "נפקא בת קלא ואמר ליה",
    "about": "whether he prefers four hundred added years or World-to-Come for himself and his generation",
    "text": "נְפַקָא בַּת קָלָא וַאֲמַר לֵיהּ: נִיחָא לָיךְ דְּלִיסְפּוֹ לָךְ אַרְבַּע מְאָה שְׁנֵי, אוֹ דְּתִיזְכּוֹ אַתְּ וְדָרָךְ לְעָלְמָא דְּאָתֵי? אָמַר: דְּנִיזְכּוֹ אֲנָא וְדָרַיי לְעָלְמָא דְּאָתֵי. אָמַר לָהֶן הַקָּדוֹשׁ בָּרוּךְ הוּא: תְּנוּ לוֹ זוֹ וָזוֹ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 18,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "inquire.asks",
+     "patient": "ר׳ פרידא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "נפקא בת קלא ואמר ליה",
+     "about": "whether he prefers four hundred added years or World-to-Come for himself and his generation",
+     "segmentIds": [
+      "eruvin.54b.22"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e19",
@@ -204,7 +1005,23 @@
    "cue": "אמר: דניזכו אנא ודריי",
    "about": "chooses World-to-Come for himself and his generation",
    "text": "נְפַקָא בַּת קָלָא וַאֲמַר לֵיהּ: נִיחָא לָיךְ דְּלִיסְפּוֹ לָךְ אַרְבַּע מְאָה שְׁנֵי, אוֹ דְּתִיזְכּוֹ אַתְּ וְדָרָךְ לְעָלְמָא דְּאָתֵי? אָמַר: דְּנִיזְכּוֹ אֲנָא וְדָרַיי לְעָלְמָא דְּאָתֵי. אָמַר לָהֶן הַקָּדוֹשׁ בָּרוּךְ הוּא: תְּנוּ לוֹ זוֹ וָזוֹ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 19,
+    "edge": {
+     "agent": "ר׳ פרידא",
+     "predicate": "respond.answers",
+     "patient": "unnamed:בת קול",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר: דניזכו אנא ודריי",
+     "about": "chooses World-to-Come for himself and his generation",
+     "segmentIds": [
+      "eruvin.54b.22"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e20",
@@ -220,7 +1037,23 @@
    "cue": "אמר להן הקדוש ברוך הוא",
    "about": "give him both rewards",
    "text": "נְפַקָא בַּת קָלָא וַאֲמַר לֵיהּ: נִיחָא לָיךְ דְּלִיסְפּוֹ לָךְ אַרְבַּע מְאָה שְׁנֵי, אוֹ דְּתִיזְכּוֹ אַתְּ וְדָרָךְ לְעָלְמָא דְּאָתֵי? אָמַר: דְּנִיזְכּוֹ אֲנָא וְדָרַיי לְעָלְמָא דְּאָתֵי. אָמַר לָהֶן הַקָּדוֹשׁ בָּרוּךְ הוּא: תְּנוּ לוֹ זוֹ וָזוֹ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 20,
+    "edge": {
+     "agent": "הקדוש ברוך הוא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:מלאכים",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "אמר להן הקדוש ברוך הוא",
+     "about": "give him both rewards",
+     "segmentIds": [
+      "eruvin.54b.22"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e21",
@@ -236,7 +1069,23 @@
    "cue": "שנאמר",
    "about": "Torah is acquired only through mnemonic signs",
    "text": "אָמַר רַב חִסְדָּא: אֵין תּוֹרָה נִקְנֵית אֶלָּא בְּסִימָנִין, שֶׁנֶּאֱמַר: ״שִׂימָהּ בְּפִיהֶם״, אַל תִּקְרֵי ׳שִׂימָהּ׳, אֶלָּא ׳סַיְּמֶנָּהּ׳.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 21,
+    "edge": {
+     "agent": "רב חסדא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים לא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר",
+     "about": "Torah is acquired only through mnemonic signs",
+     "segmentIds": [
+      "eruvin.54b.23"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e22",
@@ -252,7 +1101,23 @@
    "cue": "אל תקרי שימה אלא סימנה",
    "about": "reads שימה as סימנה, mnemonic signs",
    "text": "אָמַר רַב חִסְדָּא: אֵין תּוֹרָה נִקְנֵית אֶלָּא בְּסִימָנִין, שֶׁנֶּאֱמַר: ״שִׂימָהּ בְּפִיהֶם״, אַל תִּקְרֵי ׳שִׂימָהּ׳, אֶלָּא ׳סַיְּמֶנָּהּ׳.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 22,
+    "edge": {
+     "agent": "רב חסדא",
+     "predicate": "interpret.interprets_verse",
+     "patient": "text:דברים לא:יט",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אל תקרי שימה אלא סימנה",
+     "about": "reads שימה as סימנה, mnemonic signs",
+     "segmentIds": [
+      "eruvin.54b.23"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e23",
@@ -268,7 +1133,23 @@
    "cue": "שמעה רב תחליפא ממערבא, אזל אמרה",
    "about": "carried Rav Chisda's mnemonic-sign teaching to Eretz Yisrael",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 23,
+    "edge": {
+     "agent": "רב תחליפא ממערבא",
+     "predicate": "transmit.transmits_from",
+     "patient": "רב חסדא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שמעה רב תחליפא ממערבא, אזל אמרה",
+     "about": "carried Rav Chisda's mnemonic-sign teaching to Eretz Yisrael",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e24",
@@ -284,7 +1165,23 @@
    "cue": "אמרה קמיה דרבי אבהו",
    "about": "recited Rav Chisda's teaching before R' Abbahu",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 24,
+    "edge": {
+     "agent": "רב תחליפא ממערבא",
+     "predicate": "social.taught_before",
+     "patient": "ר׳ אבהו",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמרה קמיה דרבי אבהו",
+     "about": "recited Rav Chisda's teaching before R' Abbahu",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e25",
@@ -300,7 +1197,23 @@
    "cue": "אתון מהתם מתניתו לה, אנן מהכא מתנינן לה",
    "about": "the scriptural source for mnemonic signs: Jeremiah's ציונים rather than Deut's שימה",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 25,
+    "edge": {
+     "agent": "ר׳ אבהו",
+     "predicate": "challenge.proposes_alternative_derivation",
+     "patient": "רב חסדא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "אתון מהתם מתניתו לה, אנן מהכא מתנינן לה",
+     "about": "the scriptural source for mnemonic signs: Jeremiah's ציונים rather than Deut's שימה",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e26",
@@ -316,7 +1229,23 @@
    "cue": "הציבי לך ציונים",
    "about": "make signposts for the Torah",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 26,
+    "edge": {
+     "agent": "ר׳ אבהו",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ירמיהו לא:כ",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "הציבי לך ציונים",
+     "about": "make signposts for the Torah",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e27",
@@ -332,7 +1261,23 @@
    "cue": "ומאי משמע דהאי ציון לישנא דסימנא הוא",
    "about": "how ציון is known to mean a sign",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 27,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_meaning_of",
+     "patient": "ר׳ אבהו",
+     "stance": "editorial",
+     "certainty": "strong",
+     "cueHe": "ומאי משמע דהאי ציון לישנא דסימנא הוא",
+     "about": "how ציון is known to mean a sign",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e28",
@@ -348,7 +1293,23 @@
    "cue": "דכתיב",
    "about": "ציון as a marker by a human bone",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 28,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:יחזקאל לט:טו",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "דכתיב",
+     "about": "ציון as a marker by a human bone",
+     "segmentIds": [
+      "eruvin.54b.24"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e30",
@@ -364,10 +1325,33 @@
    "cue": "רבי אליעזר אמר, מהכא",
    "about": "which verse is the source that Torah must be learned with mnemonic signs",
    "text": "שַׁמְעַהּ רַב תַּחְלִיפָא מִמַּעְרְבָא, אֲזַל אַמְרַהּ קַמֵּיהּ דְּרַבִּי אֲבָהוּ, אֲמַר: אַתּוּן מֵהָתָם מַתְנִיתוּ לַהּ, אֲנַן מֵהָכָא מַתְנִינַן לַהּ: ״הַצִּיבִי לָךְ צִיּוּנִים שִׂימִי לָךְ וְגוֹ׳״ — עֲשׂוּ צִיּוּנִים לַתּוֹרָה. וּמַאי מַשְׁמַע דְּהַאי צִיּוּן לִישָּׁנָא דְסִימָנָא הוּא? דִּכְתִיב: ״וְרָאָה עֶצֶם אָדָם וּבָנָה אֶצְלוֹ צִיּוּן״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 30,
+    "edge": {
+     "agent": "ר׳ אליעזר",
+     "predicate": "align.disputes_with",
+     "patient": "ר׳ אבהו",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "רבי אליעזר אמר, מהכא",
+     "about": "which verse is the source that Torah must be learned with mnemonic signs",
+     "segmentIds": [
+      "eruvin.54b.24",
+      "eruvin.54b.25"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D4",
+  "D13"
+ ],
  "entity": "bat-kol",
  "window": {
   "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",

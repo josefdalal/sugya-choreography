@@ -21,11 +21,48 @@ const STANCE_DESC = {
   editorial: ['עריכה', 'קו דק', 'הסתמא מארגן: מביא מקור, שואל, מעמיד.'],
 };
 
+function waxmanNotes(scene) {
+  const w = scene.source?.waxman;
+  if (!w) return '';
+  const inWin = new Set((w.segments || []).map((x) => x.id));
+  const unresolved = (w.unresolved || []).map((u) => ({ ...u, here: (u.segmentIds || []).some((x) => inWin.has(x)) }))
+    .sort((a, b) => b.here - a.here);
+  const proposed = [...new Set(scene.beats.filter((b) => b.proposed).map((b) => b.proposed))];
+  return `<h3>הערות המקודד (ווקסמן)</h3>
+    <p class="note">כך ווקסמן מתעד את הקידוד שלו: מה נשאר פתוח, ואילו פעלים הוצעו ולא נכנסו לרשימה. מוצג כפי שהוא.</p>
+    ${w.outcomeNote ? `<p><b>תוצאת הסוגיה</b> <span class="lg-sub">${esc(w.outcome || '')}</span><br><span class="lg-sub" dir="ltr">${esc(w.outcomeNote)}</span></p>` : ''}
+    ${proposed.length ? `<p><b>פעלים שהוצעו</b></p><ul class="lg-list">${proposed.map((x) => `<li class="lg-sub" dir="ltr">${esc(x)}</li>`).join('')}</ul>` : ''}
+    ${unresolved.length ? `<p><b>לא הוכרע אצלו</b> <span class="lg-n">${unresolved.length}</span></p><ul class="lg-list">${unresolved.map((u) => `<li class="lg-sub" dir="ltr">${u.here ? '' : '<span title="מחוץ לחלון הסצנה">○ </span>'}${esc(u.issue)}${u.note ? ' — ' + esc(u.note) : ''} <span class="lg-code">${esc((u.segmentIds || []).join(', '))}</span></li>`).join('')}</ul>` : ''}
+    ${(w.principlesInvoked || []).length ? `<p><b>עקרונות בסוגיה</b><br><span class="lg-sub">${w.principlesInvoked.map(esc).join(' · ')}</span></p>` : ''}`;
+}
+
+function kept(scene) {
+  const w = scene.source?.waxman;
+  if (!w) return '';
+  const ex = w.extras || [];
+  return `<h3>נשמר ולא מוצג על הלוח</h3>
+    <p class="note">שום דבר לא נמחק. מה שאין לו מקום על הלוח נשמר בקובץ הסצנה (source.waxman), כולל כל שדות הקשת המקורית בכל פעימה.</p>
+    <ul class="lg-list">
+      <li>${w.outsideWindow?.edges ?? 0} קשתות ו־${w.outsideWindow?.segments ?? 0} קטעים של הסוגיה מחוץ לחלון הסצנה <span class="lg-sub">(D1)</span></li>
+      <li>${(w.moves || []).length} מהלכי שיח בחלון, עם הסיכום, העומק וההורה שלהם</li>
+      ${ex.length ? `<li><details><summary>${ex.length} קשתות בלי מקום בטקסט (extras)</summary><ul class="lg-list">${ex.map((e) => `<li class="lg-sub"><bdi>${esc(e.agent)}</bdi> ← <bdi>${esc(e.patient)}</bdi> · ${esc(ROLE_LABELS[e.predicate] || e.predicate)}${e.cueHe ? ' · ' + esc(e.cueHe) : ''}</li>`).join('')}</ul></details></li>` : ''}
+    </ul>`;
+}
+
+function decisionsHtml(scene, decisions) {
+  if (!decisions) return '';
+  const ids = new Set([...(scene.decisions || []), 'D9', 'D10', 'D11', 'D12']);
+  const ds = decisions.decisions.filter((d) => ids.has(d.id));
+  return `<h3>ההחלטות שלנו בסצנה</h3>
+    <p class="note">${esc(decisions.principle)}</p>
+    <ul class="lg-list">${ds.map((d) => `<li><b>${d.id}</b> <span class="lg-sub">${esc({ data: 'נתונים', ours: 'שלנו', reading: 'קריאה', display: 'תצוגה' }[d.layer] || d.layer)}</span><br>${esc(d.what)}<br><span class="lg-sub">נשמר: ${esc(d.keeps)}</span></li>`).join('')}</ul>`;
+}
+
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fam = (role) => (role || '').split('.')[0];
 const count = (arr) => arr.reduce((m, k) => ((m[k] = (m[k] || 0) + 1), m), {});
 
-export function renderLegend(el, { scene, grammar, hues, onFocus, focus }) {
+export function renderLegend(el, { scene, grammar, hues, onFocus, focus, decisions }) {
   const beats = scene.beats;
   const byFam = {};
   for (const b of beats) (byFam[fam(b.role)] ||= []).push(b);
@@ -60,7 +97,8 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus }) {
     const acts = Object.entries(fams).map(([k, n]) => `${FAMILIES[k]?.he || k} ${n}`).join(' · ');
     return `<li class="lg-voice${focus === v.id ? ' on' : ''}" data-voice="${esc(v.id)}">
       ${swatch}<b>${esc(v.name_he)}</b> <span class="lg-sub">${esc(who)}</span>
-      ${v.inferred ? '<br><span class="lg-warn">הדור משוער: לפי מי שהקבוצה מתווכחת איתו</span>' : ''}
+      ${v.inferred ? `<br><span class="lg-warn">הדור משוער (D3). בנתונים: ${esc(v.data?.era ?? '')}${v.data?.generation ? ' ' + v.data.generation : ', בלי דור'}</span>` : ''}
+      ${v.party || v.aliases ? `<br><span class="lg-sub">בקידוד: ${[v.party, ...(v.aliases || [])].filter(Boolean).map((x) => `<bdi>${esc(x)}</bdi>`).join(' · ')}${v.match && v.match !== 'exact' ? ` · זיהוי (D2): ${v.match === 'none' ? 'לא זוהה, נשאר בלי מזהה' : v.match === 'with-rabbi' ? 'בתוספת "רבי"' : 'לפי השם המלא בדף, ' + esc(v.match.replace(/^prefix:/, ''))}` : ''}</span>` : ''}
       <br><span class="lg-sub">${said.length ? `פועל ${said.length}: ${esc(acts)}` : 'אינו פועל'} · ${heard.length ? `נמען ${heard.length}` : 'אינו נמען'}${v.authorityId ? ` · ווקסמן #${v.authorityId}` : ''}${v.name_en ? ` · <bdi>${esc(v.name_en)}</bdi>` : ''}</span></li>`;
   }).join('');
 
@@ -83,6 +121,9 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus }) {
     <h3>הקולות <span class="lg-n">${scene.voices.length}</span></h3>
     <p class="note">לחיצה על קול מדגישה אותו על הלוח; לחיצה נוספת מבטלת.</p>
     <ul class="lg-list">${voices}</ul>
+    ${waxmanNotes(scene)}
+    ${kept(scene)}
+    ${decisionsHtml(scene, decisions)}
     <h3>מקור ומהימנות</h3>
     <p class="note">הקשתות, הפעלים והמעמד: הקידוד של ווקסמן (Girsology / Mi vaMi), כפי שהוא, בלי בדיקה שלנו.
       ודאות לפי הקידוד: ${Object.entries(certs).map(([k, n]) => `${esc(k)} ${n}`).join(' · ')}.

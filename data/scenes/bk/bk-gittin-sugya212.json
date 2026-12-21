@@ -11,6 +11,967 @@
   ],
   "drivingQuestion": "How was Jerusalem destroyed on account of Kamtza and bar Kamtza (R' Yohanan's reading of Proverbs 28:14)?",
   "outcome": "not_dialectical",
+  "waxman": {
+   "v": 1,
+   "sugyaId": "gittin.sugya212",
+   "tractate": "Gittin",
+   "division": "gemara",
+   "startRef": "55b",
+   "endRef": "57a",
+   "dafs": [
+    "55b",
+    "56a",
+    "56b",
+    "57a"
+   ],
+   "drivingQuestion": "How was Jerusalem destroyed on account of Kamtza and bar Kamtza (R' Yohanan's reading of Proverbs 28:14)?",
+   "outcome": "not_dialectical",
+   "outcomeNote": "an aggadic narrative cycle framed by R' Yohanan's reading and closed by R' Elazar's baraita on shame; the only dialectic is Rav Yosef's critique of Rabban Yohanan ben Zakkai and the stam's defence",
+   "continuesQuestionOf": null,
+   "analysisChanges": [],
+   "assemblyLine": [],
+   "distinctionTests": [],
+   "positions": [
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "Jerusalem, Tur Malka and Beitar were each destroyed over a trivial matter",
+     "basis": "משלי כח:יד"
+    },
+    {
+     "holder": "ר׳ זכריה בן אבקולס",
+     "claim": "one may neither offer the blemished animal nor kill bar Kamtza, lest people learn a false law",
+     "basis": "יאמרו"
+    },
+    {
+     "holder": "ר׳ יוחנן",
+     "claim": "R' Zekharya's excessive humility destroyed the Temple",
+     "basis": ""
+    },
+    {
+     "holder": "רב יוסף",
+     "claim": "Rabban Yohanan ben Zakkai should have asked Vespasian to spare Jerusalem",
+     "basis": "ישעיה מד:כה"
+    },
+    {
+     "holder": "stam:gemara",
+     "claim": "he asked little lest he lose even the small salvation",
+     "basis": "והוא סבר"
+    },
+    {
+     "holder": "stam:gemara",
+     "claim": "Kohelet 8:10 is to be read קבוצים / וישתבחו",
+     "basis": "אל תיקרי"
+    },
+    {
+     "holder": "unnamed:איכא דאמרי",
+     "claim": "Kohelet 8:10 means actually buried: even hidden vessels were revealed to them",
+     "basis": ""
+    },
+    {
+     "holder": "ר׳ אלעזר",
+     "claim": "great is the power of shame: God aided the shamed bar Kamtza and destroyed His house",
+     "basis": "baraita"
+    }
+   ],
+   "principlesInvoked": [
+    "שלום מלכות",
+    "אל תקרי",
+    "כל המלעיג על דברי חכמים נידון בצואה רותחת",
+    "גדולה כחה של בושה"
+   ],
+   "unresolved": [
+    {
+     "issue": "steinsaltzHe witness missing for every segment (stCoverage 0.0)",
+     "segmentIds": [
+      "gittin.55b.16",
+      "gittin.57a.5"
+     ],
+     "note": "punctuation evidence unavailable across the whole sugya"
+    },
+    {
+     "issue": "biurHe empty for R' Yohanan's verdict on R' Zekharya",
+     "segmentIds": [
+      "gittin.56a.5"
+     ],
+     "note": "edge rests on he and en only"
+    },
+    {
+     "issue": "ואמרי לה בדוקין שבעין — a variant location of the blemish — not emitted as a branch or edge",
+     "segmentIds": [
+      "gittin.56a.3"
+     ],
+     "note": "minor narrative variant inside a single move"
+    },
+    {
+     "issue": "which of the three wealthy men pledged the wood is not stated",
+     "segmentIds": [
+      "gittin.56a.9"
+     ],
+     "note": "patient left as unnamed:נותן העצים"
+    },
+    {
+     "issue": "patient of Abaye's נקטינן is an unnamed received tradition, mapped to stam:yeshiva",
+     "segmentIds": [
+      "gittin.56b.17"
+     ],
+     "note": ""
+    },
+    {
+     "issue": "whether Vespasian's מאי האי was addressed to Rabban Yohanan ben Zakkai",
+     "segmentIds": [
+      "gittin.56b.3"
+     ],
+     "note": "no addressee in the text; edge marked inferred"
+    }
+   ],
+   "measured": {
+    "moves": 91,
+    "linked": 64,
+    "stated": 64,
+    "anchored": 90
+   },
+   "contract": "v3",
+   "extras": [
+    {
+     "agent": "unnamed:בעל הסעודה",
+     "predicate": "social.said_to",
+     "patient": "unnamed:שמעיה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לשמעיה",
+     "about": "orders the servant to bring Kamtza"
+    },
+    {
+     "agent": "unnamed:בעל הסעודה",
+     "predicate": "social.said_to",
+     "patient": "בר קמצא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה ... קום פוק",
+     "about": "orders bar Kamtza out of the feast and refuses every offer"
+    },
+    {
+     "agent": "בר קמצא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:בעל הסעודה",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה הואיל ואתאי שבקן",
+     "about": "pleads to stay, offering to pay for his portion, half and then all of the feast"
+    },
+    {
+     "agent": "בר קמצא",
+     "predicate": "social.said_to",
+     "patient": "unnamed:קיסר",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה לקיסר מרדו בך יהודאי",
+     "about": "denounces the Jews to the emperor as rebels and proposes the offering test"
+    },
+    {
+     "agent": "ר׳ יוחנן",
+     "predicate": "social.interacts_with",
+     "patient": "ר׳ זכריה בן אבקולס",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "ענוותנותו של רבי זכריה בן אבקולס החריבה את ביתנו",
+     "about": "blames R' Zekharya's excessive humility for the destruction, exile and burning of the Sanctuary"
+    },
+    {
+     "agent": "unnamed:ינוקא",
+     "predicate": "transmit.cites_source",
+     "patient": "text:יחזקאל כה:יד",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה ונתתי את נקמתי באדום",
+     "about": "recites the verse of vengeance on Edom"
+    },
+    {
+     "agent": "מרתא בת בייתוס",
+     "predicate": "social.said_to",
+     "patient": "unnamed:שלוחה של מרתא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "ואמרה ליה זיל אייתי לי סמידא",
+     "about": "sends her agent repeatedly for ever coarser flour"
+    },
+    {
+     "agent": "unnamed:שלוחה של מרתא",
+     "predicate": "social.said_to",
+     "patient": "מרתא בת בייתוס",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אתא אמר לה סמידא ליכא",
+     "about": "reports each grade of flour sold out"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "social.interacts_with",
+     "patient": "מרתא בת בייתוס",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "קרי עלה",
+     "about": "pronounces a verse of the curses over the dead woman"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "social.sent_to",
+     "patient": "אבא סקרא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "שלח ליה תא בצינעא לגבאי",
+     "about": "summons his nephew to come to him in secret"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "social.said_to",
+     "patient": "אבא סקרא",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה חזי לי תקנתא לדידי דאיפוק",
+     "about": "asks for a way to get out of the city"
+    },
+    {
+     "agent": "ר׳ אליעזר",
+     "predicate": "social.served",
+     "patient": "רבן יוחנן בן זכאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "נכנס בו רבי אליעזר מצד אחד",
+     "about": "carries his master out of the city on the bier"
+    },
+    {
+     "agent": "ר׳ יהושע",
+     "predicate": "social.served",
+     "patient": "רבן יוחנן בן זכאי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "ורבי יהושע מצד אחר",
+     "about": "carries his master out of the city on the bier"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "social.said_to",
+     "patient": "אספסיינוס",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר שלמא עלך מלכא",
+     "about": "greets Vespasian as king"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ירמיה ל:כא",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב והיה אדירו ממנו",
+     "about": "proof that אדיר means king"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:דברים ג:כה",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "שנאמר ההר הטוב הזה והלבנון",
+     "about": "proof that לבנון means the Temple"
+    },
+    {
+     "agent": "unnamed:פריסתקא",
+     "predicate": "social.said_to",
+     "patient": "אספסיינוס",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה קום דמית ליה קיסר",
+     "about": "announces the emperor's death and Vespasian's elevation"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי טו:ל",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב שמועה טובה תדשן עצם",
+     "about": "good tidings make the bone fat"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "transmit.cites_source",
+     "patient": "text:משלי יז:כב",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "דכתיב ורוח נכאה תיבש גרם",
+     "about": "a broken spirit dries the bones"
+    },
+    {
+     "agent": "אספסיינוס",
+     "predicate": "social.said_to",
+     "patient": "רבן יוחנן בן זכאי",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה מיזל אזילנא",
+     "about": "announces his departure and offers him a request"
+    },
+    {
+     "agent": "רבן יוחנן בן זכאי",
+     "predicate": "social.said_to",
+     "patient": "אספסיינוס",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר ליה תן לי יבנה וחכמיה",
+     "about": "requests Yavne and its Sages, the dynasty of Rabban Gamliel, and doctors for R' Tzadok"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.attributes_position_to",
+     "patient": "רבן יוחנן בן זכאי",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "והוא סבר",
+     "about": "he reasoned that asking too much might forfeit even the small salvation"
+    },
+    {
+     "agent": "unnamed:איכא דאמרי",
+     "predicate": "align.disputes_with",
+     "patient": "stam:gemara",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "איכא דאמרי קבורים ממש",
+     "about": "whether קבורים in Kohelet 8:10 must be re-read as קבוצים or means actually buried"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תניא",
+     "about": "baraita of R' Pinhas ben Arova on what was found in Titus's brain"
+    },
+    {
+     "agent": "טיטוס",
+     "predicate": "social.said_to",
+     "patient": "unnamed:משמשי טיטוס",
+     "stance": "direct_address",
+     "certainty": "explicit",
+     "cueHe": "אמר להו ליקליוה לההוא גברא",
+     "about": "orders his body burned and the ashes scattered over the seven seas"
+    },
+    {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תניא",
+     "about": "closing baraita of R' Elazar on the power of shame"
+    }
+   ],
+   "parties": [
+    {
+     "id": "ר׳ יוחנן",
+     "type": "sage"
+    },
+    {
+     "id": "stam:gemara",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "unnamed:בעל הסעודה",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:שמעיה",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "בר קמצא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רבנן",
+     "type": "group"
+    },
+    {
+     "id": "unnamed:קיסר",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ זכריה בן אבקולס",
+     "type": "sage"
+    },
+    {
+     "id": "נירון קיסר",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:ינוקא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אספסיינוס",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:נותן העצים",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רב חסדא",
+     "type": "sage"
+    },
+    {
+     "id": "בריוני",
+     "type": "group"
+    },
+    {
+     "id": "מרתא בת בייתוס",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:שלוחה של מרתא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "רבן יוחנן בן זכאי",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ צדוק",
+     "type": "sage"
+    },
+    {
+     "id": "אבא סקרא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ אליעזר",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ יהושע",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:שומרי השער",
+     "type": "group"
+    },
+    {
+     "id": "רב יוסף",
+     "type": "sage"
+    },
+    {
+     "id": "ר׳ עקיבא",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:פריסתקא",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "טיטוס",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "אבא חנן",
+     "type": "sage"
+    },
+    {
+     "id": "stam:yeshiva",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "unnamed:איכא דאמרי",
+     "type": "anonymous_voice"
+    },
+    {
+     "id": "unnamed:בת קול",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ פנחס בן ערובא",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:גדולי רומי",
+     "type": "group"
+    },
+    {
+     "id": "אביי",
+     "type": "sage"
+    },
+    {
+     "id": "unnamed:משמשי טיטוס",
+     "type": "group"
+    },
+    {
+     "id": "אונקלוס",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "בלעם",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ישו הנוצרי",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "unnamed:מר",
+     "type": "unnamed_person"
+    },
+    {
+     "id": "ר׳ אלעזר",
+     "type": "sage"
+    },
+    {
+     "id": "text:משלי כח:יד",
+     "type": "text"
+    },
+    {
+     "id": "text:יחזקאל כה:יד",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כח:נו",
+     "type": "text"
+    },
+    {
+     "id": "text:יחזקאל ז:יט",
+     "type": "text"
+    },
+    {
+     "id": "text:ישעיה י:לד",
+     "type": "text"
+    },
+    {
+     "id": "text:ירמיה ל:כא",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים ג:כה",
+     "type": "text"
+    },
+    {
+     "id": "text:ישעיה מד:כה",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי טו:ל",
+     "type": "text"
+    },
+    {
+     "id": "text:משלי יז:כב",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים לב:לז",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים עד:ד",
+     "type": "text"
+    },
+    {
+     "id": "text:תהלים פט:ט",
+     "type": "text"
+    },
+    {
+     "id": "text:שמות טו:יא",
+     "type": "text"
+    },
+    {
+     "id": "text:קהלת ח:י",
+     "type": "text"
+    },
+    {
+     "id": "text:איכה א:ה",
+     "type": "text"
+    },
+    {
+     "id": "text:דברים כג:ז",
+     "type": "text"
+    },
+    {
+     "id": "text:ברייתא",
+     "type": "text"
+    }
+   ],
+   "segments": [
+    {
+     "id": "gittin.56b.11",
+     "daf": "56b",
+     "sentenceId": 10,
+     "he": "מָה עָשָׂה? נָטַל אֶת הַפָּרוֹכֶת וַעֲשָׂאוֹ כְּמִין גַּרְגּוּתְנִי, וְהֵבִיא כׇּל כֵּלִים שֶׁבַּמִּקְדָּשׁ וְהִנִּיחָן בָּהֶן, וְהוֹשִׁיבָן בִּסְפִינָה לֵילֵךְ לְהִשְׁתַּבֵּחַ בְּעִירוֹ, שֶׁנֶּאֱמַר: ״וּבְכֵן רָאִיתִי רְשָׁעִים קְבוּרִים וָבָאוּ, וּמִמְּקוֹם קָדוֹשׁ יְהַלֵּכוּ, וְיִשְׁתַּכְּחוּ בָעִיר אֲשֶׁר כֵּן עָשׂוּ״ – אַל תִּיקְרֵי ״קְבוּרִים״ אֶלָּא ״קְבוּצִים״; אַל תִּיקְרֵי ״וְיִשְׁתַּכְּחוּ״ אֶלָּא ״וְיִשְׁתַּבְּחוּ״.",
+     "en": "«What» else did Titus «do? He took the curtain and formed it like a large basket, and brought all of the» sacred «vessels of the Temple and placed them in it. And he put them on a ship to go and be praised in his city» that he had conquered Jerusalem, «as it is stated: “And so I saw the wicked buried, and come to their rest; but those that had done right were gone from the holy place, and were forgotten in the city;» this also is vanity«”» (Ecclesiastes 8:10). «Do not read» the word «as “buried [kevurim].” Rather,» read it as «collected [kevutzim].» And «do not read» the word «as “and were forgotten [veyishtakeḥu].” Rather,» read it as: «And they were praised [veyishtabeḥu].» According to this interpretation, the verse speaks of those who will gather and collect items “from the holy place,” the Temple, and be praised in their city about what they had done."
+    },
+    {
+     "id": "gittin.56b.12",
+     "daf": "56b",
+     "sentenceId": 11,
+     "he": "אִיכָּא דְּאָמְרִי, קְבוּרִים מַמָּשׁ – דַּאֲפִילּוּ מִילֵּי דְּמִטַּמְּרָן, אִיגַּלְיָין לְהוֹן.",
+     "en": "«There are» those «who say» that the verse is to be read as written, as it is referring to items that were «actually buried.» This is because «even items that had been buried were revealed to them,» i.e., Titus and his soldiers, as they found all of the sacred vessels."
+    },
+    {
+     "id": "gittin.56b.13",
+     "daf": "56b",
+     "sentenceId": 12,
+     "he": "עָמַד עָלָיו נַחְשׁוֹל שֶׁבַּיָּם לְטוֹבְעוֹ, אָמַר: כִּמְדוּמֶּה אֲנִי שֶׁאֱלֹהֵיהֶם שֶׁל אֵלּוּ, אֵין גְּבוּרָתוֹ אֶלָּא בַּמַּיִם; בָּא פַּרְעֹה – טְבָעוֹ בַּמַּיִם, בָּא סִיסְרָא – טְבָעוֹ בַּמַּיִם; אַף הוּא עוֹמֵד עָלַי לְטוֹבְעֵנִי בַּמַּיִם. אִם גִּבּוֹר הוּא, יַעֲלֶה לַיַּבָּשָׁה וְיַעֲשֶׂה עִמִּי מִלְחָמָה! יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע בֶּן בְּנוֹ שֶׁל עֵשָׂו הָרָשָׁע, בְּרִיָּה קַלָּה יֵשׁ לִי בְּעוֹלָמִי, וְיַתּוּשׁ שְׁמָהּ.",
+     "en": "It is further related about Titus that he was once traveling «at sea» and «a wave rose up against him» and threatened «to drown him.» Titus «said: It seems to me that their God,» the God of Israel, «has power only in water. Pharaoh rose» against them and «He drowned him in water. Sisera rose» against them and «He drowned him in water.» Here «too, He has risen up against me to drown me in water. If He is» really «mighty, let Him go up on dry land and» there «wage war against me. A Divine Voice issued forth and said to him: Wicked one, son of a wicked one, grandson of Esau the wicked,» for you are among his descendants and act just like him, «I have a lowly creature in My world and it is called a gnat.»"
+    },
+    {
+     "id": "gittin.56b.14",
+     "daf": "56b",
+     "sentenceId": 13,
+     "he": "אַמַּאי קָרֵי לַהּ ״בְּרִיָּה קַלָּה״? דְּמַעֲלָנָא אִית לַהּ, וּמַפְּקָנָא לֵית לַהּ.",
+     "en": "The Gemara interjects: «Why is it called a lowly creature?» It is called this «because it has an entrance» for taking in food, «but it does not have an exit» for excretion."
+    },
+    {
+     "id": "gittin.56b.15",
+     "daf": "56b",
+     "sentenceId": 14,
+     "he": "עֲלֵה לַיַּבָּשָׁה וְתַעֲשֶׂה עִמָּהּ מִלְחָמָה. עָלָה לַיַּבָּשָׁה, בָּא יַתּוּשׁ וְנִכְנַס בְּחוֹטְמוֹ, וְנִקֵּר בְּמוֹחוֹ שֶׁבַע שָׁנִים. יוֹמָא חַד הֲוָה קָא חָלֵיף אַבָּבָא דְּבֵי נַפָּחָא, שְׁמַע קָל אַרְזַפְתָּא, אִישְׁתִּיק; אֲמַר: אִיכָּא תַּקַּנְתָּא. כֹּל יוֹמָא מַיְיתוּ נַפָּחָא וּמָחוּ קַמֵּיה. לְגוֹי – יָהֵיב לֵיהּ אַרְבַּע זוּזֵי, יִשְׂרָאֵל – אֲמַר לֵיהּ: מִיסָּתְיָיךְ דְּקָא חָזֵית בְּסָנְאָךְ. עַד תְּלָתִין יוֹמִין עֲבַד הָכִי; מִכָּאן וְאֵילָךְ, כֵּיוָן דְּדָשׁ, דָּשׁ.",
+     "en": "The Gemara resumes its story about Titus. The Divine Voice continued: «Go up on dry land and make war with it. He went up on dry land,» and «a gnat came, entered his nostril, and picked at his brain for seven years.» Titus suffered greatly from this until «one day he passed by the gate of a blacksmith’s shop.» The gnat «heard the sound of a hammer» and «was silent» and still. Titus «said:» I see that «there is a remedy» for my pain. «Every day they would bring a blacksmith who hammered before him. He would give four dinars» as payment «to a gentile» blacksmith, and «to a Jew he would» simply «say: It is enough for you that you see your enemy» in so much pain. «He did this for thirty days» and it was effective until then. «From that» point «forward, since» the gnat «became accustomed» to the hammering, «it became accustomed» to it, and once again it began to pick away at Titus’s brain."
+    },
+    {
+     "id": "gittin.56b.16",
+     "daf": "56b",
+     "sentenceId": 15,
+     "he": "תַּנְיָא, אָמַר רַבִּי פִּנְחָס בֶּן עֲרוּבָא: אֲנִי הָיִיתִי בֵּין גְּדוֹלֵי רוֹמִי, וּכְשֶׁמֵּת פָּצְעוּ אֶת מוֹחוֹ, וּמָצְאוּ בּוֹ כְּצִפּוֹר דְּרוֹר מִשְׁקַל שְׁנֵי סְלָעִים. בְּמַתְנִיתָא תָּנָא: כְּגוֹזָל בֶּן שָׁנָה – מִשְׁקַל שְׁנֵי לִיטְרִין.",
+     "en": "«It is taught» in a baraita that «Rabbi Pineḥas ben Arova said: I was» at that time «among the noblemen of Rome, and when» Titus «died they split open his head and found» that the gnat had grown to «the size of a sparrow weighing two sela. It was taught in» another «baraita:» It was «like» a one-«year-old pigeon weighing two litra.»"
+    }
+   ],
+   "moves": [
+    {
+     "ord": 61,
+     "i": 61,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "מה עשה נטל את הפרוכת",
+     "off": 0,
+     "segmentId": "gittin.56b.11",
+     "daf": "56b",
+     "sentenceId": 10,
+     "summary": "Titus ships the vessels in the curtain to boast in Rome",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 62,
+     "i": 62,
+     "role": "adduce.proof",
+     "actor": "stam:gemara",
+     "cueHe": "שנאמר ובכן ראיתי רשעים קבורים",
+     "off": 188,
+     "segmentId": "gittin.56b.11",
+     "daf": "56b",
+     "sentenceId": 10,
+     "summary": "Kohelet 8:10",
+     "parent": 61,
+     "depth": 1,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 63,
+     "i": 63,
+     "role": "assert.exposition",
+     "actor": "stam:gemara",
+     "cueHe": "אל תיקרי קבורים אלא קבוצים",
+     "off": 326,
+     "segmentId": "gittin.56b.11",
+     "daf": "56b",
+     "sentenceId": 10,
+     "summary": "re-read as קבוצים and וישתבחו",
+     "parent": 62,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "interpret.interprets_verse",
+     "target": "text:קהלת ח:י",
+     "stance": "editorial",
+     "about": "קבורים read as קבוצים and וישתכחו as וישתבחו: Titus gathered the vessels and boasted in his city",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 64,
+     "i": 64,
+     "role": "assert.exposition",
+     "actor": "unnamed:איכא דאמרי",
+     "cueHe": "קבורים ממש",
+     "off": 20,
+     "segmentId": "gittin.56b.12",
+     "daf": "56b",
+     "sentenceId": 11,
+     "summary": "read as written: even buried things were revealed to them",
+     "parent": 62,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": {
+      "kind": "version",
+      "variantOf": 63,
+      "cue": "איכא דאמרי",
+      "note": null,
+      "unresolved": false
+     },
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 65,
+     "i": 65,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "עמד עליו נחשול שבים",
+     "off": 0,
+     "segmentId": "gittin.56b.13",
+     "daf": "56b",
+     "sentenceId": 12,
+     "summary": "a wave threatens Titus at sea",
+     "parent": null,
+     "depth": 0,
+     "stated": false,
+     "certainty": "",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 66,
+     "i": 66,
+     "role": "assert.statement",
+     "actor": "טיטוס",
+     "cueHe": "כמדומה אני שאלהיהם של אלו",
+     "off": 53,
+     "segmentId": "gittin.56b.13",
+     "daf": "56b",
+     "sentenceId": 12,
+     "summary": "their God is mighty only in water; let Him fight on land",
+     "parent": 65,
+     "depth": 1,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 67,
+     "i": 67,
+     "role": "respond.answer",
+     "actor": "unnamed:בת קול",
+     "cueHe": "יצתה בת קול ואמרה לו",
+     "off": 319,
+     "segmentId": "gittin.56b.13",
+     "daf": "56b",
+     "sentenceId": 12,
+     "summary": "I have a lowly creature, the gnat",
+     "parent": 66,
+     "depth": 2,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "social.rebuked",
+     "target": "טיטוס",
+     "stance": "direct_address",
+     "about": "answers his challenge to fight on dry land, calling him wicked son of the wicked",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 68,
+     "i": 68,
+     "role": "probe.question",
+     "actor": "stam:gemara",
+     "cueHe": "אמאי קרי לה בריה קלה",
+     "off": 0,
+     "segmentId": "gittin.56b.14",
+     "daf": "56b",
+     "sentenceId": 13,
+     "summary": "why lowly?",
+     "parent": 67,
+     "depth": 3,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "inquire.asks_reason_of",
+     "target": "unnamed:בת קול",
+     "stance": "editorial",
+     "about": "why the gnat is called a lowly creature",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 69,
+     "i": 69,
+     "role": "respond.answer",
+     "actor": "stam:gemara",
+     "cueHe": "דמעלנא אית לה",
+     "off": 39,
+     "segmentId": "gittin.56b.14",
+     "daf": "56b",
+     "sentenceId": 13,
+     "summary": "it has an entrance and no exit",
+     "parent": 68,
+     "depth": 4,
+     "stated": true,
+     "certainty": "explicit",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "interpret.glosses_term_of",
+     "target": "unnamed:בת קול",
+     "stance": "editorial",
+     "about": "it has an entrance but no exit",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 70,
+     "i": 70,
+     "role": "assert.narrative",
+     "actor": "stam:gemara",
+     "cueHe": "עלה ליבשה בא יתוש",
+     "off": 49,
+     "segmentId": "gittin.56b.15",
+     "daf": "56b",
+     "sentenceId": 14,
+     "summary": "the gnat enters his brain; the blacksmith remedy works thirty days",
+     "parent": 67,
+     "depth": 3,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 71,
+     "i": 71,
+     "role": "assert.citation",
+     "actor": "ר׳ פנחס בן ערובא",
+     "cueHe": "תניא אמר רבי פנחס בן ערובא",
+     "off": 0,
+     "segmentId": "gittin.56b.16",
+     "daf": "56b",
+     "sentenceId": 15,
+     "summary": "eyewitness: a gnat the size of a sparrow of two sela",
+     "parent": 70,
+     "depth": 4,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": null,
+     "actorVariant": null,
+     "respondsToProvenance": null
+    },
+    {
+     "ord": 72,
+     "i": 72,
+     "role": "assert.citation",
+     "actor": "stam:gemara",
+     "cueHe": "כגוזל בן שנה",
+     "off": 201,
+     "segmentId": "gittin.56b.16",
+     "daf": "56b",
+     "sentenceId": 15,
+     "summary": "another baraita: a year-old pigeon of two litra",
+     "parent": 70,
+     "depth": 4,
+     "stated": true,
+     "certainty": "strong",
+     "outOfUnit": null,
+     "answersStanding": false,
+     "open": false,
+     "predicate": "",
+     "target": "",
+     "stance": "",
+     "about": "",
+     "branch": {
+      "kind": "version",
+      "variantOf": 71,
+      "cue": "במתניתא תנא",
+      "note": null,
+      "unresolved": false
+     },
+     "actorVariant": null,
+     "respondsToProvenance": null
+    }
+   ],
+   "outsideWindow": {
+    "edges": 81,
+    "segments": 38
+   }
+  },
   "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
   "url": "https://www.girsology.com/gittin/56b"
  },
@@ -23,54 +984,81 @@
    "name_he": "טיטוס",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 1378,
    "name_en": "Titus",
-   "generation": 2
+   "generation": 2,
+   "party": "טיטוס",
+   "partyType": "unnamed_person"
   },
   {
    "id": "a2511",
    "name_he": "רבי פנחס בן ערובא",
    "kind": "sage",
    "era": "tanna",
+   "match": "exact",
+   "decisions": [
+    "D2"
+   ],
    "authorityId": 2511,
    "name_en": "Rabbi Pineḥas ben Arova",
-   "generation": null
+   "generation": null,
+   "party": "ר׳ פנחס בן ערובא",
+   "partyType": "sage"
   },
   {
    "id": "stam",
    "name_he": "סתמא דגמרא",
    "era": "stam",
-   "kind": "anonymous"
+   "kind": "anonymous",
+   "party": "stam:gemara",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "t_ברייתא",
    "name_he": "ברייתא",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:ברייתא",
+   "partyType": "text"
   },
   {
    "id": "t_קהלת_ח_י",
    "name_he": "קהלת ח:י",
    "era": "text",
-   "kind": "text"
+   "kind": "text",
+   "party": "text:קהלת ח:י",
+   "partyType": "text"
   },
   {
    "id": "u_איכא_דאמרי",
    "name_he": "איכא דאמרי",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:איכא דאמרי",
+   "partyType": "anonymous_voice"
   },
   {
    "id": "u_בת_קול",
    "name_he": "בת קול",
    "era": "other",
-   "kind": "heavenly"
+   "kind": "heavenly",
+   "decisions": [
+    "D4"
+   ],
+   "party": "unnamed:בת קול",
+   "partyType": "unnamed_person"
   },
   {
    "id": "u_גדולי_רומי",
    "name_he": "גדולי רומי",
    "era": "other",
-   "kind": "unnamed"
+   "kind": "unnamed",
+   "party": "unnamed:גדולי רומי",
+   "partyType": "group"
   }
  ],
  "beats": [
@@ -88,7 +1076,23 @@
    "cue": "אל תיקרי קבורים אלא קבוצים",
    "about": "קבורים read as קבוצים and וישתכחו as וישתבחו: Titus gathered the vessels and boasted in his city",
    "text": "מָה עָשָׂה? נָטַל אֶת הַפָּרוֹכֶת וַעֲשָׂאוֹ כְּמִין גַּרְגּוּתְנִי, וְהֵבִיא כׇּל כֵּלִים שֶׁבַּמִּקְדָּשׁ וְהִנִּיחָן בָּהֶן, וְהוֹשִׁיבָן בִּסְפִינָה לֵילֵךְ לְהִשְׁתַּבֵּחַ בְּעִירוֹ, שֶׁנֶּאֱמַר: ״וּבְכֵן רָאִיתִי רְשָׁעִים קְבוּרִים וָבָאוּ, וּמִמְּקוֹם קָדוֹשׁ יְהַלֵּכוּ, וְיִשְׁתַּכְּחוּ בָעִיר אֲשֶׁר כֵּן עָשׂוּ״ – אַל תִּיקְרֵי ״קְבוּרִים״ אֶלָּא ״קְבוּצִים״; אַל תִּיקְרֵי ״וְיִשְׁתַּכְּחוּ״ אֶלָּא ״וְיִשְׁתַּבְּחוּ״.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 69,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "interpret.interprets_verse",
+     "patient": "text:קהלת ח:י",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אל תיקרי קבורים אלא קבוצים",
+     "about": "קבורים read as קבוצים and וישתכחו as וישתבחו: Titus gathered the vessels and boasted in his city",
+     "segmentIds": [
+      "gittin.56b.11"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e70",
@@ -104,7 +1108,23 @@
    "cue": "איכא דאמרי קבורים ממש",
    "about": "קבורים read as written: even buried things were revealed to them",
    "text": "אִיכָּא דְּאָמְרִי, קְבוּרִים מַמָּשׁ – דַּאֲפִילּוּ מִילֵּי דְּמִטַּמְּרָן, אִיגַּלְיָין לְהוֹן.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 70,
+    "edge": {
+     "agent": "unnamed:איכא דאמרי",
+     "predicate": "interpret.interprets_verse",
+     "patient": "text:קהלת ח:י",
+     "stance": "reported",
+     "certainty": "explicit",
+     "cueHe": "איכא דאמרי קבורים ממש",
+     "about": "קבורים read as written: even buried things were revealed to them",
+     "segmentIds": [
+      "gittin.56b.12"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e71",
@@ -120,7 +1140,24 @@
    "cue": "איכא דאמרי קבורים ממש",
    "about": "whether קבורים in Kohelet 8:10 must be re-read as קבוצים or means actually buried",
    "text": "אִיכָּא דְּאָמְרִי, קְבוּרִים מַמָּשׁ – דַּאֲפִילּוּ מִילֵּי דְּמִטַּמְּרָן, אִיגַּלְיָין לְהוֹן.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 71,
+    "edge": {
+     "agent": "unnamed:איכא דאמרי",
+     "predicate": "align.disputes_with",
+     "patient": "stam:gemara",
+     "stance": "implicit",
+     "certainty": "strong",
+     "cueHe": "איכא דאמרי קבורים ממש",
+     "about": "whether קבורים in Kohelet 8:10 must be re-read as קבוצים or means actually buried",
+     "segmentIds": [
+      "gittin.56b.11",
+      "gittin.56b.12"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e72",
@@ -136,7 +1173,23 @@
    "cue": "יצתה בת קול ואמרה לו רשע בן רשע",
    "about": "answers his challenge to fight on dry land, calling him wicked son of the wicked",
    "text": "עָמַד עָלָיו נַחְשׁוֹל שֶׁבַּיָּם לְטוֹבְעוֹ, אָמַר: כִּמְדוּמֶּה אֲנִי שֶׁאֱלֹהֵיהֶם שֶׁל אֵלּוּ, אֵין גְּבוּרָתוֹ אֶלָּא בַּמַּיִם; בָּא פַּרְעֹה – טְבָעוֹ בַּמַּיִם, בָּא סִיסְרָא – טְבָעוֹ בַּמַּיִם; אַף הוּא עוֹמֵד עָלַי לְטוֹבְעֵנִי בַּמַּיִם. אִם גִּבּוֹר הוּא, יַעֲלֶה לַיַּבָּשָׁה וְיַעֲשֶׂה עִמִּי מִלְחָמָה! יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע בֶּן בְּנוֹ שֶׁל עֵשָׂו הָרָשָׁע, בְּרִיָּה קַלָּה יֵשׁ לִי בְּעוֹלָמִי, וְיַתּוּשׁ שְׁמָהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 72,
+    "edge": {
+     "agent": "unnamed:בת קול",
+     "predicate": "social.rebuked",
+     "patient": "טיטוס",
+     "stance": "direct_address",
+     "certainty": "strong",
+     "cueHe": "יצתה בת קול ואמרה לו רשע בן רשע",
+     "about": "answers his challenge to fight on dry land, calling him wicked son of the wicked",
+     "segmentIds": [
+      "gittin.56b.13"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e73",
@@ -152,7 +1205,23 @@
    "cue": "אמאי קרי לה בריה קלה",
    "about": "why the gnat is called a lowly creature",
    "text": "אַמַּאי קָרֵי לַהּ ״בְּרִיָּה קַלָּה״? דְּמַעֲלָנָא אִית לַהּ, וּמַפְּקָנָא לֵית לַהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 73,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "inquire.asks_reason_of",
+     "patient": "unnamed:בת קול",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "אמאי קרי לה בריה קלה",
+     "about": "why the gnat is called a lowly creature",
+     "segmentIds": [
+      "gittin.56b.14"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e74",
@@ -168,7 +1237,23 @@
    "cue": "דמעלנא אית לה",
    "about": "it has an entrance but no exit",
    "text": "אַמַּאי קָרֵי לַהּ ״בְּרִיָּה קַלָּה״? דְּמַעֲלָנָא אִית לַהּ, וּמַפְּקָנָא לֵית לַהּ.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 74,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "interpret.glosses_term_of",
+     "patient": "unnamed:בת קול",
+     "stance": "editorial",
+     "certainty": "strong",
+     "cueHe": "דמעלנא אית לה",
+     "about": "it has an entrance but no exit",
+     "segmentIds": [
+      "gittin.56b.14"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e75",
@@ -184,7 +1269,23 @@
    "cue": "תניא",
    "about": "baraita of R' Pinhas ben Arova on what was found in Titus's brain",
    "text": "תַּנְיָא, אָמַר רַבִּי פִּנְחָס בֶּן עֲרוּבָא: אֲנִי הָיִיתִי בֵּין גְּדוֹלֵי רוֹמִי, וּכְשֶׁמֵּת פָּצְעוּ אֶת מוֹחוֹ, וּמָצְאוּ בּוֹ כְּצִפּוֹר דְּרוֹר מִשְׁקַל שְׁנֵי סְלָעִים. בְּמַתְנִיתָא תָּנָא: כְּגוֹזָל בֶּן שָׁנָה – מִשְׁקַל שְׁנֵי לִיטְרִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 75,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.cites_source",
+     "patient": "text:ברייתא",
+     "stance": "editorial",
+     "certainty": "explicit",
+     "cueHe": "תניא",
+     "about": "baraita of R' Pinhas ben Arova on what was found in Titus's brain",
+     "segmentIds": [
+      "gittin.56b.16"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e76",
@@ -200,7 +1301,23 @@
    "cue": "אני הייתי בין גדולי רומי וכשמת פצעו את מוחו",
    "about": "eyewitness: when Titus died they split his head and found the gnat the size of a sparrow",
    "text": "תַּנְיָא, אָמַר רַבִּי פִּנְחָס בֶּן עֲרוּבָא: אֲנִי הָיִיתִי בֵּין גְּדוֹלֵי רוֹמִי, וּכְשֶׁמֵּת פָּצְעוּ אֶת מוֹחוֹ, וּמָצְאוּ בּוֹ כְּצִפּוֹר דְּרוֹר מִשְׁקַל שְׁנֵי סְלָעִים. בְּמַתְנִיתָא תָּנָא: כְּגוֹזָל בֶּן שָׁנָה – מִשְׁקַל שְׁנֵי לִיטְרִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 76,
+    "edge": {
+     "agent": "ר׳ פנחס בן ערובא",
+     "predicate": "transmit.reports_practice_of",
+     "patient": "unnamed:גדולי רומי",
+     "stance": "reported",
+     "certainty": "strong",
+     "cueHe": "אני הייתי בין גדולי רומי וכשמת פצעו את מוחו",
+     "about": "eyewitness: when Titus died they split his head and found the gnat the size of a sparrow",
+     "segmentIds": [
+      "gittin.56b.16"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   },
   {
    "id": "e77",
@@ -216,10 +1333,32 @@
    "cue": "במתניתא תנא",
    "about": "another baraita gives the size as a year-old pigeon of two litra",
    "text": "תַּנְיָא, אָמַר רַבִּי פִּנְחָס בֶּן עֲרוּבָא: אֲנִי הָיִיתִי בֵּין גְּדוֹלֵי רוֹמִי, וּכְשֶׁמֵּת פָּצְעוּ אֶת מוֹחוֹ, וּמָצְאוּ בּוֹ כְּצִפּוֹר דְּרוֹר מִשְׁקַל שְׁנֵי סְלָעִים. בְּמַתְנִיתָא תָּנָא: כְּגוֹזָל בֶּן שָׁנָה – מִשְׁקַל שְׁנֵי לִיטְרִין.",
-   "coding": "girsology"
+   "coding": "girsology",
+   "source": {
+    "edgeIndex": 77,
+    "edge": {
+     "agent": "stam:gemara",
+     "predicate": "transmit.reports_variant_version",
+     "patient": "ר׳ פנחס בן ערובא",
+     "stance": "editorial",
+     "certainty": "strong",
+     "cueHe": "במתניתא תנא",
+     "about": "another baraita gives the size as a year-old pigeon of two litra",
+     "segmentIds": [
+      "gittin.56b.16"
+     ],
+     "proposedPredicate": ""
+    }
+   }
   }
  ],
  "links": [],
+ "decisions": [
+  "D1",
+  "D2",
+  "D4",
+  "D13"
+ ],
  "entity": "bat-kol",
  "window": {
   "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
