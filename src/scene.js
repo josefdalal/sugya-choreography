@@ -96,6 +96,9 @@ export function prepare(raw) {
       // Hebrew display only for the anonymous Gemara's English token; his label is kept beside it
       id: v.id, name_he: v.label === 'stam:gemara' ? 'סתמא' : v.name, label: v.label, labels: v.labels, type: v.type, kind, era,
       generation: pl?.generation ?? null, genSource: pl?.source || null, knowledge: v.knowledge || [],
+      // a tanna or amora whose generation no source gives: generation unknown, which is not the
+      // same as a voice that has no generation at all (Bat Kol). Own ring and own colour (D28).
+      genUnknown: (pl?.era === 'tanna' || pl?.era === 'amora') && !pl?.generation,
       authorityId: v.authorityId ?? null,
       name_en: m.fullName || '', lexName: m.nameHe || '', title: m.title || '', hyman: v.hyman || [],
     };
@@ -122,17 +125,19 @@ export function prepare(raw) {
 export const SIZE_MODES = {
   era: 'לפי תקופה (תנא / אמורא / סתמא)',
   generation: 'לפי דור (רציף, מוקדם = גדול)',
-  activity: 'לפי מספר אמירות בסצנה',
+  activity: 'לפי מספר קשתות יוצאות בסצנה',
   uniform: 'אחיד',
   manual: 'ידני',
 };
 
 // Chronological index used for ordering and for the generation size mode.
+// A tanna or amora with no generation in any source gets no index: null, never a made-up
+// generation. Callers place it with the voices that have no generation (D16, D28).
 export function chronoIndex(v) {
-  if (v.era === 'tanna') return v.generation ?? 3;
-  if (v.era === 'amora') return 6 + (v.generation ?? 4);
+  if (v.era === 'tanna') return v.generation ? v.generation : null;
+  if (v.era === 'amora') return v.generation ? 6 + v.generation : null;
   if (v.era === 'stam') return 15;
-  return 20; // Waxman gives no generation: outer ring (D4)
+  return null; // no generation in any source we hold: the outer ring (D16)
 }
 
 export function computeSizes(scene, cfg) {
@@ -149,7 +154,8 @@ export function computeSizes(scene, cfg) {
       const tier = { tanna: 1, amora: 0.55, stam: 0.1, other: 0.4 }[v.era] ?? 0.4;
       d = minD + (maxD - minD) * tier;
     } else if (mode === 'generation') {
-      const t = v.era === 'other' ? 0.5 : (chronoIndex(v) - 1) / 14;
+      const ci = chronoIndex(v);
+      const t = ci == null ? 0.5 : (ci - 1) / 14; // no generation: middle size, not a generation (D28)
       d = maxD - (maxD - minD) * Math.max(0, Math.min(1, t));
     } else if (mode === 'activity') {
       d = minD + (maxD - minD) * ((speakCount[v.id] || 0) / maxCount);

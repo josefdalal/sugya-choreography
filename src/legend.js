@@ -107,7 +107,7 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus, decisio
       : v.kind === 'unnamed' ? `<span class="lg-ring dashed" style="border-color:${col}"></span>`
       : v.kind === 'anonymous' ? `<span class="lg-ring" style="border-color:${col}"></span>`
       : `<span class="lg-dot${v.kind === 'group' ? ' grp' : ''}" style="background:${col}"></span>`;
-    const who = [ERA_LABELS[v.era] || v.era, v.generation ? `דור ${v.generation}` : '', TYPE_LABELS[v.type] || v.type]
+    const who = [ERA_LABELS[v.era] || v.era, v.generation ? `דור ${v.generation}` : v.genUnknown ? 'דור לא ידוע' : '', TYPE_LABELS[v.type] || v.type]
       .filter(Boolean).join(' · ');
     const acts = Object.entries(fams).map(([k, n]) => `${FAMILIES[k]?.he || k} ${n}`).join(' · ');
     return `<li class="lg-voice${focus === v.id ? ' on' : ''}" data-voice="${esc(v.id)}">
@@ -132,6 +132,7 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus, decisio
     <h3>צורות</h3>
     <ul class="lg-list">
       <li><span class="lg-dot" style="background:#eee"></span><b>כדור מלא</b> <span class="lg-sub">חכם (sage). הגודל לפי הבחירה בלשונית "קולות".</span></li>
+      <li><span class="lg-dot" style="background:#e0b060"></span><b>כדור ענבר</b> <span class="lg-sub">תנא או אמורא שהדור שלו לא ידוע באף מקור שבידינו. יושב בטבעת נפרדת "דור לא ידוע", ולא בטבעת "ללא דור בנתונים" (D28).</span></li>
       <li><span class="lg-dot grp" style="background:#eee"></span><b>כדור עם טבעת פנימית</b> <span class="lg-sub">קבוצה (group): חכמים, בית הלל.</span></li>
       <li><span class="lg-ring dashed" style="border-color:#eee"></span><b>טבעת מקווקוות</b> <span class="lg-sub">אדם לא בשם (unnamed_person).</span></li>
       <li><span class="lg-ring" style="border-color:#eee"></span><b>טבעת</b> <span class="lg-sub">קול אנונימי (anonymous_voice): הסתמא, ולעתים בת קול.</span></li>

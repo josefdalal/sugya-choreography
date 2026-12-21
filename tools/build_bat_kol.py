@@ -55,6 +55,14 @@ FUNCTIONS = [
 ]
 
 
+# What a scene holds toward Bat Kol (D29): descriptive, scene level, from explicit edges only.
+SCENE_FINDING = {
+    "challenge": "בחלון נמצאה קשת קושיה אליה",
+    "inquire": "בחלון נמצאה קשת שאלה אליה",
+    "none": "בחלון לא נמצאה קשת קושיה או שאלה אליה",
+}
+
+
 def plain(s):
     return re.sub(r"\s+", " ", NIKKUD.sub("", re.sub(r"<[^>]+>", "", s or ""))).strip()
 
@@ -156,8 +164,9 @@ def main():
     out_sc.mkdir(parents=True, exist_ok=True)
 
     events, mentions, scenes_index = [], [], []
-    extra_mentions = []  # Bat Kol in the text of a coded sugya, outside every coded window
+    extra_mentions = []  # Bat Kol in the text of a coded sugya with no edge of hers there (D30)
     for c in scan["coded"]:
+        linked, window_of = set(), {}  # segments with an edge where Bat Kol is a party; segment -> scene
         mas, sugya = c["masechet"], c["sugya"]
         sug = json.loads((a.root / "main" / mas / "interactions" / f"{sugya}.json").read_text("utf-8"))
         seg_ids = [s["id"] for s in sug["segments"]]
@@ -176,9 +185,13 @@ def main():
         for k, (q0, q1) in enumerate(clusters):
             i0, i1 = max(0, q0 - WINDOW), min(len(seg_ids) - 1, q1 + WINDOW)
             covered.update(seg_ids[i0:i1 + 1])
+            for x in seg_ids[i0:i1 + 1]:
+                window_of.setdefault(x, None)
             frm, to = seg_ids[i0].split(".", 1)[1], seg_ids[i1].split(".", 1)[1]
             daf = seg_ids[q0].split(".")[1]
             sid = "bk-" + sugya.replace("_", "-").replace(".", "-") + (f"-{k + 1}" if len(clusters) > 1 else "")
+            for x in seg_ids[i0:i1 + 1]:
+                window_of[x] = sid
             title = f"בת קול · {MASECHET_HE.get(mas, mas)} {daf}"
             scene = build_scene(a.root, mas, sugya, frm, to, sid, title)
             scene["entity"] = "bat-kol"
@@ -197,14 +210,18 @@ def main():
                 ag, pa = e.get("endpoints") or [None, None]
                 edges.append({"e": e, "speaker": vid(e["agent"], ag), "to": vid(e["patient"], pa) if e.get("patient") else None,
                               "segment": next((x for x in e.get("segmentIds", []) if x in win), "")})
-            # outcome: only what an explicit edge says
+            # What the scene holds toward Bat Kol, only from explicit edges, said as what was found
+            # in this window, never as what happened to her words (D29, replaces D8). A challenge
+            # edge is not a rejection: in Bava Batra 58a she answers the difficulty.
             against = [b for b in edges if b["to"] == bk_id and b["e"]["predicate"].startswith("challenge")]
             asked = [b for b in edges if b["to"] == bk_id and b["e"]["predicate"].startswith("inquire")]
-            outcome = "נדחתה" if against else "נשאלה" if asked else "לא ערערו עליה"
+            finding_key = "challenge" if against else "inquire" if asked else "none"
+            scene_finding = SCENE_FINDING[finding_key]
             n_events = 0
             for b in edges:
                 if bk_id not in (b["speaker"], b["to"]):
                     continue
+                linked.add(b["segment"])
                 e = b["e"]
                 role = "agent" if b["speaker"] == bk_id else "patient"
                 other = b["to"] if role == "agent" else b["speaker"]
@@ -224,17 +241,22 @@ def main():
                     "generationSource": pl.get("source", ""),
                     "cue": e.get("cueHe", ""), "about": e.get("about", ""),
                     **discourse_role(a.root, mas, seg_obj[b["segment"]]),
-                    "function": fkey, "function_he": fhe, "outcome": outcome,
+                    "function": fkey, "function_he": fhe,
+                    # this edge itself, if it is a challenge or a question addressed to Bat Kol (D29)
+                    "towardBatKol": ("challenge" if e["predicate"].startswith("challenge") else
+                                     "inquire" if e["predicate"].startswith("inquire") else "") if role == "patient" else "",
+                    "sceneFindingKey": finding_key, "sceneFinding": scene_finding,
                     "edgeIndex": e["index"], "proposed": e.get("proposedPredicate", ""),
-                    "decisions": "D1 D5 D6 D7 D8 D15 D17 D27",
+                    "decisions": "D1 D5 D6 D7 D15 D17 D27 D29",
                     "_ctx": context(txt),
                 })
                 n_events += 1
             scenes_index.append({"id": sid, "masechet": mas, "file": f"bk/{sid}.json", "group": "בת קול",
-                                 "title": title, "events": n_events, "outcome": outcome})
+                                 "title": title, "events": n_events,
+                                 "sceneFindingKey": finding_key, "sceneFinding": scene_finding})
         for seg in c["textSegs"]:
-            if seg not in covered:
-                extra_mentions.append((c, seg, seg_he.get(seg, ""), seg_obj[seg]))
+            if seg not in linked:  # D30: inside a scene window too, if no edge of hers is there
+                extra_mentions.append((c, seg, seg_he.get(seg, ""), seg_obj[seg], window_of.get(seg) or ""))
 
     for c in scan["textual"]:
         mas = c["masechet"]
@@ -252,14 +274,14 @@ def main():
                 "fullText": txt, "decisions": "D6 D7 D17",
             })
 
-    for c, seg, txt, so in extra_mentions:
+    for c, seg, txt, so, in_scene in extra_mentions:
         fkey, fhe = function_of(txt)
         mentions.append({
             "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": c["masechet"],
             "masechet_he": MASECHET_HE.get(c["masechet"], c["masechet"]), "daf": seg.split(".")[1], "segment": seg,
             **discourse_role(a.root, c["masechet"], so),
             "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
-            "fullText": txt, "decisions": "D5 D6 D7 D17",
+            "fullText": txt, "inSceneWindow": in_scene, "decisions": "D5 D6 D7 D17 D30",
         })
     group_parallels(events + mentions)
     for x in events + mentions:
@@ -278,21 +300,33 @@ def main():
         "note": "Treated as an entity and as a phenomenon: one node across the corpus, made of events.",
         "sources": {
             "coded": "Waxman's mi va-mi edges in which Bat Kol is a party (Girsology). Used as is.",
-            "mentions": "Segments whose text says Bat Kol (vowel points ignored) in sugyot with no such edge.",
+            "mentions": "Segments whose text says Bat Kol (vowel points ignored) with no edge of hers in that segment: "
+                        "uncoded sugyot, and coded sugyot inside or outside a scene window (inSceneWindow, D30).",
             "discourseRoles": "Waxman's discourse_roles.json (dr-tax-1) for the span that says Bat Kol: drRole and the "
                               "fields next to it. Primary classification (D17). Unreviewed in his data (drReviewed).",
             "ours": "window rule, function (secondary keyword rules, D6), parallel groups (4-gram similarity of the text "
-                    "around Bat Kol, threshold 0.28), outcome (only from explicit challenge/inquire edges).",
+                    "around Bat Kol, threshold 0.28), sceneFinding (what the window holds toward her, only from explicit "
+                    "challenge/inquire edges; not an outcome, D29).",
         },
         "counts": {"sugyot_coded": len(scan["coded"]), "scenes": len(scenes_index), "events": len(events),
                    "sugyot_uncoded": len(scan["textual"]), "mentions": len(mentions)},
+        # Each count has its own unit; they are not to be added or divided into a coverage rate (B02).
+        "units": {"sugyot_coded": "sugya (Waxman interactions file with an edge where Bat Kol is a party)",
+                  "scenes": "scene (our window, D5; one sugya can give several)",
+                  "events": "edge (one Waxman edge where Bat Kol is agent or patient; one segment can hold several)",
+                  "sugyot_uncoded": "sugya (text says Bat Kol, no edge of hers anywhere in it)",
+                  "mentions": "segment (one Waxman segment whose text says Bat Kol and that has no edge of hers)"},
+        "snapshot": {"source": "girsology_resources (local copy, never committed)",
+                     "scan": "girsology_resources/_scan/bat_kol_scan.json (made on the user's machine)",
+                     "command": "python3 tools/build_bat_kol.py --root <folder containing main/> --scan <bat_kol_scan.json>"},
         "events": [strip(x) for x in events],
         "mentions": [strip(x) for x in mentions],
     }
     (out_ent / "entity.json").write_text(json.dumps(entity, ensure_ascii=False, indent=1), "utf-8")
     for name, rows in (("events", entity["events"]), ("mentions", entity["mentions"])):
         with (out_ent / f"{name}.csv").open("w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+            keys = list(dict.fromkeys(k for r in rows for k in r))  # mentions differ in fields (D30)
+            w = csv.DictWriter(f, fieldnames=keys, restval="")
             w.writeheader()
             w.writerows(rows)
 

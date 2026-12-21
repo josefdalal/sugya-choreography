@@ -107,14 +107,20 @@ def knowledge_for(label, aid, mk):
             rows.append({"field": "generation", "code": m["generation"], "source": "sefaria",
                          "slug": m.get("slug"), "match": m.get("tier"),
                          "years": ((m.get("timePeriod") or {}).get("yearRange") or {}).get("he")})
+    # D27 order (Waxman marker, Waxman graph, Sefaria), taking the first source that has a
+    # generation. A Waxman era without a generation does not stop the search (D16 note, D28);
+    # it is used only if no source has a generation, and then the ball sits in 'no generation'.
+    waxman = [r for r in rows if r["source"].startswith("waxman") and r.get("era") in ("tanna", "amora")]
     place = next(({"era": r["era"], "generation": r.get("generation"), "source": r["source"]}
-                  for r in rows if r["source"].startswith("waxman") and r.get("era") in ("tanna", "amora")), None)
+                  for r in waxman if r.get("generation")), None)
     if place is None:
         for r in rows:
             m = re.fullmatch(r"([TA])(\d)", r.get("code") or "")
             if m:
                 place = {"era": "tanna" if m.group(1) == "T" else "amora", "generation": int(m.group(2)), "source": "sefaria"}
                 break
+    if place is None and waxman:
+        place = {"era": waxman[0]["era"], "generation": None, "source": waxman[0]["source"]}
     return rows, place
 
 

@@ -35,12 +35,16 @@ export const MODES = {
 };
 
 const ringLabel = (v) => v.era === 'stam' ? 'סתמא'
-  : v.era === 'tanna' || v.era === 'amora' ? (v.era === 'tanna' ? 'תנאים' : 'אמוראים') + (v.generation ? `, דור ${v.generation}` : '')
+  : v.genUnknown ? 'דור לא ידוע'
+  : (v.era === 'tanna' || v.era === 'amora') && v.generation ? (v.era === 'tanna' ? 'תנאים' : 'אמוראים') + `, דור ${v.generation}`
   : 'ללא דור בנתונים';
 
 const isFree = (v) => v.kind !== 'text';
-// Ring order: Waxman's generation; voices he gives no generation share the outer ring (D4).
-const ringOf = (v) => (v.era === 'stam' ? 99 : chronoIndex(v));
+// Ring order: the generation placed by D27. A tanna or amora whose generation no source gives has
+// its own ring 'דור לא ידוע', after the known generations (D28); voices with no generation at all
+// share the ring 'ללא דור בנתונים' (D16).
+const UNKNOWN_GEN = 17, NO_GEN = 20;
+const ringOf = (v) => (v.era === 'stam' ? 99 : v.genUnknown ? UNKNOWN_GEN : chronoIndex(v) ?? NO_GEN);
 
 // Written sources: fixed anchors along the lower rim, in every mode.
 function placeTexts(scene, R, homes, parks) {
