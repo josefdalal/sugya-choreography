@@ -14,12 +14,14 @@ export class Sound {
   }
 
   ensure() {
-    if (this.ctx) { if (this.ctx.state === 'suspended') this.ctx.resume(); return; }
+    if (this.ctx) { if (this.ctx.state !== 'running') this.ctx.resume(); return; }
     const AC = window.AudioContext || window.webkitAudioContext;
     if (!AC) return;
     this.ctx = new AC();
     this.out = this.ctx.createGain();
-    this.out.gain.value = 0.5;
+    this.out.gain.value = 0.9;
+    this.analyser = this.ctx.createAnalyser();
+    this.out.connect(this.analyser);
     // a short feedback delay gives the tones some room without a reverb file
     const delay = this.ctx.createDelay(1);
     delay.delayTime.value = 0.23;
@@ -118,4 +120,26 @@ export class Sound {
   }
 
   stop() { window.speechSynthesis?.cancel(); }
+
+  // Called from a click: plays a short phrase right away and reports what the browser allows.
+  test() {
+    this.ensure();
+    const st = [];
+    if (!this.ctx) st.push('אין Web Audio בדפדפן');
+    else {
+      const t = this.ctx.currentTime + 0.05;
+      [60, 64, 67, 72].forEach((m, i) => this.tone(m, t + i * 0.18, 0.8, { type: 'triangle' }));
+      st.push('שמע: ' + ({ running: 'פעיל', suspended: 'מושהה', closed: 'סגור' }[this.ctx.state] || this.ctx.state));
+    }
+    const ss = window.speechSynthesis;
+    if (!ss) st.push('אין הקראה בדפדפן');
+    else {
+      const he = ss.getVoices().find((v) => v.lang?.toLowerCase().startsWith('he'));
+      st.push(he ? 'קול עברי: ' + he.name : 'לא נמצא קול עברי');
+      const u = new SpeechSynthesisUtterance('אלו ואלו דברי אלהים חיים');
+      u.lang = 'he-IL'; if (he) u.voice = he;
+      ss.cancel(); ss.speak(u);
+    }
+    return st.join(' · ');
+  }
 }

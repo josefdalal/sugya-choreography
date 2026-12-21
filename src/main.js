@@ -260,6 +260,8 @@ function seek(v) { t = Math.max(0, Math.min(timeline.duration, v)); board.advanc
 $('#play').addEventListener('click', () => (playing ? pause() : play()));
 $('#scrub').addEventListener('input', (e) => { seek((e.target.value / 1000) * timeline.duration); });
 $('#speed').addEventListener('change', (e) => { speed = +e.target.value; });
+$('#sound-test').addEventListener('click', () => { $('#sound-status').textContent = sound.test(); });
+window.speechSynthesis?.addEventListener?.('voiceschanged', () => {});
 $('#sound-mode').addEventListener('change', (e) => { sound.mode = e.target.value; sound.stop(); if (sound.mode !== 'off') sound.ensure(); });
 $('#scene-select').addEventListener('change', (e) => selectScene(e.target.value));
 window.addEventListener('keydown', (e) => {
@@ -290,5 +292,5 @@ function frame(now) {
 scenes = await loadScenes();
 $('#scene-select').innerHTML = scenes.map((s) => `<option value="${s.id}">${s.title}</option>`).join('');
 selectScene(scenes[0].id);
-window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state };
+window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state, sound };
 requestAnimationFrame(frame);
