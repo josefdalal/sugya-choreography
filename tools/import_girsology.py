@@ -69,6 +69,23 @@ def seg_key(seg_id):
     return (int(daf[:-1]), 0 if daf.endswith("a") else 1, int(n))
 
 
+OUTSIDE_TIME = {"בת קול", "אליהו"}
+
+
+def infer_eras(voices, beats):
+    """A group such as "חכמים" has no generation of its own in the data. Place it with the
+    sages it argues with (the median of their generations) and mark it as inferred."""
+    for v in voices.values():
+        if v["kind"] not in ("group", "sage") or v.get("generation") or v["era"] != "other":
+            continue
+        partners = [voices[x] for b in beats for x in [b["speaker"], *b["to"]]
+                    if v["id"] in (b["speaker"], *b["to"]) and x != v["id"]]
+        known = sorted((p["era"], p["generation"]) for p in partners if p.get("generation"))
+        if known:
+            v["era"], v["generation"] = known[len(known) // 2]
+            v["inferred"] = "era and generation from the sages it interacts with"
+
+
 def voice_for(party, ptype, auth):
     if party == "stam:gemara":
         return {"id": "stam", "name_he": "סתמא דגמרא", "era": "stam", "kind": "anonymous"}
@@ -77,9 +94,15 @@ def voice_for(party, ptype, auth):
         return {"id": "t_" + name.replace(" ", "_").replace(":", "_"), "name_he": name, "era": "text", "kind": "text"}
     if party.startswith("unnamed:"):
         name = party[8:]
-        kind = "heavenly" if "בת קול" in name else "unnamed"
+        kind = "heavenly" if name in OUTSIDE_TIME else "unnamed"
         return {"id": "u_" + name.replace(" ", "_"), "name_he": name, "era": "other", "kind": kind}
-    a = auth.get(norm_name(party))
+    if party in OUTSIDE_TIME:  # Eliyahu, a Bat Kol: voices that stand outside the generations
+        return {"id": "u_" + party.replace(" ", "_"), "name_he": party, "era": "other", "kind": "heavenly"}
+    key = norm_name(party)
+    a = auth.get(key)
+    if not a:  # "רבי אליעזר" -> the one marker named "רבי אליעזר בן הורקנוס" on these dafs
+        longer = [k for k in auth if k.startswith(key + " ")]
+        a = auth[longer[0]] if len(longer) == 1 else None
     v = {"id": "a%d" % a["authorityId"] if a else "p_" + party.replace(" ", "_"),
          "name_he": party.replace("ר׳ ", "רבי "), "kind": "group" if ptype == "group" else "sage",
          "era": a["era"] if a else "other"}
@@ -140,6 +163,8 @@ def main():
             "coding": "girsology",
         })
 
+    infer_eras(voices, beats)
+    old = json.loads(a.out.read_text("utf-8")) if a.out.exists() else {}
     scene = {
         "format": "sugya-choreography/scene@2",
         "id": a.id,
@@ -156,6 +181,8 @@ def main():
         "beats": beats,
         "links": [],
     }
+    if old.get("readings"):  # hand-written "what to look for" per reading is kept on re-import
+        scene["readings"] = old["readings"]
     a.out.parent.mkdir(parents=True, exist_ok=True)
     a.out.write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
     print(f"{a.out}: {len(voices)} voices, {len(beats)} beats")

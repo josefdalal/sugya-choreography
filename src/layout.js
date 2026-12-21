@@ -12,7 +12,6 @@ export const MODES = {
     text: [
       'הלוח הוא חתך של גזע. במרכז הדור המוקדם ביותר, וכל טבעת החוצה היא דור מאוחר יותר. הסתמא, שכבת העריכה, יושב בטבעת החיצונית. בת קול והמקורות הכתובים עומדים מחוץ לזמן, על השפה.',
       'קו בתוך אותה טבעת הוא מסירה אופקית, בין עמיתים. קו בין טבעות סמוכות הוא מסירה אנכית, מרב לתלמיד. קו שמדלג על טבעות הוא מסירה אלכסונית: קשר עם מי שלא נפגש מעולם, דרך טקסט.',
-      'מה לחפש: ר׳ אבא ושמואל, בטבעות האמוראים, מוסרים מחלוקת שמתרחשת בלב הגזע.',
     ],
     cite: 'קוואלי ספורצה ופלדמן, כפי שהותאם בסמינר, פרק ב; "טבעת אחת בגזע", סיכום.',
   },
@@ -21,7 +20,6 @@ export const MODES = {
     text: [
       'כאן המיקום מחושב במערכת הכוחות של ה־Sage graph בגריסולוגיה, עם הפרמטרים שלו: כל חכם נמשך בחוזקה לפס הדור שלו, כל קשר בסוגיה מושך את שני צדדיו זה לזה, כל החכמים דוחים זה את זה, ושני כדורים לא חופפים.',
       'אצלו פסי הדורות אופקיים. כאן הם הופכים לטבעות, ולכן הזמן קובע את המרחק מהמרכז והיחסים קובעים את הזווית: מי שקשור זה לזה מתקבץ לאותו צד של הלוח, גם כשהם בדורות שונים.',
-      'מה לחפש: צבירים שחוצים טבעות, כלומר מסירה אנכית ואלכסונית, ומי נשאר לבד בטבעת שלו.',
     ],
     cite: 'Girsology, Sage graph · sugya (d3-force: link 130/0.2, charge −420, collide 49, generation 0.98); ווקסמן 2021; הסמינר, פרק ב.',
   },
@@ -29,7 +27,7 @@ export const MODES = {
     title: 'מחלוקת: הכרעה עם שימור',
     text: [
       'המחלוקת עצמה הופכת לישות: נקודה במרכז הלוח, ושני הצדדים כקטבים משני צדיה.',
-      'בת הקול אינה מכריעה בין שני אנשים אלא במחלוקת. לכן הקו שלה לא פוגש את בית הלל אלא את נקודת המחלוקת: קשר מסדר גבוה, שקצהו הוא קשר אחר. הצד שזכה עולה אל המחלוקת, והצד שלא התקבל נשאר בקוטב שלו, בגודלו המלא ועם העקבות שלו.',
+      'הכרעה אינה קשר בין שני אנשים אלא קשר אל המחלוקת. לכן קו ההכרעה לא פוגש את הצד שזכה אלא את נקודת המחלוקת: קשר מסדר גבוה, שקצהו הוא קשר אחר. הצד שזכה עולה אל המחלוקת, והצד שלא התקבל נשאר בקוטב שלו, בגודלו המלא ועם העקבות שלו. הכרעה שנדחתה נשארת על הלוח כקו מנוקד עם איקס, והצד שעלה חוזר לקוטב.',
       'מי שמוסרים את המחלוקת עומדים מעליה, והסתמא ששואל עליה עומד מתחתיה, מחוץ לציר.',
     ],
     cite: 'Higher Order Relation והכרעה עם שימור, הסמינר, פרק ב; פרק ה.',
@@ -72,7 +70,7 @@ function timeLayout(scene, R) {
     const label = sample.era === 'stam' ? 'סתמא' : (sample.era === 'tanna' ? 'תנאים' : 'אמוראים') + (sample.generation ? `, דור ${sample.generation}` : '');
     guides.push({ type: 'ring', r: radius(k), label });
   });
-  for (const v of scene.voices.filter((v) => v.kind === 'heavenly')) homes[v.id] = polar(R * 0.9, -Math.PI / 2 - 0.4);
+  scene.voices.filter((v) => v.kind === 'heavenly').forEach((v, i) => { homes[v.id] = polar(R * 0.9, -Math.PI / 2 - 0.4 + i * 0.8); });
   for (const v of scene.voices) parks[v.id] ??= parkFor(homes[v.id], R);
   return { homes, parks, guides };
 }
@@ -141,6 +139,7 @@ function disputeLayout(scene, R) {
   // others beside the pole they are linked with most
   const above = [], below = [];
   const pull = {};
+  let heavenly = 0;
   for (const b of scene.beats) {
     for (const to of b.to || []) {
       for (const [x, y] of [[b.speaker, to], [to, b.speaker]]) {
@@ -152,7 +151,7 @@ function disputeLayout(scene, R) {
   }
   for (const v of scene.voices) {
     if (homes[v.id] || v.kind === 'text') continue;
-    if (v.kind === 'heavenly') { homes[v.id] = { x: 0, y: -R * 0.72 }; continue; }
+    if (v.kind === 'heavenly') { const k = heavenly++; homes[v.id] = { x: (k % 2 ? 1 : -1) * Math.ceil(k / 2) * R * 0.3, y: -R * 0.72 }; continue; }
     if (v.era === 'stam') { below.push(v.id); continue; }
     const p = pull[v.id];
     if (p && (p[A] || p[B])) homes[v.id] = { x: (p[A] >= p[B] ? 1 : -1) * R * 0.5, y: R * 0.38 };

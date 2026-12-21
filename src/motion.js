@@ -191,6 +191,7 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
   };
   let t = 1.0;
   const beats = [];
+  const rulings = {}; // ruler -> voices its ruling moved in
   for (const beat of scene.beats) {
     if (!visible[beat.speaker]) continue;
     const to = (beat.to || []).filter((id) => visible[id]);
@@ -223,6 +224,17 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
     // so that place keeps its meaning.
     const settles = ['ruling', 'both', 'consensus'].includes(motion) ? (to.length ? to : [beat.speaker]) : [];
     for (const id of settles) if (moved.has(id)) homes[id] = pos[id];
+    if (motion === 'ruling') rulings[beat.speaker] = settles.filter((id) => moved.has(id));
+    // A ruling that is itself rejected (לא בשמים היא) loses its effect: the side it moved
+    // in goes back to where it stood before the ruling.
+    if (beat.role.startsWith('challenge') && rulings[to[0]]) {
+      for (const id of rulings[to[0]]) {
+        homes[id] = homes0[id];
+        push(id, [pos[id], homes[id]], t + D * 0.5, t + D + 0.6, false);
+      }
+      beats[beats.length - 1].overturns = to[0];
+      delete rulings[to[0]];
+    }
     let back = false;
     if (returnHome) {
       for (const id of moved) {
@@ -247,7 +259,7 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
 // Each ball follows its planned path; where two would overlap they are pushed apart along
 // the line between them, the faster-moving ball yielding more, so it slides around the other.
 // The push is carried to the next frame and fades, which keeps the detour smooth.
-const BAKE_RATE = 30;
+const BAKE_RATE = 60;
 const CLEARANCE = 8; // mm between ball surfaces
 function bakeCollisions(tl, ids, radii, R) {
   const N = Math.ceil(tl.duration * BAKE_RATE) + 1;
@@ -267,7 +279,7 @@ function bakeCollisions(tl, ids, radii, R) {
       cur[id] = { x: p.x + off[id].x * 0.92, y: p.y + off[id].y * 0.92, plan: p };
       prevPlan[id] = p;
     }
-    for (let it = 0; it < 8; it++) {
+    for (let it = 0; it < 16; it++) {
       for (let a = 0; a < ids.length; a++) {
         for (let b = a + 1; b < ids.length; b++) {
           const A = cur[ids[a]], B = cur[ids[b]];

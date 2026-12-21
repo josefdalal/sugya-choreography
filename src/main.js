@@ -254,7 +254,8 @@ function renderMode() {
   const m = MODES[state.mode];
   document.querySelectorAll('#modes button').forEach((b) => b.classList.toggle('on', b.dataset.mode === state.mode));
   $('#desc-title').textContent = m.title;
-  $('#desc-body').innerHTML = m.text.map((p) => `<p>${esc(p)}</p>`).join('');
+  const look = base?.readings?.[state.mode];
+  $('#desc-body').innerHTML = m.text.map((p) => `<p>${esc(p)}</p>`).join('') + (look ? `<p class="look">${esc(look)}</p>` : '');
   $('#desc-cite').textContent = m.cite;
 }
 document.querySelectorAll('#modes button').forEach((b) => b.addEventListener('click', () => {

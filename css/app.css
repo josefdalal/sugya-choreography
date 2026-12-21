@@ -90,3 +90,4 @@ td small { display: block; color: #6d685e; font-size: 11px; direction: ltr; text
 #desc-cite { font-size: 11px; color: var(--muted); margin: 6px 0 0; line-height: 1.5; }
 #desc.closed #desc-content { display: none; }
 @media (max-width: 1100px) { #desc { width: 240px; } }
+#desc-body p.look { color: var(--fg, #f1ece2); border-inline-start: 2px solid #8a8478; padding-inline-start: 8px; }

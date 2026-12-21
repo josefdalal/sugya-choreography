@@ -170,7 +170,9 @@ export class Board {
           if (!this.visible[id] || !this.visible[b.beat.speaker]) continue;
           // In the dispute reading a ruling ends on the dispute itself, not on a person.
           const end = this.layoutInfo?.disputeCenter && b.beat.role === 'align.rules_like' ? this.layoutInfo.disputeCenter : pos[id];
-          this.link(pos[b.beat.speaker], end, alpha, isCur ? prog : 1, b.beat.stance);
+          const undone = b.beat.role === 'align.rules_like' && tl.beats.find((x) => x.overturns === b.beat.speaker && x.t0 > b.t0 && x.t0 <= t);
+          this.link(pos[b.beat.speaker], end, undone ? alpha * 0.6 : alpha, isCur ? prog : 1, undone ? 'implicit' : b.beat.stance);
+          if (undone) this.cross(pos[b.beat.speaker], end);
         }
       }
     }
@@ -245,6 +247,14 @@ export class Board {
   }
 
   // Stance sets the line: direct address and editorial solid, reported dashed, implicit dotted.
+  // a rejected ruling: a small cross on the middle of its line
+  cross(a, b) {
+    const ctx = this.ctx, m = this.toScreen({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }), k = 7;
+    ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.7)'; ctx.lineWidth = 1.5; ctx.beginPath();
+    ctx.moveTo(m.x - k, m.y - k); ctx.lineTo(m.x + k, m.y + k); ctx.moveTo(m.x + k, m.y - k); ctx.lineTo(m.x - k, m.y + k);
+    ctx.stroke(); ctx.restore();
+  }
+
   link(a, b, alpha, prog, stance) {
     const { ctx } = this;
     const A = this.toScreen(a), B = this.toScreen(b);
