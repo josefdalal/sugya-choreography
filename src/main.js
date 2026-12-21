@@ -1,0 +1,271 @@
+import { Board } from './board.js';
+import { PathEditor } from './editor.js';
+import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
+import { computeSizes, computeHomes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES } from './scene.js';
+
+const $ = (s) => document.querySelector(s);
+const STORE = 'sugya-choreography:v1';
+
+const state = Object.assign({
+  sizeCfg: { mode: 'era', minD: 44, maxD: 96, manual: {} },
+  grammar: { ...DEFAULT_GRAMMAR },
+  paths: [],
+  edits: {},
+  hidden: {},
+}, JSON.parse(localStorage.getItem(STORE) || '{}'));
+const save = () => localStorage.setItem(STORE, JSON.stringify(state));
+
+let scenes = [];
+let base, scene, timeline, radii, visible;
+let t = 0, playing = false, speed = 1, lastFrame = null, openBeat = null;
+
+const board = new Board($('#board'));
+const editor = new PathEditor(board, () => {});
+board.overlay = (ctx, S, b) => editor.draw(ctx, S, b);
+
+// ---------- loading
+async function loadScenes() {
+  if (window.__SCENES__) return window.__SCENES__;
+  const idx = await (await fetch('data/scenes/index.json')).json();
+  return Promise.all(idx.map(async (e) => (await fetch('data/scenes/' + e.file)).json()));
+}
+
+function rebuild(keepTime = true) {
+  scene = applyEdits(base, state.edits[base.id] || {});
+  const hidden = state.hidden[base.id] || {};
+  visible = Object.fromEntries(scene.voices.map((v) => [v.id, !hidden[v.id]]));
+  radii = computeSizes(scene, state.sizeCfg);
+  const { homes, parks } = computeHomes(scene);
+  timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes, parks, visible });
+  board.visible = visible;
+  board.setScene(scene, timeline, radii);
+  board.resize();
+  if (!keepTime) t = 0;
+  t = Math.min(t, timeline.duration);
+  board.rebuildTrails(t);
+  renderBeats(); renderVoices(); renderGrammar(); renderPaths();
+}
+
+function selectScene(id) {
+  base = scenes.find((s) => s.id === id) || scenes[0];
+  $('#scene-credit').textContent = base.source?.credit || '';
+  rebuild(false);
+}
+
+// ---------- beats tab
+const voiceName = (id) => scene.voices.find((v) => v.id === id)?.name_he || id;
+const roleLabel = (r) => ROLE_LABELS[r] || r;
+const motionLabel = (m) => m.startsWith('path:')
+  ? 'מסלול: ' + (state.paths.find((p) => p.id === m.slice(5))?.name || '?')
+  : TEMPLATES[m] || m;
+
+function opts(list, cur) {
+  return list.map(([v, l]) => `<option value="${v}"${v === cur ? ' selected' : ''}>${l}</option>`).join('');
+}
+
+function renderBeats() {
+  const ol = $('#beat-list');
+  const voiceOpts = scene.voices.map((v) => [v.id, v.name_he]);
+  const roleOpts = Object.keys(ROLE_LABELS).map((r) => [r, `${ROLE_LABELS[r]} (${r})`]);
+  const motionOpts = [['', 'לפי הדקדוק'], ...Object.entries(TEMPLATES), ...state.paths.map((p) => ['path:' + p.id, 'מסלול: ' + p.name])];
+  ol.innerHTML = '';
+  scene.beats.forEach((b) => {
+    const li = document.createElement('li');
+    li.dataset.id = b.id;
+    if (openBeat === b.id) li.classList.add('open');
+    const tl = timeline.beats.find((x) => x.beat.id === b.id);
+    const to = (b.to || []).map(voiceName).join(', ');
+    li.innerHTML = `
+      <div class="who ${b.coding === 'manual' ? 'manual' : ''}">${voiceName(b.speaker)}${to ? ' ← ' + to : ''}</div>
+      <div class="role">${roleLabel(b.role)} · ${motionLabel(b.motion || resolveMotion(b.role, state.grammar))}${tl ? '' : ' · מוסתר'}</div>
+      <div class="gloss">${b.gloss || b.text.slice(0, 70)}</div>
+      <div class="edit">
+        <select data-k="speaker">${opts(voiceOpts, b.speaker)}</select>
+        <select data-k="to0">${opts([['', 'ללא נמען'], ...voiceOpts], b.to?.[0] || '')}</select>
+        <select data-k="to1">${opts([['', 'ללא נמען שני'], ...voiceOpts], b.to?.[1] || '')}</select>
+        <select data-k="role">${opts(roleOpts, b.role)}</select>
+        <select data-k="motion" style="grid-column: span 2">${opts(motionOpts, b.motion || '')}</select>
+      </div>`;
+    li.addEventListener('click', (e) => {
+      if (e.target.closest('.edit')) return;
+      openBeat = openBeat === b.id ? null : b.id;
+      if (tl) seek(tl.t0 - 0.01);
+      renderBeats();
+    });
+    li.querySelectorAll('select').forEach((sel) => sel.addEventListener('change', () => editBeat(b, sel.dataset.k, sel.value)));
+    ol.appendChild(li);
+  });
+  highlightBeat();
+}
+
+function editBeat(b, k, v) {
+  const ed = (state.edits[base.id] ||= { beats: {} });
+  const cur = (ed.beats[b.id] ||= {});
+  if (k === 'to0' || k === 'to1') {
+    const to = [...(b.to || [])];
+    to[k === 'to0' ? 0 : 1] = v;
+    cur.to = to.filter(Boolean);
+  } else if (k === 'motion' && !v) delete cur.motion;
+  else cur[k] = v;
+  cur.coding = 'manual';
+  save(); rebuild();
+}
+
+let lastCur = null;
+function highlightBeat() {
+  const cur = beatAt(timeline, t);
+  const id = cur && t <= cur.t1 + 0.4 ? cur.beat.id : null;
+  if (id !== lastCur) {
+    document.querySelectorAll('#beat-list li').forEach((li) => li.classList.toggle('cur', li.dataset.id === id));
+    lastCur = id;
+  }
+  if (cur && t <= cur.t1 + 0.4) {
+    const b = cur.beat;
+    $('#cap-meta').textContent = `${voiceName(b.speaker)}${b.to?.length ? ' ← ' + b.to.map(voiceName).join(', ') : ''} · ${roleLabel(b.role)}`;
+    $('#cap-text').textContent = b.text;
+  } else {
+    $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : '';
+    $('#cap-text').textContent = '';
+  }
+}
+
+// ---------- voices tab
+function renderVoices() {
+  $('#size-mode').innerHTML = opts(Object.entries(SIZE_MODES), state.sizeCfg.mode);
+  $('#min-d').value = state.sizeCfg.minD; $('#min-d-out').textContent = state.sizeCfg.minD;
+  $('#max-d').value = state.sizeCfg.maxD; $('#max-d-out').textContent = state.sizeCfg.maxD;
+  const manual = state.sizeCfg.mode === 'manual';
+  $('#voice-table').innerHTML = scene.voices.map((v) => `
+    <tr>
+      <td><label class="check" style="margin:0"><input type="checkbox" data-vis="${v.id}" ${visible[v.id] ? 'checked' : ''}> ${v.name_he}</label>
+        <small>${ERA_LABELS[v.era] || v.era}${v.generation ? ' ' + v.generation : ''}${v.authorityId ? ' · #' + v.authorityId : ''}</small></td>
+      <td>${manual
+        ? `<input type="range" min="20" max="200" step="2" data-man="${v.id}" value="${Math.round(radii[v.id] * 2)}">`
+        : `<span class="note">${Math.round(radii[v.id] * 2)} מ"מ</span>`}</td>
+    </tr>`).join('');
+  $('#voice-table').querySelectorAll('[data-vis]').forEach((el) => el.addEventListener('change', () => {
+    const h = (state.hidden[base.id] ||= {});
+    h[el.dataset.vis] = !el.checked; save(); rebuild();
+  }));
+  $('#voice-table').querySelectorAll('[data-man]').forEach((el) => el.addEventListener('change', () => {
+    state.sizeCfg.manual[el.dataset.man] = +el.value; save(); rebuild();
+  }));
+}
+$('#size-mode').addEventListener('change', (e) => {
+  if (e.target.value === 'manual') for (const v of scene.voices) state.sizeCfg.manual[v.id] ??= Math.round(radii[v.id] * 2);
+  state.sizeCfg.mode = e.target.value; save(); rebuild();
+});
+for (const k of ['min-d', 'max-d']) {
+  $('#' + k).addEventListener('input', (e) => { $('#' + k + '-out').textContent = e.target.value; });
+  $('#' + k).addEventListener('change', (e) => { state.sizeCfg[k === 'min-d' ? 'minD' : 'maxD'] = +e.target.value; save(); rebuild(); });
+}
+
+// ---------- grammar tab
+function renderGrammar() {
+  const used = new Set([...Object.keys(DEFAULT_GRAMMAR), ...Object.keys(state.grammar), ...scene.beats.map((b) => b.role)]);
+  const motionOpts = [...Object.entries(TEMPLATES), ...state.paths.map((p) => ['path:' + p.id, 'מסלול: ' + p.name])];
+  $('#grammar-table').innerHTML = [...used].sort().map((r) => `
+    <tr><td>${roleLabel(r)}<small>${r}</small></td>
+    <td><select data-role="${r}">${opts([['', 'יורש מההורה'], ...motionOpts], state.grammar[r] || '')}</select></td></tr>`).join('');
+  $('#grammar-table').querySelectorAll('select').forEach((sel) => sel.addEventListener('change', () => {
+    if (sel.value) state.grammar[sel.dataset.role] = sel.value; else delete state.grammar[sel.dataset.role];
+    save(); rebuild();
+  }));
+}
+$('#reset-grammar').addEventListener('click', () => { state.grammar = { ...DEFAULT_GRAMMAR }; save(); rebuild(); });
+
+// ---------- paths tab
+function renderPaths() {
+  $('#path-list').innerHTML = state.paths.length ? state.paths.map((p) => `
+    <li><span>${p.name}<small>${p.frame === 'relative' ? 'יחסי' : 'מוחלט'}</small></span>
+    <span><button data-edit="${p.id}" class="quiet">עריכה</button> <button data-del="${p.id}" class="quiet">מחיקה</button></span></li>`).join('')
+    : '<li class="note">אין עדיין מסלולים שמורים.</li>';
+  $('#path-list').querySelectorAll('[data-edit]').forEach((b) => b.addEventListener('click', () => {
+    const p = state.paths.find((x) => x.id === b.dataset.edit);
+    editor.load(p); $('#path-name').value = p.name; $('#path-smooth').checked = editor.smooth; startEditing();
+  }));
+  $('#path-list').querySelectorAll('[data-del]').forEach((b) => b.addEventListener('click', () => {
+    state.paths = state.paths.filter((x) => x.id !== b.dataset.del);
+    for (const k of Object.keys(state.grammar)) if (state.grammar[k] === 'path:' + b.dataset.del) delete state.grammar[k];
+    save(); rebuild();
+  }));
+}
+function startEditing() { editor.active = true; pause(); $('#path-idle').hidden = true; $('#path-edit').hidden = false; }
+function stopEditing() { editor.active = false; $('#path-idle').hidden = false; $('#path-edit').hidden = true; }
+$('#new-rel').addEventListener('click', () => { editor.reset('relative'); $('#path-name').value = ''; startEditing(); });
+$('#new-abs').addEventListener('click', () => { editor.reset('absolute'); $('#path-name').value = ''; startEditing(); });
+$('#path-smooth').addEventListener('change', (e) => { editor.smooth = e.target.checked; });
+$('#path-preview').addEventListener('click', () => editor.playPreview());
+$('#path-clear').addEventListener('click', () => editor.reset(editor.frame));
+$('#path-cancel').addEventListener('click', stopEditing);
+$('#path-save').addEventListener('click', () => {
+  if (editor.pts.length < 2) return;
+  const p = editor.toPath($('#path-name').value.trim() || 'מסלול ' + (state.paths.length + 1));
+  const i = state.paths.findIndex((x) => x.id === p.id);
+  if (i >= 0) state.paths[i] = p; else state.paths.push(p);
+  save(); stopEditing(); rebuild();
+});
+
+function download(name, obj) {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(obj, null, 1)], { type: 'application/json' }));
+  a.download = name; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+$('#export-lib').addEventListener('click', () => download('motion-library.json',
+  { format: 'sugya-choreography/library@1', grammar: state.grammar, paths: state.paths, sizeCfg: state.sizeCfg }));
+$('#import-lib').addEventListener('change', async (e) => {
+  const f = e.target.files[0]; if (!f) return;
+  const lib = JSON.parse(await f.text());
+  if (lib.grammar) state.grammar = lib.grammar;
+  if (lib.paths) state.paths = lib.paths;
+  if (lib.sizeCfg) state.sizeCfg = lib.sizeCfg;
+  save(); rebuild(); e.target.value = '';
+});
+$('#export-scene').addEventListener('click', () => download(base.id + '.json', scene));
+$('#reset-edits').addEventListener('click', () => { delete state.edits[base.id]; delete state.hidden[base.id]; save(); rebuild(); });
+
+// ---------- tabs, layers, transport
+document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('#tabs button').forEach((x) => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('on', x.id === 'tab-' + b.dataset.tab));
+  if (b.dataset.tab !== 'paths') stopEditing();
+}));
+document.querySelectorAll('[data-opt]').forEach((el) => el.addEventListener('change', () => {
+  board.opts[el.dataset.opt] = el.checked;
+  if (el.dataset.opt === 'grooves') board.rebuildTrails(t);
+}));
+function play() { if (t >= timeline.duration) seek(0); playing = true; $('#play').textContent = '❚❚'; }
+function pause() { playing = false; $('#play').textContent = '▶'; }
+function seek(v) { t = Math.max(0, Math.min(timeline.duration, v)); board.advance(t); }
+$('#play').addEventListener('click', () => (playing ? pause() : play()));
+$('#scrub').addEventListener('input', (e) => { seek((e.target.value / 1000) * timeline.duration); });
+$('#speed').addEventListener('change', (e) => { speed = +e.target.value; });
+$('#scene-select').addEventListener('change', (e) => selectScene(e.target.value));
+window.addEventListener('keydown', (e) => {
+  if (e.target.closest('input, select, textarea')) return;
+  if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }
+});
+window.addEventListener('resize', () => board.resize());
+
+const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+function frame(now) {
+  if (lastFrame != null && playing) {
+    t += ((now - lastFrame) / 1000) * speed;
+    if (t >= timeline.duration) { t = timeline.duration; pause(); }
+    board.advance(t);
+  }
+  lastFrame = now;
+  board.draw(t);
+  $('#scrub').value = Math.round((t / timeline.duration) * 1000);
+  $('#clock').textContent = `${fmt(t)} / ${fmt(timeline.duration)}`;
+  highlightBeat();
+  requestAnimationFrame(frame);
+}
+
+// ---------- start
+scenes = await loadScenes();
+$('#scene-select').innerHTML = scenes.map((s) => `<option value="${s.id}">${s.title}</option>`).join('');
+selectScene(scenes[0].id);
+window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state };
+requestAnimationFrame(frame);

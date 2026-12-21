@@ -1,0 +1,77 @@
+:root {
+  --bg: #0b0b0a;
+  --panel: #131312;
+  --line: #2a2926;
+  --text: #e9e5dc;
+  --muted: #8d887d;
+  --accent: #ffe9c7;
+  font-family: system-ui, "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); }
+#app { display: grid; grid-template-columns: 360px 1fr; height: 100vh; }
+
+#panel { background: var(--panel); border-inline-end: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+#panel header { padding: 18px 18px 10px; }
+h1 { font-size: 17px; font-weight: 600; margin: 0 0 10px; letter-spacing: .02em; }
+#tabs { display: flex; border-bottom: 1px solid var(--line); padding: 0 10px; }
+#tabs button { background: none; border: 0; color: var(--muted); padding: 10px 10px; cursor: pointer; font: inherit; font-size: 14px; border-bottom: 1px solid transparent; }
+#tabs button.on { color: var(--text); border-bottom-color: var(--text); }
+.tab { display: none; padding: 14px 18px; overflow-y: auto; flex: 1; min-height: 0; }
+.tab.on { display: block; }
+
+button, select, input[type=text] {
+  font: inherit; font-size: 13px; color: var(--text); background: #1c1b19;
+  border: 1px solid var(--line); border-radius: 4px; padding: 6px 10px;
+}
+button { cursor: pointer; }
+button:hover { border-color: #4a4843; }
+button.quiet { background: none; color: var(--muted); }
+select { width: 100%; }
+label { display: block; font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+label select, label input[type=text], label input[type=range] { display: block; width: 100%; margin-top: 5px; }
+label.check { display: flex; align-items: center; gap: 6px; }
+.row { display: flex; gap: 8px; margin: 10px 0; flex-wrap: wrap; }
+.note { font-size: 12px; color: var(--muted); line-height: 1.6; }
+.file-btn { display: inline-block; margin: 0; border: 1px solid var(--line); border-radius: 4px; padding: 6px 10px; cursor: pointer; color: var(--text); }
+.file-btn input { display: none; }
+
+#beat-list { list-style: none; margin: 0; padding: 0; }
+#beat-list li { border-bottom: 1px solid var(--line); padding: 9px 0; font-size: 13px; cursor: pointer; }
+#beat-list li.cur { background: #1b1a18; margin: 0 -18px; padding: 9px 18px; }
+#beat-list .who { color: var(--text); }
+#beat-list .role { color: var(--muted); font-size: 12px; }
+#beat-list .gloss { color: #b9b3a6; margin-top: 3px; }
+#beat-list .manual::after { content: " · קידוד ידני"; color: #6d685e; font-size: 11px; }
+#beat-list .edit { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+#beat-list .edit select { font-size: 12px; padding: 4px 6px; }
+#beat-list li:not(.open) .edit { display: none; }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+td { padding: 6px 0; border-bottom: 1px solid var(--line); vertical-align: middle; }
+td:first-child { color: var(--muted); width: 42%; }
+td small { display: block; color: #6d685e; font-size: 11px; direction: ltr; text-align: right; }
+#voice-table input[type=range] { width: 100%; }
+
+#path-list { list-style: none; padding: 0; margin: 10px 0; }
+#path-list li { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding: 7px 0; font-size: 13px; }
+#path-list li span small { color: var(--muted); margin-inline-start: 6px; }
+#path-list button { padding: 3px 8px; font-size: 12px; }
+
+#stage { position: relative; min-width: 0; }
+#board { position: absolute; inset: 0 0 110px 0; width: 100%; height: calc(100% - 110px); touch-action: none; }
+#layers { position: absolute; top: 14px; inset-inline-start: 16px; display: flex; gap: 14px; }
+#layers label { margin: 0; font-size: 12px; }
+#caption { position: absolute; bottom: 58px; inset-inline: 24px; text-align: center; min-height: 44px; }
+#cap-meta { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+#cap-text { font-size: 16px; line-height: 1.5; font-family: "Frank Ruhl Libre", "David", "Times New Roman", serif; }
+#transport { position: absolute; bottom: 14px; inset-inline: 24px; display: flex; gap: 12px; align-items: center; }
+#transport #scrub { flex: 1; accent-color: var(--accent); }
+#transport select { width: auto; }
+#clock { direction: ltr; font-variant-numeric: tabular-nums; font-size: 12px; color: var(--muted); min-width: 64px; text-align: center; }
+#play { width: 40px; }
+
+@media (max-width: 860px) {
+  #app { grid-template-columns: 1fr; grid-template-rows: 60vh 1fr; }
+  #stage { order: -1; }
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>כוריאוגרפיה של שיח – פיילוט</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <aside id="panel">
+    <header>
+      <h1>כוריאוגרפיה של שיח</h1>
+      <select id="scene-select" aria-label="סצנה"></select>
+    </header>
+    <nav id="tabs">
+      <button data-tab="beats" class="on">סצנה</button>
+      <button data-tab="voices">קולות</button>
+      <button data-tab="grammar">דקדוק</button>
+      <button data-tab="paths">מסלולים</button>
+    </nav>
+
+    <section id="tab-beats" class="tab on">
+      <ol id="beat-list"></ol>
+      <div class="row">
+        <button id="export-scene">ייצוא סצנה</button>
+        <button id="reset-edits" class="quiet">איפוס עריכות</button>
+      </div>
+      <p class="note" id="scene-credit"></p>
+    </section>
+
+    <section id="tab-voices" class="tab">
+      <label>גודל הכדור<select id="size-mode"></select></label>
+      <label>קוטר מינימלי <output id="min-d-out"></output> מ"מ<input id="min-d" type="range" min="20" max="120" step="2"></label>
+      <label>קוטר מקסימלי <output id="max-d-out"></output> מ"מ<input id="max-d" type="range" min="40" max="200" step="2"></label>
+      <table id="voice-table"></table>
+    </section>
+
+    <section id="tab-grammar" class="tab">
+      <p class="note">כל תפקיד שיח ממופה לתבנית תנועה או למסלול שמור. תפקיד שאינו ברשימה יורש מההורה שלו (probe.attack.objection יורש מ־probe.attack).</p>
+      <table id="grammar-table"></table>
+      <div class="row">
+        <button id="reset-grammar" class="quiet">חזרה לברירת המחדל</button>
+      </div>
+    </section>
+
+    <section id="tab-paths" class="tab">
+      <div id="path-idle">
+        <div class="row">
+          <button id="new-rel">מסלול יחסי חדש</button>
+          <button id="new-abs">מסלול מוחלט חדש</button>
+        </div>
+        <ul id="path-list"></ul>
+        <div class="row">
+          <button id="export-lib">ייצוא ספרייה</button>
+          <label class="file-btn">ייבוא ספרייה<input id="import-lib" type="file" accept="application/json"></label>
+        </div>
+        <p class="note">מסלול יחסי נמתח בין הדובר לנמען, ולכן אותה תנועה פועלת בכל מקום על הלוח. מסלול מוחלט נקבע במילימטרים על הלוח עצמו.</p>
+      </div>
+      <div id="path-edit" hidden>
+        <p class="note">לחיצה על הלוח מוסיפה נקודה, גרירה מזיזה, לחיצה כפולה מוחקת.</p>
+        <label>שם<input id="path-name" type="text"></label>
+        <label class="check"><input id="path-smooth" type="checkbox" checked> עקומה חלקה (אחרת וקטורים ישרים)</label>
+        <div class="row">
+          <button id="path-preview" class="quiet">תצוגה מקדימה</button>
+          <button id="path-clear" class="quiet">ניקוי</button>
+        </div>
+        <div class="row">
+          <button id="path-save">שמירה</button>
+          <button id="path-cancel" class="quiet">ביטול</button>
+        </div>
+      </div>
+    </section>
+  </aside>
+
+  <main id="stage">
+    <canvas id="board"></canvas>
+    <div id="layers">
+      <label class="check"><input type="checkbox" data-opt="labels" checked> שמות</label>
+      <label class="check"><input type="checkbox" data-opt="links" checked> קשרים</label>
+      <label class="check"><input type="checkbox" data-opt="history" checked> קשרים מצטברים</label>
+      <label class="check"><input type="checkbox" data-opt="grooves" checked> עקבות בחול</label>
+    </div>
+    <div id="caption">
+      <div id="cap-meta"></div>
+      <div id="cap-text"></div>
+    </div>
+    <div id="transport">
+      <button id="play" aria-label="נגן">▶</button>
+      <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="ציר זמן">
+      <span id="clock">0:00</span>
+      <select id="speed" aria-label="מהירות">
+        <option value="0.5">×0.5</option><option value="1" selected>×1</option>
+        <option value="2">×2</option><option value="4">×4</option>
+      </select>
+    </div>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
