@@ -1,0 +1,291 @@
+{
+ "_source": "https://www.sefaria.org/api/topics/<slug>?annotate_time_period=1 (timePeriod + properties.generation), נאסף 2026-12-21. exampleTopic = הדמות בספריא שממנה נלקחה התקופה. A8 לא נמצא בספריא.",
+ "Z1": {
+  "code": "Z1",
+  "name": {
+   "en": "Zugot - First Generation",
+   "he": "זוגות - דור ראשון"
+  },
+  "yearRange": {
+   "en": " c.180 – c.140 BCE",
+   "he": " 180 – 140 לפנה\"ס בקירוב"
+  },
+  "exampleTopic": "yose-b-yoezer"
+ },
+ "Z2": {
+  "code": "Z2",
+  "name": {
+   "en": "Zugot - Second Generation",
+   "he": "זוגות - דור שני"
+  },
+  "yearRange": {
+   "en": " c.140 – c.100 BCE",
+   "he": " 140 – 100 לפנה\"ס בקירוב"
+  },
+  "exampleTopic": "nittai-haarbeli"
+ },
+ "Z3": {
+  "code": "Z3",
+  "name": {
+   "en": "Zugot - Third Generation",
+   "he": "זוגות - דור שלישי"
+  },
+  "yearRange": {
+   "en": " c.100 – c.60 BCE",
+   "he": " 100 – 60 לפנה\"ס בקירוב"
+  },
+  "exampleTopic": "shimon-b-shetach"
+ },
+ "Z4": {
+  "code": "Z4",
+  "name": {
+   "en": "Zugot - Fourth Generation",
+   "he": "זוגות - דור רביעי"
+  },
+  "yearRange": {
+   "en": " c.60 – c.30 BCE",
+   "he": " 60 – 30 לפנה\"ס בקירוב"
+  },
+  "exampleTopic": "avtalyon"
+ },
+ "Z5": {
+  "code": "Z5",
+  "name": {
+   "en": "Zugot - Fifth Generation",
+   "he": "זוגות - דור חמישי"
+  },
+  "yearRange": {
+   "en": " c.30 BCE – c.20 CE",
+   "he": " 30 לפנה\"ס – 20 לספירה בקירוב"
+  },
+  "exampleTopic": "hillel"
+ },
+ "T1": {
+  "code": "T1",
+  "name": {
+   "en": "Tannaim - First Generation",
+   "he": "תנאים - דור ראשון"
+  },
+  "yearRange": {
+   "en": " c.20 – c.40 CE",
+   "he": " 20 – 40 לספירה בקירוב"
+  },
+  "exampleTopic": "rabban-gamliel-hazaken-(i)"
+ },
+ "T2": {
+  "code": "T2",
+  "name": {
+   "en": "Tannaim - Second Generation",
+   "he": "תנאים - דור שני"
+  },
+  "yearRange": {
+   "en": " c.40 – c.80 CE",
+   "he": " 40 – 80 לספירה בקירוב"
+  },
+  "exampleTopic": "rabban-yochanan-b-zakkai"
+ },
+ "T3": {
+  "code": "T3",
+  "name": {
+   "en": "Tannaim - Third Generation",
+   "he": "תנאים - דור שלישי"
+  },
+  "yearRange": {
+   "en": " c.80 – c.110 CE",
+   "he": " 80 – 110 לספירה בקירוב"
+  },
+  "exampleTopic": "rabban-gamliel"
+ },
+ "T4": {
+  "code": "T4",
+  "name": {
+   "en": "Tannaim - Fourth Generation",
+   "he": "תנאים - דור רביעי"
+  },
+  "yearRange": {
+   "en": " c.110 – c.135 CE",
+   "he": " 110 – 135 לספירה בקירוב"
+  },
+  "exampleTopic": "rabbi-akiva"
+ },
+ "T4/T5": {
+  "code": "T4/T5",
+  "name": {
+   "en": "Tannaim - Fourth And Fifth Generations",
+   "he": "תנאים - דורות רביעי וחמישי"
+  },
+  "yearRange": {
+   "en": " c.110 – c.170 CE",
+   "he": " 110 – 170 לספירה בקירוב"
+  },
+  "exampleTopic": "abba-shaul"
+ },
+ "T5": {
+  "code": "T5",
+  "name": {
+   "en": "Tannaim - Fifth Generation",
+   "he": "תנאים - דור חמישי"
+  },
+  "yearRange": {
+   "en": " c.135 – c.170 CE",
+   "he": " 135 – 170 לספירה בקירוב"
+  },
+  "exampleTopic": "shimon-bar-yochai"
+ },
+ "T6": {
+  "code": "T6",
+  "name": {
+   "en": "Tannaim - Sixth Generation",
+   "he": "תנאים - דור שישי"
+  },
+  "yearRange": {
+   "en": " c.170 – c.200 CE",
+   "he": " 170 – 200 לספירה בקירוב"
+  },
+  "exampleTopic": "shimon-b-chalafta"
+ },
+ "TA": {
+  "code": "TA",
+  "name": {
+   "en": "Tannaim/Amoraim - Transition",
+   "he": "תנאים / אמוראים - דור מעבר"
+  },
+  "yearRange": {
+   "en": " c.200 – c.220 CE",
+   "he": " 200 – 220 לספירה בקירוב"
+  },
+  "exampleTopic": "rabbi-chiyya"
+ },
+ "A1": {
+  "code": "A1",
+  "name": {
+   "en": "Amoraim - First Generation",
+   "he": "אמוראים - דור ראשון"
+  },
+  "yearRange": {
+   "en": " c.220 – c.250 CE",
+   "he": " 220 – 250 לספירה בקירוב"
+  },
+  "exampleTopic": "rav"
+ },
+ "A2": {
+  "code": "A2",
+  "name": {
+   "en": "Amoraim - Second Generation",
+   "he": "אמוראים - דור שני"
+  },
+  "yearRange": {
+   "en": " c.250 – c.290 CE",
+   "he": " 250 – 290 לספירה בקירוב"
+  },
+  "exampleTopic": "rav-huna"
+ },
+ "A2/A3": {
+  "code": "A2/A3",
+  "name": {
+   "en": "Amoraim - Second And Third Generations",
+   "he": "אמוראים - דורות שני ושלישי"
+  },
+  "yearRange": {
+   "en": " c.250 – c.320 CE",
+   "he": " 250 – 320 לספירה בקירוב"
+  },
+  "exampleTopic": "ulla"
+ },
+ "A3": {
+  "code": "A3",
+  "name": {
+   "en": "Amoraim - Third Generation",
+   "he": "אמוראים - דור שלישי"
+  },
+  "yearRange": {
+   "en": " c.290 – c.320 CE",
+   "he": " 290 – 320 לספירה בקירוב"
+  },
+  "exampleTopic": "rav-yosef-b-chiyya"
+ },
+ "A3/A4": {
+  "code": "A3/A4",
+  "name": {
+   "en": "Amoraim - Third And Fourth Generations",
+   "he": "אמוראים - דור שלישי ורביעי"
+  },
+  "yearRange": {
+   "en": " c.290 – c.350 CE",
+   "he": " 290 – 350 לספירה בקירוב"
+  },
+  "exampleTopic": "rabbi-yirmeyah"
+ },
+ "A4": {
+  "code": "A4",
+  "name": {
+   "en": "Amoraim - Fourth Generation",
+   "he": "אמוראים - דור רביעי"
+  },
+  "yearRange": {
+   "en": " c.320 – c.350 CE",
+   "he": " 320 – 350 לספירה בקירוב"
+  },
+  "exampleTopic": "rava"
+ },
+ "A4/A5": {
+  "code": "A4/A5",
+  "name": {
+   "en": "Amoraim - Fourth And Fifth Generations",
+   "he": "אמוראים - דורות רביעי וחמישי"
+  },
+  "yearRange": {
+   "en": " c.320 – c.375 CE",
+   "he": " 320 – 375 לספירה בקירוב"
+  },
+  "exampleTopic": "rabbi-hizkiyah"
+ },
+ "A5": {
+  "code": "A5",
+  "name": {
+   "en": "Amoraim - Fifth Generation",
+   "he": "אמוראים - דור חמישי"
+  },
+  "yearRange": {
+   "en": " c.350 – c.375 CE",
+   "he": " 350 – 375 לספירה בקירוב"
+  },
+  "exampleTopic": "rav-pappa"
+ },
+ "A5/A6": {
+  "code": "A5/A6",
+  "name": {
+   "en": "Amoraim - Fifth And Sixth Generations",
+   "he": "אמוראים - דורות חמישי ושישי"
+  },
+  "yearRange": {
+   "en": " c.350 – c.425 CE",
+   "he": " 350 – 425 לספירה בקירוב"
+  },
+  "exampleTopic": "rabbi-yehoshua-b-idi"
+ },
+ "A6": {
+  "code": "A6",
+  "name": {
+   "en": "Amoraim - Sixth Generation",
+   "he": "אמוראים - דור שישי"
+  },
+  "yearRange": {
+   "en": " c.375 – c.425 CE",
+   "he": " 375 – 425 לספירה בקירוב"
+  },
+  "exampleTopic": "rav-ashi"
+ },
+ "A7": {
+  "code": "A7",
+  "name": {
+   "en": "Amoraim - Seventh Generation",
+   "he": "אמוראים - דור שביעי"
+  },
+  "yearRange": {
+   "en": " c.425 – c.460 CE",
+   "he": " 425 – 460 לספירה בקירוב"
+  },
+  "exampleTopic": "mar-b-rav-ashi"
+ }
+}

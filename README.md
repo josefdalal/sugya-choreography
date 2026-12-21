@@ -70,3 +70,10 @@ node tools/render_ends.mjs        # השרת המקומי צריך לרוץ על
 מה שייך לנו ולא לווקסמן: כלל החלון, סיווג התפקיד (לפי מילות מפתח), קבוצות המקבילות (דמיון טקסט) ושדה התוצאה. שדה התוצאה נקבע רק מקשתות מפורשות של קושיה או שאלה.
 
 d3-force (רישיון ISC) כלול ב-`src/vendor/` ומשמש את קריאת הרשת, עם הפרמטרים של ה-Sage graph של ווקסמן.
+
+## ציר הזמן של החכמים (`timeline.html`)
+
+כל 2,342 הדמויות שבגרף החכמים של ווקסמן (`kg/explorerGraph.json`), לפי הדור שהוא נותן ולא לפי מסכת. רבדים: דור, סוג והערה (ווקסמן); קשרים (הגרף שלו); ביוגרפיה, מקומות ותאריכים במניין שטרות (היימן, דרך `bio/` ו־`hyman/` שלו); שנים משוערות לכל דור (ספריא, שכבה נפרדת, `data/people/sefaria-periods.json`). ההחלטות: D18–D20 ב־`data/decisions.json`.
+
+    python tools/build_people.py --root girsology_resources/_scan/girsology_resources-main \
+      --periods data/people/sefaria-periods.json --out data/people
