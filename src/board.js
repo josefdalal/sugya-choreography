@@ -202,7 +202,9 @@ export class Board {
         ctx.setLineDash([]);
       } else {
         const g = ctx.createRadialGradient(p.x - r * 0.35, p.y - r * 0.35, r * 0.1, p.x, p.y, r);
-        g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#cfc9bd');
+        // generation unknown (D28): an amber ball, so the gap in the knowledge stays visible
+        if (v.genUnknown) { g.addColorStop(0, '#ffe2a6'); g.addColorStop(1, '#c4913a'); }
+        else { g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#cfc9bd'); }
         ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fillStyle = g; ctx.fill();
         if (v.kind === 'group') { // Waxman's group: a ball with an inner ring
           ctx.beginPath(); ctx.arc(p.x, p.y, r * 0.55, 0, Math.PI * 2);

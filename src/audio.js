@@ -36,11 +36,12 @@ export class Sound {
     this.kind = Object.fromEntries(scene.voices.map((v) => [v.id, v.kind]));
     for (const v of scene.voices) {
       let m;
-      if (v.era === 'other') m = 84; // no generation in Waxman's data
+      const ci = chronoIndex(v);
+      if (v.kind !== 'text' && v.era !== 'stam' && ci == null) m = 84; // no generation in any source (D28)
       else if (v.kind === 'text') m = 79;
       else if (v.era === 'stam') m = 74;
       else {
-        const i = Math.max(0, Math.min(14, chronoIndex(v) - 1));
+        const i = Math.max(0, Math.min(14, ci - 1));
         m = 48 + 12 * Math.floor(i / 5) + SCALE[i % 5];
       }
       this.pitch[v.id] = m;
@@ -86,7 +87,15 @@ export class Sound {
     this.stop();
     this.el = new Audio(src);
     this.el.playbackRate = Math.max(0.5, Math.min(4, rate));
-    this.el.play().catch(() => {});
+    // A failed recording is reported, not swallowed (review E04). An AbortError only means the
+    // reading was stopped before it began (pause, seek, next segment).
+    this.el.play().catch((err) => {
+      if (err?.name === 'AbortError') return;
+      console.warn('recording failed', src, err);
+      this.onError?.(src, err);
+    });
+    const el = this.el;
+    el.addEventListener('error', () => { console.warn('recording missing', src); this.onError?.(src, el.error); }, { once: true });
   }
 
   playTones(b) {

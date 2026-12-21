@@ -10,7 +10,8 @@ const byScene = {};
 for (const e of ent.events) (byScene[e.scene] ||= []).push(e);
 
 const ringOf = (e) => String(e.counterpartLabel || '').startsWith('stam:') ? 'סתמא' : e.counterpartType === 'text' ? 'מקור כתוב'
-  : e.era === 'tanna' && e.generation ? `תנאים, דור ${e.generation}` : e.era === 'amora' && e.generation ? `אמוראים, דור ${e.generation}` : 'ללא דור בנתונים';
+  : e.era === 'tanna' && e.generation ? `תנאים, דור ${e.generation}` : e.era === 'amora' && e.generation ? `אמוראים, דור ${e.generation}`
+  : e.era === 'tanna' || e.era === 'amora' ? 'דור לא ידוע' : 'ללא דור בנתונים'; // D28
 // a scene's main event: the first where Bat Kol acts, else the first
 const main = (id) => { const ev = byScene[id] || []; return ev.find((e) => e.batKolIs === 'agent') || ev[0]; };
 const KEY = {
@@ -18,7 +19,7 @@ const KEY = {
   role: (s) => (main(s.id) ? main(s.id).drRole_he || 'אין תפקיד אצל ווקסמן' : 'מקרי הסמינר'),
   function: (s) => main(s.id)?.function_he || 'מקרי הסמינר',
   family: (s) => FAMILIES[main(s.id)?.family]?.he || 'מקרי הסמינר',
-  outcome: (s) => main(s.id)?.outcome || 'מקרי הסמינר',
+  outcome: (s) => main(s.id)?.sceneFinding || 'מקרי הסמינר', // D29: what the window holds, not an outcome
   ring: (s) => (main(s.id) ? ringOf(main(s.id)) : 'מקרי הסמינר'),
   masechet: (s) => main(s.id)?.masechet_he || 'מקרי הסמינר',
 };
@@ -31,7 +32,7 @@ function render() {
   $('#groups').innerHTML = names.map((g) => `<h2>${esc(g)} · ${groups[g].length}</h2><div class="grid">${groups[g].map((s) => {
     const ev = byScene[s.id] || [], m = main(s.id);
     const who = m ? (m.batKolIs === 'agent' ? 'בת קול ← ' + m.counterpart : m.counterpart + ' ← בת קול') : '';
-    const tag = m ? `<span class="tag${m.outcome === 'נדחתה' ? ' rej' : m.outcome === 'נשאלה' ? ' q' : ''}">${esc(m.outcome)}</span><span class="tag">${esc(m.drRole_he || 'אין תפקיד')}</span>` : '';
+    const tag = m ? `<span class="tag${m.sceneFindingKey === 'challenge' ? ' rej' : m.sceneFindingKey === 'inquire' ? ' q' : ''}">${esc(m.sceneFinding)}</span><span class="tag">${esc(m.drRole_he || 'אין תפקיד')}</span>` : '';
     return `<a class="card" href="index.html#s=${encodeURIComponent(s.id)}&m=${reading}">
       <img loading="lazy" src="data/renders/${encodeURIComponent(s.id)}/${reading}.jpg" alt="">
       <div class="meta"><b>${esc(s.title)}</b>${m ? `<span class="s">${esc(who)} · ${esc(ROLE_LABELS[m.predicate] || m.predicate)}${ev.length > 1 ? ` · ${ev.length} קשתות` : ''}</span><br>${tag}` : ''}</div></a>`;

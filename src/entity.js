@@ -30,9 +30,10 @@ const ringKey = (e) => {
   if (String(e.counterpartLabel || '').startsWith('stam:')) return 15;
   if (e.era === 'tanna' && e.generation) return e.generation;
   if (e.era === 'amora' && e.generation) return 6 + e.generation;
+  if (e.era === 'tanna' || e.era === 'amora') return 14; // generation unknown, not 'no generation' (D28)
   return 0;
 };
-const ringLabel = (k) => k === 0 ? 'ללא דור בנתונים' : k === 15 ? 'סתמא' : k === 16 ? 'מקור כתוב'
+const ringLabel = (k) => k === 0 ? 'ללא דור בנתונים' : k === 14 ? 'דור לא ידוע' : k === 15 ? 'סתמא' : k === 16 ? 'מקור כתוב'
   : k <= 6 ? `תנאים, דור ${k}` : `אמוראים, דור ${k - 6}`;
 const dafKey = (d) => parseInt(d, 10) * 2 + (d.endsWith('b') ? 1 : 0);
 
@@ -139,14 +140,15 @@ function draw() {
     ctx.lineTo(tip.x + Math.cos(ang - 2.5) * k, tip.y + Math.sin(ang - 2.5) * k); ctx.fill();
   }
   ctx.globalCompositeOperation = 'source-over';
-  // event dots, outcome marks
+  // event dots, marks on edges toward Bat Kol (D29)
   for (const it of items.filter((i) => i.coded)) {
     const x = it.x, r = (hover === it ? 7 : 5) * dpr;
     ctx.fillStyle = '#efeae0'; ctx.beginPath(); ctx.arc(it.p.x, it.p.y, r, 0, Math.PI * 2); ctx.fill();
-    if (x.outcome === 'נדחתה') {
+    // marks sit on the edge itself that challenges or questions Bat Kol, not on her words (D29)
+    if (x.towardBatKol === 'challenge') {
       ctx.strokeStyle = '#ff8a7a'; ctx.lineWidth = 1.6 * dpr; const k = 6 * dpr;
       ctx.beginPath(); ctx.moveTo(it.p.x - k, it.p.y - k); ctx.lineTo(it.p.x + k, it.p.y + k); ctx.moveTo(it.p.x + k, it.p.y - k); ctx.lineTo(it.p.x - k, it.p.y + k); ctx.stroke();
-    } else if (x.outcome === 'נשאלה') {
+    } else if (x.towardBatKol === 'inquire') {
       ctx.strokeStyle = '#ffd27a'; ctx.lineWidth = 1.3 * dpr; ctx.beginPath(); ctx.arc(it.p.x, it.p.y, r + 4 * dpr, 0, Math.PI * 2); ctx.stroke();
     }
   }
@@ -186,7 +188,7 @@ canvas.addEventListener('mousemove', (e) => {
   canvas.style.cursor = it.coded ? 'pointer' : 'default';
   tip.innerHTML = it.coded
     ? `<b>${esc(x.masechet_he)} ${esc(x.daf)}</b> · ${x.batKolIs === 'agent' ? 'בת קול ← ' + esc(x.counterpart) : esc(x.counterpart) + ' ← בת קול'}<br>
-       ${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(STANCE_LABELS[x.stance] || x.stance)} · ${esc(x.outcome)}<br>
+       ${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(STANCE_LABELS[x.stance] || x.stance)} · ${esc(x.sceneFinding)}<br>
        ${x.proposed ? `<span class="s">הערת המקודד: ${esc(x.proposed)}</span><br>` : ''}<span class="s">${esc(ringLabel(ringKey(x)))} · ${drLine(x)} · מילות מפתח (שלנו): ${esc(x.function_he)}${x.parallelGroup ? ' · מקבילה ' + x.parallelGroup : ''}</span><br>${esc(x.cue || x.text)}<br><span class="s">לחיצה פותחת את הסצנה</span>`
     : `<b>${esc(x.masechet_he)} ${esc(x.daf)}</b> · לא קודדה כצד<br><span class="s">${drLine(x)} · מילות מפתח (שלנו): ${esc(x.function_he)}${x.parallelGroup ? ' · מקבילה ' + x.parallelGroup : ''}</span><br>${esc(x.text)}`;
   tip.hidden = false;
@@ -213,30 +215,30 @@ function renderSide() {
   const drHe = Object.fromEntries([...E, ...M].filter((x) => x.drRole).map((x) => [x.drRole, x.drRole_he]));
   const drFam = Object.fromEntries([...E, ...M].filter((x) => x.drRole).map((x) => [x.drRole, x.drFamily]));
   const types = count(E, (x) => `${x.batKolLabel} · ${x.batKolType}`);
-  const out = count(E, (x) => x.outcome);
+  const out = count(E, (x) => x.sceneFinding);
   const ring = count(E.filter((x) => x.batKolIs === 'agent'), (x) => ringLabel(ringKey(x)));
   const legendHue = (h) => `<span class="sw" style="background:hsl(${h},100%,65%)"></span>`;
   const fnKeys = [...new Set([...Object.keys(fnE), ...Object.keys(fnM)])].sort((a, b) => ((fnE[b] || 0) + (fnM[b] || 0)) - ((fnE[a] || 0) + (fnM[a] || 0)));
   $('#ent-side').innerHTML = `
     <h1>בת קול: ישות לאורך הבבלי</h1>
-    <p>${ent.counts.sugyot_coded} סוגיות שבהן ווקסמן קודד את בת הקול כצד (${ent.counts.events} קשתות, ${ent.counts.scenes} סצנות), ו־${ent.counts.sugyot_uncoded} סוגיות נוספות שבהן היא מופיעה בטקסט בלי קשת (${ent.counts.mentions} הופעות). מרכז הלוח הוא הישות; כל קרן היא אירוע; הטבעת היא הדור של מי שמולה; הגזרה היא המסכת, לפי סדר הבבלי.</p>
+    <p>${ent.counts.sugyot_coded} סוגיות שבהן ווקסמן קודד את בת הקול כצד (${ent.counts.events} קשתות, ${ent.counts.scenes} סצנות), ו־${ent.counts.sugyot_uncoded} סוגיות נוספות שבהן היא מופיעה בטקסט בלי קשת. ${ent.counts.mentions} קטעים אומרים "בת קול" בלי קשת שלה באותו קטע, גם בתוך סוגיות מקודדות (D30). לכל מספר יחידה משלו: סוגיה, סצנה, קשת, קטע. אין לחבר או לחלק ביניהם. מרכז הלוח הוא הישות; כל קרן היא אירוע; הטבעת היא הדור של מי שמולה; הגזרה היא המסכת, לפי סדר הבבלי.</p>
     <p class="dl"><a href="data/entities/bat-kol/events.csv" download>events.csv</a><a href="data/entities/bat-kol/mentions.csv" download>mentions.csv</a><a href="data/entities/bat-kol/entity.json">entity.json</a></p>
     ${findings.length ? `<h2>ממצאים</h2>${findings.map((f) => `<div class="finding"><p><b>${esc(f.title)}</b> <span class="src" style="display:inline">${f.kind === 'view' ? '· עולה מהתצוגה' : '· עולה כבר מהטבלה'}</span></p><p>${esc(f.text)}</p><span class="src">${esc(f.basis)}</span></div>`).join('')}` : ''}
     <h2>מהנתונים של ווקסמן</h2>
     <table class="mx"><tr><th>משפחת הפועל</th><th>קשתות</th></tr>${Object.entries(fam).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<tr><td>${legendHue(FAMILY_HUE[k])}${esc(FAMILIES[k]?.he || k)}</td><td class="n">${n}</td></tr>`).join('')}</table>
     <table class="mx"><tr><th>כשבת הקול פועלת, מולה</th><th>קשתות</th></tr>${Object.entries(ring).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<tr><td>${esc(k)}</td><td class="n">${n}</td></tr>`).join('')}</table>
-    <table class="mx"><tr><th>מה קרה לדבריה (רק מקשתות מפורשות)</th><th>סצנות</th></tr>${Object.entries(count(ent.events.filter((x, i, a) => a.findIndex((y) => y.scene === x.scene) === i), (x) => x.outcome)).map(([k, n]) => `<tr><td>${esc(k)}</td><td class="n">${n}</td></tr>`).join('')}</table>
+    <table class="mx"><tr><th>מה נמצא בחלון הסצנה כלפיה (רק קשתות מפורשות; לא תוצאה)</th><th>סצנות</th></tr>${Object.entries(count(ent.events.filter((x, i, a) => a.findIndex((y) => y.scene === x.scene) === i), (x) => x.sceneFinding)).map(([k, n]) => `<tr><td>${esc(k)}</td><td class="n">${n}</td></tr>`).join('')}</table>
     <h2>תפקיד השיח של המשפט, אצל ווקסמן</h2>
     <table class="mx"><tr><th>תפקיד (dr-tax-1)</th><th>מקודד</th><th>לא מקודד</th></tr>${drKeys.map((k) => `<tr><td>${k === '—' ? '<span class="sw" style="background:#888"></span>אין תפקיד מסומן' : `${legendHue(DR_HUE[drFam[k]] ?? 300)}${esc(drHe[k] || k)} <bdi class="s">${esc(k)}</bdi>`}</td><td class="n">${drE[k] || 0}</td><td class="n">${drM[k] || 0}</td></tr>`).join('')}</table>
     <p class="note">מתוך discourse_roles של ווקסמן: התפקיד של המשפט שבו נאמרת בת הקול. אצלו השכבה הזאת סומנה אוטומטית ולא נבדקה (D17).</p>
     <table class="mx"><tr><th>איך ווקסמן מסווג את בת הקול (תווית · סוג)</th><th>קשתות</th></tr>${Object.entries(types).map(([k, n]) => `<tr><td><bdi>${esc(k)}</bdi></td><td class="n">${n}</td></tr>`).join('')}</table>
     <h2>שלנו, משני: תפקיד לפי מילות מפתח</h2>
     <table class="mx"><tr><th>תפקיד</th><th>מקודד</th><th>לא מקודד</th></tr>${fnKeys.map((k) => `<tr><td>${legendHue(FUNCTION_HUE[k])}${esc(FUNCTION_HE[k] || k)}</td><td class="n">${fnE[k] || 0}</td><td class="n">${fnM[k] || 0}</td></tr>`).join('')}</table>
-    <p class="note">הקו בשפה הוא הופעה שלא קודדה, בצבע תפקיד השיח אצל ווקסמן (או מילות המפתח, כשזה הצבע שנבחר). קו מקווקו בהיר בין נקודות: מקבילה (דמיון טקסט, שלנו). איקס: נדחתה. טבעת צהובה: נשאלה.</p>
+    <p class="note">הקו בשפה הוא הופעה שלא קודדה, בצבע תפקיד השיח אצל ווקסמן (או מילות המפתח, כשזה הצבע שנבחר). קו מקווקו בהיר בין נקודות: מקבילה (דמיון טקסט, שלנו). איקס: הקשת עצמה היא קושיה אל בת הקול. טבעת צהובה: הקשת היא שאלה אליה. קושיה אינה דחייה (D29).</p>
     <h2>כל האירועים המקודדים</h2>
-    <ul class="ev">${E.map((x) => `<li><a href="index.html#s=${x.scene}&m=dispute">${esc(x.masechet_he)} ${esc(x.daf)}</a> · ${x.batKolIs === 'agent' ? 'בת קול ← ' + esc(x.counterpart) : esc(x.counterpart) + ' ← בת קול'}<br><span class="s">${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(x.outcome)} · ${esc(x.drRole_he || 'אין תפקיד')}</span> ${esc(x.cue)}</li>`).join('')}</ul>
+    <ul class="ev">${E.map((x) => `<li><a href="index.html#s=${x.scene}&m=dispute">${esc(x.masechet_he)} ${esc(x.daf)}</a> · ${x.batKolIs === 'agent' ? 'בת קול ← ' + esc(x.counterpart) : esc(x.counterpart) + ' ← בת קול'}<br><span class="s">${esc(ROLE_LABELS[x.predicate] || x.predicate)} · ${esc(x.drRole_he || 'אין תפקיד')}</span> ${esc(x.cue)}</li>`).join('')}</ul>
     <h2>הופעות שלא קודדו</h2>
-    <ul class="ev">${M.map((x) => `<li><b>${esc(x.masechet_he)} ${esc(x.daf)}</b> <span class="s">${esc(x.drRole_he || 'אין תפקיד')} · ${esc(x.function_he)}${x.parallelGroup ? ' · ' + x.parallelGroup : ''}</span><br>${esc(x.text)}</li>`).join('')}</ul>
+    <ul class="ev">${M.map((x) => `<li><b>${esc(x.masechet_he)} ${esc(x.daf)}</b>${x.inSceneWindow ? ` <a class="s" href="index.html#s=${encodeURIComponent(x.inSceneWindow)}">בתוך סצנה, בלי קשת</a>` : ''} <span class="s">${esc(x.drRole_he || 'אין תפקיד')} · ${esc(x.function_he)}${x.parallelGroup ? ' · ' + x.parallelGroup : ''}</span><br>${esc(x.text)}</li>`).join('')}</ul>
     <p class="note">${esc(ent.sources.coded)} ${esc(ent.sources.mentions)} שלנו: ${esc(ent.sources.ours)}</p>
     ${decisions ? `<h2>יומן ההחלטות</h2><p>${esc(decisions.principle)}</p><ul class="ev">${decisions.decisions.map((d) => `<li${d.superseded ? ' class="old"' : ''}><b>${d.id}</b>${d.superseded ? ` <span class="s">בוטלה, הוחלפה ב־${esc(d.superseded.by)}: ${esc(d.superseded.why)}</span><br>` : ' '}${esc(d.what)}<br><span class="s">למה: ${esc(d.why)} · נשמר: ${esc(d.keeps)} · <bdi>${esc(d.code)}</bdi></span></li>`).join('')}</ul><p class="dl"><a href="data/decisions.json">decisions.json</a></p>` : ''}`;
 }

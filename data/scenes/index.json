@@ -18,7 +18,8 @@
   "group": "בת קול",
   "title": "בת קול · בבא בתרא 58a",
   "events": 4,
-  "outcome": "נדחתה"
+  "sceneFindingKey": "challenge",
+  "sceneFinding": "בחלון נמצאה קשת קושיה אליה"
  },
  {
   "id": "bk-bava-metzia-sugya473",
@@ -27,7 +28,8 @@
   "group": "בת קול",
   "title": "בת קול · בבא מציעא 114b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-bava-metzia-sugya240",
@@ -36,7 +38,8 @@
   "group": "בת קול",
   "title": "בת קול · בבא מציעא 59b",
   "events": 2,
-  "outcome": "נדחתה"
+  "sceneFindingKey": "challenge",
+  "sceneFinding": "בחלון נמצאה קשת קושיה אליה"
  },
  {
   "id": "bk-bava-metzia-sugya357",
@@ -45,7 +48,8 @@
   "group": "בת קול",
   "title": "בת קול · בבא מציעא 86a",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-berakhot-sugya487",
@@ -54,7 +58,8 @@
   "group": "בת קול",
   "title": "בת קול · ברכות 61b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-gittin-sugya212",
@@ -63,7 +68,8 @@
   "group": "בת קול",
   "title": "בת קול · גיטין 56b",
   "events": 3,
-  "outcome": "נשאלה"
+  "sceneFindingKey": "inquire",
+  "sceneFinding": "בחלון נמצאה קשת שאלה אליה"
  },
  {
   "id": "bk-chullin-sugya252",
@@ -72,7 +78,8 @@
   "group": "בת קול",
   "title": "בת קול · חולין 86a",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-chullin-sugya258",
@@ -81,7 +88,8 @@
   "group": "בת קול",
   "title": "בת קול · חולין 87a",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-yoma-sugya047-1",
@@ -90,7 +98,8 @@
   "group": "בת קול",
   "title": "בת קול · יומא 22b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-yoma-sugya047-2",
@@ -99,7 +108,8 @@
   "group": "בת קול",
   "title": "בת קול · יומא 22b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-keritot-sugya010",
@@ -108,7 +118,8 @@
   "group": "בת קול",
   "title": "בת קול · כריתות 5b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-ketubot-sugya475",
@@ -117,7 +128,8 @@
   "group": "בת קול",
   "title": "בת קול · כתובות 103b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-ketubot-sugya342",
@@ -126,7 +138,8 @@
   "group": "בת קול",
   "title": "בת קול · כתובות 77b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-megillah-sugya004",
@@ -135,7 +148,8 @@
   "group": "בת קול",
   "title": "בת קול · מגילה 3a",
   "events": 3,
-  "outcome": "נשאלה"
+  "sceneFindingKey": "inquire",
+  "sceneFinding": "בחלון נמצאה קשת שאלה אליה"
  },
  {
   "id": "bk-sanhedrin-sugya498",
@@ -144,7 +158,8 @@
   "group": "בת קול",
   "title": "בת קול · סנהדרין 99b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-avodah-zarah-sugya025",
@@ -153,7 +168,8 @@
   "group": "בת קול",
   "title": "בת קול · עבודה זרה 10b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-eruvin-sugya025",
@@ -162,7 +178,8 @@
   "group": "בת קול",
   "title": "בת קול · עירובין 13b",
   "events": 2,
-  "outcome": "נשאלה"
+  "sceneFindingKey": "inquire",
+  "sceneFinding": "בחלון נמצאה קשת שאלה אליה"
  },
  {
   "id": "bk-eruvin-sugya213",
@@ -171,7 +188,8 @@
   "group": "בת קול",
   "title": "בת קול · עירובין 54b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-pesachim-sugya345",
@@ -180,7 +198,8 @@
   "group": "בת קול",
   "title": "בת קול · פסחים 94a",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-rosh-hashanah-sugya043",
@@ -189,7 +208,8 @@
   "group": "בת קול",
   "title": "בת קול · ראש השנה 21b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-shabbat-sugya052",
@@ -198,7 +218,8 @@
   "group": "בת קול",
   "title": "בת קול · שבת 14b",
   "events": 2,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-shabbat-sugya167",
@@ -207,7 +228,8 @@
   "group": "בת קול",
   "title": "בת קול · שבת 33b",
   "events": 3,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-taanit-sugya099-1",
@@ -216,7 +238,8 @@
   "group": "בת קול",
   "title": "בת קול · תענית 24b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-taanit-sugya099-2",
@@ -225,7 +248,8 @@
   "group": "בת קול",
   "title": "בת קול · תענית 25b",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  },
  {
   "id": "bk-taanit-sugya131",
@@ -234,6 +258,7 @@
   "group": "בת קול",
   "title": "בת קול · תענית 29a",
   "events": 1,
-  "outcome": "לא ערערו עליה"
+  "sceneFindingKey": "none",
+  "sceneFinding": "בחלון לא נמצאה קשת קושיה או שאלה אליה"
  }
 ]
