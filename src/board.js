@@ -248,7 +248,8 @@ export class Board {
         const p = this.toScreen(x.p);
         ctx.strokeStyle = 'rgba(255,236,205,0.5)'; ctx.lineWidth = d; ctx.setLineDash([3 * d, 3 * d]);
         ctx.beginPath(); ctx.arc(p.x, p.y, 16 * d, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
-        ctx.fillText(x.label, p.x, p.y + 32 * d);
+        // the label sits above the point, so the side that rises into the dispute keeps its own name below
+        ctx.fillText(x.label, p.x, p.y - 22 * d);
       }
     }
     ctx.restore();

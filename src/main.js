@@ -74,7 +74,23 @@ function writeHash() {
   history.replaceState(null, '', `#s=${encodeURIComponent(base.id)}&m=${state.mode}`);
 }
 
+// Local edits and hidden voices belong to the scene format they were made on. Edits made on an
+// older format name voices and beats that may no longer exist, so they are kept aside
+// (state.legacy) and not applied: preserved, not deleted.
+function migrateLocal() {
+  state.formats ||= {};
+  const id = base.id, fmt = base.format || 'scene@2';
+  if (state.formats[id] === fmt) return;
+  if (state.edits[id] || state.hidden[id]) {
+    (state.legacy ||= {})[id] = { format: state.formats[id] || 'scene@2', edits: state.edits[id], hidden: state.hidden[id], movedAt: new Date().toISOString() };
+    delete state.edits[id]; delete state.hidden[id];
+  }
+  state.formats[id] = fmt;
+  save();
+}
+
 function rebuild(keepTime = true) {
+  migrateLocal();
   scene = applyEdits(base, state.edits[base.id] || {});
   const hidden = state.hidden[base.id] || {};
   visible = Object.fromEntries(scene.voices.map((v) => [v.id, !hidden[v.id]]));
