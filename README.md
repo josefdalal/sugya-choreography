@@ -81,3 +81,7 @@ d3-force (רישיון ISC) כלול ב-`src/vendor/` ומשמש את קריאת
 הצלבה (D21–D23): `data/people/sources/` שומר את הרשומות של ספריא (talmudic-people) ושל ויקידאטה כפי שנמשכו, ו־`tools/build_crosswalk.py` מציע התאמות לפי שם עברי לחכמי ווקסמן ובודק את הדור מול ספריא:
 
     python tools/build_crosswalk.py
+
+## Before every push
+
+`python3 tools/stamp.py` stamps every page with an import map of `?v=<hash>` per module, so a returning browser never runs old code against new data.

@@ -12,7 +12,8 @@ let html = readFileSync(root + 'index.html', 'utf8');
 html = html.replace('<link rel="stylesheet" href="css/app.css">', () => `<style>\n${css}\n</style>`);
 // the single file holds the scene board only: no links to the entity and atlas pages
 html = html.replace(/<link rel="stylesheet" href="css\/views.css">\n?/, '').replace(/<nav class="views">.*?<\/nav>\n?/, '');
-html = html.replace('<script type="module" src="src/main.js"></script>', () =>
+html = html.replace(/<!-- stamp:begin[\s\S]*?<!-- stamp:end -->\n?/, '');
+html = html.replace(/<script type="module" src="src\/main\.js(\?v=[0-9a-f]+)?"><\/script>/, () =>
   `<script>window.__DECISIONS__ = ${decisions.replace(/</g, '\\u003c')}; window.__INDEX__ = ${JSON.stringify(idx).replace(/</g, '\\u003c')}; window.__SCENES__ = ${JSON.stringify(scenes).replace(/</g, '\\u003c')};</script>\n<script type="module">\n${js.replace(/<\/script/g, '<\\/script')}\n</script>`);
 mkdirSync(root + 'dist', { recursive: true });
 writeFileSync(root + 'dist/index.html', html);
