@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מעבדת קולות – הקראה</title>
+<style>
+  body { background: #111; color: #eee; font: 15px/1.6 system-ui, "Segoe UI", Arial, sans-serif; max-width: 980px; margin: 30px auto; padding: 0 16px; }
+  input, select, button { font: inherit; background: #1d1d1d; color: #eee; border: 1px solid #444; border-radius: 6px; padding: 6px 10px; }
+  button { cursor: pointer; } button:hover { border-color: #9fd3ff; }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+  .note { color: #aaa; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 14px; }
+  td, th { border-bottom: 1px solid #2a2a2a; padding: 8px 6px; text-align: right; vertical-align: middle; }
+  audio { height: 32px; }
+  .seg { background: #181818; border-radius: 6px; padding: 8px 10px; font-size: 14px; }
+  .err { color: #ff8a7a; }
+</style>
+</head>
+<body>
+<h1>מעבדת קולות</h1>
+<p class="note">הדף פונה ישירות מהדפדפן שלך אל Google Text-to-Speech. המפתח נשמר רק בדפדפן הזה (localStorage) ולא נשלח לשום מקום אחר.</p>
+<div class="row">
+  <label>מפתח Google <input id="key" type="password" size="44" autocomplete="off"></label>
+  <button id="load">טען קולות עבריים</button>
+  <span id="status" class="note"></span>
+</div>
+<div class="row">
+  <label>קטע לדוגמה <select id="sample"></select></label>
+  <label>מהירות <select id="rate"><option>0.85</option><option selected>1</option><option>1.15</option></select></label>
+  <label><input id="nikkud" type="checkbox" checked> עם ניקוד</label>
+</div>
+<p id="text" class="seg"></p>
+<table><thead><tr><th>קול</th><th>סוג</th><th>מין</th><th></th><th>שמע</th></tr></thead><tbody id="list"></tbody></table>
+<script type="module">
+const $ = (s) => document.querySelector(s);
+const SAMPLES = [
+  ['bm-59b-achnai', 'bava_metzia.59b.4', 'תנורו של עכנאי, נט ע"ב: יצתה בת קול'],
+  ['eruvin-13b-elu-veelu', 'eruvin.13b.10', 'עירובין יג ע"ב: אלו ואלו'],
+];
+const texts = {};
+for (const [scene, seg] of SAMPLES) {
+  const s = await (await fetch(`../data/scenes/${scene}.json`)).json();
+  const g = s.waxman.segments.find((x) => x.id === seg);
+  texts[seg] = (g?.he || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+}
+$('#sample').innerHTML = SAMPLES.map(([, seg, label]) => `<option value="${seg}">${label}</option>`).join('');
+const cur = () => { const t = texts[$('#sample').value]; return $('#nikkud').checked ? t : t.replace(/[\u0591-\u05C7]/g, ''); };
+const show = () => { $('#text').textContent = cur(); };
+$('#sample').onchange = show; $('#nikkud').onchange = show; show();
+$('#key').value = localStorage.getItem('gtts-key') || '';
+const kind = (n) => (n.match(/Chirp3-HD|Chirp-HD|Neural2|Wavenet|Standard|Studio|Polyglot/) || ['אחר'])[0];
+
+$('#load').onclick = async () => {
+  const key = $('#key').value.trim();
+  localStorage.setItem('gtts-key', key);
+  $('#status').textContent = 'טוען…';
+  const r = await fetch('https://texttospeech.googleapis.com/v1/voices?languageCode=he-IL', { headers: { 'X-Goog-Api-Key': key } });
+  const d = await r.json();
+  if (d.error) { $('#status').innerHTML = `<span class="err">${d.error.message}</span>`; return; }
+  const voices = d.voices.sort((a, b) => kind(a.name).localeCompare(kind(b.name)) || a.name.localeCompare(b.name));
+  $('#status').textContent = `${voices.length} קולות`;
+  $('#list').innerHTML = voices.map((v) => `<tr><td dir="ltr">${v.name}</td><td>${kind(v.name)}</td><td>${v.ssmlGender === 'FEMALE' ? 'אישה' : v.ssmlGender === 'MALE' ? 'גבר' : v.ssmlGender}</td>
+    <td><button data-v="${v.name}">השמע</button></td><td><audio controls></audio> <span class="note err"></span></td></tr>`).join('');
+  document.querySelectorAll('[data-v]').forEach((b) => b.onclick = () => speak(b));
+};
+
+async function speak(btn) {
+  const tr = btn.closest('tr'), audio = tr.querySelector('audio'), err = tr.querySelector('.err');
+  err.textContent = ''; btn.disabled = true;
+  const name = btn.dataset.v;
+  const body = { input: { text: cur() }, voice: { languageCode: 'he-IL', name }, audioConfig: { audioEncoding: 'MP3', speakingRate: +$('#rate').value } };
+  if (/Chirp/.test(name)) delete body.audioConfig.speakingRate;
+  try {
+    const r = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
+      method: 'POST', headers: { 'X-Goog-Api-Key': $('#key').value.trim(), 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await r.json();
+    if (d.error) throw new Error(d.error.message);
+    audio.src = 'data:audio/mp3;base64,' + d.audioContent; audio.play();
+  } catch (e) { err.textContent = e.message; }
+  btn.disabled = false;
+}
+</script>
+</body>
+</html>
