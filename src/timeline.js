@@ -273,7 +273,7 @@ function layoutLane() {
   items.sort((u, v) => Math.max(v.xa, v.xb) - Math.max(u.xa, u.xb)); // from the right (earliest)
   const rows = [];
   for (const it of items) {
-    const right = Math.max(it.xa, it.xb) + 6, left = Math.min(it.xa, it.xb) - 80;
+    const right = Math.max(it.xa, it.xb) + 6, left = Math.min(it.xa, it.xb) - (it.kind === 'wikidata' ? 190 : 90);
     let r = rows.findIndex((end) => end > right);
     if (r < 0) { rows.push(left); r = rows.length - 1; } else rows[r] = left;
     it.row = r;
@@ -417,8 +417,18 @@ function drawLane(dim) {
     }
     if (it.mismatch) { ctx.strokeStyle = '#e0605a'; ctx.lineWidth = 1.2; ctx.strokeRect(Math.min(xa, xb) - 6, y - 6.5, Math.abs(xa - xb) + 12, 13); }
     if (view.k > 0.85 || it === hoverItem || it.s === sel) {
-      ctx.fillStyle = faded ? '#8d887d' : '#d8d3c8'; ctx.textAlign = 'right';
-      ctx.fillText(bare(it.s.l), Math.min(xa, xb) - 8, y + 3.5);
+      // name + the years the line stands for; if the line's end is off screen, the label rides on the
+      // visible part of the line so every line on screen says whose it is
+      const yrs = it.kind === 'wikidata' ? ` · \u2066${it.y0 != null ? yr(it.y0) : '?'}–${it.y1 != null ? yr(it.y1) : '?'}\u2069 (ויקידאטה)` : '';
+      const label = bare(it.s.l) + yrs, w = ctx.measureText(label).width;
+      let lx = Math.min(xa, xb) - 8;
+      if (lx - w < 0) {
+        const segR = Math.min(Math.max(xa, xb), cw - 6);
+        lx = Math.min(segR, Math.max(w + 6, Math.min(xa, xb) - 8));
+        if (lx - w > Math.min(xa, xb) - 8 || it.kind !== 'hyman') { ctx.fillStyle = '#0b0b0a'; ctx.fillRect(lx - w - 4, y - 7, w + 8, 14); }
+      }
+      ctx.fillStyle = faded ? '#8d887d' : '#d8d3c8'; ctx.textAlign = 'right'; ctx.direction = 'rtl';
+      ctx.fillText(label, lx, y + 3.5);
     }
     if (it === hoverItem || it.s === sel || it.s === hover) {
       const n = it.s._n;
