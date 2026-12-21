@@ -176,7 +176,7 @@ function customPath(path, ctx) {
 
 // Build the whole timeline for a scene.
 // Returns {duration, beats:[{beat,t0,t1}], tracks:{id:[seg]}, rakeStart, rakeEnd}.
-export function compile(scene, { grammar, paths, radii, homes: homes0, parks, visible, returnHome = true }) {
+export function compile(scene, { grammar, paths, radii, homes: homes0, parks, visible, returnHome = true, rake = false }) {
   const homes = { ...homes0 };
   const R = scene.board.radius_mm;
   const kinds = Object.fromEntries(scene.voices.map((v) => [v.id, v.kind]));
@@ -245,11 +245,17 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
     }
     t += D + (back ? 1.1 : 0.4);
   }
-  // Between acts the balls gather at the rim, then the rake renews the sand.
-  for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
-  const rakeStart = t + 2.6;
-  const rakeEnd = rakeStart + 4;
-  const timeline = { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };
+  // By default the act ends on the finished board: balls in place, every trace and line
+  // kept, so the whole score can be read. Optionally (installation mode) the balls gather
+  // at the rim and the rake renews the sand.
+  let timeline;
+  if (rake) {
+    for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
+    const rakeStart = t + 2.6, rakeEnd = rakeStart + 4;
+    timeline = { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };
+  } else {
+    timeline = { duration: t + 1.5, beats, tracks, rakeStart: Infinity, rakeEnd: Infinity, end: t, parks };
+  }
   const solid = scene.voices.filter((v) => visible[v.id] && v.kind !== 'text').map((v) => v.id);
   bakeCollisions(timeline, solid, radii, R);
   return timeline;
@@ -340,6 +346,7 @@ function plannedAt(timeline, id, t) {
 export function isPresent(timeline, id, t) {
   const segs = timeline.tracks[id];
   if (!segs.length || t < segs[0].t0) return false;
+  if (timeline.end != null) return true; // no outro: once on the board, a voice stays
   return t < segs[segs.length - 1].t1;
 }
 

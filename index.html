@@ -16,13 +16,16 @@
       <select id="scene-select" aria-label="סצנה"></select>
     </header>
     <nav id="tabs">
-      <button data-tab="beats" class="on">סצנה</button>
+      <button data-tab="legend" class="on">מקרא</button>
+      <button data-tab="beats">סצנה</button>
       <button data-tab="voices">קולות</button>
       <button data-tab="grammar">דקדוק</button>
       <button data-tab="paths">מסלולים</button>
     </nav>
 
-    <section id="tab-beats" class="tab on">
+    <section id="tab-legend" class="tab on"><div id="legend"></div></section>
+
+    <section id="tab-beats" class="tab">
       <ol id="beat-list"></ol>
       <div class="row">
         <button id="export-scene">ייצוא סצנה</button>
@@ -41,6 +44,7 @@
     <section id="tab-grammar" class="tab">
       <p class="note">כל תפקיד שיח ממופה לתבנית תנועה או למסלול שמור. תפקיד שאינו ברשימה יורש מההורה שלו (probe.attack.objection יורש מ־probe.attack).</p>
       <label class="check"><input id="return-home" type="checkbox" checked> חזרה למקום אחרי כל פעימה (רק הכרעה משנה מקום)</label>
+      <label class="check"><input id="rake" type="checkbox"> מגרפה בסוף המערכה (מצב מיצב; כבוי: הלוח נשאר עם כל העקבות והקווים)</label>
       <table id="grammar-table"></table>
       <div class="row">
         <button id="reset-grammar" class="quiet">חזרה לברירת המחדל</button>

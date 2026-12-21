@@ -163,15 +163,16 @@ export class Board {
       for (const b of tl.beats) {
         if (b.t0 > t) break;
         const isCur = b === cur && t <= b.t1 + 0.4;
-        if (!isCur && !this.opts.history) continue;
+        if (!isCur && !this.opts.history && t < (tl.end ?? Infinity)) continue;
         const prog = isCur ? Math.min(1, (t - b.t0) / 0.8) : 1;
-        const alpha = isCur ? 0.75 * prog : 0.1;
+        const alpha = isCur ? 0.75 * prog : t >= (tl.end ?? Infinity) ? 0.38 : 0.1; // at the end: the whole diagram
         for (const id of b.beat.to || []) {
           if (!this.visible[id] || !this.visible[b.beat.speaker]) continue;
           // In the dispute reading a ruling ends on the dispute itself, not on a person.
           const end = this.layoutInfo?.disputeCenter && b.beat.role === 'align.rules_like' ? this.layoutInfo.disputeCenter : pos[id];
           const undone = b.beat.role === 'align.rules_like' && tl.beats.find((x) => x.overturns === b.beat.speaker && x.t0 > b.t0 && x.t0 <= t);
-          this.link(pos[b.beat.speaker], end, undone ? alpha * 0.6 : alpha, isCur ? prog : 1, undone ? 'implicit' : b.beat.stance);
+          const dim = this.focus && b.beat.speaker !== this.focus && id !== this.focus ? 0.2 : 1;
+          this.link(pos[b.beat.speaker], end, (undone ? alpha * 0.6 : alpha) * dim, isCur ? prog : 1, undone ? 'implicit' : b.beat.stance);
           if (undone) this.cross(pos[b.beat.speaker], end);
         }
       }
@@ -184,7 +185,7 @@ export class Board {
       const r = this.radii[v.id] * scale;
       const here = v.kind === 'text' ? t >= (tl.tracks[v.id][0]?.t0 ?? Infinity) && t < tl.rakeStart : isPresent(tl, v.id, t);
       const speaking = cur && t <= cur.t1 && cur.beat.speaker === v.id;
-      ctx.globalAlpha = here ? 1 : 0.28;
+      ctx.globalAlpha = (here ? 1 : 0.28) * (this.focus && this.focus !== v.id ? 0.3 : 1);
       if (v.kind !== 'text') {
         ctx.beginPath(); ctx.arc(p.x + r * 0.18, p.y + r * 0.22, r * 1.02, 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fill();

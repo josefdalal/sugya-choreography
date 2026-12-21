@@ -3,6 +3,7 @@ import { Sound } from './audio.js';
 import { PathEditor } from './editor.js';
 import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
 import { layout, MODES } from './layout.js';
+import { renderLegend } from './legend.js';
 import { computeSizes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
 
 const $ = (s) => document.querySelector(s);
@@ -25,6 +26,7 @@ const state = Object.assign({
   hidden: {},
   mode: 'time',
   returnHome: true,
+  rake: false,
 }, loadStore());
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} };
 
@@ -51,7 +53,7 @@ function rebuild(keepTime = true) {
   visible = Object.fromEntries(scene.voices.map((v) => [v.id, !hidden[v.id]]));
   radii = computeSizes(scene, state.sizeCfg);
   const lay = layout(scene, state.mode, radii);
-  timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes: lay.homes, parks: lay.parks, visible, returnHome: state.returnHome });
+  timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes: lay.homes, parks: lay.parks, visible, returnHome: state.returnHome, rake: state.rake });
   board.layoutInfo = lay;
   renderMode();
   board.visible = visible;
@@ -61,7 +63,7 @@ function rebuild(keepTime = true) {
   if (!keepTime) t = 0;
   t = Math.min(t, timeline.duration);
   board.rebuildTrails(t);
-  renderBeats(); renderVoices(); renderGrammar(); renderPaths();
+  renderBeats(); renderVoices(); renderGrammar(); renderPaths(); renderKey();
 }
 
 function selectScene(id) {
@@ -148,6 +150,14 @@ function highlightBeat() {
     $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : '';
     $('#cap-text').textContent = '';
   }
+}
+
+// ---------- legend tab
+function renderKey() {
+  renderLegend($('#legend'), {
+    scene, grammar: state.grammar, hues: board.hues, focus: board.focus,
+    onFocus: (id) => { board.focus = board.focus === id ? null : id; renderKey(); },
+  });
 }
 
 // ---------- voices tab
@@ -262,6 +272,7 @@ document.querySelectorAll('#modes button').forEach((b) => b.addEventListener('cl
   state.mode = b.dataset.mode; save(); rebuild();
 }));
 $('#desc-toggle').addEventListener('click', () => $('#desc').classList.toggle('closed'));
+$('#rake').addEventListener('change', (e) => { state.rake = e.target.checked; save(); rebuild(); });
 $('#return-home').addEventListener('change', (e) => { state.returnHome = e.target.checked; save(); rebuild(); });
 
 // ---------- tabs, layers, transport
@@ -312,6 +323,7 @@ function frame(now) {
 scenes = await loadScenes();
 $('#scene-select').innerHTML = scenes.map((s) => `<option value="${s.id}">${s.title}</option>`).join('');
 $('#return-home').checked = state.returnHome !== false;
+$('#rake').checked = !!state.rake;
 selectScene(scenes[0].id);
 window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state, sound };
 requestAnimationFrame(frame);
