@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ציר הזמן של החכמים</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/views.css">
+</head>
+<body>
+<nav class="views"><a href="index.html">לוח הסצנה</a><a href="entity.html">ישות: בת קול</a><a href="atlas.html">אטלס הסיומות</a><a href="timeline.html" class="on">ציר הזמן</a></nav>
+<div id="tl">
+  <section id="tl-stage">
+    <canvas id="tl-board"></canvas>
+    <div id="tl-tip" hidden></div>
+    <div id="tl-ctl">
+      <input type="text" id="tl-search" placeholder="חיפוש שם או כינוי" autocomplete="off">
+      <label>צבע <select id="tl-color">
+        <option value="region">אזור (הערת ווקסמן)</option>
+        <option value="type">תנא / אמורא</option>
+        <option value="bio">ביוגרפיה של היימן</option>
+        <option value="dated">תאריך מתועד</option>
+      </select></label>
+      <label>גודל <select id="tl-size">
+        <option value="degree">קשרים בגרף של ווקסמן</option>
+        <option value="uniform">אחיד</option>
+      </select></label>
+      <label class="check"><input type="checkbox" id="tl-years" checked> שנים משוערות (ספריא)</label>
+      <label class="check"><input type="checkbox" id="tl-links" checked> קשרים של הנבחר</label>
+      <button class="quiet" id="tl-reset">מבט מלא</button>
+    </div>
+  </section>
+  <aside id="tl-side"></aside>
+</div>
+<script type="module" src="src/timeline.js"></script>
+</body>
+</html>
