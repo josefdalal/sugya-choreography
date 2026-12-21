@@ -40,6 +40,7 @@
 
     <section id="tab-grammar" class="tab">
       <p class="note">כל תפקיד שיח ממופה לתבנית תנועה או למסלול שמור. תפקיד שאינו ברשימה יורש מההורה שלו (probe.attack.objection יורש מ־probe.attack).</p>
+      <label class="check"><input id="return-home" type="checkbox" checked> חזרה למקום אחרי כל פעימה (רק הכרעה משנה מקום)</label>
       <table id="grammar-table"></table>
       <div class="row">
         <button id="reset-grammar" class="quiet">חזרה לברירת המחדל</button>
@@ -90,6 +91,19 @@
       </select>
       <button id="sound-test" class="quiet">בדיקת סאונד</button>
       <span id="sound-status" class="note"></span>
+    </div>
+    <div id="desc">
+      <div id="modes" role="group" aria-label="קריאת הלוח">
+        <button data-mode="time">זמן</button>
+        <button data-mode="network">רשת</button>
+        <button data-mode="dispute">מחלוקת</button>
+        <button id="desc-toggle" class="quiet" aria-label="הצג או הסתר תיאור">–</button>
+      </div>
+      <div id="desc-content">
+        <h2 id="desc-title"></h2>
+        <div id="desc-body"></div>
+        <p id="desc-cite"></p>
+      </div>
     </div>
     <div id="caption">
       <div id="cap-meta"></div>

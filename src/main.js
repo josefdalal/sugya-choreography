@@ -2,7 +2,8 @@ import { Board } from './board.js';
 import { Sound } from './audio.js';
 import { PathEditor } from './editor.js';
 import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
-import { computeSizes, computeHomes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
+import { layout, MODES } from './layout.js';
+import { computeSizes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
 
 const $ = (s) => document.querySelector(s);
 const STORE = 'sugya-choreography:v2';
@@ -22,6 +23,8 @@ const state = Object.assign({
   paths: [],
   edits: {},
   hidden: {},
+  mode: 'time',
+  returnHome: true,
 }, loadStore());
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} };
 
@@ -47,8 +50,10 @@ function rebuild(keepTime = true) {
   const hidden = state.hidden[base.id] || {};
   visible = Object.fromEntries(scene.voices.map((v) => [v.id, !hidden[v.id]]));
   radii = computeSizes(scene, state.sizeCfg);
-  const { homes, parks } = computeHomes(scene);
-  timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes, parks, visible });
+  const lay = layout(scene, state.mode, radii);
+  timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes: lay.homes, parks: lay.parks, visible, returnHome: state.returnHome });
+  board.layoutInfo = lay;
+  renderMode();
   board.visible = visible;
   sound.setScene(scene);
   board.setScene(scene, timeline, radii);
@@ -244,6 +249,20 @@ $('#import-lib').addEventListener('change', async (e) => {
 $('#export-scene').addEventListener('click', () => download(base.id + '.json', scene));
 $('#reset-edits').addEventListener('click', () => { delete state.edits[base.id]; delete state.hidden[base.id]; save(); rebuild(); });
 
+// ---------- reading mode + description panel
+function renderMode() {
+  const m = MODES[state.mode];
+  document.querySelectorAll('#modes button').forEach((b) => b.classList.toggle('on', b.dataset.mode === state.mode));
+  $('#desc-title').textContent = m.title;
+  $('#desc-body').innerHTML = m.text.map((p) => `<p>${esc(p)}</p>`).join('');
+  $('#desc-cite').textContent = m.cite;
+}
+document.querySelectorAll('#modes button').forEach((b) => b.addEventListener('click', () => {
+  state.mode = b.dataset.mode; save(); rebuild();
+}));
+$('#desc-toggle').addEventListener('click', () => $('#desc').classList.toggle('closed'));
+$('#return-home').addEventListener('change', (e) => { state.returnHome = e.target.checked; save(); rebuild(); });
+
 // ---------- tabs, layers, transport
 document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
   document.querySelectorAll('#tabs button').forEach((x) => x.classList.toggle('on', x === b));
@@ -291,6 +310,7 @@ function frame(now) {
 // ---------- start
 scenes = await loadScenes();
 $('#scene-select').innerHTML = scenes.map((s) => `<option value="${s.id}">${s.title}</option>`).join('');
+$('#return-home').checked = state.returnHome !== false;
 selectScene(scenes[0].id);
 window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state, sound };
 requestAnimationFrame(frame);

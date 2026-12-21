@@ -10,7 +10,7 @@ girsology_resources*.zip
 ~$*
 *.zip
 girsology/
-vendor/
+/vendor/
 external/
 **/girsology_resources/
 

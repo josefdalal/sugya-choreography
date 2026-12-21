@@ -152,6 +152,7 @@ export class Board {
     ctx.drawImage(this.trail, c.x - Rs, c.y - Rs, Rs * 2, Rs * 2);
     ctx.restore();
 
+    this.drawGuides();
     const tl = this.timeline;
     const cur = beatAt(tl, t);
     const pos = {};
@@ -167,7 +168,9 @@ export class Board {
         const alpha = isCur ? 0.75 * prog : 0.1;
         for (const id of b.beat.to || []) {
           if (!this.visible[id] || !this.visible[b.beat.speaker]) continue;
-          this.link(pos[b.beat.speaker], pos[id], alpha, isCur ? prog : 1, b.beat.stance);
+          // In the dispute reading a ruling ends on the dispute itself, not on a person.
+          const end = this.layoutInfo?.disputeCenter && b.beat.role === 'align.rules_like' ? this.layoutInfo.disputeCenter : pos[id];
+          this.link(pos[b.beat.speaker], end, alpha, isCur ? prog : 1, b.beat.stance);
         }
       }
     }
@@ -210,6 +213,35 @@ export class Board {
     }
 
     if (this.overlay) this.overlay(ctx, (p) => this.toScreen(p), this);
+  }
+
+  drawGuides() {
+    const g = this.layoutInfo?.guides || [];
+    const { ctx } = this, d = this.dpr;
+    ctx.save();
+    ctx.font = `${11 * d}px system-ui, "Segoe UI", Arial, sans-serif`;
+    ctx.fillStyle = 'rgba(255,255,255,0.32)';
+    ctx.textAlign = 'center';
+    for (const x of g) {
+      if (x.type === 'ring') {
+        const c = this.toScreen({ x: 0, y: 0 });
+        ctx.strokeStyle = 'rgba(255,255,255,0.09)'; ctx.lineWidth = d; ctx.setLineDash([2 * d, 6 * d]);
+        ctx.beginPath(); ctx.arc(c.x, c.y, x.r * this.scale, 0, Math.PI * 2); ctx.stroke();
+        ctx.setLineDash([]);
+        const p = this.toScreen({ x: 0, y: x.r });
+        ctx.fillText(x.label, p.x, p.y - 4 * d);
+      } else if (x.type === 'axis') {
+        const a = this.toScreen(x.a), b = this.toScreen(x.b);
+        ctx.strokeStyle = 'rgba(255,255,255,0.1)'; ctx.lineWidth = d;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      } else if (x.type === 'dispute') {
+        const p = this.toScreen(x.p);
+        ctx.strokeStyle = 'rgba(255,236,205,0.5)'; ctx.lineWidth = d; ctx.setLineDash([3 * d, 3 * d]);
+        ctx.beginPath(); ctx.arc(p.x, p.y, 16 * d, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+        ctx.fillText(x.label, p.x, p.y + 32 * d);
+      }
+    }
+    ctx.restore();
   }
 
   // Stance sets the line: direct address and editorial solid, reported dashed, implicit dotted.

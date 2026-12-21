@@ -79,3 +79,14 @@ td small { display: block; color: #6d685e; font-size: 11px; direction: ltr; text
   #app { grid-template-columns: 1fr; grid-template-rows: 60vh 1fr; }
   #stage { order: -1; }
 }
+
+#desc { position: absolute; top: 52px; inset-inline-end: 16px; width: 310px; background: rgba(19,19,18,0.88); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px 12px; backdrop-filter: blur(4px); }
+#modes { display: flex; gap: 6px; }
+#modes button { flex: 1; font-size: 13px; padding: 5px 8px; }
+#modes button.on { background: var(--text); color: var(--bg); border-color: var(--text); }
+#modes #desc-toggle { flex: 0 0 auto; }
+#desc h2 { font-size: 15px; font-weight: 600; margin: 12px 0 6px; }
+#desc-body p { font-size: 13px; line-height: 1.6; color: #cfc9bd; margin: 0 0 8px; }
+#desc-cite { font-size: 11px; color: var(--muted); margin: 6px 0 0; line-height: 1.5; }
+#desc.closed #desc-content { display: none; }
+@media (max-width: 1100px) { #desc { width: 240px; } }

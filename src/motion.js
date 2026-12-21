@@ -176,7 +176,8 @@ function customPath(path, ctx) {
 
 // Build the whole timeline for a scene.
 // Returns {duration, beats:[{beat,t0,t1}], tracks:{id:[seg]}, rakeStart, rakeEnd}.
-export function compile(scene, { grammar, paths, radii, homes, parks, visible }) {
+export function compile(scene, { grammar, paths, radii, homes: homes0, parks, visible, returnHome = true }) {
+  const homes = { ...homes0 };
   const R = scene.board.radius_mm;
   const kinds = Object.fromEntries(scene.voices.map((v) => [v.id, v.kind]));
   const pos = {}; const present = new Set();
@@ -209,13 +210,28 @@ export function compile(scene, { grammar, paths, radii, homes, parks, visible })
       const p = paths.find((x) => x.id === motion.slice(5));
       moves = p ? customPath(p, ctx) : tpl('pulse', ctx);
     } else moves = tpl(motion, ctx);
+    const moved = new Set();
     for (const m of moves) {
       if (!visible[m.id] || !present.has(m.id)) continue;
       if (kinds[m.id] === 'text') continue; // written sources stay fixed
       push(m.id, m.pts, t + m.from * D, t + m.to * D, m.smooth);
+      moved.add(m.id);
     }
     beats.push({ beat, t0: t, t1: t + D, motion });
-    t += D + 0.4;
+    // An outcome changes where a voice stands from now on (the side that was ruled for
+    // moves in); every other move is a gesture, and the ball goes back to its place,
+    // so that place keeps its meaning.
+    const settles = ['ruling', 'both', 'consensus'].includes(motion) ? (to.length ? to : [beat.speaker]) : [];
+    for (const id of settles) if (moved.has(id)) homes[id] = pos[id];
+    let back = false;
+    if (returnHome) {
+      for (const id of moved) {
+        if (settles.includes(id) || dist(pos[id], homes[id]) < 15) continue;
+        push(id, [pos[id], homes[id]], t + D, t + D + 0.9, false);
+        back = true;
+      }
+    }
+    t += D + (back ? 1.1 : 0.4);
   }
   // Between acts the balls gather at the rim, then the rake renews the sand.
   for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
