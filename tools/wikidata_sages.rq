@@ -1,0 +1,9 @@
+SELECT DISTINCT ?item WHERE {
+  { ?item wdt:P106 ?o . VALUES ?o { wd:Q474035 wd:Q975574 wd:Q55649849 } }
+  UNION
+  { ?item wdt:P106 wd:Q133485 ; wdt:P570 ?d . FILTER(YEAR(?d) < 600) }
+  UNION
+  { ?item wdt:P106 wd:Q133485 ; wdt:P569 ?b . FILTER(YEAR(?b) < 550) }
+  UNION
+  { ?item wdt:P2348 ?tp . VALUES ?tp { wd:Q1477960 } }
+}

@@ -87,3 +87,10 @@ ul.rel .other { color: #b9b3a6; }
 #tl-side summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
 #tl-side pre { white-space: pre-wrap; direction: ltr; text-align: left; font-size: 10.5px; color: #a9a397; background: #0e0e0d; padding: 8px; border-radius: 4px; max-height: 360px; overflow: auto; }
 @media (max-width: 1100px) { #tl { grid-template-columns: 1fr; grid-template-rows: 72vh auto; } }
+#tl-tip .hy { color: #ffb29a; } #tl-tip .wd { color: #a6dcef; } #tl-tip .bad, #tl-side .bad { color: #f09088; }
+#tl-side .ok { color: #8fd8a8; }
+#tl-side .xs { font-size: 12.5px; line-height: 1.6; padding: 7px 0 8px; border-bottom: 1px solid var(--line); }
+#tl-side .xs.weak { opacity: .6; }
+.sw.dia { background: #ff8a6a; border-radius: 1px; transform: rotate(45deg); width: 8px; height: 8px; }
+.sw.bar { background: #7fc6e0; height: 3px; border-radius: 0; vertical-align: 2px; }
+.sw.box { background: none; border: 1px solid #e0605a; border-radius: 0; }
