@@ -42,6 +42,7 @@ label.check { display: flex; align-items: center; gap: 6px; }
 #beat-list .who { color: var(--text); }
 #beat-list .role { color: var(--muted); font-size: 12px; }
 #beat-list .gloss { color: #b9b3a6; margin-top: 3px; }
+#beat-list .about { color: #6d685e; font-size: 11px; direction: ltr; text-align: right; margin-top: 2px; }
 #beat-list .manual::after { content: " · קידוד ידני"; color: #6d685e; font-size: 11px; }
 #beat-list .edit { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
 #beat-list .edit select { font-size: 12px; padding: 4px 6px; }

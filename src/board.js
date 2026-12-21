@@ -166,7 +166,7 @@ export class Board {
         const alpha = isCur ? 0.75 * prog : 0.1;
         for (const id of b.beat.to || []) {
           if (!this.visible[id] || !this.visible[b.beat.speaker]) continue;
-          this.link(pos[b.beat.speaker], pos[id], alpha, isCur ? prog : 1);
+          this.link(pos[b.beat.speaker], pos[id], alpha, isCur ? prog : 1, b.beat.stance);
         }
       }
     }
@@ -176,12 +176,18 @@ export class Board {
       if (!this.visible[v.id]) continue;
       const p = this.toScreen(pos[v.id]);
       const r = this.radii[v.id] * scale;
-      const here = isPresent(tl, v.id, t);
+      const here = v.kind === 'text' ? t >= (tl.tracks[v.id][0]?.t0 ?? Infinity) && t < tl.rakeStart : isPresent(tl, v.id, t);
       const speaking = cur && t <= cur.t1 && cur.beat.speaker === v.id;
       ctx.globalAlpha = here ? 1 : 0.28;
-      ctx.beginPath(); ctx.arc(p.x + r * 0.18, p.y + r * 0.22, r * 1.02, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fill();
-      if (v.kind === 'heavenly') {
+      if (v.kind !== 'text') {
+        ctx.beginPath(); ctx.arc(p.x + r * 0.18, p.y + r * 0.22, r * 1.02, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(0,0,0,0.55)'; ctx.fill();
+      }
+      if (v.kind === 'text') {
+        const h = Math.max(4 * this.dpr, r);
+        ctx.strokeStyle = '#f3efe6'; ctx.lineWidth = 1 * this.dpr;
+        ctx.strokeRect(p.x - h, p.y - h, h * 2, h * 2);
+      } else if (v.kind === 'heavenly') {
         ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
         ctx.strokeStyle = '#f3efe6'; ctx.lineWidth = Math.max(1.5, r * 0.12); ctx.stroke();
       } else {
@@ -205,13 +211,17 @@ export class Board {
     if (this.overlay) this.overlay(ctx, (p) => this.toScreen(p), this);
   }
 
-  link(a, b, alpha, prog) {
+  // Stance sets the line: direct address and editorial solid, reported dashed, implicit dotted.
+  link(a, b, alpha, prog, stance) {
     const { ctx } = this;
     const A = this.toScreen(a), B = this.toScreen(b);
     const M = bentMid(A, B, 0.18);
+    const d = this.dpr;
     ctx.save();
     ctx.strokeStyle = `rgba(255,236,205,${alpha})`;
-    ctx.lineWidth = 1 * this.dpr;
+    ctx.lineWidth = (stance === 'direct_address' ? 1.6 : 1) * d;
+    if (stance === 'reported') ctx.setLineDash([6 * d, 5 * d]);
+    if (stance === 'implicit') ctx.setLineDash([1.5 * d, 4 * d]);
     ctx.beginPath();
     const N = 28;
     for (let i = 0; i <= N * prog; i++) {

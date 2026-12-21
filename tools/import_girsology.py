@@ -1,14 +1,22 @@
 #!/usr/bin/env python3
-"""Build a scene file for the board from a LOCAL copy of girsology_resources.
+"""Build a scene for the board from a LOCAL copy of girsology_resources.
 
 The site never connects to the girsology repository. This script reads a copy
-that the researcher downloaded and writes a derived scene in our own format.
+that the researcher downloaded (or the needed files extracted from the zip)
+and writes a derived scene in our own format.
+
+Each beat is one interaction edge from Waxman's "mi va-mi" layer
+(main/<masechet>/interactions/<sugyaId>.json): agent -> patient, predicate,
+stance and certainty. Era and generation come from the name markers in
+main/<masechet>/<daf>/core_daf.json.
 
 Usage:
-  python3 tools/import_girsology.py --root PATH/TO/girsology_resources \
-      --masechet eruvin --daf 13b --from 15 --to 28 \
-      --overrides tools/overrides/eruvin-13b-elu-veelu.json \
+  python3 tools/import_girsology.py --root girsology_resources/girsology_resources-main \
+      --masechet eruvin --sugya eruvin.sugya025 --from-seg 13b.10 --to-seg 13b.14 \
+      --id eruvin-13b-elu-veelu --title "אלו ואלו – עירובין יג ע\"ב" \
       --out data/scenes/eruvin-13b-elu-veelu.json
+
+Segment ids are Waxman's (eruvin.13b.10 = the tenth segment of 13b).
 """
 import argparse
 import html
@@ -23,11 +31,11 @@ ATTR = re.compile(r'([a-z-]+)="([^"]*)"')
 NIKKUD = re.compile(r"[\u0591-\u05C7]")
 
 
-def daf_dir(root, masechet, daf):
-    for cand in (root / "main" / masechet / daf, root / masechet / daf):
-        if cand.exists():
-            return cand
-    raise SystemExit(f"Not found: {masechet}/{daf} under {root}")
+def norm_name(s):
+    s = NIKKUD.sub("", s or "").replace("׳", "'").strip()
+    s = re.sub(r"^ר' ", "רבי ", s)
+    s = re.sub(r"^רב' ", "רב ", s)
+    return re.sub(r"\s+", " ", s)
 
 
 def parse_generation(title):
@@ -35,112 +43,122 @@ def parse_generation(title):
     return ORDINALS.get(m.group(1).lower()) if m else None
 
 
-def voices_by_segment(core):
-    """Map segment id -> list of voices named in that segment."""
+def authorities(core_paths):
+    """name (normalised Hebrew) -> authority record, from the name markers of the dafs."""
     out = {}
-    for line in core.get("gemara", []):
-        for m in MARKER.finditer(line.get("text", "")):
-            a = dict(ATTR.findall(m.group(1)))
-            if "data-authority-id" not in a:
-                continue
-            v = {
-                "id": "a" + a["data-authority-id"],
-                "name_he": NIKKUD.sub("", html.unescape(a.get("data-name-he", ""))),
-                "name_en": html.unescape(a.get("data-full-name", "")),
-                "era": a.get("data-sage-type", "other"),
-                "generation": parse_generation(a.get("title", "")),
-                "authorityId": int(a["data-authority-id"]),
-                "kind": "sage",
-                "coding": "girsology",
-            }
-            for seg in line.get("segment_ids", []):
-                out.setdefault(seg, {})[v["id"]] = v
+    for p in core_paths:
+        core = json.loads(p.read_text("utf-8"))
+        for line in core.get("gemara", []):
+            for m in MARKER.finditer(line.get("text", "")):
+                a = dict(ATTR.findall(m.group(1)))
+                if "data-authority-id" not in a:
+                    continue
+                name = norm_name(html.unescape(a.get("data-name-he", "")))
+                out.setdefault(name, {
+                    "authorityId": int(a["data-authority-id"]),
+                    "name_en": html.unescape(a.get("data-full-name", "")),
+                    "era": a.get("data-sage-type", "other"),
+                    "generation": parse_generation(a.get("title", "")),
+                })
     return out
+
+
+def seg_key(seg_id):
+    """'eruvin.13b.10' -> (13, 1, 10) for ordering and range checks."""
+    _, daf, n = seg_id.rsplit(".", 2)
+    return (int(daf[:-1]), 0 if daf.endswith("a") else 1, int(n))
+
+
+def voice_for(party, ptype, auth):
+    if party == "stam:gemara":
+        return {"id": "stam", "name_he": "סתמא דגמרא", "era": "stam", "kind": "anonymous"}
+    if party.startswith("text:"):
+        name = party[5:]
+        return {"id": "t_" + name.replace(" ", "_").replace(":", "_"), "name_he": name, "era": "text", "kind": "text"}
+    if party.startswith("unnamed:"):
+        name = party[8:]
+        kind = "heavenly" if "בת קול" in name else "unnamed"
+        return {"id": "u_" + name.replace(" ", "_"), "name_he": name, "era": "other", "kind": kind}
+    a = auth.get(norm_name(party))
+    v = {"id": "a%d" % a["authorityId"] if a else "p_" + party.replace(" ", "_"),
+         "name_he": party.replace("ר׳ ", "רבי "), "kind": "group" if ptype == "group" else "sage",
+         "era": a["era"] if a else "other"}
+    if a:
+        v.update({"authorityId": a["authorityId"], "name_en": a["name_en"], "generation": a["generation"]})
+    return v
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", required=True, type=Path)
+    ap.add_argument("--root", required=True, type=Path, help="folder that contains main/")
     ap.add_argument("--masechet", required=True)
-    ap.add_argument("--daf", required=True)
-    ap.add_argument("--from", dest="first", type=int, required=True)
-    ap.add_argument("--to", dest="last", type=int, required=True)
-    ap.add_argument("--overrides", type=Path)
+    ap.add_argument("--sugya", required=True)
+    ap.add_argument("--from-seg", required=True, help="e.g. 13b.10")
+    ap.add_argument("--to-seg", required=True, help="e.g. 13b.14")
+    ap.add_argument("--id", required=True)
+    ap.add_argument("--title", required=True)
     ap.add_argument("--out", required=True, type=Path)
-    args = ap.parse_args()
+    a = ap.parse_args()
 
-    d = daf_dir(args.root, args.masechet, args.daf)
-    core = json.loads((d / "core_daf.json").read_text("utf-8"))
-    roles = json.loads((d / "discourse_roles.json").read_text("utf-8"))
-    flow_path = d / "discourse_flow.json"
-    flow = json.loads(flow_path.read_text("utf-8")) if flow_path.exists() else {"units": []}
-    ov = json.loads(args.overrides.read_text("utf-8")) if args.overrides else {}
+    base = a.root / "main" / a.masechet
+    sug = json.loads((base / "interactions" / f"{a.sugya}.json").read_text("utf-8"))
+    lo = seg_key(f"{a.masechet}.{a.from_seg}")
+    hi = seg_key(f"{a.masechet}.{a.to_seg}")
+    in_range = lambda sid: lo <= seg_key(sid) <= hi
 
-    by_seg = voices_by_segment(core)
-    sentences = [s for s in roles["sentences"] if args.first <= s["id"] <= args.last]
-    sent_by_id = {s["id"]: s for s in sentences}
+    segs = {s["id"]: s for s in sug["segments"] if in_range(s["id"])}
+    dafs = sorted({s["daf"] for s in segs.values()})
+    auth = authorities([base / d / "core_daf.json" for d in dafs if (base / d / "core_daf.json").exists()])
+    ptypes = {p["id"]: p["type"] for p in sug.get("parties", [])}
+    moves = {}
+    for m in sug.get("moves", []):
+        moves.setdefault((m["segmentId"], m["actor"]), m["role"])
 
-    voices = {}
-    for s in sentences:
-        for sp in s["spans"]:
-            voices.update(by_seg.get(sp["seg"], {}))
-    for v in ov.get("voices", []):
-        voices[v["id"]] = {**voices.get(v["id"], {}), **v,
-                           "coding": voices.get(v["id"], {}).get("coding", "manual")}
-    for vid in ov.get("dropVoices", []):
-        voices.pop(vid, None)
-
-    beats = []
-    for s in sentences:
-        text = " ".join(sp["text"] for sp in s["spans"])
-        specs = ov.get("beats", {}).get(str(s["id"]))
-        if not specs:
-            specs = [{"speaker": "stam", "to": []}]
-            coding = "girsology"
-        else:
-            coding = "manual"
-        for i, spec in enumerate(specs):
-            beats.append({
-                "id": f"s{s['id']}" + (chr(97 + i) if len(specs) > 1 else ""),
-                "sentence": s["id"],
-                "role": spec.get("role", s["role"]),
-                "sourceRole": s["role"],
-                "roleConfidence": s.get("conf"),
-                "speaker": spec.get("speaker", "stam"),
-                "to": spec.get("to", []),
-                "text": spec.get("text", text),
-                "gloss": spec.get("gloss", ""),
-                "coding": coding,
-            })
-
-    links = []
-    for unit in flow.get("units", []):
-        for e in unit.get("edges", []):
-            if e["source"] in sent_by_id and e["target"] in sent_by_id:
-                links.append({"from": f"s{e['source']}", "to": f"s{e['target']}",
-                              "type": e["type"], "coding": "girsology"})
-    links += ov.get("links", [])
+    voices, beats = {}, []
+    for i, e in enumerate(sug["edges"]):
+        sids = [s for s in e.get("segmentIds", []) if s in segs]
+        if not sids:
+            continue
+        sid = sids[-1]
+        ids = []
+        for party in (e["agent"], e["patient"]):
+            v = voice_for(party, ptypes.get(party), auth)
+            voices.setdefault(v["id"], v)
+            ids.append(v["id"])
+        beats.append({
+            "id": f"e{i}",
+            "segment": sid,
+            "role": e["predicate"],
+            "stance": e.get("stance"),
+            "certainty": e.get("certainty"),
+            "moveRole": moves.get((sid, e["agent"])),
+            "speaker": ids[0],
+            "to": [ids[1]] if ids[1] != ids[0] else [],
+            "cue": e.get("cueHe", ""),
+            "about": e.get("about", ""),
+            "text": segs[sid]["he"],
+            "coding": "girsology",
+        })
 
     scene = {
-        "format": "sugya-choreography/scene@1",
-        "id": ov.get("id", f"{args.masechet}-{args.daf}-{args.first}-{args.last}"),
-        "title": ov.get("title", f"{args.masechet} {args.daf}"),
+        "format": "sugya-choreography/scene@2",
+        "id": a.id,
+        "title": a.title,
         "source": {
-            "masechet": args.masechet, "daf": args.daf,
-            "sentences": [args.first, args.last],
-            "credit": "Discourse roles and name references: Girsology, Prof. Yehoshua (Josh) Waxman. "
-                      "Role labels are machine-generated and not human-reviewed at source. "
-                      "Speaker/addressee coding marked 'manual' is ours and provisional.",
-            "url": f"https://www.girsology.com/{args.masechet}/{args.daf}",
+            "masechet": a.masechet, "sugya": a.sugya, "segments": [a.from_seg, a.to_seg],
+            "drivingQuestion": sug.get("drivingQuestion"), "outcome": sug.get("outcome"),
+            "credit": "Interactions (who to whom, predicate, stance), segments and name references: "
+                      "Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+            "url": f"https://www.girsology.com/{a.masechet}/{dafs[0]}" if dafs else "",
         },
         "board": {"radius_mm": 600},
         "voices": sorted(voices.values(), key=lambda v: v["id"]),
         "beats": beats,
-        "links": links,
+        "links": [],
     }
-    args.out.parent.mkdir(parents=True, exist_ok=True)
-    args.out.write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
-    print(f"{args.out}: {len(scene['voices'])} voices, {len(beats)} beats, {len(links)} links")
+    a.out.parent.mkdir(parents=True, exist_ok=True)
+    a.out.write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
+    print(f"{a.out}: {len(voices)} voices, {len(beats)} beats")
 
 
 if __name__ == "__main__":

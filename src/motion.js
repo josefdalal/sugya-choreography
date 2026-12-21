@@ -22,25 +22,21 @@ export const TEMPLATES = {
 };
 
 export const DEFAULT_GRAMMAR = {
-  'assert': 'pulse',
-  'assert.statement': 'address',
-  'assert.citation': 'transmit',
-  'assert.narrative': 'drift',
-  'assert.suggestion': 'question',
-  'probe': 'lunge',
-  'probe.question': 'question',
-  'probe.attack': 'lunge',
-  'probe.attack.rejection': 'retreat',
+  'align': 'address',
+  'align.disputes_with': 'dispute',
+  'align.rules_like': 'ruling',
+  'challenge': 'lunge',
+  'challenge.rejects_proposal_of': 'retreat',
+  'inquire': 'question',
+  'interpret': 'address',
   'respond': 'answer',
-  'respond.answer': 'answer',
-  'respond.conclusion': 'ruling',
-  'adduce': 'bring',
-  'x.dispute': 'dispute',
-  'x.both': 'both',
-  'x.consensus': 'consensus',
+  'social': 'address',
+  'social.rebuked': 'lunge',
+  'transmit': 'transmit',
+  'transmit.reports_variant_version': 'pulse',
 };
 
-// Longest role-prefix match: "probe.attack.objection" falls back to "probe.attack", then "probe".
+// Longest prefix match: "challenge.refutes" falls back to "challenge".
 export function resolveMotion(role, grammar) {
   const parts = role.split('.');
   while (parts.length) {
@@ -52,7 +48,8 @@ export function resolveMotion(role, grammar) {
 }
 
 export function beatDuration(b) {
-  return Math.max(3, Math.min(8, 2.4 + (b.text || '').length * 0.022));
+  const cue = b.cue || b.gloss || (b.text || '').slice(0, 60);
+  return Math.max(3.5, Math.min(7, 2.8 + cue.length * 0.08));
 }
 
 // --- templates. Each returns [{id, pts, from, to, smooth}] with from/to as fractions of the beat.
@@ -181,6 +178,7 @@ function customPath(path, ctx) {
 // Returns {duration, beats:[{beat,t0,t1}], tracks:{id:[seg]}, rakeStart, rakeEnd}.
 export function compile(scene, { grammar, paths, radii, homes, parks, visible }) {
   const R = scene.board.radius_mm;
+  const kinds = Object.fromEntries(scene.voices.map((v) => [v.id, v.kind]));
   const pos = {}; const present = new Set();
   for (const v of scene.voices) pos[v.id] = parks[v.id];
   const tracks = {}; for (const v of scene.voices) tracks[v.id] = [];
@@ -213,13 +211,14 @@ export function compile(scene, { grammar, paths, radii, homes, parks, visible })
     } else moves = tpl(motion, ctx);
     for (const m of moves) {
       if (!visible[m.id] || !present.has(m.id)) continue;
+      if (kinds[m.id] === 'text') continue; // written sources stay fixed
       push(m.id, m.pts, t + m.from * D, t + m.to * D, m.smooth);
     }
     beats.push({ beat, t0: t, t1: t + D, motion });
     t += D + 0.4;
   }
   // Between acts the balls gather at the rim, then the rake renews the sand.
-  for (const id of present) push(id, [pos[id], parks[id]], t, t + 2.2, false);
+  for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
   const rakeStart = t + 2.6;
   const rakeEnd = rakeStart + 4;
   return { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };

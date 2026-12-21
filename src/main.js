@@ -1,10 +1,19 @@
 import { Board } from './board.js';
 import { PathEditor } from './editor.js';
 import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
-import { computeSizes, computeHomes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES } from './scene.js';
+import { computeSizes, computeHomes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
 
 const $ = (s) => document.querySelector(s);
-const STORE = 'sugya-choreography:v1';
+const STORE = 'sugya-choreography:v2';
+// v1 used our own role coding; keep its drawn paths and size settings, drop the rest.
+function loadStore() {
+  try {
+    const v2 = localStorage.getItem(STORE);
+    if (v2) return JSON.parse(v2);
+    const v1 = JSON.parse(localStorage.getItem('sugya-choreography:v1') || '{}');
+    return { paths: v1.paths || [], ...(v1.sizeCfg ? { sizeCfg: v1.sizeCfg } : {}) };
+  } catch { return {}; }
+}
 
 const state = Object.assign({
   sizeCfg: { mode: 'era', minD: 44, maxD: 96, manual: {} },
@@ -12,8 +21,8 @@ const state = Object.assign({
   paths: [],
   edits: {},
   hidden: {},
-}, JSON.parse(localStorage.getItem(STORE) || '{}'));
-const save = () => localStorage.setItem(STORE, JSON.stringify(state));
+}, loadStore());
+const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} };
 
 let scenes = [];
 let base, scene, timeline, radii, visible;
@@ -59,6 +68,8 @@ const motionLabel = (m) => m.startsWith('path:')
   ? 'מסלול: ' + (state.paths.find((p) => p.id === m.slice(5))?.name || '?')
   : TEMPLATES[m] || m;
 
+const esc = (x) => String(x).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+
 function opts(list, cur) {
   return list.map(([v, l]) => `<option value="${v}"${v === cur ? ' selected' : ''}>${l}</option>`).join('');
 }
@@ -77,8 +88,9 @@ function renderBeats() {
     const to = (b.to || []).map(voiceName).join(', ');
     li.innerHTML = `
       <div class="who ${b.coding === 'manual' ? 'manual' : ''}">${voiceName(b.speaker)}${to ? ' ← ' + to : ''}</div>
-      <div class="role">${roleLabel(b.role)} · ${motionLabel(b.motion || resolveMotion(b.role, state.grammar))}${tl ? '' : ' · מוסתר'}</div>
-      <div class="gloss">${b.gloss || b.text.slice(0, 70)}</div>
+      <div class="role">${roleLabel(b.role)}${b.stance ? ' · ' + (STANCE_LABELS[b.stance] || b.stance) : ''} · ${motionLabel(b.motion || resolveMotion(b.role, state.grammar))}${tl ? '' : ' · מוסתר'}</div>
+      <div class="gloss">${esc(b.cue || b.gloss || b.text.slice(0, 70))}</div>
+      ${b.about ? `<div class="about">${esc(b.about)}</div>` : ''}
       <div class="edit">
         <select data-k="speaker">${opts(voiceOpts, b.speaker)}</select>
         <select data-k="to0">${opts([['', 'ללא נמען'], ...voiceOpts], b.to?.[0] || '')}</select>
@@ -121,8 +133,8 @@ function highlightBeat() {
   }
   if (cur && t <= cur.t1 + 0.4) {
     const b = cur.beat;
-    $('#cap-meta').textContent = `${voiceName(b.speaker)}${b.to?.length ? ' ← ' + b.to.map(voiceName).join(', ') : ''} · ${roleLabel(b.role)}`;
-    $('#cap-text').textContent = b.text;
+    $('#cap-meta').textContent = `${voiceName(b.speaker)} · ${roleLabel(b.role)}${b.to?.length ? ' ' + b.to.map(voiceName).join(', ') : ''}${b.stance ? ' · ' + (STANCE_LABELS[b.stance] || b.stance) : ''}`;
+    $('#cap-text').textContent = b.cue || b.text;
   } else {
     $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : '';
     $('#cap-text').textContent = '';

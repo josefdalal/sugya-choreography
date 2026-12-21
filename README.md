@@ -19,29 +19,31 @@
 - `src/board.js` – הלוח, החול, החריצים, שכבת הקשרים (במקום ההקרנה), הכדורים והמגרפה.
 - `src/editor.js` – עורך המסלולים. מסלול יחסי נמתח בין הדובר לנמען, ומסלול מוחלט נקבע במילימטרים.
 - `data/scenes/` – סצנות בפורמט שלנו (`sugya-choreography/scene@1`).
-- `tools/import_girsology.py` – מפיק סצנה מעותק מקומי של girsology_resources.
-- `tools/overrides/` – הקידוד הידני שלנו לכל סצנה: דובר, נמען, פיצול פעימות ותפקידים שאינם בטקסונומיה (`x.*`).
+- `tools/import_girsology.py` – מפיק סצנה מעותק מקומי של girsology_resources. כל פעימה היא קשת אחת משכבת "מי ומי" של ווקסמן.
 
 ## הנתונים והגבלות השימוש
 
 הנתונים מבוססים על Girsology של פרופ' יהושע ווקסמן, לשימוש אקדמי. האתר לא מתחבר לריפו שלו בשום שלב. סקריפט הייבוא קורא עותק מקומי, והריפו שלו לא נכנס לריפו הזה (ראו ‎`.gitignore`). לריפו נכנס רק קובץ הסצנה הנגזר, עם קרדיט.
 
-    python tools/import_girsology.py --root girsology_resources \
-      --masechet eruvin --daf 13b --from 15 --to 28 \
-      --overrides tools/overrides/eruvin-13b-elu-veelu.json \
+    python tools/import_girsology.py --root girsology_resources/girsology_resources-main \
+      --masechet eruvin --sugya eruvin.sugya025 --from-seg 13b.10 --to-seg 13b.14 \
+      --id eruvin-13b-elu-veelu --title "אלו ואלו – עירובין יג ע\"ב" \
       --out data/scenes/eruvin-13b-elu-veelu.json
+
+הסקריפט צריך רק את הקבצים האלה מתוך ה־zip (אין צורך לחלץ את כולו):
+`main/<מסכת>/interactions/<sugyaId>.json` ו־`main/<מסכת>/<דף>/core_daf.json` לכל דף בטווח.
 
 מה אנחנו לוקחים, לכל דף, מתוך `main/<מסכת>/<דף>/`:
 
 | קובץ | מה יש בו | שימוש בפיילוט |
 |---|---|---|
-| `core_daf.json` | שורות הגמרא, עם סימון שמות (`name-reference-marker`): מזהה סמכות, שם, תנא או אמורא, ודור בתוך ה־title | קולות, תקופה ודור |
-| `discourse_roles.json` | חלוקה למשפטים ותפקיד שיח לכל משפט (probe / respond / adduce / assert ותתי־סוגים), שדה דובר חלקי | תפקיד ברירת המחדל לכל פעימה |
-| `discourse_flow.json` | קשתות בין משפטים (attacks, answers, concludes) שנגזרו מסדר התוויות | קשרים בין פעימות, כשיש |
-| `interactions.json` | גבולות סוגיות לפי סגמנטים | בחירת טווח הסצנה |
+| `<מסכת>/interactions/<sugyaId>.json` | שכבת "מי ומי": סגמנטים, מהלכים (moves), קשתות סוכן ← נמען עם פרדיקט (challenge / respond / transmit / align / inquire / social / interpret), stance, ודאות ותקציר; צדדים, עמדות ושאלה מניעה | הפעימות עצמן: דובר, נמען, פרדיקט ו־stance |
+| `<דף>/core_daf.json` | שורות הגמרא עם סימון שמות: מזהה סמכות, תנא או אמורא, ודור | תקופה ודור לכל קול |
+| `<דף>/discourse_roles.json` | תפקיד שיח לכל משפט (probe / respond / adduce / assert) | לא בשימוש כרגע. התפקיד נשמר בשדה moveRole מתוך ה־moves |
+| `<מסכת>/interaction_endpoints.json` | מזהי סמכות לכל קשת, כשנפתרו | לא בשימוש. השמות מזוהים מול core_daf |
 
-שכבות קיימות שלא נמצאות בשימוש כרגע: `parallel_de`, `rashba`, `rashi_recension`, `rif_coverage`, `rosh_coverage`, `torah_ohr_hechadash`, ו־`svara` (גרף טיעון, ריק לעירובין יג).
+שכבות קיימות שלא נמצאות בשימוש כרגע: ברמת הדף `parallel_de`, `parallel_he`, `audio_timings`, `rashba`, `rashi_recension`, `rif_coverage`, `rosh_coverage`, `torah_ohr_hechadash`; ברמת המסכת `svara/` (גרפי טיעון לסוגיות נבחרות), `sugya_index.json`; וברמה הכללית `kg/bavli_interactions/<authorityId>.json` (כל האינטראקציות של חכם לאורך הבבלי), `seder-hadorot/`, `hyman/` (תולדות תנאים ואמוראים), `thesaurus/`, `prosodic_trees/`. השכבות האלה מתאימות לשלב הבא: לדוגמה, kg יכול לתת לכל כדור "זיכרון" של יחסיו עם חכמים אחרים מחוץ לסוגיה.
 
-הסתייגות: לפי ה־metadata, תפקידי השיח תויגו על ידי מודל שפה ולא עברו ביקורת אנושית. גם זיהוי השמות שגוי לפעמים (למשל "ומרבה" זוהה כרבה בר נחמני בעירובין יג ע"ב). לכן כל פעימה ניתנת לעריכה, וכל קידוד ידני מסומן.
+הסתייגות: זיהוי השמות ב־core_daf שגוי לפעמים (למשל "ומרבה" זוהה כרבה בר נחמני בעירובין יג ע"ב), ותפקידי השיח ב־discourse_roles מסומנים כלא־מבוקרים. כל פעימה ניתנת לעריכה בממשק, ועריכה מסומנת כקידוד ידני.
 
 מקורות חיצוניים שהממשק של Girsology נשען עליהם (נמצאו בקוד האתר ולא נבדקו לעומק): ספריא (טקסט ותרגום שטיינזלץ), אוצר כתבי היד של הגניזה (fjms.genizah.org), ויקיטקסט, יוטיוב (שיעורים), ושרת API שדורש התחברות (api.girsology.com). את השרת הזה אנחנו לא קוראים.

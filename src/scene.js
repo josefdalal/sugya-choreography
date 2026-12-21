@@ -1,42 +1,56 @@
 // Scene model: voices, sizes, home positions, and the role vocabulary.
 import { polar } from './geometry.js';
 
+// Waxman's interaction predicates (mi va-mi). Unknown keys show as-is.
 export const ROLE_LABELS = {
-  'assert': 'קביעה',
-  'assert.statement': 'מימרא',
-  'assert.citation': 'ציטוט / מסירה',
-  'assert.narrative': 'מעשה',
-  'assert.suggestion': 'הצעה',
-  'assert.interpretation': 'פירוש',
-  'assert.exposition': 'דרשה',
-  'assert.mishna': 'משנה',
-  'probe': 'קושיא',
-  'probe.question': 'שאלה',
-  'probe.question.reason': 'מאי טעמא',
-  'probe.question.source': 'מנא הני מילי',
-  'probe.question.dilemma': 'איבעיא',
-  'probe.question.implied': 'קושיא מכללא',
-  'probe.attack': 'קושיא',
-  'probe.attack.objection': 'מיתיבי',
-  'probe.attack.contradiction': 'ורמינהו',
-  'probe.attack.difficulty': 'מתקיף',
-  'probe.attack.rejection': 'דחייה',
-  'probe.attack.refutation': 'פירכא',
+  'align': 'עמדה',
+  'align.disputes_with': 'חולק על',
+  'align.rules_like': 'פוסק כ־',
+  'align.parallels_position_of': 'מקביל לשיטת',
+  'challenge': 'קושיה',
+  'challenge.objects_to': 'מקשה על',
+  'challenge.objects_to_redundancy': 'מקשה: היינו הך',
+  'challenge.contradicts': 'רומי (סתירה)',
+  'challenge.raises_difficulty_against': 'מתקיף',
+  'challenge.refutes': 'מפריך',
+  'challenge.rejects_proposal_of': 'דוחה את הצעת',
+  'inquire': 'שאלה',
+  'inquire.asks': 'שואל',
+  'inquire.asks_meaning_of': 'שואל לפירוש',
+  'inquire.asks_reason_of': 'שואל לטעם',
+  'inquire.asks_what_divides': 'מאי בינייהו',
+  'interpret': 'פירוש',
+  'interpret.construes': 'מפרש',
+  'interpret.emends_statement_of': 'מגיה את דברי',
+  'interpret.establishes_case_of': 'מעמיד את',
+  'interpret.infers_from': 'מדייק מ־',
+  'interpret.interprets': 'מפרש את',
   'respond': 'מענה',
-  'respond.answer': 'תירוץ',
-  'respond.conclusion': 'מסקנא / הכרעה',
-  'respond.conclusion.teiku': 'תיקו',
-  'respond.conclusion.refuted': 'תיובתא',
-  'respond.conclusion.accepted': 'שמע מינה',
-  'adduce': 'ראיה',
-  'adduce.proof': 'סיוע',
-  'adduce.inference': 'דיוק',
-  'x.dispute': 'מחלוקת',
-  'x.both': 'אלו ואלו',
-  'x.consensus': 'נמנו וגמרו',
+  'respond.answers': 'משיב',
+  'respond.defends_position_of': 'מגן על שיטת',
+  'respond.resolves_contradiction': 'מיישב סתירה',
+  'social': 'יחס',
+  'social.came_before': 'בא לפני',
+  'social.praised': 'משבח את',
+  'social.rebuked': 'נוזף ב־',
+  'social.said_to': 'אומר ל־',
+  'social.served': 'שימש את',
+  'social.studied_under': 'למד אצל',
+  'transmit': 'מסירה',
+  'transmit.attributes_position_to': 'מייחס שיטה ל־',
+  'transmit.cites_source': 'מביא מקור',
+  'transmit.cites_teaching_of': 'מביא את דברי',
+  'transmit.reports_practice_of': 'מספר על מעשה של',
+  'transmit.reports_variant_attribution': 'איכא דאמרי (ייחוס)',
+  'transmit.reports_variant_version': 'ואמרי לה (נוסח)',
+  'transmit.transmits_from': 'אומר משמו של',
 };
 
-export const ERA_LABELS = { tanna: 'תנא', amora: 'אמורא', stam: 'סתמא', other: 'אחר' };
+export const STANCE_LABELS = {
+  direct_address: 'פנייה ישירה', reported: 'מדווח', editorial: 'עריכה', implicit: 'משתמע',
+};
+
+export const ERA_LABELS = { tanna: 'תנא', amora: 'אמורא', stam: 'סתמא', text: 'מקור כתוב', other: 'אחר' };
 
 export const SIZE_MODES = {
   era: 'לפי תקופה (תנא / אמורא / סתמא)',
@@ -62,6 +76,7 @@ export function computeSizes(scene, cfg) {
   const maxCount = Math.max(1, ...Object.values(speakCount));
   for (const v of scene.voices) {
     let d;
+    if (v.kind === 'text') { out[v.id] = minD * 0.3; continue; }
     if (mode === 'manual' && manual[v.id]) d = manual[v.id];
     else if (mode === 'era') {
       const tier = { tanna: 1, amora: 0.55, stam: 0.1, other: 0.4 }[v.era] ?? 0.4;
@@ -82,12 +97,18 @@ export function computeSizes(scene, cfg) {
 export function computeHomes(scene) {
   const R = scene.board.radius_mm;
   const homes = {}, parks = {};
-  const ring = scene.voices.filter((v) => v.kind !== 'heavenly' && v.era !== 'stam')
+  const ring = scene.voices.filter((v) => v.kind !== 'heavenly' && v.kind !== 'text' && v.era !== 'stam')
     .sort((a, b) => chronoIndex(a) - chronoIndex(b) || a.id.localeCompare(b.id));
   ring.forEach((v, i) => {
     const ang = -Math.PI / 2 + (i / ring.length) * Math.PI * 2;
     homes[v.id] = polar(R * 0.58, ang);
     parks[v.id] = polar(R * 0.86, ang + Math.PI / ring.length);
+  });
+  // Written sources (mishna, baraita, verses) are fixed anchors along the lower rim.
+  const texts = scene.voices.filter((v) => v.kind === 'text');
+  texts.forEach((v, i) => {
+    const ang = Math.PI / 2 + (i - (texts.length - 1) / 2) * 0.32;
+    homes[v.id] = parks[v.id] = polar(R * 0.95, ang);
   });
   for (const v of scene.voices) {
     if (homes[v.id]) continue;
