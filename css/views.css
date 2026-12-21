@@ -50,3 +50,4 @@ ul.ev .s { color: var(--muted); font-size: 11.5px; }
 .card .tag.rej { border-color: #c96a5a; color: #e9a294; }
 .card .tag.q { border-color: #c9a75a; color: #e9cf94; }
 @media (max-width: 1100px) { #ent { grid-template-columns: 1fr; grid-template-rows: 70vh auto; } }
+#ent-side li.old { opacity: .6; }

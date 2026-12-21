@@ -1,7 +1,7 @@
 // Basic sound, for understanding rather than for the exhibition.
 // Each voice has its own pitch: earlier generations lower, the anonymous Gemara higher,
-// the Bat Kol highest. When a beat starts, the speaker sounds, then the addressee, and the
-// interval between them follows the predicate family. Optionally the cue is read aloud.
+// voices with no generation in Waxman's data highest. When a beat starts, the speaker sounds, then the addressee, and the
+// interval between them follows the predicate family. Optionally each segment is read aloud in full.
 import { chronoIndex } from './scene.js';
 
 const SCALE = [0, 2, 4, 7, 9]; // pentatonic steps, so any two voices sit well together
@@ -33,9 +33,10 @@ export class Sound {
 
   setScene(scene) {
     this.pitch = {};
+    this.kind = Object.fromEntries(scene.voices.map((v) => [v.id, v.kind]));
     for (const v of scene.voices) {
       let m;
-      if (v.kind === 'heavenly') m = 84;
+      if (v.era === 'other') m = 84; // no generation in Waxman's data
       else if (v.kind === 'text') m = 79;
       else if (v.era === 'stam') m = 74;
       else {
@@ -71,7 +72,12 @@ export class Sound {
   beat(b, voiceName) {
     if (this.mode === 'off') return;
     if (this.mode === 'tones' || this.mode === 'both') this.playTones(b);
-    if (this.mode === 'speech' || this.mode === 'both') this.speak(b, voiceName);
+  }
+
+  // The whole segment is read, not just the cue (the act follows the text, D14).
+  speakSegment(seg, rate = 1) {
+    if (this.mode !== 'speech' && this.mode !== 'both') return;
+    this.say(seg?.plain || '', rate);
   }
 
   playTones(b) {
@@ -100,22 +106,23 @@ export class Sound {
     } else if (fam === 'respond') {
       this.tone(r, t + 0.3, 1.2); this.tone(r + 7, t + 0.3, 1.6, { gain: 0.14 }); // fifth: resolution
     } else if (fam === 'transmit') {
-      if (to.startsWith('t_')) this.click(t + 0.35);
+      if (this.kind?.[to] === 'text') this.click(t + 0.35);
       [0.35, 0.65, 0.95].forEach((d, i) => this.tone(r, t + d, 0.5, { gain: 0.14 / (i + 1) })); // echo of the source
     } else {
       this.tone(r, t + 0.35, 1.2, { gain: 0.14 });
     }
   }
 
-  speak(b, voiceName) {
+  say(text, rate = 1) {
     const ss = window.speechSynthesis;
     if (!ss) return;
     ss.cancel();
-    const u = new SpeechSynthesisUtterance(b.cue || '');
+    if (!text) return;
+    const u = new SpeechSynthesisUtterance(text);
     u.lang = 'he-IL';
     const he = ss.getVoices().find((v) => v.lang?.toLowerCase().startsWith('he'));
     if (he) u.voice = he;
-    u.rate = 0.95;
+    u.rate = Math.max(0.5, Math.min(2, 0.95 * rate));
     ss.speak(u);
   }
 

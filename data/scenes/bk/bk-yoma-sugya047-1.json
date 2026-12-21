@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-yoma-sugya047-1",
  "title": "בת קול · יומא 22b",
- "source": {
-  "masechet": "yoma",
-  "sugya": "yoma.sugya047",
-  "segments": [
-   "22b.7",
-   "22b.11"
-  ],
-  "drivingQuestion": "",
-  "outcome": "resolved",
-  "waxman": {
+ "masechet": "yoma",
+ "sugyaId": "yoma.sugya047",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "22b.7",
+  "to": "22b.11"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/yoma/sugya047",
+  "dafs": [
+   "https://www.girsology.com/yoma/22b"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "yoma.sugya047",
+   "masechet": "yoma",
    "tractate": "Yoma",
    "division": "gemara",
    "startRef": "22b",
@@ -153,1638 +163,1575 @@
     "stated": 36,
     "anchored": 45
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "רב אשי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שופטים א:ה",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כדכתיב",
-     "about": "Bezek attested as a place name"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:ד",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "אלא מהכא",
-     "about": "Saul counted the people by sheep"
-    },
-    {
-     "agent": "ר׳ אלעזר",
-     "predicate": "transmit.cites_source",
-     "patient": "text:הושע ב:א",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "counting Israel violates 'which cannot be measured'"
-    },
-    {
-     "agent": "רב נחמן בר יצחק",
-     "predicate": "transmit.cites_source",
-     "patient": "text:הושע ב:א",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "counting Israel violates both 'not measured' and 'not counted'"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:ד",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "ולבסוף כתיב",
-     "about": "Saul later counted by sheep"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:ה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "וירב בנחל",
-     "about": "lemma 'and he strove in the valley'"
-    },
-    {
-     "agent": "שאול",
-     "predicate": "social.said_to",
-     "patient": "דואג",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שאמר לו שאול לדואג",
-     "about": "Saul orders Doeg to kill the priests of Nob"
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "שאול",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאה בת קול ואמרה לו: אל תרשע הרבה",
-     "about": "rebuke of Saul's excessive cruelty at Nob"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:יא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "כתיב",
-     "about": "God's regret over crowning Saul"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל ב יב:ו",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "fourfold restoration for the lamb"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל ב כד:טו",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "the plague after the census"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דאמר רב יהודה אמר רב",
-     "about": "Rav's report of David's six months of leprosy"
-    },
-    {
-     "agent": "רב יהודה",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רב יהודה אמר רב",
-     "about": "David stricken with leprosy six months"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים קיט:עט",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "דכתיב",
-     "about": "the Sanhedrin withdrew from David"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים נא:יד",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "וכתיב",
-     "about": "the Divine Presence left David"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והא אמר רב",
-     "about": "Rav held David accepted slander"
-    },
-    {
-     "agent": "שמואל",
-     "predicate": "align.disputes_with",
-     "patient": "רב",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "כשמואל, דאמר: לא קבל",
-     "about": "whether David accepted Ziba's slanderous report about Mephibosheth"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דאמר רב יהודה אמר רב",
-     "about": "Rav's report of the Divine Voice dividing the kingdom"
-    },
-    {
-     "agent": "רב יהודה",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רב יהודה אמר רב",
-     "about": "the kingdom divided as punishment for dividing the field"
-    },
-    {
-     "agent": "דוד",
-     "predicate": "social.said_to",
-     "patient": "מפיבושת",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שאמר לו דוד למפיבושת",
-     "about": "David tells Mephibosheth to divide the field with Ziba"
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "דוד",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאה בת קול ואמרה לו",
-     "about": "Divine Voice announces the kingdom will be divided"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א יג:א",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "בן שנה שאול במלכו",
-     "about": "lemma 'Saul was one year old when he began to reign'"
-    },
-    {
-     "agent": "רב נחמן בר יצחק",
-     "predicate": "social.interacts_with",
-     "patient": "שאול",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "נעניתי לכם עצמות שאול בן קיש",
-     "about": "after frightful dreams he begs forgiveness of Saul's bones for disparaging him"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ שמעון בן יהוצדק",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "רבי יוחנן משום רבי שמעון בן יהוצדק",
-     "about": "a leader must have a 'box of creeping things' behind him"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א י:כז",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "Saul kept silent when disparaged"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א יא:א",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "וכתיב",
-     "about": "Nahash attacked immediately afterward"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ויקרא יט:יח",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והכתיב",
-     "about": "prohibition of vengeance and grudge"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דתניא",
-     "about": "baraita defining revenge and grudge through lending"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והא תניא",
-     "about": "those insulted who do not insult back"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רבא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והאמר רבא",
-     "about": "whoever forgoes his reckonings is forgiven all his sins"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רב אשי",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:proponent of the בזק derivation",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ אלעזר",
-     "type": "sage"
-    },
-    {
-     "id": "רב נחמן בר יצחק",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ שמואל בר נחמני",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יונתן",
-     "type": "sage"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "אבא יוסי בן דוסתאי",
-     "type": "sage"
-    },
-    {
-     "id": "רב נהילאי בר אידי",
-     "type": "sage"
-    },
-    {
-     "id": "שמואל",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ מני",
-     "type": "sage"
-    },
-    {
-     "id": "שאול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "הקדוש ברוך הוא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "דואג",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "דוד",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "מפיבושת",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רב הונא",
-     "type": "sage"
-    },
-    {
-     "id": "רב יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "רב",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יוחנן",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ שמעון בן יהוצדק",
-     "type": "sage"
-    },
-    {
-     "id": "רבא",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:speaker of the נוקם ונוטר dictum",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "text:שופטים א:ה",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א טו:ד",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א",
-     "type": "text"
-    },
-    {
-     "id": "text:הושע ב:א",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א טו:ה",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א טו:יא",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל ב יב:ו",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל ב כד:טו",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים קיט:עט",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים נא:יד",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א יג:א",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א י:כז",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א יא:א",
-     "type": "text"
-    },
-    {
-     "id": "text:ויקרא יט:יח",
-     "type": "text"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    }
-   ],
-   "segments": [
-    {
-     "id": "yoma.22b.7",
-     "daf": "22b",
-     "sentenceId": 6,
-     "he": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-     "en": "«Rav Nehilai bar Idi said» that «Shmuel said: Once a man is appointed as a leader of the community, he becomes wealthy.» This is derived from the verses cited above. «Initially, it is written» with regard to Saul: «“And he numbered them with bezek,”» meaning pottery shards, «and in the end it is written: “And he numbered them with sheep,”» indicating that he was able to provide enough of his own sheep to use them in counting the people. The Gemara asks: «But perhaps» the people provided these sheep «from their own» flocks. The Gemara rejects this: «If so, what is the novelty in the matter?» Why would the text tell us that the people were counted with sheep if not to illustrate incidentally the great wealth of Saul?"
-    },
-    {
-     "id": "yoma.22b.8",
-     "daf": "22b",
-     "sentenceId": 7,
-     "he": "״וַיָּרֶב בַּנָּחַל״, אָמַר רַבִּי מָנִי: עַל עִסְקֵי נַחַל. בְּשָׁעָה שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְשָׁאוּל: ״לֵךְ וְהִכִּיתָ אֶת עֲמָלֵק״, אָמַר: וּמָה נֶפֶשׁ אַחַת אָמְרָה תּוֹרָה הָבֵא עֶגְלָה עֲרוּפָה — כׇּל הַנְּפָשׁוֹת הַלָּלוּ, עַל אַחַת כַּמָּה וְכַמָּה.",
-     "en": "§ Having mentioned the verse about Saul, the Gemara proceeds to interpret more of that passage: “And Saul came to the city of Amalek «and he strove in the valley”» (I Samuel 15:5). «Rabbi Mani said:» This means that Saul strove with God, as it were, «concerning the matter of the valley. At the time when the Holy One, Blessed be He, said to» Saul: “Now «go and attack Amalek» and proscribe all that belongs to him; do not pity him, but kill men and women alike, infants and sucklings alike, oxen and sheep alike, camel and donkey alike” (I Samuel 15:3), Saul countered and «said: Now, if» on account of «one life» that is taken, in a case where a slain person’s body is found and the murderer is unknown, «the Torah said to bring a heifer whose neck is broken» to a barren valley, in the atonement ritual described in Deuteronomy 21:1–9, «all the more so» must I have pity and not take «all these» Amalekite «lives.»"
-    },
-    {
-     "id": "yoma.22b.9",
-     "daf": "22b",
-     "sentenceId": 8,
-     "he": "וְאִם אָדָם חָטָא, בְּהֵמָה מֶה חָטְאָה? וְאִם גְּדוֹלִים חָטְאוּ, קְטַנִּים מֶה חָטְאוּ? יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תְּהִי צַדִּיק הַרְבֵּה״. וּבְשָׁעָה שֶׁאָמַר לוֹ שָׁאוּל לְדוֹאֵג: ״סוֹב אַתָּה וּפְגַע בַּכֹּהֲנִים״, יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תִּרְשַׁע הַרְבֵּה״.",
-     "en": "«And» he further reasoned: «If the men have sinned,» in «what» way «have the animals sinned?» Why, then, should the Amalekites’ livestock be destroyed? «And if the adults have sinned,» in «what» way «have the children sinned? A Divine Voice» then «came forth and said to him: “Do not be overly righteous”» (Ecclesiastes 7:16). That is to say: Do not be more merciful than the Creator Himself, Who has commanded you to do this, for to do so would not be an indication of righteousness but of weakness. At a later time, «when Saul said to Doeg: “Turn around and strike down the priests,» and Doeg the Edomite turned around and struck down the priests, and he killed on that day eighty-five men who wore the linen ephod, and he struck Nob the city of priests by the sword, man and woman alike, infants and sucklings alike, oxen and donkeys and sheep, by the sword” (I Samuel 22:18–19), «a Divine Voice came forth and said to him: “Do not be overly wicked”» (Ecclesiastes 7:17)."
-    },
-    {
-     "id": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "he": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-     "en": "Apropos Saul’s contravention of God’s command to obliterate Amalek, the Gemara observes that «Rav Huna said: How little does a person who has the support of his Lord have to worry or be concerned.» The proof for this assertion is a comparison between Saul and David. «Saul» failed «with one» single sin «and it was counted against him,» costing him the throne. «David,» however, failed «with two» sins «and» they were «not counted against him,» as he retained his position. The Gemara asks: «What was Saul’s one» sin? «The incident» with «Agag,» king of Amalek, whom Saul spared in defiance of God’s command (see I Samuel 15:9). «But» was this his sole sin? «There is» also «the incident of Nob, the city of priests,» in which Saul later slew many innocent people, as cited above. The Gemara answers: It was after «the incident» with «Agag,» and even before the incident at Nob, that God said: «“I regret that I have crowned Saul to be king”» (I Samuel 15:11)."
-    },
-    {
-     "id": "yoma.22b.11",
-     "daf": "22b",
-     "sentenceId": 10,
-     "he": "דָּוִד בִּשְׁתַּיִם מַאי נִינְהוּ — דְּאוּרִיָּה, וְדַהֲסָתָה.",
-     "en": "Rav Huna stated above that «David» failed «with two» sins. «What were they?» One was the incident in which he had «Uriah» killed. The other was the matter of «the incitement» of David to conduct a census of the Jewish people (see II Samuel 24:1), which led to many deaths in a plague."
-    }
-   ],
-   "moves": [
-    {
-     "ord": 7,
-     "i": 7,
-     "role": "assert.statement",
-     "actor": "שמואל",
-     "cueHe": "אמר רב נהילאי בר אידי אמר שמואל",
-     "off": 0,
-     "segmentId": "yoma.22b.7",
-     "daf": "22b",
-     "sentenceId": 6,
-     "summary": "one appointed leader becomes wealthy",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.transmits_from",
-     "target": "שמואל",
-     "stance": "reported",
-     "about": "one appointed leader becomes wealthy",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 8,
-     "i": 8,
-     "role": "adduce.proof",
-     "actor": "stam:gemara",
-     "cueHe": "מעיקרא כתיב",
-     "off": 118,
-     "segmentId": "yoma.22b.7",
-     "daf": "22b",
-     "sentenceId": 6,
-     "summary": "Saul counted first by shards, later by his own sheep",
-     "parent": 7,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:שמואל א",
-     "stance": "editorial",
-     "about": "Saul first counted by shards (בזק)",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 9,
-     "i": 9,
-     "role": "probe.attack",
-     "actor": "stam:gemara",
-     "cueHe": "ודילמא מדידהו",
-     "off": 214,
-     "segmentId": "yoma.22b.7",
-     "daf": "22b",
-     "sentenceId": 6,
-     "summary": "perhaps the sheep were the people's own",
-     "parent": 8,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "challenge.rejects_proposal_of",
-     "target": "stam:gemara",
-     "stance": "editorial",
-     "about": "perhaps the sheep came from the people's own flocks, so no proof of Saul's wealth",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 10,
-     "i": 10,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "אם כן, מאי רבותא דמילתא",
-     "off": 238,
-     "segmentId": "yoma.22b.7",
-     "daf": "22b",
-     "sentenceId": 6,
-     "summary": "then the verse would teach nothing novel",
-     "parent": 9,
-     "depth": 3,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "respond.answers",
-     "target": "stam:gemara",
-     "stance": "editorial",
-     "about": "if the sheep were the people's the verse would report nothing novel",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 11,
-     "i": 11,
-     "role": "assert.exposition",
-     "actor": "ר׳ מני",
-     "cueHe": "אמר רבי מני: על עסקי נחל",
-     "off": 22,
-     "segmentId": "yoma.22b.8",
-     "daf": "22b",
-     "sentenceId": 7,
-     "summary": "'he strove in the valley' = Saul argued with God over egla arufa",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:שמואל א טו:ה",
-     "stance": "reported",
-     "about": "Saul strove with God over the matter of the valley (egla arufa)",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 12,
-     "i": 12,
-     "role": "assert.narrative",
-     "actor": "שאול",
-     "cueHe": "אמר: ומה נפש אחת",
-     "off": 151,
-     "segmentId": "yoma.22b.8",
-     "daf": "22b",
-     "sentenceId": 7,
-     "summary": "Saul's a fortiori argument for mercy toward Amalek",
-     "parent": 11,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "challenge.raises_difficulty_against",
-     "target": "הקדוש ברוך הוא",
-     "stance": "reported",
-     "about": "Saul argues a fortiori from egla arufa against annihilating Amalek and its animals and children",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 13,
-     "i": 13,
-     "role": "assert.narrative",
-     "actor": "unnamed:בת קול",
-     "cueHe": "יצאה בת קול ואמרה לו: אל תהי צדיק הרבה",
-     "off": 90,
-     "segmentId": "yoma.22b.9",
-     "daf": "22b",
-     "sentenceId": 8,
-     "summary": "Divine Voice: do not be overly righteous",
-     "parent": 12,
-     "depth": 2,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "social.said_to",
-     "target": "שאול",
-     "stance": "direct_address",
-     "about": "rebuke of Saul's excessive mercy toward Amalek",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 14,
-     "i": 14,
-     "role": "assert.narrative",
-     "actor": "unnamed:בת קול",
-     "cueHe": "ובשעה שאמר לו שאול לדואג",
-     "off": 154,
-     "segmentId": "yoma.22b.9",
-     "daf": "22b",
-     "sentenceId": 8,
-     "summary": "at Nob, Divine Voice: do not be overly wicked",
-     "parent": 11,
-     "depth": 1,
-     "stated": true,
-     "certainty": "inferred",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 15,
-     "i": 15,
-     "role": "assert.statement",
-     "actor": "רב הונא",
-     "cueHe": "אמר רב הונא: כמה לא חלי ולא מרגיש",
-     "off": 0,
-     "segmentId": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "summary": "Saul fell for one sin, David survived two",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 16,
-     "i": 16,
-     "role": "probe.question",
-     "actor": "stam:gemara",
-     "cueHe": "שאול באחת מאי היא",
-     "off": 161,
-     "segmentId": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "summary": "what was Saul's one sin?",
-     "parent": 15,
-     "depth": 1,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "inquire.asks_meaning_of",
-     "target": "רב הונא",
-     "stance": "editorial",
-     "about": "what was Saul's one sin in Rav Huna's statement",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 17,
-     "i": 17,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "מעשה דאגג",
-     "off": 189,
-     "segmentId": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "summary": "the Agag incident",
-     "parent": 16,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets",
-     "target": "רב הונא",
-     "stance": "editorial",
-     "about": "Saul's one sin is the Agag incident",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 18,
-     "i": 18,
-     "role": "probe.attack.difficulty",
-     "actor": "stam:gemara",
-     "cueHe": "והא איכא מעשה דנוב",
-     "off": 208,
-     "segmentId": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "summary": "there was also Nob",
-     "parent": 17,
-     "depth": 3,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "challenge.raises_difficulty_against",
-     "target": "רב הונא",
-     "stance": "editorial",
-     "about": "Saul also sinned at Nob, so not only one sin",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 19,
-     "i": 19,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "אמעשה דאגג כתיב",
-     "off": 257,
-     "segmentId": "yoma.22b.10",
-     "daf": "22b",
-     "sentenceId": 9,
-     "summary": "God's regret was already stated after Agag",
-     "parent": 18,
-     "depth": 4,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "respond.answers",
-     "target": "stam:gemara",
-     "stance": "editorial",
-     "about": "God's regret was already declared after Agag, before Nob",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 20,
-     "i": 20,
-     "role": "probe.question",
-     "actor": "stam:gemara",
-     "cueHe": "דוד בשתים מאי נינהו",
-     "off": 0,
-     "segmentId": "yoma.22b.11",
-     "daf": "22b",
-     "sentenceId": 10,
-     "summary": "what were David's two sins?",
-     "parent": 15,
-     "depth": 1,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "inquire.asks_meaning_of",
-     "target": "רב הונא",
-     "stance": "editorial",
-     "about": "what were David's two sins in Rav Huna's statement",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 21,
-     "i": 21,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "דאוריה, ודהסתה",
-     "off": 36,
-     "segmentId": "yoma.22b.11",
-     "daf": "22b",
-     "sentenceId": 10,
-     "summary": "Uriah and the census incitement",
-     "parent": 20,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets",
-     "target": "רב הונא",
-     "stance": "editorial",
-     "about": "David's two sins are Uriah and the incitement to census",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 55,
-    "segments": 17
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/yoma/22b"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "yoma.22b.7",
+    "daf": "22b",
+    "sentenceId": 6,
+    "he": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
+    "en": "«Rav Nehilai bar Idi said» that «Shmuel said: Once a man is appointed as a leader of the community, he becomes wealthy.» This is derived from the verses cited above. «Initially, it is written» with regard to Saul: «“And he numbered them with bezek,”» meaning pottery shards, «and in the end it is written: “And he numbered them with sheep,”» indicating that he was able to provide enough of his own sheep to use them in counting the people. The Gemara asks: «But perhaps» the people provided these sheep «from their own» flocks. The Gemara rejects this: «If so, what is the novelty in the matter?» Why would the text tell us that the people were counted with sheep if not to illustrate incidentally the great wealth of Saul?"
+   },
+   {
+    "id": "yoma.22b.8",
+    "daf": "22b",
+    "sentenceId": 7,
+    "he": "״וַיָּרֶב בַּנָּחַל״, אָמַר רַבִּי מָנִי: עַל עִסְקֵי נַחַל. בְּשָׁעָה שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְשָׁאוּל: ״לֵךְ וְהִכִּיתָ אֶת עֲמָלֵק״, אָמַר: וּמָה נֶפֶשׁ אַחַת אָמְרָה תּוֹרָה הָבֵא עֶגְלָה עֲרוּפָה — כׇּל הַנְּפָשׁוֹת הַלָּלוּ, עַל אַחַת כַּמָּה וְכַמָּה.",
+    "en": "§ Having mentioned the verse about Saul, the Gemara proceeds to interpret more of that passage: “And Saul came to the city of Amalek «and he strove in the valley”» (I Samuel 15:5). «Rabbi Mani said:» This means that Saul strove with God, as it were, «concerning the matter of the valley. At the time when the Holy One, Blessed be He, said to» Saul: “Now «go and attack Amalek» and proscribe all that belongs to him; do not pity him, but kill men and women alike, infants and sucklings alike, oxen and sheep alike, camel and donkey alike” (I Samuel 15:3), Saul countered and «said: Now, if» on account of «one life» that is taken, in a case where a slain person’s body is found and the murderer is unknown, «the Torah said to bring a heifer whose neck is broken» to a barren valley, in the atonement ritual described in Deuteronomy 21:1–9, «all the more so» must I have pity and not take «all these» Amalekite «lives.»"
+   },
+   {
+    "id": "yoma.22b.9",
+    "daf": "22b",
+    "sentenceId": 8,
+    "he": "וְאִם אָדָם חָטָא, בְּהֵמָה מֶה חָטְאָה? וְאִם גְּדוֹלִים חָטְאוּ, קְטַנִּים מֶה חָטְאוּ? יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תְּהִי צַדִּיק הַרְבֵּה״. וּבְשָׁעָה שֶׁאָמַר לוֹ שָׁאוּל לְדוֹאֵג: ״סוֹב אַתָּה וּפְגַע בַּכֹּהֲנִים״, יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תִּרְשַׁע הַרְבֵּה״.",
+    "en": "«And» he further reasoned: «If the men have sinned,» in «what» way «have the animals sinned?» Why, then, should the Amalekites’ livestock be destroyed? «And if the adults have sinned,» in «what» way «have the children sinned? A Divine Voice» then «came forth and said to him: “Do not be overly righteous”» (Ecclesiastes 7:16). That is to say: Do not be more merciful than the Creator Himself, Who has commanded you to do this, for to do so would not be an indication of righteousness but of weakness. At a later time, «when Saul said to Doeg: “Turn around and strike down the priests,» and Doeg the Edomite turned around and struck down the priests, and he killed on that day eighty-five men who wore the linen ephod, and he struck Nob the city of priests by the sword, man and woman alike, infants and sucklings alike, oxen and donkeys and sheep, by the sword” (I Samuel 22:18–19), «a Divine Voice came forth and said to him: “Do not be overly wicked”» (Ecclesiastes 7:17)."
+   },
+   {
+    "id": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "he": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
+    "en": "Apropos Saul’s contravention of God’s command to obliterate Amalek, the Gemara observes that «Rav Huna said: How little does a person who has the support of his Lord have to worry or be concerned.» The proof for this assertion is a comparison between Saul and David. «Saul» failed «with one» single sin «and it was counted against him,» costing him the throne. «David,» however, failed «with two» sins «and» they were «not counted against him,» as he retained his position. The Gemara asks: «What was Saul’s one» sin? «The incident» with «Agag,» king of Amalek, whom Saul spared in defiance of God’s command (see I Samuel 15:9). «But» was this his sole sin? «There is» also «the incident of Nob, the city of priests,» in which Saul later slew many innocent people, as cited above. The Gemara answers: It was after «the incident» with «Agag,» and even before the incident at Nob, that God said: «“I regret that I have crowned Saul to be king”» (I Samuel 15:11)."
+   },
+   {
+    "id": "yoma.22b.11",
+    "daf": "22b",
+    "sentenceId": 10,
+    "he": "דָּוִד בִּשְׁתַּיִם מַאי נִינְהוּ — דְּאוּרִיָּה, וְדַהֲסָתָה.",
+    "en": "Rav Huna stated above that «David» failed «with two» sins. «What were they?» One was the incident in which he had «Uriah» killed. The other was the matter of «the incitement» of David to conduct a census of the Jewish people (see II Samuel 24:1), which led to many deaths in a plague."
+   }
+  ],
+  "edges": [
+   {
+    "index": 12,
+    "agent": "רב נהילאי בר אידי",
+    "predicate": "transmit.transmits_from",
+    "patient": "שמואל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רב נהילאי בר אידי אמר שמואל",
+    "about": "one appointed leader becomes wealthy",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1206",
+     "2763"
+    ]
+   },
+   {
+    "index": 13,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "מעיקרא כתיב",
+    "about": "Saul first counted by shards (בזק)",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 14,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:ד",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "ולבסוף כתיב",
+    "about": "Saul later counted by sheep",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 15,
+    "agent": "stam:gemara",
+    "predicate": "respond.defends_position_of",
+    "patient": "שמואל",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "מעיקרא כתיב ... ולבסוף כתיב",
+    "about": "the two Saul verses show the leader grew rich",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2763"
+    ]
+   },
+   {
+    "index": 16,
+    "agent": "stam:gemara",
+    "predicate": "challenge.rejects_proposal_of",
+    "patient": "stam:gemara",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "ודילמא מדידהו",
+    "about": "perhaps the sheep came from the people's own flocks, so no proof of Saul's wealth",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 17,
+    "agent": "stam:gemara",
+    "predicate": "respond.answers",
+    "patient": "stam:gemara",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "אם כן, מאי רבותא דמילתא",
+    "about": "if the sheep were the people's the verse would report nothing novel",
+    "segmentIds": [
+     "yoma.22b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 18,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:ה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "וירב בנחל",
+    "about": "lemma 'and he strove in the valley'",
+    "segmentIds": [
+     "yoma.22b.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 19,
+    "agent": "ר׳ מני",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:שמואל א טו:ה",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי מני: על עסקי נחל",
+    "about": "Saul strove with God over the matter of the valley (egla arufa)",
+    "segmentIds": [
+     "yoma.22b.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2075",
+     null
+    ]
+   },
+   {
+    "index": 20,
+    "agent": "שאול",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "הקדוש ברוך הוא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אמר: ומה נפש אחת",
+    "about": "Saul argues a fortiori from egla arufa against annihilating Amalek and its animals and children",
+    "segmentIds": [
+     "yoma.22b.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2696",
+     null
+    ]
+   },
+   {
+    "index": 21,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "שאול",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאה בת קול ואמרה לו",
+    "about": "rebuke of Saul's excessive mercy toward Amalek",
+    "segmentIds": [
+     "yoma.22b.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2696"
+    ]
+   },
+   {
+    "index": 22,
+    "agent": "שאול",
+    "predicate": "social.said_to",
+    "patient": "דואג",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שאמר לו שאול לדואג",
+    "about": "Saul orders Doeg to kill the priests of Nob",
+    "segmentIds": [
+     "yoma.22b.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2696",
+     null
+    ]
+   },
+   {
+    "index": 23,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "שאול",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאה בת קול ואמרה לו: אל תרשע הרבה",
+    "about": "rebuke of Saul's excessive cruelty at Nob",
+    "segmentIds": [
+     "yoma.22b.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2696"
+    ]
+   },
+   {
+    "index": 24,
+    "agent": "stam:gemara",
+    "predicate": "inquire.asks_meaning_of",
+    "patient": "רב הונא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "שאול באחת מאי היא",
+    "about": "what was Saul's one sin in Rav Huna's statement",
+    "segmentIds": [
+     "yoma.22b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "895"
+    ]
+   },
+   {
+    "index": 25,
+    "agent": "stam:gemara",
+    "predicate": "interpret.interprets",
+    "patient": "רב הונא",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "מעשה דאגג",
+    "about": "Saul's one sin is the Agag incident",
+    "segmentIds": [
+     "yoma.22b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "895"
+    ]
+   },
+   {
+    "index": 26,
+    "agent": "stam:gemara",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "רב הונא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והא איכא מעשה דנוב",
+    "about": "Saul also sinned at Nob, so not only one sin",
+    "segmentIds": [
+     "yoma.22b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "895"
+    ]
+   },
+   {
+    "index": 27,
+    "agent": "stam:gemara",
+    "predicate": "respond.answers",
+    "patient": "stam:gemara",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "אמעשה דאגג כתיב",
+    "about": "God's regret was already declared after Agag, before Nob",
+    "segmentIds": [
+     "yoma.22b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 28,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:יא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "כתיב",
+    "about": "God's regret over crowning Saul",
+    "segmentIds": [
+     "yoma.22b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 29,
+    "agent": "stam:gemara",
+    "predicate": "inquire.asks_meaning_of",
+    "patient": "רב הונא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דוד בשתים מאי נינהו",
+    "about": "what were David's two sins in Rav Huna's statement",
+    "segmentIds": [
+     "yoma.22b.11"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "895"
+    ]
+   },
+   {
+    "index": 30,
+    "agent": "stam:gemara",
+    "predicate": "interpret.interprets",
+    "patient": "רב הונא",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "דאוריה ודהסתה",
+    "about": "David's two sins are Uriah and the incitement to census",
+    "segmentIds": [
+     "yoma.22b.11"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "895"
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 74,
+    "agent": "רב אשי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שופטים א:ה",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כדכתיב",
+    "about": "Bezek attested as a place name",
+    "endpoints": [
+     "571",
+     null
+    ]
+   },
+   {
+    "index": 75,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:ד",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "אלא מהכא",
+    "about": "Saul counted the people by sheep",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 76,
+    "agent": "ר׳ אלעזר",
+    "predicate": "transmit.cites_source",
+    "patient": "text:הושע ב:א",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "counting Israel violates 'which cannot be measured'",
+    "endpoints": [
+     "467",
+     null
+    ]
+   },
+   {
+    "index": 77,
+    "agent": "רב נחמן בר יצחק",
+    "predicate": "transmit.cites_source",
+    "patient": "text:הושע ב:א",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "counting Israel violates both 'not measured' and 'not counted'",
+    "endpoints": [
+     "2298",
+     null
+    ]
+   },
+   {
+    "index": 78,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:ד",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "ולבסוף כתיב",
+    "about": "Saul later counted by sheep",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 79,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:ה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "וירב בנחל",
+    "about": "lemma 'and he strove in the valley'",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 80,
+    "agent": "שאול",
+    "predicate": "social.said_to",
+    "patient": "דואג",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שאמר לו שאול לדואג",
+    "about": "Saul orders Doeg to kill the priests of Nob",
+    "endpoints": [
+     "2696",
+     null
+    ]
+   },
+   {
+    "index": 81,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "שאול",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאה בת קול ואמרה לו: אל תרשע הרבה",
+    "about": "rebuke of Saul's excessive cruelty at Nob",
+    "endpoints": [
+     null,
+     "2696"
+    ]
+   },
+   {
+    "index": 82,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א טו:יא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "כתיב",
+    "about": "God's regret over crowning Saul",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 83,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל ב יב:ו",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "fourfold restoration for the lamb",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 84,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל ב כד:טו",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "the plague after the census",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 85,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דאמר רב יהודה אמר רב",
+    "about": "Rav's report of David's six months of leprosy",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   },
+   {
+    "index": 86,
+    "agent": "רב יהודה",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רב יהודה אמר רב",
+    "about": "David stricken with leprosy six months",
+    "endpoints": [
+     "1394",
+     "2578"
+    ]
+   },
+   {
+    "index": 87,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים קיט:עט",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "דכתיב",
+    "about": "the Sanhedrin withdrew from David",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 88,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים נא:יד",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "וכתיב",
+    "about": "the Divine Presence left David",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 89,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והא אמר רב",
+    "about": "Rav held David accepted slander",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   },
+   {
+    "index": 90,
+    "agent": "שמואל",
+    "predicate": "align.disputes_with",
+    "patient": "רב",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "כשמואל, דאמר: לא קבל",
+    "about": "whether David accepted Ziba's slanderous report about Mephibosheth",
+    "endpoints": [
+     "2763",
+     "2578"
+    ]
+   },
+   {
+    "index": 91,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דאמר רב יהודה אמר רב",
+    "about": "Rav's report of the Divine Voice dividing the kingdom",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   },
+   {
+    "index": 92,
+    "agent": "רב יהודה",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רב יהודה אמר רב",
+    "about": "the kingdom divided as punishment for dividing the field",
+    "endpoints": [
+     "1394",
+     "2578"
+    ]
+   },
+   {
+    "index": 93,
+    "agent": "דוד",
+    "predicate": "social.said_to",
+    "patient": "מפיבושת",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שאמר לו דוד למפיבושת",
+    "about": "David tells Mephibosheth to divide the field with Ziba",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 94,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "דוד",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאה בת קול ואמרה לו",
+    "about": "Divine Voice announces the kingdom will be divided",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 95,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א יג:א",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "בן שנה שאול במלכו",
+    "about": "lemma 'Saul was one year old when he began to reign'",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 96,
+    "agent": "רב נחמן בר יצחק",
+    "predicate": "social.interacts_with",
+    "patient": "שאול",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "נעניתי לכם עצמות שאול בן קיש",
+    "about": "after frightful dreams he begs forgiveness of Saul's bones for disparaging him",
+    "endpoints": [
+     "2298",
+     "2696"
+    ]
+   },
+   {
+    "index": 97,
+    "agent": "ר׳ יוחנן",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ שמעון בן יהוצדק",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "רבי יוחנן משום רבי שמעון בן יהוצדק",
+    "about": "a leader must have a 'box of creeping things' behind him",
+    "endpoints": [
+     "1570",
+     "2865"
+    ]
+   },
+   {
+    "index": 98,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א י:כז",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "Saul kept silent when disparaged",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 99,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א יא:א",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "וכתיב",
+    "about": "Nahash attacked immediately afterward",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 100,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ויקרא יט:יח",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והכתיב",
+    "about": "prohibition of vengeance and grudge",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 101,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דתניא",
+    "about": "baraita defining revenge and grudge through lending",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 102,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והא תניא",
+    "about": "those insulted who do not insult back",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 103,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רבא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והאמר רבא",
+    "about": "whoever forgoes his reckonings is forgiven all his sins",
+    "endpoints": [
+     null,
+     "2582"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 7,
+    "i": 7,
+    "role": "assert.statement",
+    "actor": "שמואל",
+    "cueHe": "אמר רב נהילאי בר אידי אמר שמואל",
+    "off": 0,
+    "segmentId": "yoma.22b.7",
+    "daf": "22b",
+    "sentenceId": 6,
+    "summary": "one appointed leader becomes wealthy",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.transmits_from",
+    "target": "שמואל",
+    "stance": "reported",
+    "about": "one appointed leader becomes wealthy",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 8,
+    "i": 8,
+    "role": "adduce.proof",
+    "actor": "stam:gemara",
+    "cueHe": "מעיקרא כתיב",
+    "off": 118,
+    "segmentId": "yoma.22b.7",
+    "daf": "22b",
+    "sentenceId": 6,
+    "summary": "Saul counted first by shards, later by his own sheep",
+    "parent": 7,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:שמואל א",
+    "stance": "editorial",
+    "about": "Saul first counted by shards (בזק)",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 9,
+    "i": 9,
+    "role": "probe.attack",
+    "actor": "stam:gemara",
+    "cueHe": "ודילמא מדידהו",
+    "off": 214,
+    "segmentId": "yoma.22b.7",
+    "daf": "22b",
+    "sentenceId": 6,
+    "summary": "perhaps the sheep were the people's own",
+    "parent": 8,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "challenge.rejects_proposal_of",
+    "target": "stam:gemara",
+    "stance": "editorial",
+    "about": "perhaps the sheep came from the people's own flocks, so no proof of Saul's wealth",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 10,
+    "i": 10,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "אם כן, מאי רבותא דמילתא",
+    "off": 238,
+    "segmentId": "yoma.22b.7",
+    "daf": "22b",
+    "sentenceId": 6,
+    "summary": "then the verse would teach nothing novel",
+    "parent": 9,
+    "depth": 3,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "respond.answers",
+    "target": "stam:gemara",
+    "stance": "editorial",
+    "about": "if the sheep were the people's the verse would report nothing novel",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 11,
+    "i": 11,
+    "role": "assert.exposition",
+    "actor": "ר׳ מני",
+    "cueHe": "אמר רבי מני: על עסקי נחל",
+    "off": 22,
+    "segmentId": "yoma.22b.8",
+    "daf": "22b",
+    "sentenceId": 7,
+    "summary": "'he strove in the valley' = Saul argued with God over egla arufa",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:שמואל א טו:ה",
+    "stance": "reported",
+    "about": "Saul strove with God over the matter of the valley (egla arufa)",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 12,
+    "i": 12,
+    "role": "assert.narrative",
+    "actor": "שאול",
+    "cueHe": "אמר: ומה נפש אחת",
+    "off": 151,
+    "segmentId": "yoma.22b.8",
+    "daf": "22b",
+    "sentenceId": 7,
+    "summary": "Saul's a fortiori argument for mercy toward Amalek",
+    "parent": 11,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "challenge.raises_difficulty_against",
+    "target": "הקדוש ברוך הוא",
+    "stance": "reported",
+    "about": "Saul argues a fortiori from egla arufa against annihilating Amalek and its animals and children",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 13,
+    "i": 13,
+    "role": "assert.narrative",
+    "actor": "unnamed:בת קול",
+    "cueHe": "יצאה בת קול ואמרה לו: אל תהי צדיק הרבה",
+    "off": 90,
+    "segmentId": "yoma.22b.9",
+    "daf": "22b",
+    "sentenceId": 8,
+    "summary": "Divine Voice: do not be overly righteous",
+    "parent": 12,
+    "depth": 2,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "social.said_to",
+    "target": "שאול",
+    "stance": "direct_address",
+    "about": "rebuke of Saul's excessive mercy toward Amalek",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 14,
+    "i": 14,
+    "role": "assert.narrative",
+    "actor": "unnamed:בת קול",
+    "cueHe": "ובשעה שאמר לו שאול לדואג",
+    "off": 154,
+    "segmentId": "yoma.22b.9",
+    "daf": "22b",
+    "sentenceId": 8,
+    "summary": "at Nob, Divine Voice: do not be overly wicked",
+    "parent": 11,
+    "depth": 1,
+    "stated": true,
+    "certainty": "inferred",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 15,
+    "i": 15,
+    "role": "assert.statement",
+    "actor": "רב הונא",
+    "cueHe": "אמר רב הונא: כמה לא חלי ולא מרגיש",
+    "off": 0,
+    "segmentId": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "summary": "Saul fell for one sin, David survived two",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 16,
+    "i": 16,
+    "role": "probe.question",
+    "actor": "stam:gemara",
+    "cueHe": "שאול באחת מאי היא",
+    "off": 161,
+    "segmentId": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "summary": "what was Saul's one sin?",
+    "parent": 15,
+    "depth": 1,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "inquire.asks_meaning_of",
+    "target": "רב הונא",
+    "stance": "editorial",
+    "about": "what was Saul's one sin in Rav Huna's statement",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 17,
+    "i": 17,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "מעשה דאגג",
+    "off": 189,
+    "segmentId": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "summary": "the Agag incident",
+    "parent": 16,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets",
+    "target": "רב הונא",
+    "stance": "editorial",
+    "about": "Saul's one sin is the Agag incident",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 18,
+    "i": 18,
+    "role": "probe.attack.difficulty",
+    "actor": "stam:gemara",
+    "cueHe": "והא איכא מעשה דנוב",
+    "off": 208,
+    "segmentId": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "summary": "there was also Nob",
+    "parent": 17,
+    "depth": 3,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "challenge.raises_difficulty_against",
+    "target": "רב הונא",
+    "stance": "editorial",
+    "about": "Saul also sinned at Nob, so not only one sin",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 19,
+    "i": 19,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "אמעשה דאגג כתיב",
+    "off": 257,
+    "segmentId": "yoma.22b.10",
+    "daf": "22b",
+    "sentenceId": 9,
+    "summary": "God's regret was already stated after Agag",
+    "parent": 18,
+    "depth": 4,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "respond.answers",
+    "target": "stam:gemara",
+    "stance": "editorial",
+    "about": "God's regret was already declared after Agag, before Nob",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 20,
+    "i": 20,
+    "role": "probe.question",
+    "actor": "stam:gemara",
+    "cueHe": "דוד בשתים מאי נינהו",
+    "off": 0,
+    "segmentId": "yoma.22b.11",
+    "daf": "22b",
+    "sentenceId": 10,
+    "summary": "what were David's two sins?",
+    "parent": 15,
+    "depth": 1,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "inquire.asks_meaning_of",
+    "target": "רב הונא",
+    "stance": "editorial",
+    "about": "what were David's two sins in Rav Huna's statement",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 21,
+    "i": 21,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "דאוריה, ודהסתה",
+    "off": 36,
+    "segmentId": "yoma.22b.11",
+    "daf": "22b",
+    "sentenceId": 10,
+    "summary": "Uriah and the census incitement",
+    "parent": 20,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets",
+    "target": "רב הונא",
+    "stance": "editorial",
+    "about": "David's two sins are Uriah and the incitement to census",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רב אשי",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:proponent of the בזק derivation",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ אלעזר",
+    "type": "sage"
+   },
+   {
+    "id": "רב נחמן בר יצחק",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ שמואל בר נחמני",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יונתן",
+    "type": "sage"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "אבא יוסי בן דוסתאי",
+    "type": "sage"
+   },
+   {
+    "id": "רב נהילאי בר אידי",
+    "type": "sage"
+   },
+   {
+    "id": "שמואל",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ מני",
+    "type": "sage"
+   },
+   {
+    "id": "שאול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "הקדוש ברוך הוא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "דואג",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "דוד",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "מפיבושת",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רב הונא",
+    "type": "sage"
+   },
+   {
+    "id": "רב יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "רב",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יוחנן",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ שמעון בן יהוצדק",
+    "type": "sage"
+   },
+   {
+    "id": "רבא",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:speaker of the נוקם ונוטר dictum",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "text:שופטים א:ה",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א טו:ד",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א",
+    "type": "text"
+   },
+   {
+    "id": "text:הושע ב:א",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א טו:ה",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א טו:יא",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל ב יב:ו",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל ב כד:טו",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים קיט:עט",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים נא:יד",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א יג:א",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א י:כז",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א יא:א",
+    "type": "text"
+   },
+   {
+    "id": "text:ויקרא יט:יח",
+    "type": "text"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 55,
+   "segments": 17
+  }
  },
  "voices": [
   {
-   "id": "a2763",
-   "name_he": "שמואל",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "id": "a1206",
+   "label": "רב נהילאי בר אידי",
+   "labels": [
+    "רב נהילאי בר אידי"
    ],
-   "authorityId": 2763,
-   "name_en": "Shmuel II",
-   "generation": 1,
-   "party": "שמואל",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רב נהילאי בר אידי",
+   "authorityId": "1206",
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "a2075",
+   "label": "ר׳ מני",
+   "labels": [
+    "ר׳ מני"
+   ],
+   "type": "sage",
+   "name": "ר׳ מני",
+   "authorityId": "2075",
+   "marker": {
+    "nameHe": "רבי מונא",
+    "fullName": "Rabbi Mani",
+    "sageType": "tanna",
+    "title": "Rabbi Mani, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": [
+    {
+     "entryId": "h-795d0788a64641e7",
+     "name": "ר' מנא או מונא"
+    }
+   ]
+  },
+  {
+   "id": "a2696",
+   "label": "שאול",
+   "labels": [
+    "שאול"
+   ],
+   "type": "unnamed_person",
+   "name": "שאול",
+   "authorityId": "2696",
+   "marker": {
+    "nameHe": "אבא שאול",
+    "fullName": "Abba Shaul I",
+    "sageType": "tanna",
+    "title": "Abba Shaul I, fifth-generation Tanna",
+    "generation": 5
+   },
+   "markerFrom": "elsewhere",
+   "hyman": []
+  },
+  {
+   "id": "a2763",
+   "label": "שמואל",
+   "labels": [
+    "שמואל"
+   ],
+   "type": "sage",
+   "name": "שמואל",
+   "authorityId": "2763",
+   "marker": {
+    "nameHe": "שמואל",
+    "fullName": "Shmuel II",
+    "sageType": "amora",
+    "title": "Shmuel II, first-generation Amora",
+    "generation": 1
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a895",
-   "name_he": "רב הונא",
-   "kind": "sage",
-   "era": "amora",
-   "match": "prefix:רב הונא א'",
-   "decisions": [
-    "D2"
+   "label": "רב הונא",
+   "labels": [
+    "רב הונא"
    ],
-   "authorityId": 895,
-   "name_en": "Rav Huna",
-   "generation": 3,
-   "party": "רב הונא",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רב הונא",
+   "authorityId": "895",
+   "marker": {
+    "nameHe": "רַב הוּנָא א׳",
+    "fullName": "Rav Huna",
+    "sageType": "amora",
+    "title": "Rav Huna (רב הונא) — second/third-generation Amora, principal disciple of Rav and head of Sura",
+    "generation": 3
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_דואג",
-   "name_he": "דואג",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "דואג",
-   "partyType": "unnamed_person"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_רב_נהילאי_בר_אידי",
-   "name_he": "רב נהילאי בר אידי",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:שמואל א",
+   "label": "text:שמואל א",
+   "labels": [
+    "text:שמואל א"
    ],
-   "party": "רב נהילאי בר אידי",
-   "partyType": "sage"
+   "type": "text",
+   "name": "שמואל א",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_ר׳_מני",
-   "name_he": "רבי מני",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:שמואל א טו:ד",
+   "label": "text:שמואל א טו:ד",
+   "labels": [
+    "text:שמואל א טו:ד"
    ],
-   "party": "ר׳ מני",
-   "partyType": "sage"
+   "type": "text",
+   "name": "שמואל א טו:ד",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_שאול",
-   "name_he": "שאול",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:שמואל א טו:ה",
+   "label": "text:שמואל א טו:ה",
+   "labels": [
+    "text:שמואל א טו:ה"
    ],
-   "party": "שאול",
-   "partyType": "unnamed_person"
+   "type": "text",
+   "name": "שמואל א טו:ה",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_שמואל_א",
-   "name_he": "שמואל א",
-   "era": "text",
-   "kind": "text",
-   "party": "text:שמואל א",
-   "partyType": "text"
-  },
-  {
-   "id": "t_שמואל_א_טו_ד",
-   "name_he": "שמואל א טו:ד",
-   "era": "text",
-   "kind": "text",
-   "party": "text:שמואל א טו:ד",
-   "partyType": "text"
-  },
-  {
-   "id": "t_שמואל_א_טו_ה",
-   "name_he": "שמואל א טו:ה",
-   "era": "text",
-   "kind": "text",
-   "party": "text:שמואל א טו:ה",
-   "partyType": "text"
-  },
-  {
-   "id": "t_שמואל_א_טו_יא",
-   "name_he": "שמואל א טו:יא",
-   "era": "text",
-   "kind": "text",
-   "party": "text:שמואל א טו:יא",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "text:שמואל א טו:יא",
+   "label": "text:שמואל א טו:יא",
+   "labels": [
+    "text:שמואל א טו:יא"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "anonymous_voice"
+   "type": "text",
+   "name": "שמואל א טו:יא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_הקדוש_ברוך_הוא",
-   "name_he": "הקדוש ברוך הוא",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
    ],
-   "party": "הקדוש ברוך הוא",
-   "partyType": "unnamed_person"
+   "type": "anonymous_voice",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "דואג",
+   "label": "דואג",
+   "labels": [
+    "דואג"
+   ],
+   "type": "unnamed_person",
+   "name": "דואג",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "הקדוש ברוך הוא",
+   "label": "הקדוש ברוך הוא",
+   "labels": [
+    "הקדוש ברוך הוא"
+   ],
+   "type": "unnamed_person",
+   "name": "הקדוש ברוך הוא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e12",
-   "segment": "yoma.22b.7",
-   "role": "transmit.transmits_from",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "p_רב_נהילאי_בר_אידי",
-   "to": [
-    "a2763"
-   ],
-   "cue": "אמר רב נהילאי בר אידי אמר שמואל",
-   "about": "one appointed leader becomes wealthy",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 12,
-    "edge": {
-     "agent": "רב נהילאי בר אידי",
-     "predicate": "transmit.transmits_from",
-     "patient": "שמואל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רב נהילאי בר אידי אמר שמואל",
-     "about": "one appointed leader becomes wealthy",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e13",
-   "segment": "yoma.22b.7",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "t_שמואל_א"
-   ],
-   "cue": "מעיקרא כתיב",
-   "about": "Saul first counted by shards (בזק)",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 13,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "מעיקרא כתיב",
-     "about": "Saul first counted by shards (בזק)",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e14",
-   "segment": "yoma.22b.7",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "t_שמואל_א_טו_ד"
-   ],
-   "cue": "ולבסוף כתיב",
-   "about": "Saul later counted by sheep",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 14,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:ד",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "ולבסוף כתיב",
-     "about": "Saul later counted by sheep",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e15",
-   "segment": "yoma.22b.7",
-   "role": "respond.defends_position_of",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "a2763"
-   ],
-   "cue": "מעיקרא כתיב ... ולבסוף כתיב",
-   "about": "the two Saul verses show the leader grew rich",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 15,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "respond.defends_position_of",
-     "patient": "שמואל",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "מעיקרא כתיב ... ולבסוף כתיב",
-     "about": "the two Saul verses show the leader grew rich",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e16",
-   "segment": "yoma.22b.7",
-   "role": "challenge.rejects_proposal_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [],
-   "cue": "ודילמא מדידהו",
-   "about": "perhaps the sheep came from the people's own flocks, so no proof of Saul's wealth",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 16,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.rejects_proposal_of",
-     "patient": "stam:gemara",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "ודילמא מדידהו",
-     "about": "perhaps the sheep came from the people's own flocks, so no proof of Saul's wealth",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e17",
-   "segment": "yoma.22b.7",
-   "role": "respond.answers",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [],
-   "cue": "אם כן, מאי רבותא דמילתא",
-   "about": "if the sheep were the people's the verse would report nothing novel",
-   "text": "אָמַר רַב נְהִילַאי בַּר אִידִי אָמַר שְׁמוּאֵל: כֵּיוָן שֶׁנִּתְמַנָּה אָדָם פַּרְנָס עַל הַצִּיבּוּר — מִתְעַשֵּׁר. מֵעִיקָּרָא כְּתִיב: ״וַיִּפְקְדֵם בְּבֶזֶק״, וּלְבַסּוֹף כְּתִיב: ״וַיִּפְקְדֵם בַּטְּלָאִים״. וְדִילְמָא מִדִּידְהוּ? אִם כֵּן, מַאי רְבוּתָא דְמִילְּתָא?!",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 17,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "respond.answers",
-     "patient": "stam:gemara",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "אם כן, מאי רבותא דמילתא",
-     "about": "if the sheep were the people's the verse would report nothing novel",
-     "segmentIds": [
-      "yoma.22b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e18",
-   "segment": "yoma.22b.8",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "t_שמואל_א_טו_ה"
-   ],
-   "cue": "וירב בנחל",
-   "about": "lemma 'and he strove in the valley'",
-   "text": "״וַיָּרֶב בַּנָּחַל״, אָמַר רַבִּי מָנִי: עַל עִסְקֵי נַחַל. בְּשָׁעָה שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְשָׁאוּל: ״לֵךְ וְהִכִּיתָ אֶת עֲמָלֵק״, אָמַר: וּמָה נֶפֶשׁ אַחַת אָמְרָה תּוֹרָה הָבֵא עֶגְלָה עֲרוּפָה — כׇּל הַנְּפָשׁוֹת הַלָּלוּ, עַל אַחַת כַּמָּה וְכַמָּה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 18,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:ה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "וירב בנחל",
-     "about": "lemma 'and he strove in the valley'",
-     "segmentIds": [
-      "yoma.22b.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e19",
-   "segment": "yoma.22b.8",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "p_ר׳_מני",
-   "to": [
-    "t_שמואל_א_טו_ה"
-   ],
-   "cue": "אמר רבי מני: על עסקי נחל",
-   "about": "Saul strove with God over the matter of the valley (egla arufa)",
-   "text": "״וַיָּרֶב בַּנָּחַל״, אָמַר רַבִּי מָנִי: עַל עִסְקֵי נַחַל. בְּשָׁעָה שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְשָׁאוּל: ״לֵךְ וְהִכִּיתָ אֶת עֲמָלֵק״, אָמַר: וּמָה נֶפֶשׁ אַחַת אָמְרָה תּוֹרָה הָבֵא עֶגְלָה עֲרוּפָה — כׇּל הַנְּפָשׁוֹת הַלָּלוּ, עַל אַחַת כַּמָּה וְכַמָּה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 19,
-    "edge": {
-     "agent": "ר׳ מני",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:שמואל א טו:ה",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי מני: על עסקי נחל",
-     "about": "Saul strove with God over the matter of the valley (egla arufa)",
-     "segmentIds": [
-      "yoma.22b.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e20",
-   "segment": "yoma.22b.8",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": "assert.narrative",
-   "speaker": "p_שאול",
-   "to": [
-    "u_הקדוש_ברוך_הוא"
-   ],
-   "cue": "אמר: ומה נפש אחת",
-   "about": "Saul argues a fortiori from egla arufa against annihilating Amalek and its animals and children",
-   "text": "״וַיָּרֶב בַּנָּחַל״, אָמַר רַבִּי מָנִי: עַל עִסְקֵי נַחַל. בְּשָׁעָה שֶׁאָמַר לוֹ הַקָּדוֹשׁ בָּרוּךְ הוּא לְשָׁאוּל: ״לֵךְ וְהִכִּיתָ אֶת עֲמָלֵק״, אָמַר: וּמָה נֶפֶשׁ אַחַת אָמְרָה תּוֹרָה הָבֵא עֶגְלָה עֲרוּפָה — כׇּל הַנְּפָשׁוֹת הַלָּלוּ, עַל אַחַת כַּמָּה וְכַמָּה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 20,
-    "edge": {
-     "agent": "שאול",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "הקדוש ברוך הוא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אמר: ומה נפש אחת",
-     "about": "Saul argues a fortiori from egla arufa against annihilating Amalek and its animals and children",
-     "segmentIds": [
-      "yoma.22b.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e21",
-   "segment": "yoma.22b.9",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "u_בת_קול",
-   "to": [
-    "p_שאול"
-   ],
-   "cue": "יצאה בת קול ואמרה לו",
-   "about": "rebuke of Saul's excessive mercy toward Amalek",
-   "text": "וְאִם אָדָם חָטָא, בְּהֵמָה מֶה חָטְאָה? וְאִם גְּדוֹלִים חָטְאוּ, קְטַנִּים מֶה חָטְאוּ? יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תְּהִי צַדִּיק הַרְבֵּה״. וּבְשָׁעָה שֶׁאָמַר לוֹ שָׁאוּל לְדוֹאֵג: ״סוֹב אַתָּה וּפְגַע בַּכֹּהֲנִים״, יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תִּרְשַׁע הַרְבֵּה״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 21,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "שאול",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאה בת קול ואמרה לו",
-     "about": "rebuke of Saul's excessive mercy toward Amalek",
-     "segmentIds": [
-      "yoma.22b.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e22",
-   "segment": "yoma.22b.9",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "p_שאול",
-   "to": [
-    "p_דואג"
-   ],
-   "cue": "שאמר לו שאול לדואג",
-   "about": "Saul orders Doeg to kill the priests of Nob",
-   "text": "וְאִם אָדָם חָטָא, בְּהֵמָה מֶה חָטְאָה? וְאִם גְּדוֹלִים חָטְאוּ, קְטַנִּים מֶה חָטְאוּ? יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תְּהִי צַדִּיק הַרְבֵּה״. וּבְשָׁעָה שֶׁאָמַר לוֹ שָׁאוּל לְדוֹאֵג: ״סוֹב אַתָּה וּפְגַע בַּכֹּהֲנִים״, יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תִּרְשַׁע הַרְבֵּה״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 22,
-    "edge": {
-     "agent": "שאול",
-     "predicate": "social.said_to",
-     "patient": "דואג",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שאמר לו שאול לדואג",
-     "about": "Saul orders Doeg to kill the priests of Nob",
-     "segmentIds": [
-      "yoma.22b.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e23",
-   "segment": "yoma.22b.9",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "u_בת_קול",
-   "to": [
-    "p_שאול"
-   ],
-   "cue": "יצאה בת קול ואמרה לו: אל תרשע הרבה",
-   "about": "rebuke of Saul's excessive cruelty at Nob",
-   "text": "וְאִם אָדָם חָטָא, בְּהֵמָה מֶה חָטְאָה? וְאִם גְּדוֹלִים חָטְאוּ, קְטַנִּים מֶה חָטְאוּ? יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תְּהִי צַדִּיק הַרְבֵּה״. וּבְשָׁעָה שֶׁאָמַר לוֹ שָׁאוּל לְדוֹאֵג: ״סוֹב אַתָּה וּפְגַע בַּכֹּהֲנִים״, יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ: ״אַל תִּרְשַׁע הַרְבֵּה״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 23,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "שאול",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאה בת קול ואמרה לו: אל תרשע הרבה",
-     "about": "rebuke of Saul's excessive cruelty at Nob",
-     "segmentIds": [
-      "yoma.22b.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e24",
-   "segment": "yoma.22b.10",
-   "role": "inquire.asks_meaning_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "a895"
-   ],
-   "cue": "שאול באחת מאי היא",
-   "about": "what was Saul's one sin in Rav Huna's statement",
-   "text": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 24,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "inquire.asks_meaning_of",
-     "patient": "רב הונא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "שאול באחת מאי היא",
-     "about": "what was Saul's one sin in Rav Huna's statement",
-     "segmentIds": [
-      "yoma.22b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e25",
-   "segment": "yoma.22b.10",
-   "role": "interpret.interprets",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "a895"
-   ],
-   "cue": "מעשה דאגג",
-   "about": "Saul's one sin is the Agag incident",
-   "text": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 25,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.interprets",
-     "patient": "רב הונא",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "מעשה דאגג",
-     "about": "Saul's one sin is the Agag incident",
-     "segmentIds": [
-      "yoma.22b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e26",
-   "segment": "yoma.22b.10",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "a895"
-   ],
-   "cue": "והא איכא מעשה דנוב",
-   "about": "Saul also sinned at Nob, so not only one sin",
-   "text": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 26,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "רב הונא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והא איכא מעשה דנוב",
-     "about": "Saul also sinned at Nob, so not only one sin",
-     "segmentIds": [
-      "yoma.22b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e27",
-   "segment": "yoma.22b.10",
-   "role": "respond.answers",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [],
-   "cue": "אמעשה דאגג כתיב",
-   "about": "God's regret was already declared after Agag, before Nob",
-   "text": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 27,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "respond.answers",
-     "patient": "stam:gemara",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "אמעשה דאגג כתיב",
-     "about": "God's regret was already declared after Agag, before Nob",
-     "segmentIds": [
-      "yoma.22b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e28",
-   "segment": "yoma.22b.10",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_שמואל_א_טו_יא"
-   ],
-   "cue": "כתיב",
-   "about": "God's regret over crowning Saul",
-   "text": "אָמַר רַב הוּנָא: כַּמָּה לָא חָלֵי וְלָא מַרְגֵּישׁ גַּבְרָא דְּמָרֵיהּ סַיְּיעֵיהּ, שָׁאוּל בְּאַחַת — וְעָלְתָה לוֹ. דָּוִד בִּשְׁתַּיִם — וְלֹא עָלְתָה לוֹ. שָׁאוּל בְּאַחַת מַאי הִיא? מַעֲשֶׂה דַּאֲגָג. וְהָא אִיכָּא מַעֲשֶׂה דְּנוֹב עִיר הַכֹּהֲנִים! אַמַּעֲשֶׂה דַּאֲגָג כְּתִיב: ״נִחַמְתִּי כִּי הִמְלַכְתִּי אֶת שָׁאוּל לְמֶלֶךְ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 28,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א טו:יא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "כתיב",
-     "about": "God's regret over crowning Saul",
-     "segmentIds": [
-      "yoma.22b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e29",
-   "segment": "yoma.22b.11",
-   "role": "inquire.asks_meaning_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "a895"
-   ],
-   "cue": "דוד בשתים מאי נינהו",
-   "about": "what were David's two sins in Rav Huna's statement",
-   "text": "דָּוִד בִּשְׁתַּיִם מַאי נִינְהוּ — דְּאוּרִיָּה, וְדַהֲסָתָה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 29,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "inquire.asks_meaning_of",
-     "patient": "רב הונא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דוד בשתים מאי נינהו",
-     "about": "what were David's two sins in Rav Huna's statement",
-     "segmentIds": [
-      "yoma.22b.11"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e30",
-   "segment": "yoma.22b.11",
-   "role": "interpret.interprets",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "a895"
-   ],
-   "cue": "דאוריה ודהסתה",
-   "about": "David's two sins are Uriah and the incitement to census",
-   "text": "דָּוִד בִּשְׁתַּיִם מַאי נִינְהוּ — דְּאוּרִיָּה, וְדַהֲסָתָה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 30,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.interprets",
-     "patient": "רב הונא",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "דאוריה ודהסתה",
-     "about": "David's two sins are Uriah and the incitement to census",
-     "segmentIds": [
-      "yoma.22b.11"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "22b.7",
-  "to": "22b.11"
- }
+ "entity": "bat-kol"
 }

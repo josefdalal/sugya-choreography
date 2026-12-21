@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-chullin-sugya258",
  "title": "בת קול · חולין 87a",
- "source": {
-  "masechet": "chullin",
-  "sugya": "chullin.sugya258",
-  "segments": [
-   "87a.6",
-   "87a.9"
-  ],
-  "drivingQuestion": "Are the ten gold coins Rabban Gamliel imposed compensation for the stolen mitzva or for the stolen blessing?",
-  "outcome": "resolved",
-  "waxman": {
+ "masechet": "chullin",
+ "sugyaId": "chullin.sugya258",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "87a.6",
+  "to": "87a.9"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/chullin/sugya258",
+  "dafs": [
+   "https://www.girsology.com/chullin/87a"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "chullin.sugya258",
+   "masechet": "chullin",
    "tractate": "Chullin",
    "division": "gemara",
    "startRef": "87a",
@@ -25,1067 +35,894 @@
    "outcome": "resolved",
    "outcomeNote": "The Divine Voice's forty gold coins for the four blessings of Grace after Meals indicates that the ten coins compensate a blessing rather than the mitzva; the Gemara draws no explicit שמע מינה.",
    "continuesQuestionOf": null,
-   "analysisChanges": null,
-   "assemblyLine": null,
-   "distinctionTests": null,
-   "positions": null,
-   "principlesInvoked": null,
-   "unresolved": null,
    "measured": {
     "moves": 17,
     "linked": 15,
     "stated": 16,
     "anchored": 17
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "cueHe": "תנו רבנן",
-     "about": "bringing a baraita that expounds the verse and he shall pour out and cover"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "cueHe": "תניא אידך",
-     "about": "bringing a second baraita on the same verse, that one covers with the hand and not with the foot"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "cueHe": "תניא אידך: ״ושפך וכסה״, מי ששפך",
-     "about": "bringing a third baraita on the same verse, which carries the incident of Rabban Gamliel"
-    },
-    {
-     "agent": "unnamed:ההוא מינא",
-     "predicate": "transmit.cites_source",
-     "patient": "text:עמוס ד:יג",
-     "stance": "direct_address",
-     "cueHe": "דכתיב",
-     "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim"
-    },
-    {
-     "agent": "unnamed:אמרו ליה",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "cueHe": "אמרו ליה: מינא קאי אבבא",
-     "about": "reporting to Rabbi that the heretic is standing at the doorway"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "unnamed:מין מבשר",
-     "stance": "direct_address",
-     "cueHe": "אמר לו: רצונך שתסעוד אצלי?",
-     "about": "inviting the bearer of the good news to dine with him"
-    },
-    {
-     "agent": "unnamed:מין מבשר",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "cueHe": "אמר לו: כוס של ברכה אני שותה",
-     "about": "choosing to drink the cup of blessing rather than take the forty gold coins"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "text:ויקרא יז:יג",
-     "type": "text"
-    },
-    {
-     "id": "text:ויקרא יז:יב",
-     "type": "text"
-    },
-    {
-     "id": "רבן גמליאל",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:חבירו שקדם וכיסה",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:ההוא מינא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:מין מבשר",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:אמרו ליה",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "text:עמוס ד:יג",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים סט:כב",
-     "type": "text"
-    },
-    {
-     "id": "בת קול",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רבי יצחק",
-     "type": "sage"
-    }
-   ],
-   "segments": [
-    {
-     "id": "chullin.87a.6",
-     "daf": "87a",
-     "sentenceId": 5,
-     "he": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-     "en": "The Gemara suggests: «Come» and «hear» a proof from an incident in «which a certain heretic said to Rabbi» Yehuda HaNasi: «He who created mountains did not create wind, and he who created wind did not create mountains;» rather, each was created by a separate deity, «as it is written: “For behold, He Who forms the mountains and He Who creates the wind”» (Amos 4:13), indicating that there are two deities: One who forms the mountains and one who creates the wind. Rabbi Yehuda HaNasi «said to him: Imbecile, go to the end of the verse,» which states: «“The Lord, the God of hosts, is His name.”» The verse emphasizes that God is the One Who both forms and creates."
-    },
-    {
-     "id": "chullin.87a.7",
-     "daf": "87a",
-     "sentenceId": 6,
-     "he": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
-     "en": "The heretic «said to» Rabbi Yehuda HaNasi: «Give me three days’ time and I will respond to you» with «a rebuttal» of your claim. «Rabbi» Yehuda HaNasi «sat» and fasted «three» days of «fasting» while awaiting the heretic, in order that he would not find a rebuttal. «When» Rabbi Yehuda HaNasi «wanted to have a meal» at the conclusion of those three days, «they said to him:» That «heretic is standing at the doorway.» Rabbi Yehuda HaNasi «recited» the following verse about himself: «“They put gall into my food,» and for my thirst they gave me vinegar to drink” (Psalms 69:22), i.e., my meal is embittered with the presence of this heretic."
-    },
-    {
-     "id": "chullin.87a.8",
-     "daf": "87a",
-     "sentenceId": 7,
-     "he": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-     "en": "When Rabbi Yehuda HaNasi came to the door he saw that it was in fact a different heretic, not the one who asked for three days to prepare a rebuttal. This heretic «said to him: Rabbi, I am a bearer of good tidings for you: Your enemy did not find a response, and he threw himself from the roof and died.» Rabbi Yehuda HaNasi «said to» the heretic: Since you have brought me good tidings, «would you like to dine with me?» The heretic «said to him: Yes. After they ate and drank,» Rabbi Yehuda HaNasi «said to» the heretic: Would «you» like to «drink the cup of blessing,» i.e., the cup of wine over which the Grace after Meals is recited, «or» would «you» like to «take forty gold coins» instead, and I will recite the Grace after Meals? The heretic «said to him: I» will «drink the cup of blessing. A Divine Voice emerged and said: The cup of blessing is worth forty gold coins.» Evidently, each one of the blessings in the Grace after Meals is worth ten gold coins."
-    },
-    {
-     "id": "chullin.87a.9",
-     "daf": "87a",
-     "sentenceId": 8,
-     "he": "אָמַר רַבִּי יִצְחָק: עֲדַיִין יֶשְׁנָהּ לְאוֹתָהּ מִשְׁפָּחָה בֵּין גְּדוֹלֵי רוֹמִי, וְקוֹרְאִין אוֹתָהּ מִשְׁפַּחַת בַּר לוּיָאנוּס.",
-     "en": "The Gemara adds: «Rabbi Yitzḥak says: That family» of the heretic who dined with Rabbi Yehuda HaNasi «still exists among the prominent» families «of Rome, and» that family «is called: The family of bar Luyyanus.»"
-    }
-   ],
-   "moves": [
-    {
-     "ord": 8,
-     "i": 8,
-     "role": "adduce.proof",
-     "actor": "stam:gemara",
-     "cueHe": "תא שמע",
-     "off": 0,
-     "segmentId": "chullin.87a.6",
-     "daf": "87a",
-     "sentenceId": 5,
-     "summary": "The incident of Rabbi and the heretic is adduced to settle the dilemma.",
-     "parent": 6,
-     "depth": 5,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:ברייתא",
-     "stance": "editorial",
-     "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 9,
-     "i": 9,
-     "role": "probe.attack",
-     "actor": "unnamed:ההוא מינא",
-     "cueHe": "דאמר ליה ההוא מינא לרבי",
-     "off": 13,
-     "segmentId": "chullin.87a.6",
-     "daf": "87a",
-     "sentenceId": 5,
-     "summary": "A heretic argues from He forms the mountains and creates the wind that there are two creators.",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "challenge.raises_difficulty_against",
-     "target": "רבי",
-     "stance": "direct_address",
-     "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 10,
-     "i": 10,
-     "role": "respond.answer",
-     "actor": "רבי",
-     "cueHe": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
-     "off": 185,
-     "segmentId": "chullin.87a.6",
-     "daf": "87a",
-     "sentenceId": 5,
-     "summary": "Rabbi answers from the verse's end, the Lord of hosts is His name, that one God does both.",
-     "parent": 9,
-     "depth": 1,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "respond.answers",
-     "target": "unnamed:ההוא מינא",
-     "stance": "direct_address",
-     "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 11,
-     "i": 11,
-     "role": "assert.narrative",
-     "actor": "unnamed:ההוא מינא",
-     "cueHe": "אמר ליה: נקוט לי זימנא תלתא יומי",
-     "off": 0,
-     "segmentId": "chullin.87a.7",
-     "daf": "87a",
-     "sentenceId": 6,
-     "summary": "The heretic asks for three days to prepare a rebuttal.",
-     "parent": 10,
-     "depth": 2,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "social.said_to",
-     "target": "רבי",
-     "stance": "direct_address",
-     "about": "asking Rabbi for three days in which to prepare a rebuttal",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 12,
-     "i": 12,
-     "role": "assert.narrative",
-     "actor": "רבי",
-     "cueHe": "יתיב רבי תלת תעניתא",
-     "off": 83,
-     "segmentId": "chullin.87a.7",
-     "daf": "87a",
-     "sentenceId": 6,
-     "summary": "Rabbi fasts three days, and is told a heretic stands at the door; he recites they put gall into my food.",
-     "parent": 11,
-     "depth": 3,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:תהלים סט:כב",
-     "stance": "reported",
-     "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 13,
-     "i": 13,
-     "role": "assert.narrative",
-     "actor": "unnamed:מין מבשר",
-     "cueHe": "אמר ליה: רבי, מבשר טובות אני לך",
-     "off": 0,
-     "segmentId": "chullin.87a.8",
-     "daf": "87a",
-     "sentenceId": 7,
-     "summary": "A second heretic brings the news that the first found no answer and died, and Rabbi invites him to dine.",
-     "parent": 12,
-     "depth": 4,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "social.said_to",
-     "target": "רבי",
-     "stance": "direct_address",
-     "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 14,
-     "i": 14,
-     "role": "probe.question",
-     "actor": "רבי",
-     "cueHe": "אמר לו: כוס של ברכה אתה שותה",
-     "off": 196,
-     "segmentId": "chullin.87a.8",
-     "daf": "87a",
-     "sentenceId": 7,
-     "summary": "Rabbi offers the guest the cup of blessing or forty gold coins; he chooses the cup.",
-     "parent": 13,
-     "depth": 5,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": true,
-     "predicate": "inquire.asks",
-     "target": "unnamed:מין מבשר",
-     "stance": "direct_address",
-     "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 15,
-     "i": 15,
-     "role": "respond.conclusion",
-     "actor": "בת קול",
-     "cueHe": "יצתה בת קול ואמרה",
-     "off": 329,
-     "segmentId": "chullin.87a.8",
-     "daf": "87a",
-     "sentenceId": 7,
-     "summary": "A Divine Voice values the cup of blessing at forty gold coins, ten per blessing.",
-     "parent": 6,
-     "depth": 5,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "respond.proposes_resolution",
-     "target": "stam:gemara",
-     "stance": "editorial",
-     "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 16,
-     "i": 16,
-     "role": "assert.statement",
-     "actor": "רבי יצחק",
-     "cueHe": "אמר רבי יצחק",
-     "off": 0,
-     "segmentId": "chullin.87a.9",
-     "daf": "87a",
-     "sentenceId": 8,
-     "summary": "Rabbi Yitzhak adds that the heretic's family survives among the notables of Rome as the family of bar Luyyanus.",
-     "parent": 13,
-     "depth": 5,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_teaching_of",
-     "target": "רבי יצחק",
-     "stance": "editorial",
-     "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 12,
-    "segments": 3
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/chullin/87a"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "chullin.87a.6",
+    "daf": "87a",
+    "sentenceId": 5,
+    "he": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+    "en": "The Gemara suggests: «Come» and «hear» a proof from an incident in «which a certain heretic said to Rabbi» Yehuda HaNasi: «He who created mountains did not create wind, and he who created wind did not create mountains;» rather, each was created by a separate deity, «as it is written: “For behold, He Who forms the mountains and He Who creates the wind”» (Amos 4:13), indicating that there are two deities: One who forms the mountains and one who creates the wind. Rabbi Yehuda HaNasi «said to him: Imbecile, go to the end of the verse,» which states: «“The Lord, the God of hosts, is His name.”» The verse emphasizes that God is the One Who both forms and creates."
+   },
+   {
+    "id": "chullin.87a.7",
+    "daf": "87a",
+    "sentenceId": 6,
+    "he": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
+    "en": "The heretic «said to» Rabbi Yehuda HaNasi: «Give me three days’ time and I will respond to you» with «a rebuttal» of your claim. «Rabbi» Yehuda HaNasi «sat» and fasted «three» days of «fasting» while awaiting the heretic, in order that he would not find a rebuttal. «When» Rabbi Yehuda HaNasi «wanted to have a meal» at the conclusion of those three days, «they said to him:» That «heretic is standing at the doorway.» Rabbi Yehuda HaNasi «recited» the following verse about himself: «“They put gall into my food,» and for my thirst they gave me vinegar to drink” (Psalms 69:22), i.e., my meal is embittered with the presence of this heretic."
+   },
+   {
+    "id": "chullin.87a.8",
+    "daf": "87a",
+    "sentenceId": 7,
+    "he": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+    "en": "When Rabbi Yehuda HaNasi came to the door he saw that it was in fact a different heretic, not the one who asked for three days to prepare a rebuttal. This heretic «said to him: Rabbi, I am a bearer of good tidings for you: Your enemy did not find a response, and he threw himself from the roof and died.» Rabbi Yehuda HaNasi «said to» the heretic: Since you have brought me good tidings, «would you like to dine with me?» The heretic «said to him: Yes. After they ate and drank,» Rabbi Yehuda HaNasi «said to» the heretic: Would «you» like to «drink the cup of blessing,» i.e., the cup of wine over which the Grace after Meals is recited, «or» would «you» like to «take forty gold coins» instead, and I will recite the Grace after Meals? The heretic «said to him: I» will «drink the cup of blessing. A Divine Voice emerged and said: The cup of blessing is worth forty gold coins.» Evidently, each one of the blessings in the Grace after Meals is worth ten gold coins."
+   },
+   {
+    "id": "chullin.87a.9",
+    "daf": "87a",
+    "sentenceId": 8,
+    "he": "אָמַר רַבִּי יִצְחָק: עֲדַיִין יֶשְׁנָהּ לְאוֹתָהּ מִשְׁפָּחָה בֵּין גְּדוֹלֵי רוֹמִי, וְקוֹרְאִין אוֹתָהּ מִשְׁפַּחַת בַּר לוּיָאנוּס.",
+    "en": "The Gemara adds: «Rabbi Yitzḥak says: That family» of the heretic who dined with Rabbi Yehuda HaNasi «still exists among the prominent» families «of Rome, and» that family «is called: The family of bar Luyyanus.»"
+   }
+  ],
+  "edges": [
+   {
+    "index": 12,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע",
+    "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
+    "segmentIds": [
+     "chullin.87a.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 13,
+    "agent": "stam:gemara",
+    "predicate": "respond.proposes_resolution",
+    "patient": "stam:gemara",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "תא שמע",
+    "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
+    "segmentIds": [
+     "chullin.87a.6",
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "respond.proposes_resolution — «תא שמע» — deploys an adduced source as a CANDIDATE resolution of a standing dilemma, offered to be tested; answers supplies a defence outright and cites_source only brings the text in",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 14,
+    "agent": "unnamed:ההוא מינא",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה ההוא מינא לרבי",
+    "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
+    "segmentIds": [
+     "chullin.87a.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 15,
+    "agent": "unnamed:ההוא מינא",
+    "predicate": "transmit.cites_source",
+    "patient": "text:עמוס ד:יג",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim",
+    "segmentIds": [
+     "chullin.87a.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 16,
+    "agent": "רבי",
+    "predicate": "respond.answers",
+    "patient": "unnamed:ההוא מינא",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
+    "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
+    "segmentIds": [
+     "chullin.87a.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 17,
+    "agent": "רבי",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:עמוס ד:יג",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "שפיל לסיפיה דקרא",
+    "about": "reading the verse's conclusion as naming a single God who is both the former and the creator",
+    "segmentIds": [
+     "chullin.87a.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 18,
+    "agent": "unnamed:ההוא מינא",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: נקוט לי זימנא תלתא יומי",
+    "about": "asking Rabbi for three days in which to prepare a rebuttal",
+    "segmentIds": [
+     "chullin.87a.7"
+    ],
+    "proposedPredicate": "social.requests_of — «נקוט לי זימנא תלתא יומי» — asks the other party to grant him something; said_to is bare non-dialectical speech and asks seeks information",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 19,
+    "agent": "stam:gemara",
+    "predicate": "transmit.reports_practice_of",
+    "patient": "רבי",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "יתיב רבי תלת תעניתא",
+    "about": "Rabbi fasting three days while awaiting the heretic's promised rebuttal",
+    "segmentIds": [
+     "chullin.87a.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 20,
+    "agent": "unnamed:אמרו ליה",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרו ליה: מינא קאי אבבא",
+    "about": "reporting to Rabbi that the heretic is standing at the doorway",
+    "segmentIds": [
+     "chullin.87a.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 21,
+    "agent": "רבי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים סט:כב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר: ״ויתנו בברותי רוש וגו׳״",
+    "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
+    "segmentIds": [
+     "chullin.87a.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 22,
+    "agent": "unnamed:מין מבשר",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: רבי, מבשר טובות אני לך",
+    "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 23,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "unnamed:מין מבשר",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לו: רצונך שתסעוד אצלי?",
+    "about": "inviting the bearer of the good news to dine with him",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "social.invites — «רצונך שתסעוד אצלי?» — extends an invitation to share a meal or come to one's home; said_to is bare non-dialectical speech and requests_of asks the other party to grant the speaker something",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 24,
+    "agent": "רבי",
+    "predicate": "inquire.asks",
+    "patient": "unnamed:מין מבשר",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לו: כוס של ברכה אתה שותה או ארבעים זהובים אתה נוטל?",
+    "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 25,
+    "agent": "unnamed:מין מבשר",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לו: כוס של ברכה אני שותה",
+    "about": "choosing to drink the cup of blessing rather than take the forty gold coins",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 26,
+    "agent": "stam:gemara",
+    "predicate": "transmit.reports_practice_of",
+    "patient": "בת קול",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "יצתה בת קול ואמרה",
+    "about": "a Divine Voice going out and declaring the cup of blessing worth forty gold coins",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 27,
+    "agent": "stam:gemara",
+    "predicate": "interpret.infers_from",
+    "patient": "בת קול",
+    "stance": "editorial",
+    "certainty": "inferred",
+    "cueHe": "",
+    "about": "inferring from forty coins for the four blessings of Grace after Meals that ten coins compensate one blessing, not the mitzva",
+    "segmentIds": [
+     "chullin.87a.8"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 28,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רבי יצחק",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "אמר רבי יצחק",
+    "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
+    "segmentIds": [
+     "chullin.87a.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1885"
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 29,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "cueHe": "תנו רבנן",
+    "about": "bringing a baraita that expounds the verse and he shall pour out and cover",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 30,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "cueHe": "תניא אידך",
+    "about": "bringing a second baraita on the same verse, that one covers with the hand and not with the foot",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 31,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "cueHe": "תניא אידך: ״ושפך וכסה״, מי ששפך",
+    "about": "bringing a third baraita on the same verse, which carries the incident of Rabban Gamliel",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 32,
+    "agent": "unnamed:ההוא מינא",
+    "predicate": "transmit.cites_source",
+    "patient": "text:עמוס ד:יג",
+    "stance": "direct_address",
+    "cueHe": "דכתיב",
+    "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 33,
+    "agent": "unnamed:אמרו ליה",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "cueHe": "אמרו ליה: מינא קאי אבבא",
+    "about": "reporting to Rabbi that the heretic is standing at the doorway",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 34,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "unnamed:מין מבשר",
+    "stance": "direct_address",
+    "cueHe": "אמר לו: רצונך שתסעוד אצלי?",
+    "about": "inviting the bearer of the good news to dine with him",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 35,
+    "agent": "unnamed:מין מבשר",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "cueHe": "אמר לו: כוס של ברכה אני שותה",
+    "about": "choosing to drink the cup of blessing rather than take the forty gold coins",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 8,
+    "i": 8,
+    "role": "adduce.proof",
+    "actor": "stam:gemara",
+    "cueHe": "תא שמע",
+    "off": 0,
+    "segmentId": "chullin.87a.6",
+    "daf": "87a",
+    "sentenceId": 5,
+    "summary": "The incident of Rabbi and the heretic is adduced to settle the dilemma.",
+    "parent": 6,
+    "depth": 5,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:ברייתא",
+    "stance": "editorial",
+    "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 9,
+    "i": 9,
+    "role": "probe.attack",
+    "actor": "unnamed:ההוא מינא",
+    "cueHe": "דאמר ליה ההוא מינא לרבי",
+    "off": 13,
+    "segmentId": "chullin.87a.6",
+    "daf": "87a",
+    "sentenceId": 5,
+    "summary": "A heretic argues from He forms the mountains and creates the wind that there are two creators.",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "challenge.raises_difficulty_against",
+    "target": "רבי",
+    "stance": "direct_address",
+    "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 10,
+    "i": 10,
+    "role": "respond.answer",
+    "actor": "רבי",
+    "cueHe": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
+    "off": 185,
+    "segmentId": "chullin.87a.6",
+    "daf": "87a",
+    "sentenceId": 5,
+    "summary": "Rabbi answers from the verse's end, the Lord of hosts is His name, that one God does both.",
+    "parent": 9,
+    "depth": 1,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "respond.answers",
+    "target": "unnamed:ההוא מינא",
+    "stance": "direct_address",
+    "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 11,
+    "i": 11,
+    "role": "assert.narrative",
+    "actor": "unnamed:ההוא מינא",
+    "cueHe": "אמר ליה: נקוט לי זימנא תלתא יומי",
+    "off": 0,
+    "segmentId": "chullin.87a.7",
+    "daf": "87a",
+    "sentenceId": 6,
+    "summary": "The heretic asks for three days to prepare a rebuttal.",
+    "parent": 10,
+    "depth": 2,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "social.said_to",
+    "target": "רבי",
+    "stance": "direct_address",
+    "about": "asking Rabbi for three days in which to prepare a rebuttal",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 12,
+    "i": 12,
+    "role": "assert.narrative",
+    "actor": "רבי",
+    "cueHe": "יתיב רבי תלת תעניתא",
+    "off": 83,
+    "segmentId": "chullin.87a.7",
+    "daf": "87a",
+    "sentenceId": 6,
+    "summary": "Rabbi fasts three days, and is told a heretic stands at the door; he recites they put gall into my food.",
+    "parent": 11,
+    "depth": 3,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:תהלים סט:כב",
+    "stance": "reported",
+    "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 13,
+    "i": 13,
+    "role": "assert.narrative",
+    "actor": "unnamed:מין מבשר",
+    "cueHe": "אמר ליה: רבי, מבשר טובות אני לך",
+    "off": 0,
+    "segmentId": "chullin.87a.8",
+    "daf": "87a",
+    "sentenceId": 7,
+    "summary": "A second heretic brings the news that the first found no answer and died, and Rabbi invites him to dine.",
+    "parent": 12,
+    "depth": 4,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "social.said_to",
+    "target": "רבי",
+    "stance": "direct_address",
+    "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 14,
+    "i": 14,
+    "role": "probe.question",
+    "actor": "רבי",
+    "cueHe": "אמר לו: כוס של ברכה אתה שותה",
+    "off": 196,
+    "segmentId": "chullin.87a.8",
+    "daf": "87a",
+    "sentenceId": 7,
+    "summary": "Rabbi offers the guest the cup of blessing or forty gold coins; he chooses the cup.",
+    "parent": 13,
+    "depth": 5,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": true,
+    "predicate": "inquire.asks",
+    "target": "unnamed:מין מבשר",
+    "stance": "direct_address",
+    "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 15,
+    "i": 15,
+    "role": "respond.conclusion",
+    "actor": "בת קול",
+    "cueHe": "יצתה בת קול ואמרה",
+    "off": 329,
+    "segmentId": "chullin.87a.8",
+    "daf": "87a",
+    "sentenceId": 7,
+    "summary": "A Divine Voice values the cup of blessing at forty gold coins, ten per blessing.",
+    "parent": 6,
+    "depth": 5,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "respond.proposes_resolution",
+    "target": "stam:gemara",
+    "stance": "editorial",
+    "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 16,
+    "i": 16,
+    "role": "assert.statement",
+    "actor": "רבי יצחק",
+    "cueHe": "אמר רבי יצחק",
+    "off": 0,
+    "segmentId": "chullin.87a.9",
+    "daf": "87a",
+    "sentenceId": 8,
+    "summary": "Rabbi Yitzhak adds that the heretic's family survives among the notables of Rome as the family of bar Luyyanus.",
+    "parent": 13,
+    "depth": 5,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_teaching_of",
+    "target": "רבי יצחק",
+    "stance": "editorial",
+    "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "text:ויקרא יז:יג",
+    "type": "text"
+   },
+   {
+    "id": "text:ויקרא יז:יב",
+    "type": "text"
+   },
+   {
+    "id": "רבן גמליאל",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:חבירו שקדם וכיסה",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:ההוא מינא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:מין מבשר",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:אמרו ליה",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "text:עמוס ד:יג",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים סט:כב",
+    "type": "text"
+   },
+   {
+    "id": "בת קול",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רבי יצחק",
+    "type": "sage"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 12,
+   "segments": 3
+  }
  },
  "voices": [
   {
+   "id": "a1508",
+   "label": "רבי",
+   "labels": [
+    "רבי"
+   ],
+   "type": "sage",
+   "name": "רבי",
+   "authorityId": "1508",
+   "marker": {
+    "nameHe": "רבי יהודה הנשיא",
+    "fullName": "Rabbi Yehuda HaNasi",
+    "sageType": "tanna",
+    "title": "Rabbi Yehuda HaNasi, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": []
+  },
+  {
    "id": "a1885",
-   "name_he": "רבי יצחק",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "רבי יצחק",
+   "labels": [
+    "רבי יצחק"
    ],
-   "authorityId": 1885,
-   "name_en": "Rabbi Yitzḥak bar Nappaḥa II",
-   "generation": 3,
-   "party": "רבי יצחק",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבי יצחק",
+   "authorityId": "1885",
+   "marker": {
+    "nameHe": "רבי יצחק",
+    "fullName": "Rabbi Yitzḥak bar Nappaḥa II",
+    "sageType": "amora",
+    "title": "Rabbi Yitzḥak bar Nappaḥa II, third-generation Amora",
+    "generation": 3
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_רבי",
-   "name_he": "רבי",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "רבי",
-   "partyType": "sage"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_ברייתא",
-   "name_he": "ברייתא",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ברייתא",
-   "partyType": "text"
-  },
-  {
-   "id": "t_עמוס_ד_יג",
-   "name_he": "עמוס ד:יג",
-   "era": "text",
-   "kind": "text",
-   "party": "text:עמוס ד:יג",
-   "partyType": "text"
-  },
-  {
-   "id": "t_תהלים_סט_כב",
-   "name_he": "תהלים סט:כב",
-   "era": "text",
-   "kind": "text",
-   "party": "text:תהלים סט:כב",
-   "partyType": "text"
-  },
-  {
-   "id": "u_אמרו_ליה",
-   "name_he": "אמרו ליה",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:אמרו ליה",
-   "partyType": "unnamed_person"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "text:ברייתא",
+   "label": "text:ברייתא",
+   "labels": [
+    "text:ברייתא"
    ],
-   "party": "בת קול",
-   "partyType": "anonymous_voice"
+   "type": "text",
+   "name": "ברייתא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_ההוא_מינא",
-   "name_he": "ההוא מינא",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:ההוא מינא",
-   "partyType": "unnamed_person"
+   "id": "text:עמוס ד:יג",
+   "label": "text:עמוס ד:יג",
+   "labels": [
+    "text:עמוס ד:יג"
+   ],
+   "type": "text",
+   "name": "עמוס ד:יג",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_מין_מבשר",
-   "name_he": "מין מבשר",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:מין מבשר",
-   "partyType": "unnamed_person"
+   "id": "text:תהלים סט:כב",
+   "label": "text:תהלים סט:כב",
+   "labels": [
+    "text:תהלים סט:כב"
+   ],
+   "type": "text",
+   "name": "תהלים סט:כב",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:אמרו ליה",
+   "label": "unnamed:אמרו ליה",
+   "labels": [
+    "unnamed:אמרו ליה"
+   ],
+   "type": "unnamed_person",
+   "name": "אמרו ליה",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:ההוא מינא",
+   "label": "unnamed:ההוא מינא",
+   "labels": [
+    "unnamed:ההוא מינא"
+   ],
+   "type": "unnamed_person",
+   "name": "ההוא מינא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:מין מבשר",
+   "label": "unnamed:מין מבשר",
+   "labels": [
+    "unnamed:מין מבשר"
+   ],
+   "type": "unnamed_person",
+   "name": "מין מבשר",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "בת קול",
+   "label": "בת קול",
+   "labels": [
+    "בת קול"
+   ],
+   "type": "anonymous_voice",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e12",
-   "segment": "chullin.87a.6",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "t_ברייתא"
-   ],
-   "cue": "תא שמע",
-   "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
-   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 12,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע",
-     "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
-     "segmentIds": [
-      "chullin.87a.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e13",
-   "segment": "chullin.87a.8",
-   "role": "respond.proposes_resolution",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [],
-   "cue": "תא שמע",
-   "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "proposed": "respond.proposes_resolution — «תא שמע» — deploys an adduced source as a CANDIDATE resolution of a standing dilemma, offered to be tested; answers supplies a defence outright and cites_source only brings the text in",
-   "source": {
-    "edgeIndex": 13,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "respond.proposes_resolution",
-     "patient": "stam:gemara",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "תא שמע",
-     "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
-     "segmentIds": [
-      "chullin.87a.6",
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": "respond.proposes_resolution — «תא שמע» — deploys an adduced source as a CANDIDATE resolution of a standing dilemma, offered to be tested; answers supplies a defence outright and cites_source only brings the text in"
-    }
-   }
-  },
-  {
-   "id": "e14",
-   "segment": "chullin.87a.6",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "probe.attack",
-   "speaker": "u_ההוא_מינא",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "אמר ליה ההוא מינא לרבי",
-   "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
-   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 14,
-    "edge": {
-     "agent": "unnamed:ההוא מינא",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה ההוא מינא לרבי",
-     "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
-     "segmentIds": [
-      "chullin.87a.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e15",
-   "segment": "chullin.87a.6",
-   "role": "transmit.cites_source",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "probe.attack",
-   "speaker": "u_ההוא_מינא",
-   "to": [
-    "t_עמוס_ד_יג"
-   ],
-   "cue": "דכתיב",
-   "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim",
-   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 15,
-    "edge": {
-     "agent": "unnamed:ההוא מינא",
-     "predicate": "transmit.cites_source",
-     "patient": "text:עמוס ד:יג",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim",
-     "segmentIds": [
-      "chullin.87a.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e16",
-   "segment": "chullin.87a.6",
-   "role": "respond.answers",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "respond.answer",
-   "speaker": "p_רבי",
-   "to": [
-    "u_ההוא_מינא"
-   ],
-   "cue": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
-   "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
-   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 16,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "respond.answers",
-     "patient": "unnamed:ההוא מינא",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
-     "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
-     "segmentIds": [
-      "chullin.87a.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e17",
-   "segment": "chullin.87a.6",
-   "role": "interpret.interprets_verse",
-   "stance": "direct_address",
-   "certainty": "strong",
-   "moveRole": "respond.answer",
-   "speaker": "p_רבי",
-   "to": [
-    "t_עמוס_ד_יג"
-   ],
-   "cue": "שפיל לסיפיה דקרא",
-   "about": "reading the verse's conclusion as naming a single God who is both the former and the creator",
-   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 17,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:עמוס ד:יג",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "שפיל לסיפיה דקרא",
-     "about": "reading the verse's conclusion as naming a single God who is both the former and the creator",
-     "segmentIds": [
-      "chullin.87a.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e18",
-   "segment": "chullin.87a.7",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "u_ההוא_מינא",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "אמר ליה: נקוט לי זימנא תלתא יומי",
-   "about": "asking Rabbi for three days in which to prepare a rebuttal",
-   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
-   "coding": "girsology",
-   "proposed": "social.requests_of — «נקוט לי זימנא תלתא יומי» — asks the other party to grant him something; said_to is bare non-dialectical speech and asks seeks information",
-   "source": {
-    "edgeIndex": 18,
-    "edge": {
-     "agent": "unnamed:ההוא מינא",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: נקוט לי זימנא תלתא יומי",
-     "about": "asking Rabbi for three days in which to prepare a rebuttal",
-     "segmentIds": [
-      "chullin.87a.7"
-     ],
-     "proposedPredicate": "social.requests_of — «נקוט לי זימנא תלתא יומי» — asks the other party to grant him something; said_to is bare non-dialectical speech and asks seeks information"
-    }
-   }
-  },
-  {
-   "id": "e19",
-   "segment": "chullin.87a.7",
-   "role": "transmit.reports_practice_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "יתיב רבי תלת תעניתא",
-   "about": "Rabbi fasting three days while awaiting the heretic's promised rebuttal",
-   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 19,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.reports_practice_of",
-     "patient": "רבי",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "יתיב רבי תלת תעניתא",
-     "about": "Rabbi fasting three days while awaiting the heretic's promised rebuttal",
-     "segmentIds": [
-      "chullin.87a.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e20",
-   "segment": "chullin.87a.7",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_אמרו_ליה",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "אמרו ליה: מינא קאי אבבא",
-   "about": "reporting to Rabbi that the heretic is standing at the doorway",
-   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 20,
-    "edge": {
-     "agent": "unnamed:אמרו ליה",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרו ליה: מינא קאי אבבא",
-     "about": "reporting to Rabbi that the heretic is standing at the doorway",
-     "segmentIds": [
-      "chullin.87a.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e21",
-   "segment": "chullin.87a.7",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "p_רבי",
-   "to": [
-    "t_תהלים_סט_כב"
-   ],
-   "cue": "אמר: ״ויתנו בברותי רוש וגו׳״",
-   "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
-   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 21,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים סט:כב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר: ״ויתנו בברותי רוש וגו׳״",
-     "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
-     "segmentIds": [
-      "chullin.87a.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e22",
-   "segment": "chullin.87a.8",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "u_מין_מבשר",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "אמר ליה: רבי, מבשר טובות אני לך",
-   "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 22,
-    "edge": {
-     "agent": "unnamed:מין מבשר",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: רבי, מבשר טובות אני לך",
-     "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e23",
-   "segment": "chullin.87a.8",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "p_רבי",
-   "to": [
-    "u_מין_מבשר"
-   ],
-   "cue": "אמר לו: רצונך שתסעוד אצלי?",
-   "about": "inviting the bearer of the good news to dine with him",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "proposed": "social.invites — «רצונך שתסעוד אצלי?» — extends an invitation to share a meal or come to one's home; said_to is bare non-dialectical speech and requests_of asks the other party to grant the speaker something",
-   "source": {
-    "edgeIndex": 23,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "unnamed:מין מבשר",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לו: רצונך שתסעוד אצלי?",
-     "about": "inviting the bearer of the good news to dine with him",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": "social.invites — «רצונך שתסעוד אצלי?» — extends an invitation to share a meal or come to one's home; said_to is bare non-dialectical speech and requests_of asks the other party to grant the speaker something"
-    }
-   }
-  },
-  {
-   "id": "e24",
-   "segment": "chullin.87a.8",
-   "role": "inquire.asks",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "p_רבי",
-   "to": [
-    "u_מין_מבשר"
-   ],
-   "cue": "אמר לו: כוס של ברכה אתה שותה או ארבעים זהובים אתה נוטל?",
-   "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 24,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "inquire.asks",
-     "patient": "unnamed:מין מבשר",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לו: כוס של ברכה אתה שותה או ארבעים זהובים אתה נוטל?",
-     "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e25",
-   "segment": "chullin.87a.8",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "u_מין_מבשר",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "אמר לו: כוס של ברכה אני שותה",
-   "about": "choosing to drink the cup of blessing rather than take the forty gold coins",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 25,
-    "edge": {
-     "agent": "unnamed:מין מבשר",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לו: כוס של ברכה אני שותה",
-     "about": "choosing to drink the cup of blessing rather than take the forty gold coins",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e26",
-   "segment": "chullin.87a.8",
-   "role": "transmit.reports_practice_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "u_בת_קול"
-   ],
-   "cue": "יצתה בת קול ואמרה",
-   "about": "a Divine Voice going out and declaring the cup of blessing worth forty gold coins",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 26,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.reports_practice_of",
-     "patient": "בת קול",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "יצתה בת קול ואמרה",
-     "about": "a Divine Voice going out and declaring the cup of blessing worth forty gold coins",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e27",
-   "segment": "chullin.87a.8",
-   "role": "interpret.infers_from",
-   "stance": "editorial",
-   "certainty": "inferred",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "u_בת_קול"
-   ],
-   "cue": "",
-   "about": "inferring from forty coins for the four blessings of Grace after Meals that ten coins compensate one blessing, not the mitzva",
-   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 27,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.infers_from",
-     "patient": "בת קול",
-     "stance": "editorial",
-     "certainty": "inferred",
-     "cueHe": "",
-     "about": "inferring from forty coins for the four blessings of Grace after Meals that ten coins compensate one blessing, not the mitzva",
-     "segmentIds": [
-      "chullin.87a.8"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e28",
-   "segment": "chullin.87a.9",
-   "role": "transmit.cites_teaching_of",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "a1885"
-   ],
-   "cue": "אמר רבי יצחק",
-   "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
-   "text": "אָמַר רַבִּי יִצְחָק: עֲדַיִין יֶשְׁנָהּ לְאוֹתָהּ מִשְׁפָּחָה בֵּין גְּדוֹלֵי רוֹמִי, וְקוֹרְאִין אוֹתָהּ מִשְׁפַּחַת בַּר לוּיָאנוּס.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 28,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רבי יצחק",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "אמר רבי יצחק",
-     "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
-     "segmentIds": [
-      "chullin.87a.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "87a.6",
-  "to": "87a.9"
- }
+ "entity": "bat-kol"
 }

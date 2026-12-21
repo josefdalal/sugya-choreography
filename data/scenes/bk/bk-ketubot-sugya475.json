@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-ketubot-sugya475",
  "title": "בת קול · כתובות 103b",
- "source": {
-  "masechet": "ketubot",
-  "sugya": "ketubot.sugya475",
-  "segments": [
-   "103b.3",
-   "103b.4"
-  ],
-  "drivingQuestion": "",
-  "outcome": "not_dialectical",
-  "waxman": {
+ "masechet": "ketubot",
+ "sugyaId": "ketubot.sugya475",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "103b.3",
+  "to": "103b.4"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/ketubot/sugya475",
+  "dafs": [
+   "https://www.girsology.com/ketubot/103b"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "ketubot.sugya475",
+   "masechet": "ketubot",
    "tractate": "Ketubot",
    "division": "mishnah",
    "startRef": "103b",
@@ -45,387 +55,345 @@
     "stated": 2,
     "anchored": 3
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:דברים לד:ח",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "Israel wept for Moses thirty days"
-    },
-    {
-     "agent": "unnamed:כובס",
-     "predicate": "social.came_before",
-     "patient": "רבי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כל יומא הוה אתי קמיה",
-     "about": "came before Rabbi every day"
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.praised",
-     "patient": "unnamed:כובס",
-     "stance": "reported",
-     "certainty": "inferred",
-     "cueHe": "יצתה בת קול ואמרה: אף ההוא כובס",
-     "about": "declared the launderer destined for the World-to-Come"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "text:דברים לד:ח",
-     "type": "text"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:כובס",
-     "type": "unnamed_person"
-    }
-   ],
-   "segments": [
-    {
-     "id": "ketubot.103b.3",
-     "daf": "103b",
-     "sentenceId": 2,
-     "he": "הוֹשִׁיבוּ יְשִׁיבָה לְאַחַר שְׁלֹשִׁים יוֹם — דְּלָא עֲדִיפְנָא מִמֹּשֶׁה רַבֵּינוּ, דִּכְתִיב: ״וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבוֹת מוֹאָב שְׁלֹשִׁים יוֹם״, תְּלָתִין יוֹמִין סָפְדִין בִּימָמָא וְלֵילְיָא, מִכָּאן וְאֵילָךְ סָפְדוּ בִּימָמָא וְגָרְסִי בְּלֵילְיָא, אוֹ סָפְדוּ בְּלֵילְיָא וְגָרְסִי בִּימָמָא, עַד דְּסָפְדִי תְּרֵיסַר יַרְחֵי שַׁתָּא.",
-     "en": "Rabbi Yehuda HaNasi further instructed: «Reconvene the» study sessions at the «yeshiva after thirty days» of mourning. This is «because I am not better than Moses, our teacher, as it is written: “And the children of Israel wept for Moses in the plains of Moab thirty days”» (Deuteronomy 34:8), which means that for «thirty days they eulogized» him «by day and night. From this» point «forward they eulogized» him «by day and they studied by night, or they eulogized» him «by night and studied by day, until they eulogized» him «for twelve months» of «the year.»"
-    },
-    {
-     "id": "ketubot.103b.4",
-     "daf": "103b",
-     "sentenceId": 3,
-     "he": "הָהוּא יוֹמָא דְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי נְפַקָא בַּת קָלָא וַאֲמַרָה: כֹּל דַּהֲוָה בְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי, מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא. הָהוּא כּוֹבֵס כֹּל יוֹמָא הֲוָה אָתֵי קַמֵּיהּ, הָהוּא יוֹמָא לָא אֲתָא. כֵּיוָן דִּשְׁמַע הָכִי, סְלֵיק לְאִיגָּרָא וּנְפַל לְאַרְעָא וּמִית. יָצְתָה בַּת קוֹל וְאָמְרָה: אַף הַהוּא כּוֹבֵס מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא.",
-     "en": "The Gemara relates that «on the day of the funeral» of «Rabbi» Yehuda HaNasi, «a Divine Voice emerged and said: Whoever was» present «at the funeral of Rabbi» Yehuda HaNasi «is destined for life» in «the World-to-Come.» There was «a certain launderer» who «would come before» Rabbi Yehuda HaNasi «every day. On that» particular «day, he did not come» and was therefore not present at the funeral. «When he heard this,» that Rabbi Yehuda HaNasi had died, he was so full of grief that «he ascended to the roof and fell to the ground and died. A Divine Voice emerged and said: That launderer too is destined for life» in «the World-to-Come.»"
-    }
-   ],
-   "moves": [
-    {
-     "ord": 0,
-     "i": 0,
-     "role": "assert.interpretation",
-     "actor": "stam:gemara",
-     "cueHe": "דלא עדיפנא ממשה רבינו",
-     "off": 47,
-     "segmentId": "ketubot.103b.3",
-     "daf": "103b",
-     "sentenceId": 2,
-     "summary": "Reason: he is not greater than Moses, mourned thirty days",
-     "parent": null,
-     "depth": 0,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": "רבי",
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets",
-     "target": "רבי",
-     "stance": "editorial",
-     "about": "reconvene after thirty days because Rabbi is not greater than Moses",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 1,
-     "i": 1,
-     "role": "assert.exposition",
-     "actor": "stam:gemara",
-     "cueHe": "תלתין יומין ספדין ביממא וליליא",
-     "off": 175,
-     "segmentId": "ketubot.103b.3",
-     "daf": "103b",
-     "sentenceId": 2,
-     "summary": "The pattern of mourning for Moses over twelve months",
-     "parent": 0,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:דברים לד:ח",
-     "stance": "editorial",
-     "about": "thirty days of day-and-night eulogy, then alternating eulogy and study for twelve months",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 2,
-     "i": 2,
-     "role": "assert.narrative",
-     "actor": "stam:gemara",
-     "cueHe": "ההוא יומא דאשכבתיה דרבי",
-     "off": 0,
-     "segmentId": "ketubot.103b.4",
-     "daf": "103b",
-     "sentenceId": 3,
-     "summary": "The Divine Voice at Rabbi's funeral and the launderer who died of grief",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 0,
-    "segments": 0
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/ketubot/103b"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "ketubot.103b.3",
+    "daf": "103b",
+    "sentenceId": 2,
+    "he": "הוֹשִׁיבוּ יְשִׁיבָה לְאַחַר שְׁלֹשִׁים יוֹם — דְּלָא עֲדִיפְנָא מִמֹּשֶׁה רַבֵּינוּ, דִּכְתִיב: ״וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבוֹת מוֹאָב שְׁלֹשִׁים יוֹם״, תְּלָתִין יוֹמִין סָפְדִין בִּימָמָא וְלֵילְיָא, מִכָּאן וְאֵילָךְ סָפְדוּ בִּימָמָא וְגָרְסִי בְּלֵילְיָא, אוֹ סָפְדוּ בְּלֵילְיָא וְגָרְסִי בִּימָמָא, עַד דְּסָפְדִי תְּרֵיסַר יַרְחֵי שַׁתָּא.",
+    "en": "Rabbi Yehuda HaNasi further instructed: «Reconvene the» study sessions at the «yeshiva after thirty days» of mourning. This is «because I am not better than Moses, our teacher, as it is written: “And the children of Israel wept for Moses in the plains of Moab thirty days”» (Deuteronomy 34:8), which means that for «thirty days they eulogized» him «by day and night. From this» point «forward they eulogized» him «by day and they studied by night, or they eulogized» him «by night and studied by day, until they eulogized» him «for twelve months» of «the year.»"
+   },
+   {
+    "id": "ketubot.103b.4",
+    "daf": "103b",
+    "sentenceId": 3,
+    "he": "הָהוּא יוֹמָא דְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי נְפַקָא בַּת קָלָא וַאֲמַרָה: כֹּל דַּהֲוָה בְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי, מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא. הָהוּא כּוֹבֵס כֹּל יוֹמָא הֲוָה אָתֵי קַמֵּיהּ, הָהוּא יוֹמָא לָא אֲתָא. כֵּיוָן דִּשְׁמַע הָכִי, סְלֵיק לְאִיגָּרָא וּנְפַל לְאַרְעָא וּמִית. יָצְתָה בַּת קוֹל וְאָמְרָה: אַף הַהוּא כּוֹבֵס מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא.",
+    "en": "The Gemara relates that «on the day of the funeral» of «Rabbi» Yehuda HaNasi, «a Divine Voice emerged and said: Whoever was» present «at the funeral of Rabbi» Yehuda HaNasi «is destined for life» in «the World-to-Come.» There was «a certain launderer» who «would come before» Rabbi Yehuda HaNasi «every day. On that» particular «day, he did not come» and was therefore not present at the funeral. «When he heard this,» that Rabbi Yehuda HaNasi had died, he was so full of grief that «he ascended to the roof and fell to the ground and died. A Divine Voice emerged and said: That launderer too is destined for life» in «the World-to-Come.»"
+   }
+  ],
+  "edges": [
+   {
+    "index": 0,
+    "agent": "stam:gemara",
+    "predicate": "interpret.interprets",
+    "patient": "רבי",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "דלא עדיפנא ממשה רבינו",
+    "about": "reconvene after thirty days because Rabbi is not greater than Moses",
+    "segmentIds": [
+     "ketubot.103b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 1,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:דברים לד:ח",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "Israel wept for Moses thirty days",
+    "segmentIds": [
+     "ketubot.103b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 2,
+    "agent": "stam:gemara",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:דברים לד:ח",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "תלתין יומין ספדין ביממא וליליא",
+    "about": "thirty days of day-and-night eulogy, then alternating eulogy and study for twelve months",
+    "segmentIds": [
+     "ketubot.103b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 3,
+    "agent": "unnamed:כובס",
+    "predicate": "social.came_before",
+    "patient": "רבי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כל יומא הוה אתי קמיה",
+    "about": "came before Rabbi every day",
+    "segmentIds": [
+     "ketubot.103b.4"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 4,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.praised",
+    "patient": "unnamed:כובס",
+    "stance": "reported",
+    "certainty": "inferred",
+    "cueHe": "יצתה בת קול ואמרה: אף ההוא כובס",
+    "about": "declared the launderer destined for the World-to-Come",
+    "segmentIds": [
+     "ketubot.103b.4"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 5,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:דברים לד:ח",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "Israel wept for Moses thirty days",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 6,
+    "agent": "unnamed:כובס",
+    "predicate": "social.came_before",
+    "patient": "רבי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כל יומא הוה אתי קמיה",
+    "about": "came before Rabbi every day",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 7,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.praised",
+    "patient": "unnamed:כובס",
+    "stance": "reported",
+    "certainty": "inferred",
+    "cueHe": "יצתה בת קול ואמרה: אף ההוא כובס",
+    "about": "declared the launderer destined for the World-to-Come",
+    "endpoints": [
+     null,
+     null
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 0,
+    "i": 0,
+    "role": "assert.interpretation",
+    "actor": "stam:gemara",
+    "cueHe": "דלא עדיפנא ממשה רבינו",
+    "off": 47,
+    "segmentId": "ketubot.103b.3",
+    "daf": "103b",
+    "sentenceId": 2,
+    "summary": "Reason: he is not greater than Moses, mourned thirty days",
+    "parent": null,
+    "depth": 0,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": "רבי",
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets",
+    "target": "רבי",
+    "stance": "editorial",
+    "about": "reconvene after thirty days because Rabbi is not greater than Moses",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 1,
+    "i": 1,
+    "role": "assert.exposition",
+    "actor": "stam:gemara",
+    "cueHe": "תלתין יומין ספדין ביממא וליליא",
+    "off": 175,
+    "segmentId": "ketubot.103b.3",
+    "daf": "103b",
+    "sentenceId": 2,
+    "summary": "The pattern of mourning for Moses over twelve months",
+    "parent": 0,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:דברים לד:ח",
+    "stance": "editorial",
+    "about": "thirty days of day-and-night eulogy, then alternating eulogy and study for twelve months",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 2,
+    "i": 2,
+    "role": "assert.narrative",
+    "actor": "stam:gemara",
+    "cueHe": "ההוא יומא דאשכבתיה דרבי",
+    "off": 0,
+    "segmentId": "ketubot.103b.4",
+    "daf": "103b",
+    "sentenceId": 3,
+    "summary": "The Divine Voice at Rabbi's funeral and the launderer who died of grief",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "text:דברים לד:ח",
+    "type": "text"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:כובס",
+    "type": "unnamed_person"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 0,
+   "segments": 0
+  }
  },
  "voices": [
   {
-   "id": "p_רבי",
-   "name_he": "רבי",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "a1508",
+   "label": "רבי",
+   "labels": [
+    "רבי"
    ],
-   "party": "רבי",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבי",
+   "authorityId": "1508",
+   "marker": {
+    "nameHe": "רבי יהודה הנשיא",
+    "fullName": "Rabbi Yehuda HaNasi",
+    "sageType": "tanna",
+    "title": "Rabbi Yehuda HaNasi, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_דברים_לד_ח",
-   "name_he": "דברים לד:ח",
-   "era": "text",
-   "kind": "text",
-   "party": "text:דברים לד:ח",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "unnamed_person"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_כובס",
-   "name_he": "כובס",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:כובס",
-   "partyType": "unnamed_person"
+   "id": "text:דברים לד:ח",
+   "label": "text:דברים לד:ח",
+   "labels": [
+    "text:דברים לד:ח"
+   ],
+   "type": "text",
+   "name": "דברים לד:ח",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
+   ],
+   "type": "unnamed_person",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:כובס",
+   "label": "unnamed:כובס",
+   "labels": [
+    "unnamed:כובס"
+   ],
+   "type": "unnamed_person",
+   "name": "כובס",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e0",
-   "segment": "ketubot.103b.3",
-   "role": "interpret.interprets",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "assert.interpretation",
-   "speaker": "stam",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "דלא עדיפנא ממשה רבינו",
-   "about": "reconvene after thirty days because Rabbi is not greater than Moses",
-   "text": "הוֹשִׁיבוּ יְשִׁיבָה לְאַחַר שְׁלֹשִׁים יוֹם — דְּלָא עֲדִיפְנָא מִמֹּשֶׁה רַבֵּינוּ, דִּכְתִיב: ״וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבוֹת מוֹאָב שְׁלֹשִׁים יוֹם״, תְּלָתִין יוֹמִין סָפְדִין בִּימָמָא וְלֵילְיָא, מִכָּאן וְאֵילָךְ סָפְדוּ בִּימָמָא וְגָרְסִי בְּלֵילְיָא, אוֹ סָפְדוּ בְּלֵילְיָא וְגָרְסִי בִּימָמָא, עַד דְּסָפְדִי תְּרֵיסַר יַרְחֵי שַׁתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 0,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.interprets",
-     "patient": "רבי",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "דלא עדיפנא ממשה רבינו",
-     "about": "reconvene after thirty days because Rabbi is not greater than Moses",
-     "segmentIds": [
-      "ketubot.103b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e1",
-   "segment": "ketubot.103b.3",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "assert.interpretation",
-   "speaker": "stam",
-   "to": [
-    "t_דברים_לד_ח"
-   ],
-   "cue": "דכתיב",
-   "about": "Israel wept for Moses thirty days",
-   "text": "הוֹשִׁיבוּ יְשִׁיבָה לְאַחַר שְׁלֹשִׁים יוֹם — דְּלָא עֲדִיפְנָא מִמֹּשֶׁה רַבֵּינוּ, דִּכְתִיב: ״וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבוֹת מוֹאָב שְׁלֹשִׁים יוֹם״, תְּלָתִין יוֹמִין סָפְדִין בִּימָמָא וְלֵילְיָא, מִכָּאן וְאֵילָךְ סָפְדוּ בִּימָמָא וְגָרְסִי בְּלֵילְיָא, אוֹ סָפְדוּ בְּלֵילְיָא וְגָרְסִי בִּימָמָא, עַד דְּסָפְדִי תְּרֵיסַר יַרְחֵי שַׁתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 1,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:דברים לד:ח",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "Israel wept for Moses thirty days",
-     "segmentIds": [
-      "ketubot.103b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e2",
-   "segment": "ketubot.103b.3",
-   "role": "interpret.interprets_verse",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "assert.interpretation",
-   "speaker": "stam",
-   "to": [
-    "t_דברים_לד_ח"
-   ],
-   "cue": "תלתין יומין ספדין ביממא וליליא",
-   "about": "thirty days of day-and-night eulogy, then alternating eulogy and study for twelve months",
-   "text": "הוֹשִׁיבוּ יְשִׁיבָה לְאַחַר שְׁלֹשִׁים יוֹם — דְּלָא עֲדִיפְנָא מִמֹּשֶׁה רַבֵּינוּ, דִּכְתִיב: ״וַיִּבְכּוּ בְנֵי יִשְׂרָאֵל אֶת מֹשֶׁה בְּעַרְבוֹת מוֹאָב שְׁלֹשִׁים יוֹם״, תְּלָתִין יוֹמִין סָפְדִין בִּימָמָא וְלֵילְיָא, מִכָּאן וְאֵילָךְ סָפְדוּ בִּימָמָא וְגָרְסִי בְּלֵילְיָא, אוֹ סָפְדוּ בְּלֵילְיָא וְגָרְסִי בִּימָמָא, עַד דְּסָפְדִי תְּרֵיסַר יַרְחֵי שַׁתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 2,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:דברים לד:ח",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "תלתין יומין ספדין ביממא וליליא",
-     "about": "thirty days of day-and-night eulogy, then alternating eulogy and study for twelve months",
-     "segmentIds": [
-      "ketubot.103b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e3",
-   "segment": "ketubot.103b.4",
-   "role": "social.came_before",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_כובס",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "כל יומא הוה אתי קמיה",
-   "about": "came before Rabbi every day",
-   "text": "הָהוּא יוֹמָא דְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי נְפַקָא בַּת קָלָא וַאֲמַרָה: כֹּל דַּהֲוָה בְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי, מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא. הָהוּא כּוֹבֵס כֹּל יוֹמָא הֲוָה אָתֵי קַמֵּיהּ, הָהוּא יוֹמָא לָא אֲתָא. כֵּיוָן דִּשְׁמַע הָכִי, סְלֵיק לְאִיגָּרָא וּנְפַל לְאַרְעָא וּמִית. יָצְתָה בַּת קוֹל וְאָמְרָה: אַף הַהוּא כּוֹבֵס מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 3,
-    "edge": {
-     "agent": "unnamed:כובס",
-     "predicate": "social.came_before",
-     "patient": "רבי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כל יומא הוה אתי קמיה",
-     "about": "came before Rabbi every day",
-     "segmentIds": [
-      "ketubot.103b.4"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e4",
-   "segment": "ketubot.103b.4",
-   "role": "social.praised",
-   "stance": "reported",
-   "certainty": "inferred",
-   "moveRole": null,
-   "speaker": "u_בת_קול",
-   "to": [
-    "u_כובס"
-   ],
-   "cue": "יצתה בת קול ואמרה: אף ההוא כובס",
-   "about": "declared the launderer destined for the World-to-Come",
-   "text": "הָהוּא יוֹמָא דְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי נְפַקָא בַּת קָלָא וַאֲמַרָה: כֹּל דַּהֲוָה בְּאַשְׁכָּבְתֵּיהּ דְּרַבִּי, מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא. הָהוּא כּוֹבֵס כֹּל יוֹמָא הֲוָה אָתֵי קַמֵּיהּ, הָהוּא יוֹמָא לָא אֲתָא. כֵּיוָן דִּשְׁמַע הָכִי, סְלֵיק לְאִיגָּרָא וּנְפַל לְאַרְעָא וּמִית. יָצְתָה בַּת קוֹל וְאָמְרָה: אַף הַהוּא כּוֹבֵס מְזוּמָּן הוּא לְחַיֵּי הָעוֹלָם הַבָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 4,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.praised",
-     "patient": "unnamed:כובס",
-     "stance": "reported",
-     "certainty": "inferred",
-     "cueHe": "יצתה בת קול ואמרה: אף ההוא כובס",
-     "about": "declared the launderer destined for the World-to-Come",
-     "segmentIds": [
-      "ketubot.103b.4"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "103b.3",
-  "to": "103b.4"
- }
+ "entity": "bat-kol"
 }

@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-eruvin-sugya025",
  "title": "בת קול · עירובין 13b",
- "source": {
-  "masechet": "eruvin",
-  "sugya": "eruvin.sugya025",
-  "segments": [
-   "13b.8",
-   "13b.13"
-  ],
-  "drivingQuestion": "How does R' Akiva differ from the first tanna, and what did R' Akiva really rule about the disciple's statement?",
-  "outcome": "inconclusive",
-  "waxman": {
+ "masechet": "eruvin",
+ "sugyaId": "eruvin.sugya025",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "13b.8",
+  "to": "13b.13"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/eruvin/sugya025",
+  "dafs": [
+   "https://www.girsology.com/eruvin/13b"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "eruvin.sugya025",
+   "masechet": "eruvin",
    "tractate": "Eruvin",
    "division": "gemara",
    "startRef": "13a",
@@ -136,1208 +146,1217 @@
     "stated": 27,
     "anchored": 35
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב אחלי",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דרב אחלי",
-     "about": "Rav Ahlai's ruling that an alley narrower than four handbreadths needs no fix"
-    },
-    {
-     "agent": "ר׳ עקיבא",
-     "predicate": "align.disputes_with",
-     "patient": "תנא קמא",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "איכא בינייהו ... ולא מסיימי",
-     "about": "whether Rav Ahlai's ruling (an alley under four handbreadths wide needs no corrective) is accepted; which side holds which is undetermined"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תניא",
-     "about": "baraita: R' Akiva on the disciple's statement"
-    },
-    {
-     "agent": "ר׳ עקיבא",
-     "predicate": "transmit.attributes_position_to",
-     "patient": "unnamed:אותו תלמיד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "לא אמר רבי ישמעאל דבר זה, אלא אותו תלמיד אמר דבר זה",
-     "about": "the statement reported in R' Yishmael's name was the disciple's own, not R' Yishmael's"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.served",
-     "patient": "ר׳ ישמעאל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ששימש את רבי ישמעאל",
-     "about": "R' Meir served R' Yishmael"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.served",
-     "patient": "ר׳ עקיבא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ואת רבי עקיבא",
-     "about": "R' Meir served R' Akiva"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דתניא",
-     "about": "baraita: R' Meir on iron sulfate with R' Yishmael and R' Akiva"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ ישמעאל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כשהייתי אצל רבי ישמעאל",
-     "about": "R' Meir studied with R' Yishmael"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ עקיבא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כשבאתי אצל רבי עקיבא",
-     "about": "R' Meir studied with R' Akiva"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב יהודה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והאמר רב יהודה",
-     "about": "Rav Yehuda's tradition of R' Meir's account"
-    },
-    {
-     "agent": "רב יהודה",
-     "predicate": "transmit.transmits_from",
-     "patient": "שמואל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רב יהודה אמר שמואל",
-     "about": "R' Meir's account of his studies and the iron sulfate"
-    },
-    {
-     "agent": "שמואל",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "משום רבי מאיר",
-     "about": "R' Meir's account of his studies and the iron sulfate"
-    },
-    {
-     "agent": "ר׳ ישמעאל",
-     "predicate": "social.said_to",
-     "patient": "ר׳ מאיר",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לי: בני, הוי זהיר במלאכתך",
-     "about": "a warning to be careful not to omit or add a letter"
-    },
-    {
-     "agent": "ר׳ ישמעאל",
-     "predicate": "transmit.cites_source",
-     "patient": "text:במדבר ה:כג",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "והלא אמרה תורה",
-     "about": "'and he shall write ... and blot out'"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.came_before",
-     "patient": "ר׳ עקיבא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "מעיקרא אתא לקמיה דרבי עקיבא",
-     "about": "came to R' Akiva first, and again later to learn reasoning"
-    },
-    {
-     "agent": "ר׳ מאיר",
-     "predicate": "social.came_before",
-     "patient": "ר׳ ישמעאל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אתא לקמיה דרבי ישמעאל",
-     "about": "came to R' Yishmael and learned the tradition"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תניא",
-     "about": "baraita on iron sulfate except for the sota passage"
-    },
-    {
-     "agent": "ר׳ יהודה",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "רבי יהודה אומר, רבי מאיר היה אומר",
-     "about": "iron sulfate is permitted in all writings except the sota passage"
-    },
-    {
-     "agent": "ר׳ יעקב",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ורבי יעקב אומר משמו",
-     "about": "the exception is only the sota passage used in the Temple"
-    },
-    {
-     "agent": "ר׳ יעקב",
-     "predicate": "align.disputes_with",
-     "patient": "ר׳ יהודה",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "ורבי יעקב אומר משמו",
-     "about": "which sota passage R' Meir excluded from iron sulfate: any, or only the Temple scroll"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דתניא",
-     "about": "baraita on reusing a sota's scroll for another sota"
-    },
-    {
-     "agent": "ר׳ אחי בר יאשיה",
-     "predicate": "align.disputes_with",
-     "patient": "תנא קמא",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "רבי אחי בר יאשיה אמר",
-     "about": "whether a scroll written for one sota may be used for another sota"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משנה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "הא דתנן",
-     "about": "mishna on a get written for one wife used by a namesake"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:דברים כד:א",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "התם ״וכתב לה״ כתיב",
-     "about": "'and he shall write for her'"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:במדבר ה:ל",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "הכא ״ועשה לה״ כתיב",
-     "about": "'and he shall perform with her'"
-    },
-    {
-     "agent": "ר׳ אחא בר חנינא",
-     "predicate": "social.praised",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שאין בדורו של רבי מאיר כמותו",
-     "about": "none in R' Meir's generation was his equal; his colleagues could not fathom his reasoning"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תנא",
-     "about": "baraita on the true names of R' Meir and R' Nehorai"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "דחזיתיה לרבי מאיר מאחוריה",
-     "about": "Rebbi saw R' Meir from behind as his student, which sharpened him"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו ל:כ",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "'and your eyes shall see your teacher'"
-    },
-    {
-     "agent": "סומכוס",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ מאיר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "תלמיד היה לו לרבי מאיר וסומכוס שמו",
-     "about": "Sumakhus was R' Meir's disciple"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תנא",
-     "about": "baraita on the Yavne disciple who purified the creeping animal with 150 reasons"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משנה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "כאותה ששנינו",
-     "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first"
-    },
-    {
-     "agent": "בית שמאי",
-     "predicate": "align.disputes_with",
-     "patient": "בית הלל",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "בית שמאי פוסלין ובית הלל מכשירין",
-     "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house"
-    },
-    {
-     "agent": "בית שמאי",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ יוחנן בן החורנית",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אף הן אמרו לו: אם כך היית נוהג",
-     "about": "if that was his practice he never fulfilled the mitzva of sukka"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "ר׳ עקיבא",
-     "type": "sage"
-    },
-    {
-     "id": "תנא קמא",
-     "type": "group"
-    },
-    {
-     "id": "רב אחלי",
-     "type": "sage"
-    },
-    {
-     "id": "רב יחיאל",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ ישמעאל",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:אותו תלמיד",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רב יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "שמואל",
-     "type": "sage"
-    },
-    {
-     "id": "רב נחמן בר יצחק",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יהושע בן לוי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ מאיר",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יעקב",
-     "type": "sage"
-    },
-    {
-     "id": "רב ירמיה",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אחי בר יאשיה",
-     "type": "sage"
-    },
-    {
-     "id": "רב פפא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אחא בר חנינא",
-     "type": "sage"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אבהו",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יוחנן",
-     "type": "sage"
-    },
-    {
-     "id": "סומכוס",
-     "type": "sage"
-    },
-    {
-     "id": "רבינא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אבא",
-     "type": "sage"
-    },
-    {
-     "id": "בית שמאי",
-     "type": "group"
-    },
-    {
-     "id": "בית הלל",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ יוחנן בן החורנית",
-     "type": "sage"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "text:משנה",
-     "type": "text"
-    },
-    {
-     "id": "text:במדבר ה:כג",
-     "type": "text"
-    },
-    {
-     "id": "text:דברים כד:א",
-     "type": "text"
-    },
-    {
-     "id": "text:במדבר ה:ל",
-     "type": "text"
-    },
-    {
-     "id": "text:ישעיהו ל:כ",
-     "type": "text"
-    }
-   ],
-   "segments": [
-    {
-     "id": "eruvin.13b.8",
-     "daf": "13b",
-     "sentenceId": 7,
-     "he": "אָמַר רָבִינָא, אֲנִי אָדוּן וַאֲטַהֲרֶנּוּ: וּמָה נָחָשׁ שֶׁמֵּמִית וּמַרְבֶּה טוּמְאָה — טָהוֹר, שֶׁרֶץ שֶׁאֵין מֵמִית וּמַרְבֶּה טוּמְאָה — לֹא כׇּל שֶׁכֵּן!",
-     "en": "«Ravina said: I» too «will deliberate and purify it» employing the following reasoning: «And just as a snake that kills» people and animals «and» thereby «increases ritual impurity» in the world, as a corpse imparts impurity through contact, through being carried, and by means of a tent, «is ritually pure» and transmits no impurity, «a creeping animal that does not kill and» does not «increase impurity» in the world, «all the more so» should it be pure."
-    },
-    {
-     "id": "eruvin.13b.9",
-     "daf": "13b",
-     "sentenceId": 8,
-     "he": "וְלָא הִיא — מַעֲשֶׂה קוֹץ בְּעָלְמָא קָעָבֵיד.",
-     "en": "The Gemara rejects this: «And it is not so;» that is not a valid a fortiori argument, as it can be refuted. A snake «is performing a mere act of a thorn.» A thorn causes injury and even death; nevertheless, it is not ritually impure. The same applies to a snake, and therefore this a fortiori argument is rejected."
-    },
-    {
-     "id": "eruvin.13b.10",
-     "daf": "13b",
-     "sentenceId": 9,
-     "he": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
-     "en": "«Rabbi Abba said» that «Shmuel said: For three years Beit Shammai and Beit Hillel disagreed. These said: The halakha is in accordance with our» opinion, «and these said: The halakha is in accordance with our» opinion. Ultimately, «a Divine Voice emerged and proclaimed:» Both «these and those are the words of the living God. However, the halakha is in accordance with» the opinion of «Beit Hillel.»"
-    },
-    {
-     "id": "eruvin.13b.11",
-     "daf": "13b",
-     "sentenceId": 10,
-     "he": "וְכִי מֵאַחַר שֶׁאֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים, מִפְּנֵי מָה זָכוּ בֵּית הִלֵּל לִקְבּוֹעַ הֲלָכָה כְּמוֹתָן? מִפְּנֵי שֶׁנּוֹחִין וַעֲלוּבִין הָיוּ, וְשׁוֹנִין דִּבְרֵיהֶן וְדִבְרֵי בֵּית שַׁמַּאי, וְלֹא עוֹד אֶלָּא שֶׁמַּקְדִּימִין דִּבְרֵי בֵּית שַׁמַּאי לְדִבְרֵיהֶן.",
-     "en": "The Gemara asks: «Since both these and those are the words of the living God, why were Beit Hillel privileged to» have «the halakha established in accordance with their» opinion? The reason is «that they were agreeable and forbearing,» showing restraint when affronted, and when they taught the halakha they would «teach» both «their» own «statements and the statements of Beit Shammai. Moreover,» when they formulated their teachings and cited a dispute, «they prioritized the statements of Beit Shammai to their» own «statements,» in deference to Beit Shammai."
-    },
-    {
-     "id": "eruvin.13b.12",
-     "daf": "13b",
-     "sentenceId": 11,
-     "he": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-     "en": "«As» in the mishna «that we learned:» In the case of «one whose head and most of his body were in the sukka, but his table was in the house, Beit Shammai deem» this sukka «invalid; and Beit Hillel deem it valid. Beit Hillel said to Beit Shammai: Wasn’t there an incident in which the Elders of Beit Shammai and the Elders of Beit Hillel went to visit Rabbi Yoḥanan ben HaḤoranit, and they found him sitting» with «his head and most of his body in the sukka, but his table was in the house? Beit Shammai said to them: From there» do you seek to adduce «a proof?» Those visitors, «too, said to him: If that was» the manner in which «you were accustomed» to perform the mitzva, «you have never fulfilled the mitzva of sukka in» all «your days.» It is apparent from the phrasing of the mishna that when the Sages of Beit Hillel related that the Elders of Beit Shammai and the Elders of Beit Hillel visited Rabbi Yoḥanan ben HaḤoranit, they mentioned the Elders of Beit Shammai before their own Elders."
-    },
-    {
-     "id": "eruvin.13b.13",
-     "daf": "13b",
-     "sentenceId": 12,
-     "he": "לְלַמֶּדְךָ שֶׁכׇּל הַמַּשְׁפִּיל עַצְמוֹ — הַקָּדוֹשׁ בָּרוּךְ הוּא מַגְבִּיהוֹ, וְכׇל הַמַּגְבִּיהַּ עַצְמוֹ — הַקָּדוֹשׁ בָּרוּךְ הוּא מַשְׁפִּילוֹ. כׇּל הַמְחַזֵּר עַל הַגְּדוּלָּה — גְּדוּלָּה בּוֹרַחַת מִמֶּנּוּ, וְכׇל הַבּוֹרֵחַ מִן הַגְּדוּלָּה — גְּדוּלָּה מְחַזֶּרֶת אַחֲרָיו, וְכׇל הַדּוֹחֵק אֶת הַשָּׁעָה — שָׁעָה דּוֹחַקְתּוֹ, וְכׇל הַנִּדְחֶה מִפְּנֵי שָׁעָה — שָׁעָה עוֹמֶדֶת לוֹ.",
-     "en": "This is «to teach you that anyone who humbles himself, the Holy One, Blessed be He, exalts him, and anyone who exalts himself, the Holy One, Blessed be He, humbles him. Anyone who seeks greatness, greatness flees from him, and,» conversely, «anyone who flees from greatness, greatness seeks him. And anyone who» attempts to «force the moment» and expends great effort to achieve an objective precisely when he desires to do so, «the moment forces him» too, and he is unsuccessful. «And» conversely, «anyone who» is patient and «yields to the moment, the moment stands» by «his» side, and he will ultimately be successful."
-    }
-   ],
-   "moves": [
-    {
-     "ord": 27,
-     "i": 27,
-     "role": "assert.suggestion",
-     "actor": "רבינא",
-     "cueHe": "אמר רבינא, אני אדון ואטהרנו",
-     "off": 0,
-     "segmentId": "eruvin.13b.8",
-     "daf": "13b",
-     "sentenceId": 7,
-     "summary": "a fortiori from the snake to purify the creeping animal",
-     "parent": 26,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 28,
-     "i": 28,
-     "role": "probe.attack.rejection",
-     "actor": "stam:gemara",
-     "cueHe": "ולא היא",
-     "off": 0,
-     "segmentId": "eruvin.13b.9",
-     "daf": "13b",
-     "sentenceId": 8,
-     "summary": "a snake kills like a mere thorn; the a fortiori fails",
-     "parent": 27,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": true,
-     "predicate": "challenge.rejects_proposal_of",
-     "target": "רבינא",
-     "stance": "editorial",
-     "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 29,
-     "i": 29,
-     "role": "assert.statement",
-     "actor": "שמואל",
-     "cueHe": "אמר רבי אבא אמר שמואל",
-     "off": 0,
-     "segmentId": "eruvin.13b.10",
-     "daf": "13b",
-     "sentenceId": 9,
-     "summary": "after three years a Divine Voice declared both living words but the halakha like Beit Hillel",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.transmits_from",
-     "target": "שמואל",
-     "stance": "reported",
-     "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 30,
-     "i": 30,
-     "role": "probe.question.reason",
-     "actor": "stam:gemara",
-     "cueHe": "וכי מאחר שאלו ואלו דברי אלהים חיים",
-     "off": 0,
-     "segmentId": "eruvin.13b.11",
-     "daf": "13b",
-     "sentenceId": 10,
-     "summary": "why did Beit Hillel merit the halakha?",
-     "parent": 29,
-     "depth": 1,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 31,
-     "i": 31,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "מפני שנוחין ועלובין היו",
-     "off": 122,
-     "segmentId": "eruvin.13b.11",
-     "daf": "13b",
-     "sentenceId": 10,
-     "summary": "they were forbearing and cited Beit Shammai first",
-     "parent": 30,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 32,
-     "i": 32,
-     "role": "adduce.proof",
-     "actor": "stam:gemara",
-     "cueHe": "כאותה ששנינו",
-     "off": 0,
-     "segmentId": "eruvin.13b.12",
-     "daf": "13b",
-     "sentenceId": 11,
-     "summary": "the Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
-     "parent": 31,
-     "depth": 3,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 33,
-     "i": 33,
-     "role": "assert.exposition",
-     "actor": "stam:gemara",
-     "cueHe": "ללמדך שכל המשפיל עצמו",
-     "off": 0,
-     "segmentId": "eruvin.13b.13",
-     "daf": "13b",
-     "sentenceId": 12,
-     "summary": "whoever humbles himself is exalted; whoever flees greatness, greatness pursues",
-     "parent": 31,
-     "depth": 3,
-     "stated": true,
-     "certainty": "inferred",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 69,
-    "segments": 28
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/eruvin/13b"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "eruvin.13b.8",
+    "daf": "13b",
+    "sentenceId": 7,
+    "he": "אָמַר רָבִינָא, אֲנִי אָדוּן וַאֲטַהֲרֶנּוּ: וּמָה נָחָשׁ שֶׁמֵּמִית וּמַרְבֶּה טוּמְאָה — טָהוֹר, שֶׁרֶץ שֶׁאֵין מֵמִית וּמַרְבֶּה טוּמְאָה — לֹא כׇּל שֶׁכֵּן!",
+    "en": "«Ravina said: I» too «will deliberate and purify it» employing the following reasoning: «And just as a snake that kills» people and animals «and» thereby «increases ritual impurity» in the world, as a corpse imparts impurity through contact, through being carried, and by means of a tent, «is ritually pure» and transmits no impurity, «a creeping animal that does not kill and» does not «increase impurity» in the world, «all the more so» should it be pure."
+   },
+   {
+    "id": "eruvin.13b.9",
+    "daf": "13b",
+    "sentenceId": 8,
+    "he": "וְלָא הִיא — מַעֲשֶׂה קוֹץ בְּעָלְמָא קָעָבֵיד.",
+    "en": "The Gemara rejects this: «And it is not so;» that is not a valid a fortiori argument, as it can be refuted. A snake «is performing a mere act of a thorn.» A thorn causes injury and even death; nevertheless, it is not ritually impure. The same applies to a snake, and therefore this a fortiori argument is rejected."
+   },
+   {
+    "id": "eruvin.13b.10",
+    "daf": "13b",
+    "sentenceId": 9,
+    "he": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
+    "en": "«Rabbi Abba said» that «Shmuel said: For three years Beit Shammai and Beit Hillel disagreed. These said: The halakha is in accordance with our» opinion, «and these said: The halakha is in accordance with our» opinion. Ultimately, «a Divine Voice emerged and proclaimed:» Both «these and those are the words of the living God. However, the halakha is in accordance with» the opinion of «Beit Hillel.»"
+   },
+   {
+    "id": "eruvin.13b.11",
+    "daf": "13b",
+    "sentenceId": 10,
+    "he": "וְכִי מֵאַחַר שֶׁאֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים, מִפְּנֵי מָה זָכוּ בֵּית הִלֵּל לִקְבּוֹעַ הֲלָכָה כְּמוֹתָן? מִפְּנֵי שֶׁנּוֹחִין וַעֲלוּבִין הָיוּ, וְשׁוֹנִין דִּבְרֵיהֶן וְדִבְרֵי בֵּית שַׁמַּאי, וְלֹא עוֹד אֶלָּא שֶׁמַּקְדִּימִין דִּבְרֵי בֵּית שַׁמַּאי לְדִבְרֵיהֶן.",
+    "en": "The Gemara asks: «Since both these and those are the words of the living God, why were Beit Hillel privileged to» have «the halakha established in accordance with their» opinion? The reason is «that they were agreeable and forbearing,» showing restraint when affronted, and when they taught the halakha they would «teach» both «their» own «statements and the statements of Beit Shammai. Moreover,» when they formulated their teachings and cited a dispute, «they prioritized the statements of Beit Shammai to their» own «statements,» in deference to Beit Shammai."
+   },
+   {
+    "id": "eruvin.13b.12",
+    "daf": "13b",
+    "sentenceId": 11,
+    "he": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+    "en": "«As» in the mishna «that we learned:» In the case of «one whose head and most of his body were in the sukka, but his table was in the house, Beit Shammai deem» this sukka «invalid; and Beit Hillel deem it valid. Beit Hillel said to Beit Shammai: Wasn’t there an incident in which the Elders of Beit Shammai and the Elders of Beit Hillel went to visit Rabbi Yoḥanan ben HaḤoranit, and they found him sitting» with «his head and most of his body in the sukka, but his table was in the house? Beit Shammai said to them: From there» do you seek to adduce «a proof?» Those visitors, «too, said to him: If that was» the manner in which «you were accustomed» to perform the mitzva, «you have never fulfilled the mitzva of sukka in» all «your days.» It is apparent from the phrasing of the mishna that when the Sages of Beit Hillel related that the Elders of Beit Shammai and the Elders of Beit Hillel visited Rabbi Yoḥanan ben HaḤoranit, they mentioned the Elders of Beit Shammai before their own Elders."
+   },
+   {
+    "id": "eruvin.13b.13",
+    "daf": "13b",
+    "sentenceId": 12,
+    "he": "לְלַמֶּדְךָ שֶׁכׇּל הַמַּשְׁפִּיל עַצְמוֹ — הַקָּדוֹשׁ בָּרוּךְ הוּא מַגְבִּיהוֹ, וְכׇל הַמַּגְבִּיהַּ עַצְמוֹ — הַקָּדוֹשׁ בָּרוּךְ הוּא מַשְׁפִּילוֹ. כׇּל הַמְחַזֵּר עַל הַגְּדוּלָּה — גְּדוּלָּה בּוֹרַחַת מִמֶּנּוּ, וְכׇל הַבּוֹרֵחַ מִן הַגְּדוּלָּה — גְּדוּלָּה מְחַזֶּרֶת אַחֲרָיו, וְכׇל הַדּוֹחֵק אֶת הַשָּׁעָה — שָׁעָה דּוֹחַקְתּוֹ, וְכׇל הַנִּדְחֶה מִפְּנֵי שָׁעָה — שָׁעָה עוֹמֶדֶת לוֹ.",
+    "en": "This is «to teach you that anyone who humbles himself, the Holy One, Blessed be He, exalts him, and anyone who exalts himself, the Holy One, Blessed be He, humbles him. Anyone who seeks greatness, greatness flees from him, and,» conversely, «anyone who flees from greatness, greatness seeks him. And anyone who» attempts to «force the moment» and expends great effort to achieve an objective precisely when he desires to do so, «the moment forces him» too, and he is unsuccessful. «And» conversely, «anyone who» is patient and «yields to the moment, the moment stands» by «his» side, and he will ultimately be successful."
+   }
+  ],
+  "edges": [
+   {
+    "index": 66,
+    "agent": "stam:gemara",
+    "predicate": "challenge.rejects_proposal_of",
+    "patient": "רבינא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "ולא היא",
+    "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
+    "segmentIds": [
+     "eruvin.13b.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 67,
+    "agent": "ר׳ אבא",
+    "predicate": "transmit.transmits_from",
+    "patient": "שמואל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי אבא אמר שמואל",
+    "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
+    "segmentIds": [
+     "eruvin.13b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "6",
+     "2763"
+    ]
+   },
+   {
+    "index": 68,
+    "agent": "בית שמאי",
+    "predicate": "align.disputes_with",
+    "patient": "בית הלל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "נחלקו בית שמאי ובית הלל",
+    "about": "whose view is the halakha (in general)",
+    "segmentIds": [
+     "eruvin.13b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 69,
+    "agent": "unnamed:בת קול",
+    "predicate": "align.rules_like",
+    "patient": "בית הלל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "והלכה כבית הלל",
+    "about": "both are words of the living God but the halakha follows Beit Hillel",
+    "segmentIds": [
+     "eruvin.13b.10"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 70,
+    "agent": "stam:gemara",
+    "predicate": "inquire.asks_reason_of",
+    "patient": "unnamed:בת קול",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "מפני מה זכו בית הלל",
+    "about": "why Beit Hillel merited that the halakha follow them if both are words of the living God",
+    "segmentIds": [
+     "eruvin.13b.11"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 71,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משנה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "כאותה ששנינו",
+    "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 72,
+    "agent": "stam:gemara",
+    "predicate": "respond.defends_position_of",
+    "patient": "בית הלל",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "כאותה ששנינו",
+    "about": "the Sukka mishna shows Beit Hillel putting Beit Shammai's words first",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 73,
+    "agent": "בית שמאי",
+    "predicate": "align.disputes_with",
+    "patient": "בית הלל",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "בית שמאי פוסלין ובית הלל מכשירין",
+    "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 74,
+    "agent": "בית הלל",
+    "predicate": "challenge.objects_to",
+    "patient": "בית שמאי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרו בית הלל לבית שמאי: לא כך היה מעשה",
+    "about": "the incident of R' Yohanan ben HaHoranit sitting with his table in the house",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 75,
+    "agent": "בית הלל",
+    "predicate": "transmit.reports_practice_of",
+    "patient": "ר׳ יוחנן בן החורנית",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ומצאוהו יושב ראשו ורובו בסוכה",
+    "about": "he sat with head and most of body in the sukka and table in the house",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1581"
+    ]
+   },
+   {
+    "index": 76,
+    "agent": "בית שמאי",
+    "predicate": "challenge.rejects_proposal_of",
+    "patient": "בית הלל",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרו להן בית שמאי: אי משם ראיה",
+    "about": "the incident is no proof, since the elders told him he had never fulfilled the mitzva",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 77,
+    "agent": "בית שמאי",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ יוחנן בן החורנית",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אף הן אמרו לו: אם כך היית נוהג",
+    "about": "if that was his practice he never fulfilled the mitzva of sukka",
+    "segmentIds": [
+     "eruvin.13b.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1581"
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 81,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב אחלי",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דרב אחלי",
+    "about": "Rav Ahlai's ruling that an alley narrower than four handbreadths needs no fix",
+    "endpoints": [
+     null,
+     "331"
+    ]
+   },
+   {
+    "index": 82,
+    "agent": "ר׳ עקיבא",
+    "predicate": "align.disputes_with",
+    "patient": "תנא קמא",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "איכא בינייהו ... ולא מסיימי",
+    "about": "whether Rav Ahlai's ruling (an alley under four handbreadths wide needs no corrective) is accepted; which side holds which is undetermined",
+    "endpoints": [
+     "2465",
+     null
+    ]
+   },
+   {
+    "index": 83,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תניא",
+    "about": "baraita: R' Akiva on the disciple's statement",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 84,
+    "agent": "ר׳ עקיבא",
+    "predicate": "transmit.attributes_position_to",
+    "patient": "unnamed:אותו תלמיד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "לא אמר רבי ישמעאל דבר זה, אלא אותו תלמיד אמר דבר זה",
+    "about": "the statement reported in R' Yishmael's name was the disciple's own, not R' Yishmael's",
+    "endpoints": [
+     "2465",
+     null
+    ]
+   },
+   {
+    "index": 85,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.served",
+    "patient": "ר׳ ישמעאל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ששימש את רבי ישמעאל",
+    "about": "R' Meir served R' Yishmael",
+    "endpoints": [
+     "2068",
+     "1979"
+    ]
+   },
+   {
+    "index": 86,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.served",
+    "patient": "ר׳ עקיבא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ואת רבי עקיבא",
+    "about": "R' Meir served R' Akiva",
+    "endpoints": [
+     "2068",
+     "2465"
+    ]
+   },
+   {
+    "index": 87,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דתניא",
+    "about": "baraita: R' Meir on iron sulfate with R' Yishmael and R' Akiva",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 88,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ ישמעאל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כשהייתי אצל רבי ישמעאל",
+    "about": "R' Meir studied with R' Yishmael",
+    "endpoints": [
+     "2068",
+     "1979"
+    ]
+   },
+   {
+    "index": 89,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ עקיבא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כשבאתי אצל רבי עקיבא",
+    "about": "R' Meir studied with R' Akiva",
+    "endpoints": [
+     "2068",
+     "2465"
+    ]
+   },
+   {
+    "index": 90,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב יהודה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והאמר רב יהודה",
+    "about": "Rav Yehuda's tradition of R' Meir's account",
+    "endpoints": [
+     null,
+     "1394"
+    ]
+   },
+   {
+    "index": 91,
+    "agent": "רב יהודה",
+    "predicate": "transmit.transmits_from",
+    "patient": "שמואל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רב יהודה אמר שמואל",
+    "about": "R' Meir's account of his studies and the iron sulfate",
+    "endpoints": [
+     "1394",
+     "2763"
+    ]
+   },
+   {
+    "index": 92,
+    "agent": "שמואל",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "משום רבי מאיר",
+    "about": "R' Meir's account of his studies and the iron sulfate",
+    "endpoints": [
+     "2763",
+     "2068"
+    ]
+   },
+   {
+    "index": 93,
+    "agent": "ר׳ ישמעאל",
+    "predicate": "social.said_to",
+    "patient": "ר׳ מאיר",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לי: בני, הוי זהיר במלאכתך",
+    "about": "a warning to be careful not to omit or add a letter",
+    "endpoints": [
+     "1979",
+     "2068"
+    ]
+   },
+   {
+    "index": 94,
+    "agent": "ר׳ ישמעאל",
+    "predicate": "transmit.cites_source",
+    "patient": "text:במדבר ה:כג",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "והלא אמרה תורה",
+    "about": "'and he shall write ... and blot out'",
+    "endpoints": [
+     "1979",
+     null
+    ]
+   },
+   {
+    "index": 95,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.came_before",
+    "patient": "ר׳ עקיבא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "מעיקרא אתא לקמיה דרבי עקיבא",
+    "about": "came to R' Akiva first, and again later to learn reasoning",
+    "endpoints": [
+     "2068",
+     "2465"
+    ]
+   },
+   {
+    "index": 96,
+    "agent": "ר׳ מאיר",
+    "predicate": "social.came_before",
+    "patient": "ר׳ ישמעאל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אתא לקמיה דרבי ישמעאל",
+    "about": "came to R' Yishmael and learned the tradition",
+    "endpoints": [
+     "2068",
+     "1979"
+    ]
+   },
+   {
+    "index": 97,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תניא",
+    "about": "baraita on iron sulfate except for the sota passage",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 98,
+    "agent": "ר׳ יהודה",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "רבי יהודה אומר, רבי מאיר היה אומר",
+    "about": "iron sulfate is permitted in all writings except the sota passage",
+    "endpoints": [
+     "1395",
+     "2068"
+    ]
+   },
+   {
+    "index": 99,
+    "agent": "ר׳ יעקב",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ורבי יעקב אומר משמו",
+    "about": "the exception is only the sota passage used in the Temple",
+    "endpoints": [
+     "1832",
+     "2068"
+    ]
+   },
+   {
+    "index": 100,
+    "agent": "ר׳ יעקב",
+    "predicate": "align.disputes_with",
+    "patient": "ר׳ יהודה",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "ורבי יעקב אומר משמו",
+    "about": "which sota passage R' Meir excluded from iron sulfate: any, or only the Temple scroll",
+    "endpoints": [
+     "1832",
+     "1395"
+    ]
+   },
+   {
+    "index": 101,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דתניא",
+    "about": "baraita on reusing a sota's scroll for another sota",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 102,
+    "agent": "ר׳ אחי בר יאשיה",
+    "predicate": "align.disputes_with",
+    "patient": "תנא קמא",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "רבי אחי בר יאשיה אמר",
+    "about": "whether a scroll written for one sota may be used for another sota",
+    "endpoints": [
+     "322",
+     null
+    ]
+   },
+   {
+    "index": 103,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משנה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "הא דתנן",
+    "about": "mishna on a get written for one wife used by a namesake",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 104,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:דברים כד:א",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "התם ״וכתב לה״ כתיב",
+    "about": "'and he shall write for her'",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 105,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:במדבר ה:ל",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "הכא ״ועשה לה״ כתיב",
+    "about": "'and he shall perform with her'",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 106,
+    "agent": "ר׳ אחא בר חנינא",
+    "predicate": "social.praised",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שאין בדורו של רבי מאיר כמותו",
+    "about": "none in R' Meir's generation was his equal; his colleagues could not fathom his reasoning",
+    "endpoints": [
+     "281",
+     "2068"
+    ]
+   },
+   {
+    "index": 107,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תנא",
+    "about": "baraita on the true names of R' Meir and R' Nehorai",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 108,
+    "agent": "רבי",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "דחזיתיה לרבי מאיר מאחוריה",
+    "about": "Rebbi saw R' Meir from behind as his student, which sharpened him",
+    "endpoints": [
+     "1508",
+     "2068"
+    ]
+   },
+   {
+    "index": 109,
+    "agent": "רבי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו ל:כ",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "'and your eyes shall see your teacher'",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 110,
+    "agent": "סומכוס",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ מאיר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "תלמיד היה לו לרבי מאיר וסומכוס שמו",
+    "about": "Sumakhus was R' Meir's disciple",
+    "endpoints": [
+     "2361",
+     "2068"
+    ]
+   },
+   {
+    "index": 111,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תנא",
+    "about": "baraita on the Yavne disciple who purified the creeping animal with 150 reasons",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 112,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משנה",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "כאותה ששנינו",
+    "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 113,
+    "agent": "בית שמאי",
+    "predicate": "align.disputes_with",
+    "patient": "בית הלל",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "בית שמאי פוסלין ובית הלל מכשירין",
+    "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 114,
+    "agent": "בית שמאי",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ יוחנן בן החורנית",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אף הן אמרו לו: אם כך היית נוהג",
+    "about": "if that was his practice he never fulfilled the mitzva of sukka",
+    "endpoints": [
+     null,
+     "1581"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 27,
+    "i": 27,
+    "role": "assert.suggestion",
+    "actor": "רבינא",
+    "cueHe": "אמר רבינא, אני אדון ואטהרנו",
+    "off": 0,
+    "segmentId": "eruvin.13b.8",
+    "daf": "13b",
+    "sentenceId": 7,
+    "summary": "a fortiori from the snake to purify the creeping animal",
+    "parent": 26,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 28,
+    "i": 28,
+    "role": "probe.attack.rejection",
+    "actor": "stam:gemara",
+    "cueHe": "ולא היא",
+    "off": 0,
+    "segmentId": "eruvin.13b.9",
+    "daf": "13b",
+    "sentenceId": 8,
+    "summary": "a snake kills like a mere thorn; the a fortiori fails",
+    "parent": 27,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": true,
+    "predicate": "challenge.rejects_proposal_of",
+    "target": "רבינא",
+    "stance": "editorial",
+    "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 29,
+    "i": 29,
+    "role": "assert.statement",
+    "actor": "שמואל",
+    "cueHe": "אמר רבי אבא אמר שמואל",
+    "off": 0,
+    "segmentId": "eruvin.13b.10",
+    "daf": "13b",
+    "sentenceId": 9,
+    "summary": "after three years a Divine Voice declared both living words but the halakha like Beit Hillel",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.transmits_from",
+    "target": "שמואל",
+    "stance": "reported",
+    "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 30,
+    "i": 30,
+    "role": "probe.question.reason",
+    "actor": "stam:gemara",
+    "cueHe": "וכי מאחר שאלו ואלו דברי אלהים חיים",
+    "off": 0,
+    "segmentId": "eruvin.13b.11",
+    "daf": "13b",
+    "sentenceId": 10,
+    "summary": "why did Beit Hillel merit the halakha?",
+    "parent": 29,
+    "depth": 1,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 31,
+    "i": 31,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "מפני שנוחין ועלובין היו",
+    "off": 122,
+    "segmentId": "eruvin.13b.11",
+    "daf": "13b",
+    "sentenceId": 10,
+    "summary": "they were forbearing and cited Beit Shammai first",
+    "parent": 30,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 32,
+    "i": 32,
+    "role": "adduce.proof",
+    "actor": "stam:gemara",
+    "cueHe": "כאותה ששנינו",
+    "off": 0,
+    "segmentId": "eruvin.13b.12",
+    "daf": "13b",
+    "sentenceId": 11,
+    "summary": "the Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
+    "parent": 31,
+    "depth": 3,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 33,
+    "i": 33,
+    "role": "assert.exposition",
+    "actor": "stam:gemara",
+    "cueHe": "ללמדך שכל המשפיל עצמו",
+    "off": 0,
+    "segmentId": "eruvin.13b.13",
+    "daf": "13b",
+    "sentenceId": 12,
+    "summary": "whoever humbles himself is exalted; whoever flees greatness, greatness pursues",
+    "parent": 31,
+    "depth": 3,
+    "stated": true,
+    "certainty": "inferred",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "ר׳ עקיבא",
+    "type": "sage"
+   },
+   {
+    "id": "תנא קמא",
+    "type": "group"
+   },
+   {
+    "id": "רב אחלי",
+    "type": "sage"
+   },
+   {
+    "id": "רב יחיאל",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ ישמעאל",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:אותו תלמיד",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רב יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "שמואל",
+    "type": "sage"
+   },
+   {
+    "id": "רב נחמן בר יצחק",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יהושע בן לוי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ מאיר",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יעקב",
+    "type": "sage"
+   },
+   {
+    "id": "רב ירמיה",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אחי בר יאשיה",
+    "type": "sage"
+   },
+   {
+    "id": "רב פפא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אחא בר חנינא",
+    "type": "sage"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אבהו",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יוחנן",
+    "type": "sage"
+   },
+   {
+    "id": "סומכוס",
+    "type": "sage"
+   },
+   {
+    "id": "רבינא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אבא",
+    "type": "sage"
+   },
+   {
+    "id": "בית שמאי",
+    "type": "group"
+   },
+   {
+    "id": "בית הלל",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ יוחנן בן החורנית",
+    "type": "sage"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "text:משנה",
+    "type": "text"
+   },
+   {
+    "id": "text:במדבר ה:כג",
+    "type": "text"
+   },
+   {
+    "id": "text:דברים כד:א",
+    "type": "text"
+   },
+   {
+    "id": "text:במדבר ה:ל",
+    "type": "text"
+   },
+   {
+    "id": "text:ישעיהו ל:כ",
+    "type": "text"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 69,
+   "segments": 28
+  }
  },
  "voices": [
   {
    "id": "a1581",
-   "name_he": "רבי יוחנן בן החורנית",
-   "kind": "sage",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "ר׳ יוחנן בן החורנית",
+   "labels": [
+    "ר׳ יוחנן בן החורנית"
    ],
-   "authorityId": 1581,
-   "name_en": "Rabbi Yoḥanan ben HaḤoranit",
-   "generation": 2,
-   "party": "ר׳ יוחנן בן החורנית",
-   "partyType": "sage"
-  },
-  {
-   "id": "a2647",
-   "name_he": "רבינא",
-   "kind": "sage",
-   "era": "amora",
-   "match": "prefix:רבינא ב'",
-   "decisions": [
-    "D2"
-   ],
-   "authorityId": 2647,
-   "name_en": "Ravina II",
-   "generation": 6,
-   "party": "רבינא",
-   "partyType": "sage"
-  },
-  {
-   "id": "a2756",
-   "name_he": "בית שמאי",
-   "kind": "group",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
-   ],
-   "authorityId": 2756,
-   "name_en": "Beit Shammai",
-   "generation": 1,
-   "party": "בית שמאי",
-   "partyType": "group"
+   "type": "sage",
+   "name": "ר׳ יוחנן בן החורנית",
+   "authorityId": "1581",
+   "marker": {
+    "nameHe": "רבי יוחנן בן החורנית",
+    "fullName": "Rabbi Yoḥanan ben HaḤoranit",
+    "sageType": "tanna",
+    "title": "Rabbi Yoḥanan ben HaḤoranit, second-generation Tanna",
+    "generation": 2
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a2763",
-   "name_he": "שמואל",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "שמואל",
+   "labels": [
+    "שמואל"
    ],
-   "authorityId": 2763,
-   "name_en": "Shmuel II",
-   "generation": 1,
-   "party": "שמואל",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "שמואל",
+   "authorityId": "2763",
+   "marker": {
+    "nameHe": "שמואל",
+    "fullName": "Shmuel II",
+    "sageType": "amora",
+    "title": "Shmuel II, first-generation Amora",
+    "generation": 1
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a6",
-   "name_he": "רבי אבא",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "ר׳ אבא",
+   "labels": [
+    "ר׳ אבא"
    ],
-   "authorityId": 6,
-   "name_en": "Rabbi (א)Ba I",
-   "generation": 2,
-   "party": "ר׳ אבא",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "ר׳ אבא",
+   "authorityId": "6",
+   "marker": {
+    "nameHe": "רבי אבא",
+    "fullName": "Rabbi (א)Ba I",
+    "sageType": "amora",
+    "title": "Rabbi (א)Ba I, second-generation Amora",
+    "generation": 2
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "a963",
-   "name_he": "בית הלל",
-   "kind": "group",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "authorityId": 963,
-   "name_en": "Beit Hillel",
-   "generation": 1,
-   "party": "בית הלל",
-   "partyType": "group"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_משנה",
-   "name_he": "משנה",
-   "era": "text",
-   "kind": "text",
-   "party": "text:משנה",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "text:משנה",
+   "label": "text:משנה",
+   "labels": [
+    "text:משנה"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "unnamed_person"
+   "type": "text",
+   "name": "משנה",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
+   ],
+   "type": "unnamed_person",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "בית הלל",
+   "label": "בית הלל",
+   "labels": [
+    "בית הלל"
+   ],
+   "type": "group",
+   "name": "בית הלל",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "בית שמאי",
+   "label": "בית שמאי",
+   "labels": [
+    "בית שמאי"
+   ],
+   "type": "group",
+   "name": "בית שמאי",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "רבינא",
+   "label": "רבינא",
+   "labels": [
+    "רבינא"
+   ],
+   "type": "sage",
+   "name": "רבינא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e66",
-   "segment": "eruvin.13b.9",
-   "role": "challenge.rejects_proposal_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.attack.rejection",
-   "speaker": "stam",
-   "to": [
-    "a2647"
-   ],
-   "cue": "ולא היא",
-   "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
-   "text": "וְלָא הִיא — מַעֲשֶׂה קוֹץ בְּעָלְמָא קָעָבֵיד.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 66,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.rejects_proposal_of",
-     "patient": "רבינא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "ולא היא",
-     "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
-     "segmentIds": [
-      "eruvin.13b.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e67",
-   "segment": "eruvin.13b.10",
-   "role": "transmit.transmits_from",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a6",
-   "to": [
-    "a2763"
-   ],
-   "cue": "אמר רבי אבא אמר שמואל",
-   "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
-   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 67,
-    "edge": {
-     "agent": "ר׳ אבא",
-     "predicate": "transmit.transmits_from",
-     "patient": "שמואל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי אבא אמר שמואל",
-     "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
-     "segmentIds": [
-      "eruvin.13b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e68",
-   "segment": "eruvin.13b.10",
-   "role": "align.disputes_with",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a2756",
-   "to": [
-    "a963"
-   ],
-   "cue": "נחלקו בית שמאי ובית הלל",
-   "about": "whose view is the halakha (in general)",
-   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 68,
-    "edge": {
-     "agent": "בית שמאי",
-     "predicate": "align.disputes_with",
-     "patient": "בית הלל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "נחלקו בית שמאי ובית הלל",
-     "about": "whose view is the halakha (in general)",
-     "segmentIds": [
-      "eruvin.13b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e69",
-   "segment": "eruvin.13b.10",
-   "role": "align.rules_like",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_בת_קול",
-   "to": [
-    "a963"
-   ],
-   "cue": "והלכה כבית הלל",
-   "about": "both are words of the living God but the halakha follows Beit Hillel",
-   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 69,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "align.rules_like",
-     "patient": "בית הלל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "והלכה כבית הלל",
-     "about": "both are words of the living God but the halakha follows Beit Hillel",
-     "segmentIds": [
-      "eruvin.13b.10"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e70",
-   "segment": "eruvin.13b.11",
-   "role": "inquire.asks_reason_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question.reason",
-   "speaker": "stam",
-   "to": [
-    "u_בת_קול"
-   ],
-   "cue": "מפני מה זכו בית הלל",
-   "about": "why Beit Hillel merited that the halakha follow them if both are words of the living God",
-   "text": "וְכִי מֵאַחַר שֶׁאֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים, מִפְּנֵי מָה זָכוּ בֵּית הִלֵּל לִקְבּוֹעַ הֲלָכָה כְּמוֹתָן? מִפְּנֵי שֶׁנּוֹחִין וַעֲלוּבִין הָיוּ, וְשׁוֹנִין דִּבְרֵיהֶן וְדִבְרֵי בֵּית שַׁמַּאי, וְלֹא עוֹד אֶלָּא שֶׁמַּקְדִּימִין דִּבְרֵי בֵּית שַׁמַּאי לְדִבְרֵיהֶן.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 70,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "inquire.asks_reason_of",
-     "patient": "unnamed:בת קול",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "מפני מה זכו בית הלל",
-     "about": "why Beit Hillel merited that the halakha follow them if both are words of the living God",
-     "segmentIds": [
-      "eruvin.13b.11"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e71",
-   "segment": "eruvin.13b.12",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "t_משנה"
-   ],
-   "cue": "כאותה ששנינו",
-   "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 71,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משנה",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "כאותה ששנינו",
-     "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e72",
-   "segment": "eruvin.13b.12",
-   "role": "respond.defends_position_of",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "adduce.proof",
-   "speaker": "stam",
-   "to": [
-    "a963"
-   ],
-   "cue": "כאותה ששנינו",
-   "about": "the Sukka mishna shows Beit Hillel putting Beit Shammai's words first",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 72,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "respond.defends_position_of",
-     "patient": "בית הלל",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "כאותה ששנינו",
-     "about": "the Sukka mishna shows Beit Hillel putting Beit Shammai's words first",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e73",
-   "segment": "eruvin.13b.12",
-   "role": "align.disputes_with",
-   "stance": "implicit",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a2756",
-   "to": [
-    "a963"
-   ],
-   "cue": "בית שמאי פוסלין ובית הלל מכשירין",
-   "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 73,
-    "edge": {
-     "agent": "בית שמאי",
-     "predicate": "align.disputes_with",
-     "patient": "בית הלל",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "בית שמאי פוסלין ובית הלל מכשירין",
-     "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e74",
-   "segment": "eruvin.13b.12",
-   "role": "challenge.objects_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a963",
-   "to": [
-    "a2756"
-   ],
-   "cue": "אמרו בית הלל לבית שמאי: לא כך היה מעשה",
-   "about": "the incident of R' Yohanan ben HaHoranit sitting with his table in the house",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 74,
-    "edge": {
-     "agent": "בית הלל",
-     "predicate": "challenge.objects_to",
-     "patient": "בית שמאי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרו בית הלל לבית שמאי: לא כך היה מעשה",
-     "about": "the incident of R' Yohanan ben HaHoranit sitting with his table in the house",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e75",
-   "segment": "eruvin.13b.12",
-   "role": "transmit.reports_practice_of",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a963",
-   "to": [
-    "a1581"
-   ],
-   "cue": "ומצאוהו יושב ראשו ורובו בסוכה",
-   "about": "he sat with head and most of body in the sukka and table in the house",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 75,
-    "edge": {
-     "agent": "בית הלל",
-     "predicate": "transmit.reports_practice_of",
-     "patient": "ר׳ יוחנן בן החורנית",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ומצאוהו יושב ראשו ורובו בסוכה",
-     "about": "he sat with head and most of body in the sukka and table in the house",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e76",
-   "segment": "eruvin.13b.12",
-   "role": "challenge.rejects_proposal_of",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a2756",
-   "to": [
-    "a963"
-   ],
-   "cue": "אמרו להן בית שמאי: אי משם ראיה",
-   "about": "the incident is no proof, since the elders told him he had never fulfilled the mitzva",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 76,
-    "edge": {
-     "agent": "בית שמאי",
-     "predicate": "challenge.rejects_proposal_of",
-     "patient": "בית הלל",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרו להן בית שמאי: אי משם ראיה",
-     "about": "the incident is no proof, since the elders told him he had never fulfilled the mitzva",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e77",
-   "segment": "eruvin.13b.12",
-   "role": "social.rebuked",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": null,
-   "speaker": "a2756",
-   "to": [
-    "a1581"
-   ],
-   "cue": "אף הן אמרו לו: אם כך היית נוהג",
-   "about": "if that was his practice he never fulfilled the mitzva of sukka",
-   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 77,
-    "edge": {
-     "agent": "בית שמאי",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ יוחנן בן החורנית",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אף הן אמרו לו: אם כך היית נוהג",
-     "about": "if that was his practice he never fulfilled the mitzva of sukka",
-     "segmentIds": [
-      "eruvin.13b.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "13b.8",
-  "to": "13b.13"
- }
+ "entity": "bat-kol"
 }

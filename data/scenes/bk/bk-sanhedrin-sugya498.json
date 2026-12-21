@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-sanhedrin-sugya498",
  "title": "בת קול · סנהדרין 99b",
- "source": {
-  "masechet": "sanhedrin",
-  "sugya": "sanhedrin.sugya498",
-  "segments": [
-   "99b.3",
-   "99b.7"
-  ],
-  "drivingQuestion": "Whom does 'because he has despised the word of the Lord' include, and why are seemingly trivial verses in the Torah?",
-  "outcome": "not_dialectical",
-  "waxman": {
+ "masechet": "sanhedrin",
+ "sugyaId": "sanhedrin.sugya498",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "99b.3",
+  "to": "99b.7"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/sanhedrin/sugya498",
+  "dafs": [
+   "https://www.girsology.com/sanhedrin/99b"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "sanhedrin.sugya498",
+   "masechet": "sanhedrin",
    "tractate": "Sanhedrin",
    "division": "gemara",
    "startRef": "99a",
@@ -136,1378 +146,1281 @@
     "stated": 26,
     "anchored": 33
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תניא",
-     "about": ""
-    },
-    {
-     "agent": "ר׳ נתן",
-     "predicate": "align.disputes_with",
-     "patient": "ר׳ מאיר",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "רבי נתן אומר",
-     "about": "whom 'because he has despised the word of the Lord' (Num 15:31) refers to"
-    },
-    {
-     "agent": "ר׳ נהוראי",
-     "predicate": "align.disputes_with",
-     "patient": "ר׳ נתן",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "רבי נהוראי אומר",
-     "about": "whom 'because he has despised the word of the Lord' (Num 15:31) refers to"
-    },
-    {
-     "agent": "stam:yeshiva",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמות כ:ב-ג",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "שנאמר",
-     "about": ""
-    },
-    {
-     "agent": "רב יצחק בר אבודימי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי טז:כו",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": ""
-    },
-    {
-     "agent": "ר׳ אלעזר",
-     "predicate": "transmit.cites_source",
-     "patient": "text:איוב ה:ז",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": ""
-    },
-    {
-     "agent": "ר׳ אלעזר",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי טז:כו",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כשהוא אומר כי אכף עליו פיהו",
-     "about": ""
-    },
-    {
-     "agent": "ר׳ אלעזר",
-     "predicate": "transmit.cites_source",
-     "patient": "text:יהושע א:ח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כשהוא אומר לא ימוש",
-     "about": ""
-    },
-    {
-     "agent": "ריש לקיש",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי כב:יח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": ""
-    },
-    {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:כב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ואחות לוטן תמנע",
-     "about": ""
-    },
-    {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:יב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ותמנע היתה פילגש לאליפז",
-     "about": ""
-    },
-    {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית ל:יד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "וילך ראובן בימי קציר חטים",
-     "about": ""
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים נ:כ-כא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "תשב באחיך תדבר",
-     "about": ""
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:כט",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב אלוף לוטן",
-     "about": ""
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:מ",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "אלוף תמנע",
-     "about": ""
-    },
-    {
-     "agent": "רבא בר׳ יצחק",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבא ברבי יצחק אמר רב",
-     "about": ""
-    },
-    {
-     "agent": "לוי",
-     "predicate": "align.disputes_with",
-     "patient": "רב",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "לוי אמר",
-     "about": "what the duda'im of Gen 30:14 are"
-    },
-    {
-     "agent": "ר׳ יונתן",
-     "predicate": "align.disputes_with",
-     "patient": "לוי",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "רבי יונתן אמר",
-     "about": "what the duda'im of Gen 30:14 are"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רבנן",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:תנא דברייתא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ אלעזר המודעי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ מאיר",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ נתן",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ נהוראי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ ישמעאל",
-     "type": "sage"
-    },
-    {
-     "id": "stam:yeshiva",
-     "type": "group"
-    },
-    {
-     "id": "ר׳ יהושע בן קרחה",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יהושע",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ עקיבא",
-     "type": "sage"
-    },
-    {
-     "id": "רב יצחק בר אבודימי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אלעזר",
-     "type": "sage"
-    },
-    {
-     "id": "רבא",
-     "type": "sage"
-    },
-    {
-     "id": "ריש לקיש",
-     "type": "sage"
-    },
-    {
-     "id": "מנשה בן חזקיה",
-     "type": "sage"
-    },
-    {
-     "id": "משה",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "ר׳ אסי",
-     "type": "sage"
-    },
-    {
-     "id": "רבא בר׳ יצחק",
-     "type": "sage"
-    },
-    {
-     "id": "רב",
-     "type": "sage"
-    },
-    {
-     "id": "לוי",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יונתן",
-     "type": "sage"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "text:במדבר טו:לא",
-     "type": "text"
-    },
-    {
-     "id": "text:שמות כ:ב-ג",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי טז:כו",
-     "type": "text"
-    },
-    {
-     "id": "text:איוב ה:ז",
-     "type": "text"
-    },
-    {
-     "id": "text:יהושע א:ח",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי ו:לב",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי כב:יח",
-     "type": "text"
-    },
-    {
-     "id": "text:במדבר טו:ל",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית לו:כב",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית לו:יב",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית ל:יד",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים נ:כ-כא",
-     "type": "text"
-    },
-    {
-     "id": "text:ישעיהו ה:יח",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית לו:כט",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית לו:מ",
-     "type": "text"
-    }
-   ],
-   "segments": [
-    {
-     "id": "sanhedrin.99b.3",
-     "daf": "99b",
-     "sentenceId": 2,
-     "he": "נֹאֵף אִשָּׁה חֲסַר לֵב אָמַר רֵישׁ לָקִישׁ זֶה הַלּוֹמֵד תּוֹרָה לִפְרָקִים שֶׁנֶּאֱמַר כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ יִכֹּנוּ יַחְדָּו עַל שְׂפָתֶיךָ",
-     "en": "The verse states: «“He who commits adultery with a woman lacks understanding”» (Proverbs 6:32). «Reish Lakish says: This is» a reference to «one who studies Torah intermittently,» who is like an adulterer, who sins with the other woman intermittently, «as it is stated» about words of Torah: «“For it is a pleasant thing if you keep them within your belly; let them be established on your lips”» (Proverbs 22:18) and keep the Torah always available."
-    },
-    {
-     "id": "sanhedrin.99b.4",
-     "daf": "99b",
-     "sentenceId": 3,
-     "he": "תָּנוּ רַבָּנַן 'וְהַנֶּפֶשׁ אֲשֶׁר תַּעֲשֶׂה בְּיָד רָמָה' זֶה מְנַשֶּׁה בֶּן חִזְקִיָּה שֶׁהָיָה יוֹשֵׁב וְדוֹרֵשׁ בְּהַגָּדוֹת שֶׁל דּוֹפִי",
-     "en": "§ «The Sages taught» in a baraita that with regard to the verse: «“But the person who acts high-handedly,» whether he is born in the land, or a stranger, that person blasphemes the Lord” (Numbers 15:30), «this» is a reference to «Manasseh ben Hezekiah,» king of Israel, «who would sit and teach flawed» interpretations of Torah «narratives.»"
-    },
-    {
-     "id": "sanhedrin.99b.5",
-     "daf": "99b",
-     "sentenceId": 4,
-     "he": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-     "en": "Manasseh «said: But did Moses need to write only» insignificant matters that teach nothing, for example: «“And Lotan’s sister was Timna”» (Genesis 36:22), or: «“And Timna was concubine to Eliphaz,» son of Esau” (Genesis 36:12), or: «“And Reuben went in the days of the wheat harvest and found duda’im in the field”» (Genesis 30:14)? «A Divine Voice emerged and said to him: “You sit and speak against your brother; you slander your own mother’s son. These things you have done, and should I have kept silence, you would imagine that I was like you, but I will reprove you, and set the matter before your eyes”» (Psalms 50:20–21). The verses in the Torah are not empty matters, with regard to which you can decide their import."
-    },
-    {
-     "id": "sanhedrin.99b.6",
-     "daf": "99b",
-     "sentenceId": 5,
-     "he": "וְעָלָיו מְפוֹרָשׁ בַּקַּבָּלָה 'הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה' מַאי כַּעֲבוֹת הָעֲגָלָה אָמַר רַבִּי אַסִּי יֵצֶר הָרָע בַּתְּחִלָּה דּוֹמֶה לְחוּט שֶׁל כּוּבְיָא וּלְבַסּוֹף דּוֹמֶה לַעֲבוֹת הָעֲגָלָה",
-     "en": "«And about» Manasseh ben Hezekiah «it is stated explicitly in the» texts of «tradition,» the Prophets: «“Woe unto them who draw iniquity with cords of vanity, and sin as with a cart rope”» (Isaiah 5:18). «What» is the meaning of the phrase «“as with a cart rope”? Rabbi Asi says:» This is a reference to «the evil inclination. Initially, it seems like» a flimsy «spinning [kuveya] thread and ultimately it seems like» a sturdy «cart rope.»"
-    },
-    {
-     "id": "sanhedrin.99b.7",
-     "daf": "99b",
-     "sentenceId": 6,
-     "he": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
-     "en": "Manasseh began by mocking a few verses and ultimately violated the entire Torah. The Gemara asks: With regard to that verse «that we came to» discuss, «in any event, what is» the significance of the phrase in the verse «“And Lotan’s sister was Timna”?» The Gemara explains: «Timna was the daughter of kings, as it is written: “The chief of Lotan”» (Genesis 36:29), and: «“The chief of Timna”» (Genesis 36:40), «and each chief is» a member of «a monarchy,» albeit «without a crown.» That is why they are called chief and not king."
-    }
-   ],
-   "moves": [
-    {
-     "ord": 16,
-     "i": 16,
-     "role": "assert.exposition",
-     "actor": "ריש לקיש",
-     "cueHe": "אמר ריש לקיש זה הלומד תורה לפרקים",
-     "off": 24,
-     "segmentId": "sanhedrin.99b.3",
-     "daf": "99b",
-     "sentenceId": 2,
-     "summary": "the adulterer of Prov 6:32 is one who studies intermittently",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:משלי ו:לב",
-     "stance": "reported",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 17,
-     "i": 17,
-     "role": "assert.exposition",
-     "actor": "רבנן",
-     "cueHe": "תנו רבנן והנפש אשר תעשה ביד רמה",
-     "off": 0,
-     "segmentId": "sanhedrin.99b.4",
-     "daf": "99b",
-     "sentenceId": 3,
-     "summary": "Num 15:30 refers to Manasseh who expounded scandalous aggadot",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:ברייתא",
-     "stance": "editorial",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 18,
-     "i": 18,
-     "role": "assert.narrative",
-     "actor": "מנשה בן חזקיה",
-     "cueHe": "אמר וכי לא היה לו למשה לכתוב",
-     "off": 0,
-     "segmentId": "sanhedrin.99b.5",
-     "daf": "99b",
-     "sentenceId": 4,
-     "summary": "Manasseh mocks trivial-seeming verses",
-     "parent": 17,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 19,
-     "i": 19,
-     "role": "probe.attack",
-     "actor": "unnamed:בת קול",
-     "cueHe": "יצאה בת קול ואמרה לו",
-     "off": 192,
-     "segmentId": "sanhedrin.99b.5",
-     "daf": "99b",
-     "sentenceId": 4,
-     "summary": "a heavenly voice reproves him with Ps 50:20-21",
-     "parent": 18,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": true,
-     "predicate": "social.rebuked",
-     "target": "מנשה בן חזקיה",
-     "stance": "direct_address",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 20,
-     "i": 20,
-     "role": "assert.citation",
-     "actor": "רבנן",
-     "cueHe": "ועליו מפורש בקבלה",
-     "off": 0,
-     "segmentId": "sanhedrin.99b.6",
-     "daf": "99b",
-     "sentenceId": 5,
-     "summary": "Isa 5:18 is said of him",
-     "parent": 17,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:ישעיהו ה:יח",
-     "stance": "reported",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 21,
-     "i": 21,
-     "role": "probe.question",
-     "actor": "stam:gemara",
-     "cueHe": "מאי כעבות העגלה",
-     "off": 107,
-     "segmentId": "sanhedrin.99b.6",
-     "daf": "99b",
-     "sentenceId": 5,
-     "summary": "what is 'as with a cart rope'?",
-     "parent": 20,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "inquire.asks_meaning_of",
-     "target": "text:ישעיהו ה:יח",
-     "stance": "editorial",
-     "about": "meaning of 'as with a cart rope'",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 22,
-     "i": 22,
-     "role": "respond.answer",
-     "actor": "ר׳ אסי",
-     "cueHe": "אמר רבי אסי",
-     "off": 132,
-     "segmentId": "sanhedrin.99b.6",
-     "daf": "99b",
-     "sentenceId": 5,
-     "summary": "the evil inclination starts as a thread and ends as a cart rope",
-     "parent": 21,
-     "depth": 3,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:ישעיהו ה:יח",
-     "stance": "reported",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 23,
-     "i": 23,
-     "role": "probe.question",
-     "actor": "stam:gemara",
-     "cueHe": "דאתן עלה מיהת אחות לוטן תמנע מאי היא",
-     "off": 0,
-     "segmentId": "sanhedrin.99b.7",
-     "daf": "99b",
-     "sentenceId": 6,
-     "summary": "what is the point of 'Lotan's sister was Timna'?",
-     "parent": 18,
-     "depth": 2,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "inquire.asks_meaning_of",
-     "target": "text:בראשית לו:כב",
-     "stance": "editorial",
-     "about": "significance of 'And Lotan's sister was Timna'",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 24,
-     "i": 24,
-     "role": "respond.answer",
-     "actor": "stam:gemara",
-     "cueHe": "תמנע בת מלכים הואי",
-     "off": 56,
-     "segmentId": "sanhedrin.99b.7",
-     "daf": "99b",
-     "sentenceId": 6,
-     "summary": "Timna was of royal lineage (alluf = uncrowned king)",
-     "parent": 23,
-     "depth": 3,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:בראשית לו:כב",
-     "stance": "editorial",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 32,
-    "segments": 10
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/sanhedrin/99b"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "sanhedrin.99b.3",
+    "daf": "99b",
+    "sentenceId": 2,
+    "he": "נֹאֵף אִשָּׁה חֲסַר לֵב אָמַר רֵישׁ לָקִישׁ זֶה הַלּוֹמֵד תּוֹרָה לִפְרָקִים שֶׁנֶּאֱמַר כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ יִכֹּנוּ יַחְדָּו עַל שְׂפָתֶיךָ",
+    "en": "The verse states: «“He who commits adultery with a woman lacks understanding”» (Proverbs 6:32). «Reish Lakish says: This is» a reference to «one who studies Torah intermittently,» who is like an adulterer, who sins with the other woman intermittently, «as it is stated» about words of Torah: «“For it is a pleasant thing if you keep them within your belly; let them be established on your lips”» (Proverbs 22:18) and keep the Torah always available."
+   },
+   {
+    "id": "sanhedrin.99b.4",
+    "daf": "99b",
+    "sentenceId": 3,
+    "he": "תָּנוּ רַבָּנַן 'וְהַנֶּפֶשׁ אֲשֶׁר תַּעֲשֶׂה בְּיָד רָמָה' זֶה מְנַשֶּׁה בֶּן חִזְקִיָּה שֶׁהָיָה יוֹשֵׁב וְדוֹרֵשׁ בְּהַגָּדוֹת שֶׁל דּוֹפִי",
+    "en": "§ «The Sages taught» in a baraita that with regard to the verse: «“But the person who acts high-handedly,» whether he is born in the land, or a stranger, that person blasphemes the Lord” (Numbers 15:30), «this» is a reference to «Manasseh ben Hezekiah,» king of Israel, «who would sit and teach flawed» interpretations of Torah «narratives.»"
+   },
+   {
+    "id": "sanhedrin.99b.5",
+    "daf": "99b",
+    "sentenceId": 4,
+    "he": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
+    "en": "Manasseh «said: But did Moses need to write only» insignificant matters that teach nothing, for example: «“And Lotan’s sister was Timna”» (Genesis 36:22), or: «“And Timna was concubine to Eliphaz,» son of Esau” (Genesis 36:12), or: «“And Reuben went in the days of the wheat harvest and found duda’im in the field”» (Genesis 30:14)? «A Divine Voice emerged and said to him: “You sit and speak against your brother; you slander your own mother’s son. These things you have done, and should I have kept silence, you would imagine that I was like you, but I will reprove you, and set the matter before your eyes”» (Psalms 50:20–21). The verses in the Torah are not empty matters, with regard to which you can decide their import."
+   },
+   {
+    "id": "sanhedrin.99b.6",
+    "daf": "99b",
+    "sentenceId": 5,
+    "he": "וְעָלָיו מְפוֹרָשׁ בַּקַּבָּלָה 'הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה' מַאי כַּעֲבוֹת הָעֲגָלָה אָמַר רַבִּי אַסִּי יֵצֶר הָרָע בַּתְּחִלָּה דּוֹמֶה לְחוּט שֶׁל כּוּבְיָא וּלְבַסּוֹף דּוֹמֶה לַעֲבוֹת הָעֲגָלָה",
+    "en": "«And about» Manasseh ben Hezekiah «it is stated explicitly in the» texts of «tradition,» the Prophets: «“Woe unto them who draw iniquity with cords of vanity, and sin as with a cart rope”» (Isaiah 5:18). «What» is the meaning of the phrase «“as with a cart rope”? Rabbi Asi says:» This is a reference to «the evil inclination. Initially, it seems like» a flimsy «spinning [kuveya] thread and ultimately it seems like» a sturdy «cart rope.»"
+   },
+   {
+    "id": "sanhedrin.99b.7",
+    "daf": "99b",
+    "sentenceId": 6,
+    "he": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
+    "en": "Manasseh began by mocking a few verses and ultimately violated the entire Torah. The Gemara asks: With regard to that verse «that we came to» discuss, «in any event, what is» the significance of the phrase in the verse «“And Lotan’s sister was Timna”?» The Gemara explains: «Timna was the daughter of kings, as it is written: “The chief of Lotan”» (Genesis 36:29), and: «“The chief of Timna”» (Genesis 36:40), «and each chief is» a member of «a monarchy,» albeit «without a crown.» That is why they are called chief and not king."
+   }
+  ],
+  "edges": [
+   {
+    "index": 24,
+    "agent": "ריש לקיש",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:משלי ו:לב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר ריש לקיש זה הלומד תורה לפרקים",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2879",
+     null
+    ]
+   },
+   {
+    "index": 25,
+    "agent": "ריש לקיש",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי כב:יח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2879",
+     null
+    ]
+   },
+   {
+    "index": 26,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תנו רבנן",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.4"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 27,
+    "agent": "רבנן",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:במדבר טו:ל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "והנפש אשר תעשה ביד רמה זה מנשה בן חזקיה",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.4"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 28,
+    "agent": "רבנן",
+    "predicate": "transmit.reports_practice_of",
+    "patient": "מנשה בן חזקיה",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שהיה יושב ודורש",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.4"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 29,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "משה",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "וכי לא היה לו למשה לכתוב אלא",
+    "about": "whether the Torah Moses wrote contains trivial, purposeless verses",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2205"
+    ]
+   },
+   {
+    "index": 30,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:כב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ואחות לוטן תמנע",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 31,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:יב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ותמנע היתה פילגש לאליפז",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 32,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית ל:יד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "וילך ראובן בימי קציר חטים",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 33,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.rebuked",
+    "patient": "מנשה בן חזקיה",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "יצאה בת קול ואמרה לו ... אוכיחך",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 34,
+    "agent": "unnamed:בת קול",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים נ:כ-כא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "תשב באחיך תדבר",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.5"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 35,
+    "agent": "רבנן",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו ה:יח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ועליו מפורש בקבלה",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 36,
+    "agent": "stam:gemara",
+    "predicate": "inquire.asks_meaning_of",
+    "patient": "text:ישעיהו ה:יח",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "מאי כעבות העגלה",
+    "about": "meaning of 'as with a cart rope'",
+    "segmentIds": [
+     "sanhedrin.99b.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 37,
+    "agent": "ר׳ אסי",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:ישעיהו ה:יח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי אסי יצר הרע",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.6"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "535",
+     null
+    ]
+   },
+   {
+    "index": 38,
+    "agent": "stam:gemara",
+    "predicate": "inquire.asks_meaning_of",
+    "patient": "text:בראשית לו:כב",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דאתן עלה מיהת אחות לוטן תמנע מאי היא",
+    "about": "significance of 'And Lotan's sister was Timna'",
+    "segmentIds": [
+     "sanhedrin.99b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 39,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:כט",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב אלוף לוטן",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 40,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:מ",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "אלוף תמנע",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 41,
+    "agent": "stam:gemara",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:בראשית לו:כב",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "תמנע בת מלכים הואי",
+    "about": "",
+    "segmentIds": [
+     "sanhedrin.99b.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 50,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תניא",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 51,
+    "agent": "ר׳ נתן",
+    "predicate": "align.disputes_with",
+    "patient": "ר׳ מאיר",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "רבי נתן אומר",
+    "about": "whom 'because he has despised the word of the Lord' (Num 15:31) refers to",
+    "endpoints": [
+     "2330",
+     "2068"
+    ]
+   },
+   {
+    "index": 52,
+    "agent": "ר׳ נהוראי",
+    "predicate": "align.disputes_with",
+    "patient": "ר׳ נתן",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "רבי נהוראי אומר",
+    "about": "whom 'because he has despised the word of the Lord' (Num 15:31) refers to",
+    "endpoints": [
+     "2231",
+     "2330"
+    ]
+   },
+   {
+    "index": 53,
+    "agent": "stam:yeshiva",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמות כ:ב-ג",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "שנאמר",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 54,
+    "agent": "רב יצחק בר אבודימי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי טז:כו",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "",
+    "endpoints": [
+     "1890",
+     null
+    ]
+   },
+   {
+    "index": 55,
+    "agent": "ר׳ אלעזר",
+    "predicate": "transmit.cites_source",
+    "patient": "text:איוב ה:ז",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "",
+    "endpoints": [
+     "467",
+     null
+    ]
+   },
+   {
+    "index": 56,
+    "agent": "ר׳ אלעזר",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי טז:כו",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כשהוא אומר כי אכף עליו פיהו",
+    "about": "",
+    "endpoints": [
+     "467",
+     null
+    ]
+   },
+   {
+    "index": 57,
+    "agent": "ר׳ אלעזר",
+    "predicate": "transmit.cites_source",
+    "patient": "text:יהושע א:ח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כשהוא אומר לא ימוש",
+    "about": "",
+    "endpoints": [
+     "467",
+     null
+    ]
+   },
+   {
+    "index": 58,
+    "agent": "ריש לקיש",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי כב:יח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "",
+    "endpoints": [
+     "2879",
+     null
+    ]
+   },
+   {
+    "index": 59,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:כב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ואחות לוטן תמנע",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 60,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:יב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ותמנע היתה פילגש לאליפז",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 61,
+    "agent": "מנשה בן חזקיה",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית ל:יד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "וילך ראובן בימי קציר חטים",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 62,
+    "agent": "unnamed:בת קול",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים נ:כ-כא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "תשב באחיך תדבר",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 63,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:כט",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דכתיב אלוף לוטן",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 64,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית לו:מ",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "אלוף תמנע",
+    "about": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 65,
+    "agent": "רבא בר׳ יצחק",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבא ברבי יצחק אמר רב",
+    "about": "",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   },
+   {
+    "index": 66,
+    "agent": "לוי",
+    "predicate": "align.disputes_with",
+    "patient": "רב",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "לוי אמר",
+    "about": "what the duda'im of Gen 30:14 are",
+    "endpoints": [
+     "2032",
+     "2578"
+    ]
+   },
+   {
+    "index": 67,
+    "agent": "ר׳ יונתן",
+    "predicate": "align.disputes_with",
+    "patient": "לוי",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "רבי יונתן אמר",
+    "about": "what the duda'im of Gen 30:14 are",
+    "endpoints": [
+     "1624",
+     "2032"
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 16,
+    "i": 16,
+    "role": "assert.exposition",
+    "actor": "ריש לקיש",
+    "cueHe": "אמר ריש לקיש זה הלומד תורה לפרקים",
+    "off": 24,
+    "segmentId": "sanhedrin.99b.3",
+    "daf": "99b",
+    "sentenceId": 2,
+    "summary": "the adulterer of Prov 6:32 is one who studies intermittently",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:משלי ו:לב",
+    "stance": "reported",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 17,
+    "i": 17,
+    "role": "assert.exposition",
+    "actor": "רבנן",
+    "cueHe": "תנו רבנן והנפש אשר תעשה ביד רמה",
+    "off": 0,
+    "segmentId": "sanhedrin.99b.4",
+    "daf": "99b",
+    "sentenceId": 3,
+    "summary": "Num 15:30 refers to Manasseh who expounded scandalous aggadot",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:ברייתא",
+    "stance": "editorial",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 18,
+    "i": 18,
+    "role": "assert.narrative",
+    "actor": "מנשה בן חזקיה",
+    "cueHe": "אמר וכי לא היה לו למשה לכתוב",
+    "off": 0,
+    "segmentId": "sanhedrin.99b.5",
+    "daf": "99b",
+    "sentenceId": 4,
+    "summary": "Manasseh mocks trivial-seeming verses",
+    "parent": 17,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 19,
+    "i": 19,
+    "role": "probe.attack",
+    "actor": "unnamed:בת קול",
+    "cueHe": "יצאה בת קול ואמרה לו",
+    "off": 192,
+    "segmentId": "sanhedrin.99b.5",
+    "daf": "99b",
+    "sentenceId": 4,
+    "summary": "a heavenly voice reproves him with Ps 50:20-21",
+    "parent": 18,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": true,
+    "predicate": "social.rebuked",
+    "target": "מנשה בן חזקיה",
+    "stance": "direct_address",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 20,
+    "i": 20,
+    "role": "assert.citation",
+    "actor": "רבנן",
+    "cueHe": "ועליו מפורש בקבלה",
+    "off": 0,
+    "segmentId": "sanhedrin.99b.6",
+    "daf": "99b",
+    "sentenceId": 5,
+    "summary": "Isa 5:18 is said of him",
+    "parent": 17,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:ישעיהו ה:יח",
+    "stance": "reported",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 21,
+    "i": 21,
+    "role": "probe.question",
+    "actor": "stam:gemara",
+    "cueHe": "מאי כעבות העגלה",
+    "off": 107,
+    "segmentId": "sanhedrin.99b.6",
+    "daf": "99b",
+    "sentenceId": 5,
+    "summary": "what is 'as with a cart rope'?",
+    "parent": 20,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "inquire.asks_meaning_of",
+    "target": "text:ישעיהו ה:יח",
+    "stance": "editorial",
+    "about": "meaning of 'as with a cart rope'",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 22,
+    "i": 22,
+    "role": "respond.answer",
+    "actor": "ר׳ אסי",
+    "cueHe": "אמר רבי אסי",
+    "off": 132,
+    "segmentId": "sanhedrin.99b.6",
+    "daf": "99b",
+    "sentenceId": 5,
+    "summary": "the evil inclination starts as a thread and ends as a cart rope",
+    "parent": 21,
+    "depth": 3,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:ישעיהו ה:יח",
+    "stance": "reported",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 23,
+    "i": 23,
+    "role": "probe.question",
+    "actor": "stam:gemara",
+    "cueHe": "דאתן עלה מיהת אחות לוטן תמנע מאי היא",
+    "off": 0,
+    "segmentId": "sanhedrin.99b.7",
+    "daf": "99b",
+    "sentenceId": 6,
+    "summary": "what is the point of 'Lotan's sister was Timna'?",
+    "parent": 18,
+    "depth": 2,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "inquire.asks_meaning_of",
+    "target": "text:בראשית לו:כב",
+    "stance": "editorial",
+    "about": "significance of 'And Lotan's sister was Timna'",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 24,
+    "i": 24,
+    "role": "respond.answer",
+    "actor": "stam:gemara",
+    "cueHe": "תמנע בת מלכים הואי",
+    "off": 56,
+    "segmentId": "sanhedrin.99b.7",
+    "daf": "99b",
+    "sentenceId": 6,
+    "summary": "Timna was of royal lineage (alluf = uncrowned king)",
+    "parent": 23,
+    "depth": 3,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:בראשית לו:כב",
+    "stance": "editorial",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רבנן",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:תנא דברייתא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ אלעזר המודעי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ מאיר",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ נתן",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ נהוראי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ ישמעאל",
+    "type": "sage"
+   },
+   {
+    "id": "stam:yeshiva",
+    "type": "group"
+   },
+   {
+    "id": "ר׳ יהושע בן קרחה",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יהושע",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ עקיבא",
+    "type": "sage"
+   },
+   {
+    "id": "רב יצחק בר אבודימי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אלעזר",
+    "type": "sage"
+   },
+   {
+    "id": "רבא",
+    "type": "sage"
+   },
+   {
+    "id": "ריש לקיש",
+    "type": "sage"
+   },
+   {
+    "id": "מנשה בן חזקיה",
+    "type": "sage"
+   },
+   {
+    "id": "משה",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "ר׳ אסי",
+    "type": "sage"
+   },
+   {
+    "id": "רבא בר׳ יצחק",
+    "type": "sage"
+   },
+   {
+    "id": "רב",
+    "type": "sage"
+   },
+   {
+    "id": "לוי",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יונתן",
+    "type": "sage"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "text:במדבר טו:לא",
+    "type": "text"
+   },
+   {
+    "id": "text:שמות כ:ב-ג",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי טז:כו",
+    "type": "text"
+   },
+   {
+    "id": "text:איוב ה:ז",
+    "type": "text"
+   },
+   {
+    "id": "text:יהושע א:ח",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי ו:לב",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי כב:יח",
+    "type": "text"
+   },
+   {
+    "id": "text:במדבר טו:ל",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית לו:כב",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית לו:יב",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית ל:יד",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים נ:כ-כא",
+    "type": "text"
+   },
+   {
+    "id": "text:ישעיהו ה:יח",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית לו:כט",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית לו:מ",
+    "type": "text"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 32,
+   "segments": 10
+  }
  },
  "voices": [
   {
+   "id": "a2205",
+   "label": "משה",
+   "labels": [
+    "משה"
+   ],
+   "type": "sage",
+   "name": "משה",
+   "authorityId": "2205",
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "a2879",
+   "label": "ריש לקיש",
+   "labels": [
+    "ריש לקיש"
+   ],
+   "type": "sage",
+   "name": "ריש לקיש",
+   "authorityId": "2879",
+   "marker": {
+    "nameHe": "רבי שמעון בן לקיש",
+    "fullName": "Rabbi Shimon ben Lakish",
+    "sageType": "amora",
+    "title": "Rabbi Shimon ben Lakish, second-generation Amora",
+    "generation": 2
+   },
+   "markerFrom": "sugya",
+   "hyman": []
+  },
+  {
    "id": "a535",
-   "name_he": "רבי אסי",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "ר׳ אסי",
+   "labels": [
+    "ר׳ אסי"
    ],
-   "authorityId": 535,
-   "name_en": "Rabbi Asi II",
-   "generation": 3,
-   "party": "ר׳ אסי",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "ר׳ אסי",
+   "authorityId": "535",
+   "marker": {
+    "nameHe": "רבי אסי",
+    "fullName": "Rabbi Asi II",
+    "sageType": "amora",
+    "title": "Rabbi Asi II, third-generation Amora",
+    "generation": 3
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_מנשה_בן_חזקיה",
-   "name_he": "מנשה בן חזקיה",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "מנשה בן חזקיה",
-   "partyType": "sage"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_משה",
-   "name_he": "משה",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:במדבר טו:ל",
+   "label": "text:במדבר טו:ל",
+   "labels": [
+    "text:במדבר טו:ל"
    ],
-   "party": "משה",
-   "partyType": "sage"
+   "type": "text",
+   "name": "במדבר טו:ל",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_רבנן",
-   "name_he": "רבנן",
-   "kind": "group",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:בראשית ל:יד",
+   "label": "text:בראשית ל:יד",
+   "labels": [
+    "text:בראשית ל:יד"
    ],
-   "party": "רבנן",
-   "partyType": "group"
+   "type": "text",
+   "name": "בראשית ל:יד",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_ריש_לקיש",
-   "name_he": "ריש לקיש",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:בראשית לו:יב",
+   "label": "text:בראשית לו:יב",
+   "labels": [
+    "text:בראשית לו:יב"
    ],
-   "party": "ריש לקיש",
-   "partyType": "sage"
+   "type": "text",
+   "name": "בראשית לו:יב",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_במדבר_טו_ל",
-   "name_he": "במדבר טו:ל",
-   "era": "text",
-   "kind": "text",
-   "party": "text:במדבר טו:ל",
-   "partyType": "text"
-  },
-  {
-   "id": "t_בראשית_ל_יד",
-   "name_he": "בראשית ל:יד",
-   "era": "text",
-   "kind": "text",
-   "party": "text:בראשית ל:יד",
-   "partyType": "text"
-  },
-  {
-   "id": "t_בראשית_לו_יב",
-   "name_he": "בראשית לו:יב",
-   "era": "text",
-   "kind": "text",
-   "party": "text:בראשית לו:יב",
-   "partyType": "text"
-  },
-  {
-   "id": "t_בראשית_לו_כב",
-   "name_he": "בראשית לו:כב",
-   "era": "text",
-   "kind": "text",
-   "party": "text:בראשית לו:כב",
-   "partyType": "text"
-  },
-  {
-   "id": "t_בראשית_לו_כט",
-   "name_he": "בראשית לו:כט",
-   "era": "text",
-   "kind": "text",
-   "party": "text:בראשית לו:כט",
-   "partyType": "text"
-  },
-  {
-   "id": "t_בראשית_לו_מ",
-   "name_he": "בראשית לו:מ",
-   "era": "text",
-   "kind": "text",
-   "party": "text:בראשית לו:מ",
-   "partyType": "text"
-  },
-  {
-   "id": "t_ברייתא",
-   "name_he": "ברייתא",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ברייתא",
-   "partyType": "text"
-  },
-  {
-   "id": "t_ישעיהו_ה_יח",
-   "name_he": "ישעיהו ה:יח",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ישעיהו ה:יח",
-   "partyType": "text"
-  },
-  {
-   "id": "t_משלי_ו_לב",
-   "name_he": "משלי ו:לב",
-   "era": "text",
-   "kind": "text",
-   "party": "text:משלי ו:לב",
-   "partyType": "text"
-  },
-  {
-   "id": "t_משלי_כב_יח",
-   "name_he": "משלי כב:יח",
-   "era": "text",
-   "kind": "text",
-   "party": "text:משלי כב:יח",
-   "partyType": "text"
-  },
-  {
-   "id": "t_תהלים_נ_כ-כא",
-   "name_he": "תהלים נ:כ-כא",
-   "era": "text",
-   "kind": "text",
-   "party": "text:תהלים נ:כ-כא",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "text:בראשית לו:כב",
+   "label": "text:בראשית לו:כב",
+   "labels": [
+    "text:בראשית לו:כב"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "anonymous_voice"
+   "type": "text",
+   "name": "בראשית לו:כב",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:בראשית לו:כט",
+   "label": "text:בראשית לו:כט",
+   "labels": [
+    "text:בראשית לו:כט"
+   ],
+   "type": "text",
+   "name": "בראשית לו:כט",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:בראשית לו:מ",
+   "label": "text:בראשית לו:מ",
+   "labels": [
+    "text:בראשית לו:מ"
+   ],
+   "type": "text",
+   "name": "בראשית לו:מ",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:ברייתא",
+   "label": "text:ברייתא",
+   "labels": [
+    "text:ברייתא"
+   ],
+   "type": "text",
+   "name": "ברייתא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:ישעיהו ה:יח",
+   "label": "text:ישעיהו ה:יח",
+   "labels": [
+    "text:ישעיהו ה:יח"
+   ],
+   "type": "text",
+   "name": "ישעיהו ה:יח",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:משלי ו:לב",
+   "label": "text:משלי ו:לב",
+   "labels": [
+    "text:משלי ו:לב"
+   ],
+   "type": "text",
+   "name": "משלי ו:לב",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:משלי כב:יח",
+   "label": "text:משלי כב:יח",
+   "labels": [
+    "text:משלי כב:יח"
+   ],
+   "type": "text",
+   "name": "משלי כב:יח",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "text:תהלים נ:כ-כא",
+   "label": "text:תהלים נ:כ-כא",
+   "labels": [
+    "text:תהלים נ:כ-כא"
+   ],
+   "type": "text",
+   "name": "תהלים נ:כ-כא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
+   ],
+   "type": "anonymous_voice",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "מנשה בן חזקיה",
+   "label": "מנשה בן חזקיה",
+   "labels": [
+    "מנשה בן חזקיה"
+   ],
+   "type": "sage",
+   "name": "מנשה בן חזקיה",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "רבנן",
+   "label": "רבנן",
+   "labels": [
+    "רבנן"
+   ],
+   "type": "group",
+   "name": "רבנן",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e24",
-   "segment": "sanhedrin.99b.3",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "p_ריש_לקיש",
-   "to": [
-    "t_משלי_ו_לב"
-   ],
-   "cue": "אמר ריש לקיש זה הלומד תורה לפרקים",
-   "about": "",
-   "text": "נֹאֵף אִשָּׁה חֲסַר לֵב אָמַר רֵישׁ לָקִישׁ זֶה הַלּוֹמֵד תּוֹרָה לִפְרָקִים שֶׁנֶּאֱמַר כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ יִכֹּנוּ יַחְדָּו עַל שְׂפָתֶיךָ",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 24,
-    "edge": {
-     "agent": "ריש לקיש",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:משלי ו:לב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר ריש לקיש זה הלומד תורה לפרקים",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e25",
-   "segment": "sanhedrin.99b.3",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "p_ריש_לקיש",
-   "to": [
-    "t_משלי_כב_יח"
-   ],
-   "cue": "שנאמר",
-   "about": "",
-   "text": "נֹאֵף אִשָּׁה חֲסַר לֵב אָמַר רֵישׁ לָקִישׁ זֶה הַלּוֹמֵד תּוֹרָה לִפְרָקִים שֶׁנֶּאֱמַר כִּי נָעִים כִּי תִשְׁמְרֵם בְּבִטְנֶךָ יִכֹּנוּ יַחְדָּו עַל שְׂפָתֶיךָ",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 25,
-    "edge": {
-     "agent": "ריש לקיש",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי כב:יח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e26",
-   "segment": "sanhedrin.99b.4",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "t_ברייתא"
-   ],
-   "cue": "תנו רבנן",
-   "about": "",
-   "text": "תָּנוּ רַבָּנַן 'וְהַנֶּפֶשׁ אֲשֶׁר תַּעֲשֶׂה בְּיָד רָמָה' זֶה מְנַשֶּׁה בֶּן חִזְקִיָּה שֶׁהָיָה יוֹשֵׁב וְדוֹרֵשׁ בְּהַגָּדוֹת שֶׁל דּוֹפִי",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 26,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תנו רבנן",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.4"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e27",
-   "segment": "sanhedrin.99b.4",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "p_רבנן",
-   "to": [
-    "t_במדבר_טו_ל"
-   ],
-   "cue": "והנפש אשר תעשה ביד רמה זה מנשה בן חזקיה",
-   "about": "",
-   "text": "תָּנוּ רַבָּנַן 'וְהַנֶּפֶשׁ אֲשֶׁר תַּעֲשֶׂה בְּיָד רָמָה' זֶה מְנַשֶּׁה בֶּן חִזְקִיָּה שֶׁהָיָה יוֹשֵׁב וְדוֹרֵשׁ בְּהַגָּדוֹת שֶׁל דּוֹפִי",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 27,
-    "edge": {
-     "agent": "רבנן",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:במדבר טו:ל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "והנפש אשר תעשה ביד רמה זה מנשה בן חזקיה",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.4"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e28",
-   "segment": "sanhedrin.99b.4",
-   "role": "transmit.reports_practice_of",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "p_רבנן",
-   "to": [
-    "p_מנשה_בן_חזקיה"
-   ],
-   "cue": "שהיה יושב ודורש",
-   "about": "",
-   "text": "תָּנוּ רַבָּנַן 'וְהַנֶּפֶשׁ אֲשֶׁר תַּעֲשֶׂה בְּיָד רָמָה' זֶה מְנַשֶּׁה בֶּן חִזְקִיָּה שֶׁהָיָה יוֹשֵׁב וְדוֹרֵשׁ בְּהַגָּדוֹת שֶׁל דּוֹפִי",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 28,
-    "edge": {
-     "agent": "רבנן",
-     "predicate": "transmit.reports_practice_of",
-     "patient": "מנשה בן חזקיה",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שהיה יושב ודורש",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.4"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e29",
-   "segment": "sanhedrin.99b.5",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": "assert.narrative",
-   "speaker": "p_מנשה_בן_חזקיה",
-   "to": [
-    "p_משה"
-   ],
-   "cue": "וכי לא היה לו למשה לכתוב אלא",
-   "about": "whether the Torah Moses wrote contains trivial, purposeless verses",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 29,
-    "edge": {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "משה",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "וכי לא היה לו למשה לכתוב אלא",
-     "about": "whether the Torah Moses wrote contains trivial, purposeless verses",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e30",
-   "segment": "sanhedrin.99b.5",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "p_מנשה_בן_חזקיה",
-   "to": [
-    "t_בראשית_לו_כב"
-   ],
-   "cue": "ואחות לוטן תמנע",
-   "about": "",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 30,
-    "edge": {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:כב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ואחות לוטן תמנע",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e31",
-   "segment": "sanhedrin.99b.5",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "p_מנשה_בן_חזקיה",
-   "to": [
-    "t_בראשית_לו_יב"
-   ],
-   "cue": "ותמנע היתה פילגש לאליפז",
-   "about": "",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 31,
-    "edge": {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:יב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ותמנע היתה פילגש לאליפז",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e32",
-   "segment": "sanhedrin.99b.5",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.narrative",
-   "speaker": "p_מנשה_בן_חזקיה",
-   "to": [
-    "t_בראשית_ל_יד"
-   ],
-   "cue": "וילך ראובן בימי קציר חטים",
-   "about": "",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 32,
-    "edge": {
-     "agent": "מנשה בן חזקיה",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית ל:יד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "וילך ראובן בימי קציר חטים",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e33",
-   "segment": "sanhedrin.99b.5",
-   "role": "social.rebuked",
-   "stance": "direct_address",
-   "certainty": "strong",
-   "moveRole": "probe.attack",
-   "speaker": "u_בת_קול",
-   "to": [
-    "p_מנשה_בן_חזקיה"
-   ],
-   "cue": "יצאה בת קול ואמרה לו ... אוכיחך",
-   "about": "",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 33,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.rebuked",
-     "patient": "מנשה בן חזקיה",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "יצאה בת קול ואמרה לו ... אוכיחך",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e34",
-   "segment": "sanhedrin.99b.5",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": "probe.attack",
-   "speaker": "u_בת_קול",
-   "to": [
-    "t_תהלים_נ_כ-כא"
-   ],
-   "cue": "תשב באחיך תדבר",
-   "about": "",
-   "text": "אָמַר 'וְכִי לֹא הָיָה לוֹ לְמֹשֶׁה לִכְתּוֹב אֶלָּא וַאֲחוֹת לוֹטָן תִּמְנָע וְתִמְנַע הָיְתָה פִילֶגֶשׁ לֶאֱלִיפַז וַיֵּלֶךְ רְאוּבֵן בִּימֵי קְצִיר חִטִּים וַיִּמְצָא דוּדָאִים בַּשָּׂדֶה' יָצְאָה בַּת קוֹל וְאָמְרָה לוֹ 'תֵּשֵׁב בְּאָחִיךָ תְדַבֵּר בְּבֶן אִמְּךָ תִּתֶּן דֹּפִי אֵלֶּה עָשִׂיתָ וְהֶחֱרַשְׁתִּי דִּמִּיתָ הֱיוֹת אֶהְיֶה כָמוֹךָ אוֹכִיחֲךָ וְאֶעֶרְכָה לְעֵינֶיךָ'",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 34,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים נ:כ-כא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "תשב באחיך תדבר",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.5"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e35",
-   "segment": "sanhedrin.99b.6",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.citation",
-   "speaker": "p_רבנן",
-   "to": [
-    "t_ישעיהו_ה_יח"
-   ],
-   "cue": "ועליו מפורש בקבלה",
-   "about": "",
-   "text": "וְעָלָיו מְפוֹרָשׁ בַּקַּבָּלָה 'הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה' מַאי כַּעֲבוֹת הָעֲגָלָה אָמַר רַבִּי אַסִּי יֵצֶר הָרָע בַּתְּחִלָּה דּוֹמֶה לְחוּט שֶׁל כּוּבְיָא וּלְבַסּוֹף דּוֹמֶה לַעֲבוֹת הָעֲגָלָה",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 35,
-    "edge": {
-     "agent": "רבנן",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו ה:יח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ועליו מפורש בקבלה",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e36",
-   "segment": "sanhedrin.99b.6",
-   "role": "inquire.asks_meaning_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_ישעיהו_ה_יח"
-   ],
-   "cue": "מאי כעבות העגלה",
-   "about": "meaning of 'as with a cart rope'",
-   "text": "וְעָלָיו מְפוֹרָשׁ בַּקַּבָּלָה 'הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה' מַאי כַּעֲבוֹת הָעֲגָלָה אָמַר רַבִּי אַסִּי יֵצֶר הָרָע בַּתְּחִלָּה דּוֹמֶה לְחוּט שֶׁל כּוּבְיָא וּלְבַסּוֹף דּוֹמֶה לַעֲבוֹת הָעֲגָלָה",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 36,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "inquire.asks_meaning_of",
-     "patient": "text:ישעיהו ה:יח",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "מאי כעבות העגלה",
-     "about": "meaning of 'as with a cart rope'",
-     "segmentIds": [
-      "sanhedrin.99b.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e37",
-   "segment": "sanhedrin.99b.6",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "respond.answer",
-   "speaker": "a535",
-   "to": [
-    "t_ישעיהו_ה_יח"
-   ],
-   "cue": "אמר רבי אסי יצר הרע",
-   "about": "",
-   "text": "וְעָלָיו מְפוֹרָשׁ בַּקַּבָּלָה 'הוֹי מֹשְׁכֵי הֶעָוֹן בְּחַבְלֵי הַשָּׁוְא וְכַעֲבוֹת הָעֲגָלָה חַטָּאָה' מַאי כַּעֲבוֹת הָעֲגָלָה אָמַר רַבִּי אַסִּי יֵצֶר הָרָע בַּתְּחִלָּה דּוֹמֶה לְחוּט שֶׁל כּוּבְיָא וּלְבַסּוֹף דּוֹמֶה לַעֲבוֹת הָעֲגָלָה",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 37,
-    "edge": {
-     "agent": "ר׳ אסי",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:ישעיהו ה:יח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי אסי יצר הרע",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.6"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e38",
-   "segment": "sanhedrin.99b.7",
-   "role": "inquire.asks_meaning_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_בראשית_לו_כב"
-   ],
-   "cue": "דאתן עלה מיהת אחות לוטן תמנע מאי היא",
-   "about": "significance of 'And Lotan's sister was Timna'",
-   "text": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 38,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "inquire.asks_meaning_of",
-     "patient": "text:בראשית לו:כב",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דאתן עלה מיהת אחות לוטן תמנע מאי היא",
-     "about": "significance of 'And Lotan's sister was Timna'",
-     "segmentIds": [
-      "sanhedrin.99b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e39",
-   "segment": "sanhedrin.99b.7",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_בראשית_לו_כט"
-   ],
-   "cue": "דכתיב אלוף לוטן",
-   "about": "",
-   "text": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 39,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:כט",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דכתיב אלוף לוטן",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e40",
-   "segment": "sanhedrin.99b.7",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_בראשית_לו_מ"
-   ],
-   "cue": "אלוף תמנע",
-   "about": "",
-   "text": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 40,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית לו:מ",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "אלוף תמנע",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e41",
-   "segment": "sanhedrin.99b.7",
-   "role": "interpret.interprets_verse",
-   "stance": "editorial",
-   "certainty": "strong",
-   "moveRole": "probe.question",
-   "speaker": "stam",
-   "to": [
-    "t_בראשית_לו_כב"
-   ],
-   "cue": "תמנע בת מלכים הואי",
-   "about": "",
-   "text": "דַּאֲתַן עֲלַהּ מִיהַת אֲחוֹת לוֹטָן תִּמְנָע מַאי הִיא תִּמְנַע בַּת מְלָכִים הֲוַאי דִּכְתִיב אַלּוּף לוֹטָן אַלּוּף תִּמְנָע וְכׇל אַלּוּף מַלְכוּתָא בְּלָא תָּאגָא הִיא",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 41,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:בראשית לו:כב",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "תמנע בת מלכים הואי",
-     "about": "",
-     "segmentIds": [
-      "sanhedrin.99b.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "99b.3",
-  "to": "99b.7"
- }
+ "entity": "bat-kol"
 }

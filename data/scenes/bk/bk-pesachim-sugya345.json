@@ -1,19 +1,30 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-pesachim-sugya345",
  "title": "בת קול · פסחים 94a",
- "source": {
-  "masechet": "pesachim",
-  "sugya": "pesachim.sugya345",
-  "segments": [
-   "94a.11",
-   "94b.3"
-  ],
-  "drivingQuestion": "Is the world six thousand parasangs and the firmament one thousand?",
-  "outcome": "refuted",
-  "waxman": {
+ "masechet": "pesachim",
+ "sugyaId": "pesachim.sugya345",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "94a.11",
+  "to": "94b.3"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/pesachim/sugya345",
+  "dafs": [
+   "https://www.girsology.com/pesachim/94a",
+   "https://www.girsology.com/pesachim/94b"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "pesachim.sugya345",
+   "masechet": "pesachim",
    "tractate": "Pesachim",
    "division": "gemara",
    "startRef": "94a",
@@ -90,864 +101,784 @@
     "stated": 14,
     "anchored": 19
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "רבה בר בר חנה",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ יוחנן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבה בר בר חנה אמר רבי יוחנן",
-     "about": "ten parasangs a day, five mil each at dawn and dusk"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "מיתיבי",
-     "about": "R' Yehuda: firmament is one-tenth of the day"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע",
-     "about": "Egypt, Cush, world, Garden, Eden, Gehenna ratios"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע",
-     "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day"
-    },
-    {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו יד:יד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "בשעה שאמר",
-     "about": "Nebuchadnezzar's boast to ascend above the clouds"
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "unnamed:נבוכדנצר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יצתה בת קול ואמרה לו",
-     "about": "the Divine Voice rebuts Nebuchadnezzar's boast"
-    },
-    {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים צ:י",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "a man's lifespan is seventy or eighty years"
-    },
-    {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו יד:טו",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אך אל שאול תורד",
-     "about": "you shall be brought down to the pit"
-    },
-    {
-     "agent": "חכמי אומות העולם",
-     "predicate": "align.disputes_with",
-     "patient": "חכמי ישראל",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "וחכמי אומות העולם אומרים",
-     "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves"
-    },
-    {
-     "agent": "חכמי אומות העולם",
-     "predicate": "align.disputes_with",
-     "patient": "חכמי ישראל",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "וחכמי אומות העולם אומרים",
-     "about": "whether the sun at night travels above the firmament or beneath the earth"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רבא",
-     "type": "sage"
-    },
-    {
-     "id": "רבה בר בר חנה",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יוחנן",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "עולא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ חנינא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ נתן",
-     "type": "sage"
-    },
-    {
-     "id": "רבן יוחנן בן זכאי",
-     "type": "sage"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "רב אחא בר יעקב",
-     "type": "sage"
-    },
-    {
-     "id": "חכמי ישראל",
-     "type": "group"
-    },
-    {
-     "id": "חכמי אומות העולם",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:נבוכדנצר",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "text:ישעיהו יד:יד",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים צ:י",
-     "type": "text"
-    },
-    {
-     "id": "text:ישעיהו יד:טו",
-     "type": "text"
-    }
-   ],
-   "segments": [
-    {
-     "id": "pesachim.94a.11",
-     "daf": "94a",
-     "sentenceId": 10,
-     "he": "תָּא שְׁמַע: עֲגָלָה בַּצָּפוֹן, וְעַקְרָב בַּדָּרוֹם, וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ יוֹשֵׁב אֶלָּא בֵּין עֲגָלָה לְעַקְרָב. וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ הֹוֶה אֶלָּא שָׁעָה אַחַת בַּיּוֹם, שֶׁאֵין חַמָּה נִכְנֶסֶת לַיִּשּׁוּב אֶלָּא שָׁעָה אַחַת בַּיּוֹם.",
-     "en": "«Come» and «hear» another challenge from another baraita, which teaches that the constellation «Ursa Major is in the north and» the constellation «Scorpio is in the south, and the entire settlement sits between Ursa Major and Scorpio,» as the relative positions of these two constellations appear to be the same from any location in the settled areas of the world. The ratio of «the entire settlement» to the world as a whole is comparable to «only one hour in a day, as the sun enters» the sky above «the settlement» for «only one hour a day» while the rest of the day it is outside the settlement."
-    },
-    {
-     "id": "pesachim.94a.12",
-     "daf": "94a",
-     "sentenceId": 11,
-     "he": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
-     "en": "«Know» that this is correct because «at five» hours into the day «the sun is» still «in the east, and at seven» hours «the sun is in the west.» During the second «half of» the «sixth» hour «and» the first «half of» the «seventh» hour «the sun is positioned on top of everyone,» as it is in the middle of the sky in every inhabited area during this time. Apparently, the sun travels over the inhabited parts of the world in a single hour while the rest of the day it travels over the uninhabited parts. Therefore, the entire settled portion of the world is equal to one-twelfth of the world. It was established that the settled part of the world itself is several parasangs, so the entire world must be larger than six thousand parasangs. This also serves as «a conclusive refutation» of Rava’s opinion."
-    },
-    {
-     "id": "pesachim.94a.13",
-     "daf": "94a",
-     "sentenceId": 12,
-     "he": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
-     "en": "«Come» and «hear» another challenge, «as Rabban Yoḥanan ben Zakkai said: What response did the Divine Voice answer to that wicked man,» Nebuchadnezzar, «when he said: “I will ascend above the heights of the clouds; I will be like the Most High”» (Isaiah 14:14)? «A Divine Voice emerged and said to him: Wicked man, son of a wicked man,»"
-    },
-    {
-     "id": "pesachim.94b.1",
-     "daf": "94b",
-     "sentenceId": 0,
-     "he": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
-     "en": "the «disciple» in corruption «of Nimrod the wicked, who caused the entire world to rebel against Me during his reign» by advising the generation of the dispersion to build a tower in order to fight the Hosts of Heaven, «how many are the years of a person» altogether? «Seventy years, and if» he is «with strength, eighty years, as it is stated: “The days of our years are seventy years and with strength eighty years”» (Psalms 90:10)."
-    },
-    {
-     "id": "pesachim.94b.2",
-     "daf": "94b",
-     "sentenceId": 1,
-     "he": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
-     "en": "In contrast, «from the earth to the» first «firmament» of seven (see Ḥagiga 12b) «is a walking» distance «of five hundred years, and the thickness of the firmament is a walking» distance «of five hundred years,» which is equal to approximately 1.8 million parasangs, «and between each firmament is» another «walking» distance «of five hundred years, and so too between each and every firmament.» Therefore, how can you, Nebuchadnezzar, hope to reach the heavens in your lifetime, such that you say: “I will be like the Most High”? Rather, as the verse continues: «“Yet you shall be brought down to the netherworld, to the uttermost parts of the pit”» (Isaiah 14:15). In any event, this is «a conclusive refutation» of Rava’s opinion that the thickness of the firmament is only one thousand parasangs."
-    },
-    {
-     "id": "pesachim.94b.3",
-     "daf": "94b",
-     "sentenceId": 2,
-     "he": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
-     "en": "In a discussion related to the structure of the natural world, «the Sages taught: The Jewish Sages say the celestial sphere» of the zodiac «is stationary, and the constellations revolve» in their place within the sphere; «and the sages of the nations of the world say the» entire «celestial sphere revolves, and the constellations are stationary» within the sphere. «Rabbi» Yehuda HaNasi «said: A refutation of their words» that the entire sphere moves can be derived from the fact that «we have never found» the constellation of «Ursa Major in the South or Scorpio in the North.» This indicates that it is the stars themselves that revolve in place and not the celestial sphere as a whole, because otherwise it would be impossible for Ursa Major to remain in the North and Scorpio to remain in the South."
-    }
-   ],
-   "moves": [
-    {
-     "ord": 10,
-     "i": 10,
-     "role": "probe.attack.objection",
-     "actor": "stam:gemara",
-     "cueHe": "תא שמע: עגלה בצפון",
-     "off": 0,
-     "segmentId": "pesachim.94a.11",
-     "daf": "94a",
-     "sentenceId": 10,
-     "summary": "the settlement is one hour of the sun's day; refuted",
-     "parent": 0,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": true,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 11,
-     "i": 11,
-     "role": "probe.attack.objection",
-     "actor": "stam:gemara",
-     "cueHe": "תא שמע, דאמר רבן יוחנן בן זכאי",
-     "off": 0,
-     "segmentId": "pesachim.94a.13",
-     "daf": "94a",
-     "sentenceId": 12,
-     "summary": "RYBZ: firmament five hundred years thick; refuted",
-     "parent": 0,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": true,
-     "predicate": "transmit.cites_teaching_of",
-     "target": "רבן יוחנן בן זכאי",
-     "stance": "editorial",
-     "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 12,
-     "i": 12,
-     "role": "assert.citation",
-     "actor": "חכמי ישראל",
-     "cueHe": "תנו רבנן, חכמי ישראל אומרים: גלגל קבוע",
-     "off": 0,
-     "segmentId": "pesachim.94b.3",
-     "daf": "94b",
-     "sentenceId": 2,
-     "summary": "Jewish vs gentile sages on whether the sphere revolves",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_source",
-     "target": "text:ברייתא",
-     "stance": "editorial",
-     "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 13,
-     "i": 13,
-     "role": "probe.attack.difficulty",
-     "actor": "רבי",
-     "cueHe": "אמר רבי: תשובה לדבריהם",
-     "off": 169,
-     "segmentId": "pesachim.94b.3",
-     "daf": "94b",
-     "sentenceId": 2,
-     "summary": "Ursa Major never in the south refutes the gentile sages",
-     "parent": 12,
-     "depth": 1,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "challenge.raises_difficulty_against",
-     "target": "חכמי אומות העולם",
-     "stance": "reported",
-     "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 21,
-    "segments": 11
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/pesachim/94a"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "pesachim.94a.11",
+    "daf": "94a",
+    "sentenceId": 10,
+    "he": "תָּא שְׁמַע: עֲגָלָה בַּצָּפוֹן, וְעַקְרָב בַּדָּרוֹם, וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ יוֹשֵׁב אֶלָּא בֵּין עֲגָלָה לְעַקְרָב. וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ הֹוֶה אֶלָּא שָׁעָה אַחַת בַּיּוֹם, שֶׁאֵין חַמָּה נִכְנֶסֶת לַיִּשּׁוּב אֶלָּא שָׁעָה אַחַת בַּיּוֹם.",
+    "en": "«Come» and «hear» another challenge from another baraita, which teaches that the constellation «Ursa Major is in the north and» the constellation «Scorpio is in the south, and the entire settlement sits between Ursa Major and Scorpio,» as the relative positions of these two constellations appear to be the same from any location in the settled areas of the world. The ratio of «the entire settlement» to the world as a whole is comparable to «only one hour in a day, as the sun enters» the sky above «the settlement» for «only one hour a day» while the rest of the day it is outside the settlement."
+   },
+   {
+    "id": "pesachim.94a.12",
+    "daf": "94a",
+    "sentenceId": 11,
+    "he": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
+    "en": "«Know» that this is correct because «at five» hours into the day «the sun is» still «in the east, and at seven» hours «the sun is in the west.» During the second «half of» the «sixth» hour «and» the first «half of» the «seventh» hour «the sun is positioned on top of everyone,» as it is in the middle of the sky in every inhabited area during this time. Apparently, the sun travels over the inhabited parts of the world in a single hour while the rest of the day it travels over the uninhabited parts. Therefore, the entire settled portion of the world is equal to one-twelfth of the world. It was established that the settled part of the world itself is several parasangs, so the entire world must be larger than six thousand parasangs. This also serves as «a conclusive refutation» of Rava’s opinion."
+   },
+   {
+    "id": "pesachim.94a.13",
+    "daf": "94a",
+    "sentenceId": 12,
+    "he": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
+    "en": "«Come» and «hear» another challenge, «as Rabban Yoḥanan ben Zakkai said: What response did the Divine Voice answer to that wicked man,» Nebuchadnezzar, «when he said: “I will ascend above the heights of the clouds; I will be like the Most High”» (Isaiah 14:14)? «A Divine Voice emerged and said to him: Wicked man, son of a wicked man,»"
+   },
+   {
+    "id": "pesachim.94b.1",
+    "daf": "94b",
+    "sentenceId": 0,
+    "he": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
+    "en": "the «disciple» in corruption «of Nimrod the wicked, who caused the entire world to rebel against Me during his reign» by advising the generation of the dispersion to build a tower in order to fight the Hosts of Heaven, «how many are the years of a person» altogether? «Seventy years, and if» he is «with strength, eighty years, as it is stated: “The days of our years are seventy years and with strength eighty years”» (Psalms 90:10)."
+   },
+   {
+    "id": "pesachim.94b.2",
+    "daf": "94b",
+    "sentenceId": 1,
+    "he": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
+    "en": "In contrast, «from the earth to the» first «firmament» of seven (see Ḥagiga 12b) «is a walking» distance «of five hundred years, and the thickness of the firmament is a walking» distance «of five hundred years,» which is equal to approximately 1.8 million parasangs, «and between each firmament is» another «walking» distance «of five hundred years, and so too between each and every firmament.» Therefore, how can you, Nebuchadnezzar, hope to reach the heavens in your lifetime, such that you say: “I will be like the Most High”? Rather, as the verse continues: «“Yet you shall be brought down to the netherworld, to the uttermost parts of the pit”» (Isaiah 14:15). In any event, this is «a conclusive refutation» of Rava’s opinion that the thickness of the firmament is only one thousand parasangs."
+   },
+   {
+    "id": "pesachim.94b.3",
+    "daf": "94b",
+    "sentenceId": 2,
+    "he": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
+    "en": "In a discussion related to the structure of the natural world, «the Sages taught: The Jewish Sages say the celestial sphere» of the zodiac «is stationary, and the constellations revolve» in their place within the sphere; «and the sages of the nations of the world say the» entire «celestial sphere revolves, and the constellations are stationary» within the sphere. «Rabbi» Yehuda HaNasi «said: A refutation of their words» that the entire sphere moves can be derived from the fact that «we have never found» the constellation of «Ursa Major in the South or Scorpio in the North.» This indicates that it is the stars themselves that revolve in place and not the celestial sphere as a whole, because otherwise it would be impossible for Ursa Major to remain in the North and Scorpio to remain in the South."
+   }
+  ],
+  "edges": [
+   {
+    "index": 16,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע",
+    "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day",
+    "segmentIds": [
+     "pesachim.94a.11"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 17,
+    "agent": "stam:gemara",
+    "predicate": "challenge.objects_to",
+    "patient": "רבא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע ... תיובתא",
+    "about": "the settlement is one-twelfth of the world, so the world exceeds six thousand parasangs",
+    "segmentIds": [
+     "pesachim.94a.11",
+     "pesachim.94a.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2582"
+    ]
+   },
+   {
+    "index": 18,
+    "agent": "stam:gemara",
+    "predicate": "challenge.refutes",
+    "patient": "רבא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תיובתא",
+    "about": "size of the world",
+    "segmentIds": [
+     "pesachim.94a.12"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2582"
+    ]
+   },
+   {
+    "index": 19,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רבן יוחנן בן זכאי",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע, דאמר רבן יוחנן בן זכאי",
+    "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
+    "segmentIds": [
+     "pesachim.94a.13"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "1583"
+    ]
+   },
+   {
+    "index": 20,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו יד:יד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "בשעה שאמר",
+    "about": "Nebuchadnezzar's boast to ascend above the clouds",
+    "segmentIds": [
+     "pesachim.94a.13"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 21,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "unnamed:נבוכדנצר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יצתה בת קול ואמרה לו",
+    "about": "the Divine Voice rebuts Nebuchadnezzar's boast",
+    "segmentIds": [
+     "pesachim.94a.13",
+     "pesachim.94b.1"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 22,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים צ:י",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "a man's lifespan is seventy or eighty years",
+    "segmentIds": [
+     "pesachim.94b.1"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 23,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו יד:טו",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אך אל שאול תורד",
+    "about": "you shall be brought down to the pit",
+    "segmentIds": [
+     "pesachim.94b.2"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 24,
+    "agent": "stam:gemara",
+    "predicate": "challenge.refutes",
+    "patient": "רבא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תיובתא",
+    "about": "the firmament's thickness is five hundred years' walk, not one thousand parasangs",
+    "segmentIds": [
+     "pesachim.94b.2"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2582"
+    ]
+   },
+   {
+    "index": 25,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תנו רבנן",
+    "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
+    "segmentIds": [
+     "pesachim.94b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 26,
+    "agent": "חכמי אומות העולם",
+    "predicate": "align.disputes_with",
+    "patient": "חכמי ישראל",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "וחכמי אומות העולם אומרים",
+    "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves",
+    "segmentIds": [
+     "pesachim.94b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 27,
+    "agent": "רבי",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "חכמי אומות העולם",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי: תשובה לדבריהם",
+    "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
+    "segmentIds": [
+     "pesachim.94b.3"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 33,
+    "agent": "רבה בר בר חנה",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ יוחנן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבה בר בר חנה אמר רבי יוחנן",
+    "about": "ten parasangs a day, five mil each at dawn and dusk",
+    "endpoints": [
+     "2594",
+     "1570"
+    ]
+   },
+   {
+    "index": 34,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "מיתיבי",
+    "about": "R' Yehuda: firmament is one-tenth of the day",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 35,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע",
+    "about": "Egypt, Cush, world, Garden, Eden, Gehenna ratios",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 36,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "תא שמע",
+    "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 37,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו יד:יד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "בשעה שאמר",
+    "about": "Nebuchadnezzar's boast to ascend above the clouds",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 38,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.said_to",
+    "patient": "unnamed:נבוכדנצר",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יצתה בת קול ואמרה לו",
+    "about": "the Divine Voice rebuts Nebuchadnezzar's boast",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 39,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים צ:י",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "a man's lifespan is seventy or eighty years",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 40,
+    "agent": "רבן יוחנן בן זכאי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו יד:טו",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אך אל שאול תורד",
+    "about": "you shall be brought down to the pit",
+    "endpoints": [
+     "1583",
+     null
+    ]
+   },
+   {
+    "index": 41,
+    "agent": "חכמי אומות העולם",
+    "predicate": "align.disputes_with",
+    "patient": "חכמי ישראל",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "וחכמי אומות העולם אומרים",
+    "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 42,
+    "agent": "חכמי אומות העולם",
+    "predicate": "align.disputes_with",
+    "patient": "חכמי ישראל",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "וחכמי אומות העולם אומרים",
+    "about": "whether the sun at night travels above the firmament or beneath the earth",
+    "endpoints": [
+     null,
+     null
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 10,
+    "i": 10,
+    "role": "probe.attack.objection",
+    "actor": "stam:gemara",
+    "cueHe": "תא שמע: עגלה בצפון",
+    "off": 0,
+    "segmentId": "pesachim.94a.11",
+    "daf": "94a",
+    "sentenceId": 10,
+    "summary": "the settlement is one hour of the sun's day; refuted",
+    "parent": 0,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": true,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 11,
+    "i": 11,
+    "role": "probe.attack.objection",
+    "actor": "stam:gemara",
+    "cueHe": "תא שמע, דאמר רבן יוחנן בן זכאי",
+    "off": 0,
+    "segmentId": "pesachim.94a.13",
+    "daf": "94a",
+    "sentenceId": 12,
+    "summary": "RYBZ: firmament five hundred years thick; refuted",
+    "parent": 0,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": true,
+    "predicate": "transmit.cites_teaching_of",
+    "target": "רבן יוחנן בן זכאי",
+    "stance": "editorial",
+    "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 12,
+    "i": 12,
+    "role": "assert.citation",
+    "actor": "חכמי ישראל",
+    "cueHe": "תנו רבנן, חכמי ישראל אומרים: גלגל קבוע",
+    "off": 0,
+    "segmentId": "pesachim.94b.3",
+    "daf": "94b",
+    "sentenceId": 2,
+    "summary": "Jewish vs gentile sages on whether the sphere revolves",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_source",
+    "target": "text:ברייתא",
+    "stance": "editorial",
+    "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 13,
+    "i": 13,
+    "role": "probe.attack.difficulty",
+    "actor": "רבי",
+    "cueHe": "אמר רבי: תשובה לדבריהם",
+    "off": 169,
+    "segmentId": "pesachim.94b.3",
+    "daf": "94b",
+    "sentenceId": 2,
+    "summary": "Ursa Major never in the south refutes the gentile sages",
+    "parent": 12,
+    "depth": 1,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "challenge.raises_difficulty_against",
+    "target": "חכמי אומות העולם",
+    "stance": "reported",
+    "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רבא",
+    "type": "sage"
+   },
+   {
+    "id": "רבה בר בר חנה",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יוחנן",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "עולא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ חנינא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ נתן",
+    "type": "sage"
+   },
+   {
+    "id": "רבן יוחנן בן זכאי",
+    "type": "sage"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "רב אחא בר יעקב",
+    "type": "sage"
+   },
+   {
+    "id": "חכמי ישראל",
+    "type": "group"
+   },
+   {
+    "id": "חכמי אומות העולם",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:נבוכדנצר",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "text:ישעיהו יד:יד",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים צ:י",
+    "type": "text"
+   },
+   {
+    "id": "text:ישעיהו יד:טו",
+    "type": "text"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 21,
+   "segments": 11
+  }
  },
  "voices": [
   {
-   "id": "a1583",
-   "name_he": "רבן יוחנן בן זכאי",
-   "kind": "sage",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "id": "a1508",
+   "label": "רבי",
+   "labels": [
+    "רבי"
    ],
-   "authorityId": 1583,
-   "name_en": "Rabban Yoḥanan ben Zakkai",
-   "generation": 2,
-   "party": "רבן יוחנן בן זכאי",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבי",
+   "authorityId": "1508",
+   "marker": {
+    "nameHe": "רבי יהודה הנשיא",
+    "fullName": "Rabbi Yehuda HaNasi",
+    "sageType": "tanna",
+    "title": "Rabbi Yehuda HaNasi, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": []
+  },
+  {
+   "id": "a1583",
+   "label": "רבן יוחנן בן זכאי",
+   "labels": [
+    "רבן יוחנן בן זכאי"
+   ],
+   "type": "sage",
+   "name": "רבן יוחנן בן זכאי",
+   "authorityId": "1583",
+   "marker": {
+    "nameHe": "רבן יוחנן בן זכאי",
+    "fullName": "Rabban Yoḥanan ben Zakkai",
+    "sageType": "tanna",
+    "title": "Rabban Yoḥanan ben Zakkai, second-generation Tanna",
+    "generation": 2
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a2582",
-   "name_he": "רבא",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "רבא",
+   "labels": [
+    "רבא"
    ],
-   "authorityId": 2582,
-   "name_en": "Rava",
-   "generation": 4,
-   "party": "רבא",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבא",
+   "authorityId": "2582",
+   "marker": {
+    "nameHe": "רָבָא",
+    "fullName": "Rava",
+    "sageType": "amora",
+    "title": "Rava, fourth-generation Amora",
+    "generation": 4
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_חכמי_אומות_העולם",
-   "name_he": "חכמי אומות העולם",
-   "kind": "group",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "חכמי אומות העולם",
-   "partyType": "group"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_חכמי_ישראל",
-   "name_he": "חכמי ישראל",
-   "kind": "group",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:ברייתא",
+   "label": "text:ברייתא",
+   "labels": [
+    "text:ברייתא"
    ],
-   "party": "חכמי ישראל",
-   "partyType": "group"
+   "type": "text",
+   "name": "ברייתא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_רבי",
-   "name_he": "רבי",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:ישעיהו יד:טו",
+   "label": "text:ישעיהו יד:טו",
+   "labels": [
+    "text:ישעיהו יד:טו"
    ],
-   "party": "רבי",
-   "partyType": "sage"
+   "type": "text",
+   "name": "ישעיהו יד:טו",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
-  },
-  {
-   "id": "t_ברייתא",
-   "name_he": "ברייתא",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ברייתא",
-   "partyType": "text"
-  },
-  {
-   "id": "t_ישעיהו_יד_טו",
-   "name_he": "ישעיהו יד:טו",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ישעיהו יד:טו",
-   "partyType": "text"
-  },
-  {
-   "id": "t_ישעיהו_יד_יד",
-   "name_he": "ישעיהו יד:יד",
-   "era": "text",
-   "kind": "text",
-   "party": "text:ישעיהו יד:יד",
-   "partyType": "text"
-  },
-  {
-   "id": "t_תהלים_צ_י",
-   "name_he": "תהלים צ:י",
-   "era": "text",
-   "kind": "text",
-   "party": "text:תהלים צ:י",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "text:ישעיהו יד:יד",
+   "label": "text:ישעיהו יד:יד",
+   "labels": [
+    "text:ישעיהו יד:יד"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "unnamed_person"
+   "type": "text",
+   "name": "ישעיהו יד:יד",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_נבוכדנצר",
-   "name_he": "נבוכדנצר",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:נבוכדנצר",
-   "partyType": "unnamed_person"
+   "id": "text:תהלים צ:י",
+   "label": "text:תהלים צ:י",
+   "labels": [
+    "text:תהלים צ:י"
+   ],
+   "type": "text",
+   "name": "תהלים צ:י",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
+   ],
+   "type": "unnamed_person",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "unnamed:נבוכדנצר",
+   "label": "unnamed:נבוכדנצר",
+   "labels": [
+    "unnamed:נבוכדנצר"
+   ],
+   "type": "unnamed_person",
+   "name": "נבוכדנצר",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "חכמי אומות העולם",
+   "label": "חכמי אומות העולם",
+   "labels": [
+    "חכמי אומות העולם"
+   ],
+   "type": "group",
+   "name": "חכמי אומות העולם",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "חכמי ישראל",
+   "label": "חכמי ישראל",
+   "labels": [
+    "חכמי ישראל"
+   ],
+   "type": "group",
+   "name": "חכמי ישראל",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e16",
-   "segment": "pesachim.94a.11",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.attack.objection",
-   "speaker": "stam",
-   "to": [
-    "t_ברייתא"
-   ],
-   "cue": "תא שמע",
-   "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day",
-   "text": "תָּא שְׁמַע: עֲגָלָה בַּצָּפוֹן, וְעַקְרָב בַּדָּרוֹם, וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ יוֹשֵׁב אֶלָּא בֵּין עֲגָלָה לְעַקְרָב. וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ הֹוֶה אֶלָּא שָׁעָה אַחַת בַּיּוֹם, שֶׁאֵין חַמָּה נִכְנֶסֶת לַיִּשּׁוּב אֶלָּא שָׁעָה אַחַת בַּיּוֹם.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 16,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע",
-     "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day",
-     "segmentIds": [
-      "pesachim.94a.11"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e17",
-   "segment": "pesachim.94a.12",
-   "role": "challenge.objects_to",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "a2582"
-   ],
-   "cue": "תא שמע ... תיובתא",
-   "about": "the settlement is one-twelfth of the world, so the world exceeds six thousand parasangs",
-   "text": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 17,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.objects_to",
-     "patient": "רבא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע ... תיובתא",
-     "about": "the settlement is one-twelfth of the world, so the world exceeds six thousand parasangs",
-     "segmentIds": [
-      "pesachim.94a.11",
-      "pesachim.94a.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e18",
-   "segment": "pesachim.94a.12",
-   "role": "challenge.refutes",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "a2582"
-   ],
-   "cue": "תיובתא",
-   "about": "size of the world",
-   "text": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 18,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.refutes",
-     "patient": "רבא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תיובתא",
-     "about": "size of the world",
-     "segmentIds": [
-      "pesachim.94a.12"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e19",
-   "segment": "pesachim.94a.13",
-   "role": "transmit.cites_teaching_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "probe.attack.objection",
-   "speaker": "stam",
-   "to": [
-    "a1583"
-   ],
-   "cue": "תא שמע, דאמר רבן יוחנן בן זכאי",
-   "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
-   "text": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 19,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רבן יוחנן בן זכאי",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תא שמע, דאמר רבן יוחנן בן זכאי",
-     "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
-     "segmentIds": [
-      "pesachim.94a.13"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e20",
-   "segment": "pesachim.94a.13",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a1583",
-   "to": [
-    "t_ישעיהו_יד_יד"
-   ],
-   "cue": "בשעה שאמר",
-   "about": "Nebuchadnezzar's boast to ascend above the clouds",
-   "text": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 20,
-    "edge": {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו יד:יד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "בשעה שאמר",
-     "about": "Nebuchadnezzar's boast to ascend above the clouds",
-     "segmentIds": [
-      "pesachim.94a.13"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e21",
-   "segment": "pesachim.94b.1",
-   "role": "social.said_to",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_בת_קול",
-   "to": [
-    "u_נבוכדנצר"
-   ],
-   "cue": "יצתה בת קול ואמרה לו",
-   "about": "the Divine Voice rebuts Nebuchadnezzar's boast",
-   "text": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 21,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.said_to",
-     "patient": "unnamed:נבוכדנצר",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יצתה בת קול ואמרה לו",
-     "about": "the Divine Voice rebuts Nebuchadnezzar's boast",
-     "segmentIds": [
-      "pesachim.94a.13",
-      "pesachim.94b.1"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e22",
-   "segment": "pesachim.94b.1",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a1583",
-   "to": [
-    "t_תהלים_צ_י"
-   ],
-   "cue": "שנאמר",
-   "about": "a man's lifespan is seventy or eighty years",
-   "text": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 22,
-    "edge": {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים צ:י",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "a man's lifespan is seventy or eighty years",
-     "segmentIds": [
-      "pesachim.94b.1"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e23",
-   "segment": "pesachim.94b.2",
-   "role": "transmit.cites_source",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": null,
-   "speaker": "a1583",
-   "to": [
-    "t_ישעיהו_יד_טו"
-   ],
-   "cue": "אך אל שאול תורד",
-   "about": "you shall be brought down to the pit",
-   "text": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 23,
-    "edge": {
-     "agent": "רבן יוחנן בן זכאי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו יד:טו",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אך אל שאול תורד",
-     "about": "you shall be brought down to the pit",
-     "segmentIds": [
-      "pesachim.94b.2"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e24",
-   "segment": "pesachim.94b.2",
-   "role": "challenge.refutes",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "a2582"
-   ],
-   "cue": "תיובתא",
-   "about": "the firmament's thickness is five hundred years' walk, not one thousand parasangs",
-   "text": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 24,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "challenge.refutes",
-     "patient": "רבא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תיובתא",
-     "about": "the firmament's thickness is five hundred years' walk, not one thousand parasangs",
-     "segmentIds": [
-      "pesachim.94b.2"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e25",
-   "segment": "pesachim.94b.3",
-   "role": "transmit.cites_source",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "stam",
-   "to": [
-    "t_ברייתא"
-   ],
-   "cue": "תנו רבנן",
-   "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
-   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 25,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "תנו רבנן",
-     "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
-     "segmentIds": [
-      "pesachim.94b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e26",
-   "segment": "pesachim.94b.3",
-   "role": "align.disputes_with",
-   "stance": "implicit",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "p_חכמי_אומות_העולם",
-   "to": [
-    "p_חכמי_ישראל"
-   ],
-   "cue": "וחכמי אומות העולם אומרים",
-   "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves",
-   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 26,
-    "edge": {
-     "agent": "חכמי אומות העולם",
-     "predicate": "align.disputes_with",
-     "patient": "חכמי ישראל",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "וחכמי אומות העולם אומרים",
-     "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves",
-     "segmentIds": [
-      "pesachim.94b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e27",
-   "segment": "pesachim.94b.3",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "probe.attack.difficulty",
-   "speaker": "p_רבי",
-   "to": [
-    "p_חכמי_אומות_העולם"
-   ],
-   "cue": "אמר רבי: תשובה לדבריהם",
-   "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
-   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 27,
-    "edge": {
-     "agent": "רבי",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "חכמי אומות העולם",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי: תשובה לדבריהם",
-     "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
-     "segmentIds": [
-      "pesachim.94b.3"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "94a.11",
-  "to": "94b.3"
- }
+ "entity": "bat-kol"
 }

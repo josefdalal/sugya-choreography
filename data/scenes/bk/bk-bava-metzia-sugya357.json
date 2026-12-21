@@ -1,19 +1,29 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-bava-metzia-sugya357",
  "title": "בת קול · בבא מציעא 86a",
- "source": {
-  "masechet": "bava_metzia",
-  "sugya": "bava_metzia.sugya357",
-  "segments": [
-   "86a.7",
-   "86a.11"
-  ],
-  "drivingQuestion": "Why is the mishna's rule against compelling laborers to work early and late needed, and what are a laborer's hours by Torah law?",
-  "outcome": "resolved",
-  "waxman": {
+ "masechet": "bava_metzia",
+ "sugyaId": "bava_metzia.sugya357",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "86a.7",
+  "to": "86a.11"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/bava_metzia/sugya357",
+  "dafs": [
+   "https://www.girsology.com/bava_metzia/86a"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "bava_metzia.sugya357",
+   "masechet": "bava_metzia",
    "tractate": "Bava Metzia",
    "division": "gemara",
    "startRef": "83a",
@@ -142,1364 +152,1681 @@
     "stated": 85,
     "anchored": 132
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים קד:כ",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "thieves are likened to forest beasts"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים י:ט",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "מהאי קרא קאמר ליה",
-     "about": "the wicked lie in wait like lions, so the officer may seize the righteous"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.said_to",
-     "patient": "unnamed:פרהגונא",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר: תא אגמרך היכי תעביד",
-     "about": "instructs him how to identify thieves in the tavern"
-    },
-    {
-     "agent": "unnamed:בי מלכא",
-     "predicate": "social.appointed",
-     "patient": "ר׳ אלעזר בר׳ שמעון",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "קריינא דאיגרתא איהו ליהוי פרונקא. אתיוה",
-     "about": "the court made him the one to arrest thieves"
-    },
-    {
-     "agent": "ר׳ יהושע בן קרחה",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שלח ליה ... חומץ בן יין! עד מתי",
-     "about": "handing Jews over to execution by the gentile government"
-    },
-    {
-     "agent": "unnamed:כובס",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "קרייה חומץ בן יין",
-     "about": "insults him as vinegar son of wine for his work"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.interacts_with",
-     "patient": "unnamed:כובס",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אמר להו: תפסוה. תפסוה ... זקפוה",
-     "about": "has the insolent laundryman arrested and he is hanged"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי כא:כג",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "קרי עליה",
-     "about": "the laundryman brought his fate on himself by his tongue"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים טז:ט",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "קרי אנפשה",
-     "about": "his flesh dwells in safety"
-    },
-    {
-     "agent": "אליהו",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ ישמעאל בר׳ יוסי",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "פגע ביה אליהו, אמר ליה: עד מתי",
-     "about": "handing Jews over to execution"
-    },
-    {
-     "agent": "ר׳ ישמעאל בר׳ יוסי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שופטים ח:כא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "הכי אמרו לה: כי כאיש גבורתו",
-     "about": "a man's strength is proportionate to his size"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי כו:ד",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והא כתיב",
-     "about": "do not answer a fool"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "unnamed:מר",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והאמר מר",
-     "about": "the chain of beauties from Rav Kahana to Adam"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית מט:כב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "source for Joseph's immunity"
-    },
-    {
-     "agent": "ר׳ יוסי בר חנינא",
-     "predicate": "transmit.cites_source",
-     "patient": "text:בראשית מח:טז",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר מהכא",
-     "about": "Joseph's offspring are like fish hidden from the eye"
-    },
-    {
-     "agent": "ר׳ יוסי בר חנינא",
-     "predicate": "align.disputes_with",
-     "patient": "ר׳ אבהו",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "אמר מהכא",
-     "about": "which verse teaches that Joseph's descendants are immune to the evil eye"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "social.said_to",
-     "patient": "ריש לקיש",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה חילך לאורייתא",
-     "about": "your strength is fit for Torah"
-    },
-    {
-     "agent": "ריש לקיש",
-     "predicate": "social.said_to",
-     "patient": "ר׳ יוחנן",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה שופרך לנשי",
-     "about": "your beauty is fit for women"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "social.said_to",
-     "patient": "ריש לקיש",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה אי הדרת בך",
-     "about": "offers his sister in marriage if Reish Lakish repents"
-    },
-    {
-     "agent": "ריש לקיש",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ יוחנן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אקרייה ואתנייה ושוייה גברא רבא",
-     "about": "R' Yochanan taught him Bible and Mishna"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "social.said_to",
-     "patient": "ריש לקיש",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה לסטאה בלסטיותיה ידע",
-     "about": "a bandit knows his weapons"
-    },
-    {
-     "agent": "ריש לקיש",
-     "predicate": "social.said_to",
-     "patient": "ר׳ יוחנן",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: ומאי אהנית לי",
-     "about": "what benefit did bringing him to Torah give"
-    },
-    {
-     "agent": "unnamed:אחתיה דר׳ יוחנן",
-     "predicate": "social.said_to",
-     "patient": "ר׳ יוחנן",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרה ליה: עשה בשביל בני",
-     "about": "begs him to pray for Reish Lakish for her children's and her widowhood's sake"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ירמיהו מט:יא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר לה: עזבה יתמיך",
-     "about": "God cares for orphans and widows"
-    },
-    {
-     "agent": "רבנן",
-     "predicate": "social.appointed",
-     "patient": "ר׳ אלעזר בן פדת",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "ניזיל רבי אלעזר בן פדת",
-     "about": "chosen to go comfort R' Yochanan"
-    },
-    {
-     "agent": "ר׳ אלעזר בן פדת",
-     "predicate": "social.sat_before",
-     "patient": "ר׳ יוחנן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אזל יתיב קמיה",
-     "about": "sat before R' Yochanan in study"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ אלעזר בן פדת",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "אמר: את כבר לקישא",
-     "about": "supporting proofs are worthless compared to Reish Lakish's challenges"
-    },
-    {
-     "agent": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "אמרה ליה: את קא מייתית להו עילווך",
-     "about": "he brings his afflictions on himself and drains her father's wealth"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.said_to",
-     "patient": "unnamed:ברתיה דר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לה: זילי אמרי לאימיך",
-     "about": "tell your mother ours is greater than theirs"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "transmit.cites_source",
-     "patient": "text:משלי לא:יד",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "קרי אנפשיה",
-     "about": "wealth brought from afar"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.said_to",
-     "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לה לדביתהו",
-     "about": "instructs her to lay him in the attic after death"
-    },
-    {
-     "agent": "ר׳ שמואל בר נחמני",
-     "predicate": "transmit.transmits_from",
-     "patient": "unnamed:אימיה דר׳ יונתן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אישתעיא לי אימיה דרבי יונתן",
-     "about": "how long R' Elazar b. R' Shimon lay in the attic"
-    },
-    {
-     "agent": "unnamed:אימיה דר׳ יונתן",
-     "predicate": "transmit.transmits_from",
-     "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "דאישתעיא לה דביתהו",
-     "about": "how long R' Elazar b. R' Shimon lay in the attic"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.said_to",
-     "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "איתחזי לי בחלמא אמר לי",
-     "about": "in a dream explains the worm as punishment for not protesting a scholar's insult"
-    },
-    {
-     "agent": "ר׳ שמעון בן יוחאי",
-     "predicate": "social.said_to",
-     "patient": "רבנן",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "איתחזאי להו בחלמא, אמר להו",
-     "about": "in a dream asks them to bury his son beside him"
-    },
-    {
-     "agent": "רבנן",
-     "predicate": "social.sent_to",
-     "patient": "unnamed:בני בירי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שדרו רבנן לבני בירי",
-     "about": "sent for the people of Biri to remove his bier"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.sat_before",
-     "patient": "רבן שמעון בן גמליאל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יתבי קמייהו",
-     "about": "sat on the ground before the leading sages"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.sat_before",
-     "patient": "ר׳ יהושע בן קרחה",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יתבי קמייהו",
-     "about": "sat on the ground before the leading sages"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.sat_before",
-     "patient": "רבן שמעון בן גמליאל",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יתבי קמייהו",
-     "about": "sat on the ground before the leading sages"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.sat_before",
-     "patient": "ר׳ יהושע בן קרחה",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יתבי קמייהו",
-     "about": "sat on the ground before the leading sages"
-    },
-    {
-     "agent": "רבן שמעון בן גמליאל",
-     "predicate": "social.said_to",
-     "patient": "רבנן",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר להן רבן שמעון בן גמליאל",
-     "about": "asks them not to endanger his son by promoting him"
-    },
-    {
-     "agent": "ר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.interacts_with",
-     "patient": "רבנן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "חלש דעתיה, אמר: קא חשביתו ליה כוותי",
-     "about": "offended at being demoted together with Rabbi"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.interacts_with",
-     "patient": "ר׳ אלעזר בר׳ שמעון",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "חלש דעתיה דרבי",
-     "about": "offended by R' Elazar b. R' Shimon's dismissals"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.came_before",
-     "patient": "רבן שמעון בן גמליאל",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אתא אמר ליה לאבוה",
-     "about": "came and told his father"
-    },
-    {
-     "agent": "רבן שמעון בן גמליאל",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: בני, אל ירע לך",
-     "about": "consoles him: the other is a lion son of a lion"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.praised",
-     "patient": "רבן שמעון בן גמליאל",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "שלשה ענוותנין הן, ואלו הן: אבא",
-     "about": "counts his father among the three modest people"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.praised",
-     "patient": "בני בתירא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "ובני בתירה",
-     "about": "counts them among the three modest people"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "unnamed:מר",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דאמר מר",
-     "about": "the sons of Beteira seated Hillel at the head"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמואל א כג:יז",
-     "stance": "editorial",
-     "certainty": "strong",
-     "cueHe": "דקאמר ליה לדוד",
-     "about": "Jonathan's words to David showing modesty"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "unnamed:אמתיה דרבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לה: שבקינהו",
-     "about": "tells her to leave the young weasels"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים קמה:ט",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כתיב",
-     "about": "God's mercy extends to all creatures"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.appointed",
-     "patient": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אסמכיה ברבי",
-     "about": "ordained him as a rabbi"
-    },
-    {
-     "agent": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.studied_under",
-     "patient": "ר׳ שמעון בן איסי בן לקוניא",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "ואשלמיה לרבי שמעון בן איסי בן לקוניא",
-     "about": "handed over to his maternal uncle to learn Torah"
-    },
-    {
-     "agent": "ר׳ שמעון בן איסי בן לקוניא",
-     "predicate": "social.rebuked",
-     "patient": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "אמר ליה: חכים עבדו יתך",
-     "about": "reproaches him for wanting to go home after being ordained"
-    },
-    {
-     "agent": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
-     "predicate": "social.sat_before",
-     "patient": "רבי",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "אתא יתיב במתיבתא דרבי",
-     "about": "sat in Rabbi's academy"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "unnamed:בן ברתיה דר׳ טרפון",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: אי הדרת בך",
-     "about": "offers his daughter if he repents"
-    },
-    {
-     "agent": "רב יהודה",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רב יהודה אמר רב",
-     "about": "whoever teaches another's son Torah"
-    },
-    {
-     "agent": "ר׳ חייא בר אבא",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ יוחנן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי חייא בר אבא אמר רבי יוחנן",
-     "about": "whoever teaches another's son Torah (variant chain)"
-    },
-    {
-     "agent": "ר׳ שמואל בר נחמני",
-     "predicate": "transmit.transmits_from",
-     "patient": "ר׳ יונתן",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אמר רבי שמואל בר נחמני אמר רבי יונתן",
-     "about": "whoever teaches another's son Torah (variant chain)"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ירמיהו טו:יט",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "one who returns others will stand before God"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ירמיהו טו:יט",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "one who teaches an ignoramus's son can annul a decree"
-    },
-    {
-     "agent": "ר׳ יוחנן",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ישעיהו נט:כא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "Torah will not depart from three generations"
-    },
-    {
-     "agent": "רב",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ירמיהו ט:יב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "God explained: they forsook My Torah"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.praised",
-     "patient": "ר׳ חייא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כמה גדולים מעשי חייא",
-     "about": "how great are the deeds of Chiyya"
-    },
-    {
-     "agent": "רב חביבא",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב חביבא בר סורמקי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אשתעי לי רב חביבא בר סורמקי",
-     "about": "the sage whose eyes were scorched gazing at R' Chiyya's chariot"
-    },
-    {
-     "agent": "unnamed:ההוא מרבנן",
-     "predicate": "social.said_to",
-     "patient": "אליהו",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "דאמרי ליה לאליהו: אחוי לי רבנן",
-     "about": "asks to be shown the sages ascending"
-    },
-    {
-     "agent": "אליהו",
-     "predicate": "social.said_to",
-     "patient": "unnamed:ההוא מרבנן",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לי: בכולהו מצית אסתכולי",
-     "about": "may gaze at all except R' Chiyya's chariot, and its sign"
-    },
-    {
-     "agent": "שמואל ירחינאה",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: אימלי לך סמא",
-     "about": "offers eye treatments"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "שמואל ירחינאה",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: לא יכילנא",
-     "about": "cannot bear the treatment"
-    },
-    {
-     "agent": "שמואל ירחינאה",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: לא לצטער מר",
-     "about": "Rabbi should not be pained at failing to ordain him"
-    },
-    {
-     "agent": "רב כהנא",
-     "predicate": "transmit.transmits_from",
-     "patient": "רב חמא בר ברתיה דחסא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אישתעי לי רב חמא בר ברתיה דחסא",
-     "about": "the death of Rabba bar Nachmani"
-    },
-    {
-     "agent": "רבה בר נחמני",
-     "predicate": "align.agrees_with",
-     "patient": "unnamed:הקדוש ברוך הוא",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "אמר: טהור, טהור",
-     "about": "rules the doubtful case pure"
-    },
-    {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.praised",
-     "patient": "רבה בר נחמני",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאת בת קול ואמרה: אשריך",
-     "about": "his soul left in purity"
-    },
-    {
-     "agent": "ר׳ שמעון בן חלפתא",
-     "predicate": "social.said_to",
-     "patient": "unnamed:ברתיה דר׳ שמעון בן חלפתא",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר לה לברתיה",
-     "about": "asks her to fan him for a reward"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "stam:mishna",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "ריש לקיש",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ זירא",
-     "type": "sage"
-    },
-    {
-     "id": "רב יוסף",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אלעזר בר׳ שמעון",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:פרהגונא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:בי מלכא",
-     "type": "group"
-    },
-    {
-     "id": "ר׳ יהושע בן קרחה",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:כובס",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:הנוכחים",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ ישמעאל בר׳ יוסי",
-     "type": "sage"
-    },
-    {
-     "id": "אליהו",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:מטרוניתא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ יוחנן",
-     "type": "sage"
-    },
-    {
-     "id": "רב פפא",
-     "type": "sage"
-    },
-    {
-     "id": "רבנן",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:מר",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ אבהו",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יוסי בר חנינא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ אלעזר בן פדת",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:אחתיה דר׳ יוחנן",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:ברתיה דר׳ אלעזר בר׳ שמעון",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ שמואל בר נחמני",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:אימיה דר׳ יונתן",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ שמעון בן יוחאי",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:בני בירי",
-     "type": "group"
-    },
-    {
-     "id": "רבן שמעון בן גמליאל",
-     "type": "sage"
-    },
-    {
-     "id": "בני בתירא",
-     "type": "group"
-    },
-    {
-     "id": "ר׳ שמעון בן איסי בן לקוניא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:בני אתריה דר׳ אלעזר בר׳ שמעון",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:בני אתריה דר׳ טרפון",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:בן ברתיה דר׳ טרפון",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:אמתיה דרבי",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רבה בר רב שילא",
-     "type": "sage"
-    },
-    {
-     "id": "אמימר",
-     "type": "sage"
-    },
-    {
-     "id": "רב יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "רב",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ חייא בר אבא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ יונתן",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ פרנך",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ ירמיה",
-     "type": "sage"
-    },
-    {
-     "id": "רב חמא",
-     "type": "sage"
-    },
-    {
-     "id": "עולא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ חייא",
-     "type": "sage"
-    },
-    {
-     "id": "ר׳ חנינא",
-     "type": "sage"
-    },
-    {
-     "id": "רב חביבא",
-     "type": "sage"
-    },
-    {
-     "id": "רב חביבא בר סורמקי",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:ההוא מרבנן",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "שמואל ירחינאה",
-     "type": "sage"
-    },
-    {
-     "id": "רב כהנא",
-     "type": "sage"
-    },
-    {
-     "id": "רב חמא בר ברתיה דחסא",
-     "type": "sage"
-    },
-    {
-     "id": "רבה בר נחמני",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:בני אושפיזא",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:הקדוש ברוך הוא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "מתיבתא דרקיעא",
-     "type": "group"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ שמעון בן חלפתא",
-     "type": "sage"
-    },
-    {
-     "id": "unnamed:ברתיה דר׳ שמעון בן חלפתא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "text:תהלים קד:כב",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים קד:כ",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים י:ט",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי כא:כג",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים טז:ט",
-     "type": "text"
-    },
-    {
-     "id": "text:שופטים ח:כא",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי כו:ד",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית מט:כב",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית מח:טז",
-     "type": "text"
-    },
-    {
-     "id": "text:ירמיהו מט:יא",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי לא:יד",
-     "type": "text"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "text:שמואל א כג:יז",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים קמה:ט",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי יא:ל",
-     "type": "text"
-    },
-    {
-     "id": "text:ירמיהו טו:יט",
-     "type": "text"
-    },
-    {
-     "id": "text:ישעיהו נט:כא",
-     "type": "text"
-    },
-    {
-     "id": "text:ירמיהו ט:יא",
-     "type": "text"
-    },
-    {
-     "id": "text:ירמיהו ט:יב",
-     "type": "text"
-    },
-    {
-     "id": "text:משלי יד:לג",
-     "type": "text"
-    },
-    {
-     "id": "text:איוב ג:יט",
-     "type": "text"
-    }
-   ],
-   "segments": [
-    {
-     "id": "bava_metzia.86a.7",
-     "daf": "86a",
-     "sentenceId": 6,
-     "he": "סָפֵק – הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר: טָהוֹר, וְכוּלְּהוּ מְתִיבְתָּא דִרְקִיעָא אָמְרִי: טָמֵא. וְאָמְרִי: מַאן נוֹכַח? נוֹכַח רַבָּה בַּר נַחְמָנִי. דְּאָמַר רַבָּה בַּר נַחְמָנִי: אֲנִי יָחִיד בִּנְגָעִים, אֲנִי יָחִיד בְּאֹהָלוֹת.",
-     "en": "The heavenly debate concerned a case of «uncertainty» as to which came first, the spot or the hair. «The Holy One, Blessed be He, says:» The individual is «pure, but every» other member of «the heavenly academy says:» He is «impure. And they said: Who can arbitrate» in this dispute? They agreed that «Rabba bar Naḥmani» should «arbitrate, as Rabba bar Naḥmani» once «said: I am preeminent in» the halakhot of «leprosy» and «I am preeminent in» the halakhot of ritual impurity imparted by «tents.»"
-    },
-    {
-     "id": "bava_metzia.86a.8",
-     "daf": "86a",
-     "sentenceId": 7,
-     "he": "שַׁדַּרוּ שְׁלִיחָא בָּתְרֵיהּ. לָא הֲוָה מָצֵי מַלְאַךְ הַמָּוֶת לְמִקְרַב לֵיהּ, מִדְּלָא הֲוָה קָא פָסֵיק פּוּמֵּיהּ מִגִּרְסֵיהּ. אַדְּהָכִי נְשַׁב זִיקָא וַאֲוַושׁ בֵּינֵי קְנֵי, סְבַר גּוּנְדָּא דְפָרָשֵׁי הוּא. אֲמַר: תִּינַח נַפְשֵׁיהּ דְּהָהוּא גַּבְרָא, וְלָא יִמְּסַר בִּידָא דְמַלְכוּתָא.",
-     "en": "«They sent a messenger» from heaven «after him» to take his soul up to the heavenly academy, but «the Angel of Death was unable to approach» Rabba bar Naḥmani, «as his mouth did not cease from his» Torah «study. In the meantime, a wind blew and howled between the branches.» Rabba bar Naḥmani «thought» that the noise was due to «an infantry battalion [gunda]» about to capture him. «He said: Let that man,» i.e., me, «die and not be given over to the hands of the government.» The Angel of Death was therefore able to take his soul."
-    },
-    {
-     "id": "bava_metzia.86a.9",
-     "daf": "86a",
-     "sentenceId": 8,
-     "he": "כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַר: טָהוֹר, טָהוֹר. יָצָאת בַּת קוֹל וְאָמְרָה: אַשְׁרֶיךָ רַבָּה בַּר נַחְמָנִי שֶׁגּוּפְךָ טָהוֹר, וְיָצָאתָה נִשְׁמָתְךָ בְּטָהוֹר. נְפַל פִּתְקָא מֵרְקִיעָא בְּפוּמְבְּדִיתָא: רַבָּה בַּר נַחְמָנִי נִתְבַּקֵּשׁ בִּיְשִׁיבָה שֶׁל מַעְלָה. נְפַקוּ אַבָּיֵי וְרָבָא וְכוּלְּהוּ רַבָּנַן לְאִיעֲסוֹקֵי בֵּיהּ. לָא הֲווֹ יָדְעִי דּוּכְתֵּיהּ. אֲזַלוּ לְאַגְמָא חֲזוֹ צִפְּרֵי דִּמְטַלְּלִי וְקָיְימִי, אָמְרִי: שְׁמַע מִינַּהּ הָתָם הוּא.",
-     "en": "«As he was dying, he said» in response to the dispute in heaven: It is «pure;» it is «pure. A Divine Voice emerged» from heaven «and said: Happy are you, Rabba bar Naḥmani, as your body is pure and your soul left» you «with» the word: «Pure. A note [pitka] fell from heaven» and landed «in» the academy of «Pumbedita.» The note read: «Rabba bar Naḥmani was summoned to the heavenly academy,» i.e., he has died. «Abaye and Rava and all of the» other «Rabbis went out to tend to his» burial; however, «they did not know the location of his» body. «They went to the swamp» and «saw birds forming a shade and hovering» over a certain spot. The Rabbis «said:» We can «conclude from this» that «he is there.»"
-    },
-    {
-     "id": "bava_metzia.86a.10",
-     "daf": "86a",
-     "sentenceId": 9,
-     "he": "סַפְדוּהּ תְּלָתָא יוֹמֵי וּתְלָתָא לֵילָוָתָא. נְפַל פִּתְקָא: כׇּל הַפּוֹרֵשׁ יְהֵא בְּנִידּוּי. סַפְדוּהּ שִׁבְעָה יוֹמֵי. נְפַל פִּתְקָא: לְכוּ לְבֵיתְכֶם לְשָׁלוֹם.",
-     "en": "The Rabbis «lamented him for three days and three nights. A note fell» from heaven, upon which was written: «Anyone who removes himself» from the lamentations «shall be ostracized.» Accordingly, «they lamented him» for «seven days.» Another «note fell» from heaven, stating: «Go to your homes in peace.»"
-    },
-    {
-     "id": "bava_metzia.86a.11",
-     "daf": "86a",
-     "sentenceId": 10,
-     "he": "הָהוּא יוֹמָא דְּנָח נַפְשֵׁיהּ דַּלְיֵיהּ זַעְפָּא וּדְרִי לְהָהוּא טַיָּיעָא כִּי רְכִיב גַּמְלָא מֵהַאי גִּיסָא דִּנְהַר פָּפָּא וְשַׁדְיֵיהּ בְּהָךְ גִּיסָא. אֲמַר: מַאי הַאי? אָמְרִי לֵיהּ: נָח נַפְשֵׁיהּ דְּרַבָּה בַּר נַחְמָנִי. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם! כּוּלֵּי עָלְמָא דִּידָךְ הוּא, וְרַבָּה בַּר נַחְמָנִי דִּידָךְ, אַתְּ דְּרַבָּה וְרַבָּה דִּידָךְ – אַמַּאי קָא מַחְרְבַתְּ לֵיהּ לְעָלְמָא? נָח זַעְפָּא.",
-     "en": "On «that day when» Rabba bar Naḥmani «died, a hurricane lifted a certain Arab [taya’a]» merchant «while he was riding» his «camel.» The hurricane carried him «from one side of the Pappa River and threw him onto the other side. He said: What is this?» Those present «said to him: Rabba bar Naḥmani has died. He said before» God: «Master of the Universe! The entire world is Yours and Rabba bar Naḥmani is» also «Yours. You are to Rabba and Rabba is to You,» i.e., you are beloved to each other. If so, «why are You destroying the world» on his account? «The storm subsided.»"
-    }
-   ],
-   "moves": [
-    {
-     "ord": 129,
-     "i": 129,
-     "role": "probe.question",
-     "actor": "מתיבתא דרקיעא",
-     "cueHe": "מאן נוכח",
-     "off": 111,
-     "segmentId": "bava_metzia.86a.7",
-     "daf": "86a",
-     "sentenceId": 6,
-     "summary": "who will arbitrate?",
-     "parent": 128,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 130,
-     "i": 130,
-     "role": "respond.answer",
-     "actor": "מתיבתא דרקיעא",
-     "cueHe": "נוכח רבה בר נחמני",
-     "off": 124,
-     "segmentId": "bava_metzia.86a.7",
-     "daf": "86a",
-     "sentenceId": 6,
-     "summary": "Rabba bar Nachmani",
-     "parent": 129,
-     "depth": 2,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 131,
-     "i": 131,
-     "role": "assert.citation",
-     "actor": "stam:gemara",
-     "cueHe": "דאמר רבה בר נחמני",
-     "off": 154,
-     "segmentId": "bava_metzia.86a.7",
-     "daf": "86a",
-     "sentenceId": 6,
-     "summary": "he called himself unique in negaim and ohalot",
-     "parent": 130,
-     "depth": 3,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "transmit.cites_teaching_of",
-     "target": "רבה בר נחמני",
-     "stance": "editorial",
-     "about": "Rabba bar Nachmani's claim of preeminence in negaim and ohalot",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 132,
-     "i": 132,
-     "role": "respond.answer",
-     "actor": "רבה בר נחמני",
-     "cueHe": "טהור, טהור",
-     "off": 42,
-     "segmentId": "bava_metzia.86a.9",
-     "daf": "86a",
-     "sentenceId": 8,
-     "summary": "dies saying pure; a Divine Voice praises him",
-     "parent": 129,
-     "depth": 2,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 174,
-    "segments": 98
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/bava_metzia/86a"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "bava_metzia.86a.7",
+    "daf": "86a",
+    "sentenceId": 6,
+    "he": "סָפֵק – הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר: טָהוֹר, וְכוּלְּהוּ מְתִיבְתָּא דִרְקִיעָא אָמְרִי: טָמֵא. וְאָמְרִי: מַאן נוֹכַח? נוֹכַח רַבָּה בַּר נַחְמָנִי. דְּאָמַר רַבָּה בַּר נַחְמָנִי: אֲנִי יָחִיד בִּנְגָעִים, אֲנִי יָחִיד בְּאֹהָלוֹת.",
+    "en": "The heavenly debate concerned a case of «uncertainty» as to which came first, the spot or the hair. «The Holy One, Blessed be He, says:» The individual is «pure, but every» other member of «the heavenly academy says:» He is «impure. And they said: Who can arbitrate» in this dispute? They agreed that «Rabba bar Naḥmani» should «arbitrate, as Rabba bar Naḥmani» once «said: I am preeminent in» the halakhot of «leprosy» and «I am preeminent in» the halakhot of ritual impurity imparted by «tents.»"
+   },
+   {
+    "id": "bava_metzia.86a.8",
+    "daf": "86a",
+    "sentenceId": 7,
+    "he": "שַׁדַּרוּ שְׁלִיחָא בָּתְרֵיהּ. לָא הֲוָה מָצֵי מַלְאַךְ הַמָּוֶת לְמִקְרַב לֵיהּ, מִדְּלָא הֲוָה קָא פָסֵיק פּוּמֵּיהּ מִגִּרְסֵיהּ. אַדְּהָכִי נְשַׁב זִיקָא וַאֲוַושׁ בֵּינֵי קְנֵי, סְבַר גּוּנְדָּא דְפָרָשֵׁי הוּא. אֲמַר: תִּינַח נַפְשֵׁיהּ דְּהָהוּא גַּבְרָא, וְלָא יִמְּסַר בִּידָא דְמַלְכוּתָא.",
+    "en": "«They sent a messenger» from heaven «after him» to take his soul up to the heavenly academy, but «the Angel of Death was unable to approach» Rabba bar Naḥmani, «as his mouth did not cease from his» Torah «study. In the meantime, a wind blew and howled between the branches.» Rabba bar Naḥmani «thought» that the noise was due to «an infantry battalion [gunda]» about to capture him. «He said: Let that man,» i.e., me, «die and not be given over to the hands of the government.» The Angel of Death was therefore able to take his soul."
+   },
+   {
+    "id": "bava_metzia.86a.9",
+    "daf": "86a",
+    "sentenceId": 8,
+    "he": "כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַר: טָהוֹר, טָהוֹר. יָצָאת בַּת קוֹל וְאָמְרָה: אַשְׁרֶיךָ רַבָּה בַּר נַחְמָנִי שֶׁגּוּפְךָ טָהוֹר, וְיָצָאתָה נִשְׁמָתְךָ בְּטָהוֹר. נְפַל פִּתְקָא מֵרְקִיעָא בְּפוּמְבְּדִיתָא: רַבָּה בַּר נַחְמָנִי נִתְבַּקֵּשׁ בִּיְשִׁיבָה שֶׁל מַעְלָה. נְפַקוּ אַבָּיֵי וְרָבָא וְכוּלְּהוּ רַבָּנַן לְאִיעֲסוֹקֵי בֵּיהּ. לָא הֲווֹ יָדְעִי דּוּכְתֵּיהּ. אֲזַלוּ לְאַגְמָא חֲזוֹ צִפְּרֵי דִּמְטַלְּלִי וְקָיְימִי, אָמְרִי: שְׁמַע מִינַּהּ הָתָם הוּא.",
+    "en": "«As he was dying, he said» in response to the dispute in heaven: It is «pure;» it is «pure. A Divine Voice emerged» from heaven «and said: Happy are you, Rabba bar Naḥmani, as your body is pure and your soul left» you «with» the word: «Pure. A note [pitka] fell from heaven» and landed «in» the academy of «Pumbedita.» The note read: «Rabba bar Naḥmani was summoned to the heavenly academy,» i.e., he has died. «Abaye and Rava and all of the» other «Rabbis went out to tend to his» burial; however, «they did not know the location of his» body. «They went to the swamp» and «saw birds forming a shade and hovering» over a certain spot. The Rabbis «said:» We can «conclude from this» that «he is there.»"
+   },
+   {
+    "id": "bava_metzia.86a.10",
+    "daf": "86a",
+    "sentenceId": 9,
+    "he": "סַפְדוּהּ תְּלָתָא יוֹמֵי וּתְלָתָא לֵילָוָתָא. נְפַל פִּתְקָא: כׇּל הַפּוֹרֵשׁ יְהֵא בְּנִידּוּי. סַפְדוּהּ שִׁבְעָה יוֹמֵי. נְפַל פִּתְקָא: לְכוּ לְבֵיתְכֶם לְשָׁלוֹם.",
+    "en": "The Rabbis «lamented him for three days and three nights. A note fell» from heaven, upon which was written: «Anyone who removes himself» from the lamentations «shall be ostracized.» Accordingly, «they lamented him» for «seven days.» Another «note fell» from heaven, stating: «Go to your homes in peace.»"
+   },
+   {
+    "id": "bava_metzia.86a.11",
+    "daf": "86a",
+    "sentenceId": 10,
+    "he": "הָהוּא יוֹמָא דְּנָח נַפְשֵׁיהּ דַּלְיֵיהּ זַעְפָּא וּדְרִי לְהָהוּא טַיָּיעָא כִּי רְכִיב גַּמְלָא מֵהַאי גִּיסָא דִּנְהַר פָּפָּא וְשַׁדְיֵיהּ בְּהָךְ גִּיסָא. אֲמַר: מַאי הַאי? אָמְרִי לֵיהּ: נָח נַפְשֵׁיהּ דְּרַבָּה בַּר נַחְמָנִי. אָמַר לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם! כּוּלֵּי עָלְמָא דִּידָךְ הוּא, וְרַבָּה בַּר נַחְמָנִי דִּידָךְ, אַתְּ דְּרַבָּה וְרַבָּה דִּידָךְ – אַמַּאי קָא מַחְרְבַתְּ לֵיהּ לְעָלְמָא? נָח זַעְפָּא.",
+    "en": "On «that day when» Rabba bar Naḥmani «died, a hurricane lifted a certain Arab [taya’a]» merchant «while he was riding» his «camel.» The hurricane carried him «from one side of the Pappa River and threw him onto the other side. He said: What is this?» Those present «said to him: Rabba bar Naḥmani has died. He said before» God: «Master of the Universe! The entire world is Yours and Rabba bar Naḥmani is» also «Yours. You are to Rabba and Rabba is to You,» i.e., you are beloved to each other. If so, «why are You destroying the world» on his account? «The storm subsided.»"
+   }
+  ],
+  "edges": [
+   {
+    "index": 173,
+    "agent": "unnamed:הקדוש ברוך הוא",
+    "predicate": "align.disputes_with",
+    "patient": "מתיבתא דרקיעא",
+    "stance": "implicit",
+    "certainty": "explicit",
+    "cueHe": "קא מיפלגי במתיבתא דרקיעא",
+    "about": "whether a doubt over which came first, the baheret or the white hair, is pure",
+    "segmentIds": [
+     "bava_metzia.86a.6",
+     "bava_metzia.86a.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 174,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רבה בר נחמני",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דאמר רבה בר נחמני",
+    "about": "Rabba bar Nachmani's claim of preeminence in negaim and ohalot",
+    "segmentIds": [
+     "bava_metzia.86a.7"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2581"
+    ]
+   },
+   {
+    "index": 175,
+    "agent": "רבה בר נחמני",
+    "predicate": "align.agrees_with",
+    "patient": "unnamed:הקדוש ברוך הוא",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "אמר: טהור, טהור",
+    "about": "rules the doubtful case pure",
+    "segmentIds": [
+     "bava_metzia.86a.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2581",
+     null
+    ]
+   },
+   {
+    "index": 176,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.praised",
+    "patient": "רבה בר נחמני",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאת בת קול ואמרה: אשריך",
+    "about": "his soul left in purity",
+    "segmentIds": [
+     "bava_metzia.86a.9"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2581"
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 178,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים קד:כ",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "thieves are likened to forest beasts",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 179,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים י:ט",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "מהאי קרא קאמר ליה",
+    "about": "the wicked lie in wait like lions, so the officer may seize the righteous",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 180,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.said_to",
+    "patient": "unnamed:פרהגונא",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר: תא אגמרך היכי תעביד",
+    "about": "instructs him how to identify thieves in the tavern",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 181,
+    "agent": "unnamed:בי מלכא",
+    "predicate": "social.appointed",
+    "patient": "ר׳ אלעזר בר׳ שמעון",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "קריינא דאיגרתא איהו ליהוי פרונקא. אתיוה",
+    "about": "the court made him the one to arrest thieves",
+    "endpoints": [
+     null,
+     "478"
+    ]
+   },
+   {
+    "index": 182,
+    "agent": "ר׳ יהושע בן קרחה",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שלח ליה ... חומץ בן יין! עד מתי",
+    "about": "handing Jews over to execution by the gentile government",
+    "endpoints": [
+     "1556",
+     "478"
+    ]
+   },
+   {
+    "index": 183,
+    "agent": "unnamed:כובס",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "קרייה חומץ בן יין",
+    "about": "insults him as vinegar son of wine for his work",
+    "endpoints": [
+     null,
+     "478"
+    ]
+   },
+   {
+    "index": 184,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.interacts_with",
+    "patient": "unnamed:כובס",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אמר להו: תפסוה. תפסוה ... זקפוה",
+    "about": "has the insolent laundryman arrested and he is hanged",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 185,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי כא:כג",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "קרי עליה",
+    "about": "the laundryman brought his fate on himself by his tongue",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 186,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים טז:ט",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "קרי אנפשה",
+    "about": "his flesh dwells in safety",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 187,
+    "agent": "אליהו",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ ישמעאל בר׳ יוסי",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "פגע ביה אליהו, אמר ליה: עד מתי",
+    "about": "handing Jews over to execution",
+    "endpoints": [
+     null,
+     "1986"
+    ]
+   },
+   {
+    "index": 188,
+    "agent": "ר׳ ישמעאל בר׳ יוסי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שופטים ח:כא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "הכי אמרו לה: כי כאיש גבורתו",
+    "about": "a man's strength is proportionate to his size",
+    "endpoints": [
+     "1986",
+     null
+    ]
+   },
+   {
+    "index": 189,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי כו:ד",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והא כתיב",
+    "about": "do not answer a fool",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 190,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "unnamed:מר",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והאמר מר",
+    "about": "the chain of beauties from Rav Kahana to Adam",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 191,
+    "agent": "ר׳ יוחנן",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית מט:כב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "source for Joseph's immunity",
+    "endpoints": [
+     "1570",
+     null
+    ]
+   },
+   {
+    "index": 192,
+    "agent": "ר׳ יוסי בר חנינא",
+    "predicate": "transmit.cites_source",
+    "patient": "text:בראשית מח:טז",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר מהכא",
+    "about": "Joseph's offspring are like fish hidden from the eye",
+    "endpoints": [
+     "1689",
+     null
+    ]
+   },
+   {
+    "index": 193,
+    "agent": "ר׳ יוסי בר חנינא",
+    "predicate": "align.disputes_with",
+    "patient": "ר׳ אבהו",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "אמר מהכא",
+    "about": "which verse teaches that Joseph's descendants are immune to the evil eye",
+    "endpoints": [
+     "1689",
+     "92"
+    ]
+   },
+   {
+    "index": 194,
+    "agent": "ר׳ יוחנן",
+    "predicate": "social.said_to",
+    "patient": "ריש לקיש",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה חילך לאורייתא",
+    "about": "your strength is fit for Torah",
+    "endpoints": [
+     "1570",
+     "2879"
+    ]
+   },
+   {
+    "index": 195,
+    "agent": "ריש לקיש",
+    "predicate": "social.said_to",
+    "patient": "ר׳ יוחנן",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה שופרך לנשי",
+    "about": "your beauty is fit for women",
+    "endpoints": [
+     "2879",
+     "1570"
+    ]
+   },
+   {
+    "index": 196,
+    "agent": "ר׳ יוחנן",
+    "predicate": "social.said_to",
+    "patient": "ריש לקיש",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה אי הדרת בך",
+    "about": "offers his sister in marriage if Reish Lakish repents",
+    "endpoints": [
+     "1570",
+     "2879"
+    ]
+   },
+   {
+    "index": 197,
+    "agent": "ריש לקיש",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ יוחנן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אקרייה ואתנייה ושוייה גברא רבא",
+    "about": "R' Yochanan taught him Bible and Mishna",
+    "endpoints": [
+     "2879",
+     "1570"
+    ]
+   },
+   {
+    "index": 198,
+    "agent": "ר׳ יוחנן",
+    "predicate": "social.said_to",
+    "patient": "ריש לקיש",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה לסטאה בלסטיותיה ידע",
+    "about": "a bandit knows his weapons",
+    "endpoints": [
+     "1570",
+     "2879"
+    ]
+   },
+   {
+    "index": 199,
+    "agent": "ריש לקיש",
+    "predicate": "social.said_to",
+    "patient": "ר׳ יוחנן",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: ומאי אהנית לי",
+    "about": "what benefit did bringing him to Torah give",
+    "endpoints": [
+     "2879",
+     "1570"
+    ]
+   },
+   {
+    "index": 200,
+    "agent": "unnamed:אחתיה דר׳ יוחנן",
+    "predicate": "social.said_to",
+    "patient": "ר׳ יוחנן",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרה ליה: עשה בשביל בני",
+    "about": "begs him to pray for Reish Lakish for her children's and her widowhood's sake",
+    "endpoints": [
+     null,
+     "1570"
+    ]
+   },
+   {
+    "index": 201,
+    "agent": "ר׳ יוחנן",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ירמיהו מט:יא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר לה: עזבה יתמיך",
+    "about": "God cares for orphans and widows",
+    "endpoints": [
+     "1570",
+     null
+    ]
+   },
+   {
+    "index": 202,
+    "agent": "רבנן",
+    "predicate": "social.appointed",
+    "patient": "ר׳ אלעזר בן פדת",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "ניזיל רבי אלעזר בן פדת",
+    "about": "chosen to go comfort R' Yochanan",
+    "endpoints": [
+     null,
+     "467"
+    ]
+   },
+   {
+    "index": 203,
+    "agent": "ר׳ אלעזר בן פדת",
+    "predicate": "social.sat_before",
+    "patient": "ר׳ יוחנן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אזל יתיב קמיה",
+    "about": "sat before R' Yochanan in study",
+    "endpoints": [
+     "467",
+     "1570"
+    ]
+   },
+   {
+    "index": 204,
+    "agent": "ר׳ יוחנן",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ אלעזר בן פדת",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "אמר: את כבר לקישא",
+    "about": "supporting proofs are worthless compared to Reish Lakish's challenges",
+    "endpoints": [
+     "1570",
+     "467"
+    ]
+   },
+   {
+    "index": 205,
+    "agent": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "אמרה ליה: את קא מייתית להו עילווך",
+    "about": "he brings his afflictions on himself and drains her father's wealth",
+    "endpoints": [
+     null,
+     "478"
+    ]
+   },
+   {
+    "index": 206,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.said_to",
+    "patient": "unnamed:ברתיה דר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לה: זילי אמרי לאימיך",
+    "about": "tell your mother ours is greater than theirs",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 207,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "transmit.cites_source",
+    "patient": "text:משלי לא:יד",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "קרי אנפשיה",
+    "about": "wealth brought from afar",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 208,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.said_to",
+    "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לה לדביתהו",
+    "about": "instructs her to lay him in the attic after death",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 209,
+    "agent": "ר׳ שמואל בר נחמני",
+    "predicate": "transmit.transmits_from",
+    "patient": "unnamed:אימיה דר׳ יונתן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אישתעיא לי אימיה דרבי יונתן",
+    "about": "how long R' Elazar b. R' Shimon lay in the attic",
+    "endpoints": [
+     "2800",
+     null
+    ]
+   },
+   {
+    "index": 210,
+    "agent": "unnamed:אימיה דר׳ יונתן",
+    "predicate": "transmit.transmits_from",
+    "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "דאישתעיא לה דביתהו",
+    "about": "how long R' Elazar b. R' Shimon lay in the attic",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 211,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.said_to",
+    "patient": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "איתחזי לי בחלמא אמר לי",
+    "about": "in a dream explains the worm as punishment for not protesting a scholar's insult",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 212,
+    "agent": "ר׳ שמעון בן יוחאי",
+    "predicate": "social.said_to",
+    "patient": "רבנן",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "איתחזאי להו בחלמא, אמר להו",
+    "about": "in a dream asks them to bury his son beside him",
+    "endpoints": [
+     "2830",
+     null
+    ]
+   },
+   {
+    "index": 213,
+    "agent": "רבנן",
+    "predicate": "social.sent_to",
+    "patient": "unnamed:בני בירי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שדרו רבנן לבני בירי",
+    "about": "sent for the people of Biri to remove his bier",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 214,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.sat_before",
+    "patient": "רבן שמעון בן גמליאל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יתבי קמייהו",
+    "about": "sat on the ground before the leading sages",
+    "endpoints": [
+     "478",
+     "2852"
+    ]
+   },
+   {
+    "index": 215,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.sat_before",
+    "patient": "ר׳ יהושע בן קרחה",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יתבי קמייהו",
+    "about": "sat on the ground before the leading sages",
+    "endpoints": [
+     "478",
+     "1556"
+    ]
+   },
+   {
+    "index": 216,
+    "agent": "רבי",
+    "predicate": "social.sat_before",
+    "patient": "רבן שמעון בן גמליאל",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יתבי קמייהו",
+    "about": "sat on the ground before the leading sages",
+    "endpoints": [
+     "1508",
+     "2852"
+    ]
+   },
+   {
+    "index": 217,
+    "agent": "רבי",
+    "predicate": "social.sat_before",
+    "patient": "ר׳ יהושע בן קרחה",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יתבי קמייהו",
+    "about": "sat on the ground before the leading sages",
+    "endpoints": [
+     "1508",
+     "1556"
+    ]
+   },
+   {
+    "index": 218,
+    "agent": "רבן שמעון בן גמליאל",
+    "predicate": "social.said_to",
+    "patient": "רבנן",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר להן רבן שמעון בן גמליאל",
+    "about": "asks them not to endanger his son by promoting him",
+    "endpoints": [
+     "2852",
+     null
+    ]
+   },
+   {
+    "index": 219,
+    "agent": "ר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.interacts_with",
+    "patient": "רבנן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "חלש דעתיה, אמר: קא חשביתו ליה כוותי",
+    "about": "offended at being demoted together with Rabbi",
+    "endpoints": [
+     "478",
+     null
+    ]
+   },
+   {
+    "index": 220,
+    "agent": "רבי",
+    "predicate": "social.interacts_with",
+    "patient": "ר׳ אלעזר בר׳ שמעון",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "חלש דעתיה דרבי",
+    "about": "offended by R' Elazar b. R' Shimon's dismissals",
+    "endpoints": [
+     "1508",
+     "478"
+    ]
+   },
+   {
+    "index": 221,
+    "agent": "רבי",
+    "predicate": "social.came_before",
+    "patient": "רבן שמעון בן גמליאל",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אתא אמר ליה לאבוה",
+    "about": "came and told his father",
+    "endpoints": [
+     "1508",
+     "2852"
+    ]
+   },
+   {
+    "index": 222,
+    "agent": "רבן שמעון בן גמליאל",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: בני, אל ירע לך",
+    "about": "consoles him: the other is a lion son of a lion",
+    "endpoints": [
+     "2852",
+     "1508"
+    ]
+   },
+   {
+    "index": 223,
+    "agent": "רבי",
+    "predicate": "social.praised",
+    "patient": "רבן שמעון בן גמליאל",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "שלשה ענוותנין הן, ואלו הן: אבא",
+    "about": "counts his father among the three modest people",
+    "endpoints": [
+     "1508",
+     "2852"
+    ]
+   },
+   {
+    "index": 224,
+    "agent": "רבי",
+    "predicate": "social.praised",
+    "patient": "בני בתירא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "ובני בתירה",
+    "about": "counts them among the three modest people",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 225,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "unnamed:מר",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "דאמר מר",
+    "about": "the sons of Beteira seated Hillel at the head",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 226,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמואל א כג:יז",
+    "stance": "editorial",
+    "certainty": "strong",
+    "cueHe": "דקאמר ליה לדוד",
+    "about": "Jonathan's words to David showing modesty",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 227,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "unnamed:אמתיה דרבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לה: שבקינהו",
+    "about": "tells her to leave the young weasels",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 228,
+    "agent": "רבי",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים קמה:ט",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כתיב",
+    "about": "God's mercy extends to all creatures",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 229,
+    "agent": "רבי",
+    "predicate": "social.appointed",
+    "patient": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אסמכיה ברבי",
+    "about": "ordained him as a rabbi",
+    "endpoints": [
+     "1508",
+     "1670"
+    ]
+   },
+   {
+    "index": 230,
+    "agent": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.studied_under",
+    "patient": "ר׳ שמעון בן איסי בן לקוניא",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "ואשלמיה לרבי שמעון בן איסי בן לקוניא",
+    "about": "handed over to his maternal uncle to learn Torah",
+    "endpoints": [
+     "1670",
+     "2870"
+    ]
+   },
+   {
+    "index": 231,
+    "agent": "ר׳ שמעון בן איסי בן לקוניא",
+    "predicate": "social.rebuked",
+    "patient": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "אמר ליה: חכים עבדו יתך",
+    "about": "reproaches him for wanting to go home after being ordained",
+    "endpoints": [
+     "2870",
+     "1670"
+    ]
+   },
+   {
+    "index": 232,
+    "agent": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
+    "predicate": "social.sat_before",
+    "patient": "רבי",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "אתא יתיב במתיבתא דרבי",
+    "about": "sat in Rabbi's academy",
+    "endpoints": [
+     "1670",
+     "1508"
+    ]
+   },
+   {
+    "index": 233,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "unnamed:בן ברתיה דר׳ טרפון",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: אי הדרת בך",
+    "about": "offers his daughter if he repents",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 234,
+    "agent": "רב יהודה",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רב יהודה אמר רב",
+    "about": "whoever teaches another's son Torah",
+    "endpoints": [
+     "1394",
+     "2578"
+    ]
+   },
+   {
+    "index": 235,
+    "agent": "ר׳ חייא בר אבא",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ יוחנן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי חייא בר אבא אמר רבי יוחנן",
+    "about": "whoever teaches another's son Torah (variant chain)",
+    "endpoints": [
+     "1091",
+     "1570"
+    ]
+   },
+   {
+    "index": 236,
+    "agent": "ר׳ שמואל בר נחמני",
+    "predicate": "transmit.transmits_from",
+    "patient": "ר׳ יונתן",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אמר רבי שמואל בר נחמני אמר רבי יונתן",
+    "about": "whoever teaches another's son Torah (variant chain)",
+    "endpoints": [
+     "2800",
+     "1624"
+    ]
+   },
+   {
+    "index": 237,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ירמיהו טו:יט",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "one who returns others will stand before God",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 238,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ירמיהו טו:יט",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "one who teaches an ignoramus's son can annul a decree",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 239,
+    "agent": "ר׳ יוחנן",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ישעיהו נט:כא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "Torah will not depart from three generations",
+    "endpoints": [
+     "1570",
+     null
+    ]
+   },
+   {
+    "index": 240,
+    "agent": "רב",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ירמיהו ט:יב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "God explained: they forsook My Torah",
+    "endpoints": [
+     "2578",
+     null
+    ]
+   },
+   {
+    "index": 241,
+    "agent": "רבי",
+    "predicate": "social.praised",
+    "patient": "ר׳ חייא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כמה גדולים מעשי חייא",
+    "about": "how great are the deeds of Chiyya",
+    "endpoints": [
+     "1508",
+     "1088"
+    ]
+   },
+   {
+    "index": 242,
+    "agent": "רב חביבא",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב חביבא בר סורמקי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אשתעי לי רב חביבא בר סורמקי",
+    "about": "the sage whose eyes were scorched gazing at R' Chiyya's chariot",
+    "endpoints": [
+     "1051",
+     "1053"
+    ]
+   },
+   {
+    "index": 243,
+    "agent": "unnamed:ההוא מרבנן",
+    "predicate": "social.said_to",
+    "patient": "אליהו",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "דאמרי ליה לאליהו: אחוי לי רבנן",
+    "about": "asks to be shown the sages ascending",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 244,
+    "agent": "אליהו",
+    "predicate": "social.said_to",
+    "patient": "unnamed:ההוא מרבנן",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לי: בכולהו מצית אסתכולי",
+    "about": "may gaze at all except R' Chiyya's chariot, and its sign",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 245,
+    "agent": "שמואל ירחינאה",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: אימלי לך סמא",
+    "about": "offers eye treatments",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 246,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "שמואל ירחינאה",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: לא יכילנא",
+    "about": "cannot bear the treatment",
+    "endpoints": [
+     "1508",
+     null
+    ]
+   },
+   {
+    "index": 247,
+    "agent": "שמואל ירחינאה",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: לא לצטער מר",
+    "about": "Rabbi should not be pained at failing to ordain him",
+    "endpoints": [
+     null,
+     "1508"
+    ]
+   },
+   {
+    "index": 248,
+    "agent": "רב כהנא",
+    "predicate": "transmit.transmits_from",
+    "patient": "רב חמא בר ברתיה דחסא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אישתעי לי רב חמא בר ברתיה דחסא",
+    "about": "the death of Rabba bar Nachmani",
+    "endpoints": [
+     null,
+     "1174"
+    ]
+   },
+   {
+    "index": 249,
+    "agent": "רבה בר נחמני",
+    "predicate": "align.agrees_with",
+    "patient": "unnamed:הקדוש ברוך הוא",
+    "stance": "implicit",
+    "certainty": "strong",
+    "cueHe": "אמר: טהור, טהור",
+    "about": "rules the doubtful case pure",
+    "endpoints": [
+     "2581",
+     null
+    ]
+   },
+   {
+    "index": 250,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.praised",
+    "patient": "רבה בר נחמני",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "יצאת בת קול ואמרה: אשריך",
+    "about": "his soul left in purity",
+    "endpoints": [
+     null,
+     "2581"
+    ]
+   },
+   {
+    "index": 251,
+    "agent": "ר׳ שמעון בן חלפתא",
+    "predicate": "social.said_to",
+    "patient": "unnamed:ברתיה דר׳ שמעון בן חלפתא",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר לה לברתיה",
+    "about": "asks her to fan him for a reward",
+    "endpoints": [
+     "2861",
+     null
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 129,
+    "i": 129,
+    "role": "probe.question",
+    "actor": "מתיבתא דרקיעא",
+    "cueHe": "מאן נוכח",
+    "off": 111,
+    "segmentId": "bava_metzia.86a.7",
+    "daf": "86a",
+    "sentenceId": 6,
+    "summary": "who will arbitrate?",
+    "parent": 128,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 130,
+    "i": 130,
+    "role": "respond.answer",
+    "actor": "מתיבתא דרקיעא",
+    "cueHe": "נוכח רבה בר נחמני",
+    "off": 124,
+    "segmentId": "bava_metzia.86a.7",
+    "daf": "86a",
+    "sentenceId": 6,
+    "summary": "Rabba bar Nachmani",
+    "parent": 129,
+    "depth": 2,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 131,
+    "i": 131,
+    "role": "assert.citation",
+    "actor": "stam:gemara",
+    "cueHe": "דאמר רבה בר נחמני",
+    "off": 154,
+    "segmentId": "bava_metzia.86a.7",
+    "daf": "86a",
+    "sentenceId": 6,
+    "summary": "he called himself unique in negaim and ohalot",
+    "parent": 130,
+    "depth": 3,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "transmit.cites_teaching_of",
+    "target": "רבה בר נחמני",
+    "stance": "editorial",
+    "about": "Rabba bar Nachmani's claim of preeminence in negaim and ohalot",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 132,
+    "i": 132,
+    "role": "respond.answer",
+    "actor": "רבה בר נחמני",
+    "cueHe": "טהור, טהור",
+    "off": 42,
+    "segmentId": "bava_metzia.86a.9",
+    "daf": "86a",
+    "sentenceId": 8,
+    "summary": "dies saying pure; a Divine Voice praises him",
+    "parent": 129,
+    "depth": 2,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "stam:mishna",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "ריש לקיש",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ זירא",
+    "type": "sage"
+   },
+   {
+    "id": "רב יוסף",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אלעזר בר׳ שמעון",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:פרהגונא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:בי מלכא",
+    "type": "group"
+   },
+   {
+    "id": "ר׳ יהושע בן קרחה",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:כובס",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:הנוכחים",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ ישמעאל בר׳ יוסי",
+    "type": "sage"
+   },
+   {
+    "id": "אליהו",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:מטרוניתא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ יוחנן",
+    "type": "sage"
+   },
+   {
+    "id": "רב פפא",
+    "type": "sage"
+   },
+   {
+    "id": "רבנן",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:מר",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ אבהו",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יוסי בר חנינא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ אלעזר בן פדת",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:אחתיה דר׳ יוחנן",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:דביתהו דר׳ אלעזר בר׳ שמעון",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:ברתיה דר׳ אלעזר בר׳ שמעון",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ שמואל בר נחמני",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:אימיה דר׳ יונתן",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ שמעון בן יוחאי",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:בני בירי",
+    "type": "group"
+   },
+   {
+    "id": "רבן שמעון בן גמליאל",
+    "type": "sage"
+   },
+   {
+    "id": "בני בתירא",
+    "type": "group"
+   },
+   {
+    "id": "ר׳ שמעון בן איסי בן לקוניא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יוסי בר׳ אלעזר בר׳ שמעון",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:בני אתריה דר׳ אלעזר בר׳ שמעון",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:בני אתריה דר׳ טרפון",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:בן ברתיה דר׳ טרפון",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:אמתיה דרבי",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רבה בר רב שילא",
+    "type": "sage"
+   },
+   {
+    "id": "אמימר",
+    "type": "sage"
+   },
+   {
+    "id": "רב יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "רב",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ חייא בר אבא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ יונתן",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ פרנך",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ ירמיה",
+    "type": "sage"
+   },
+   {
+    "id": "רב חמא",
+    "type": "sage"
+   },
+   {
+    "id": "עולא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ חייא",
+    "type": "sage"
+   },
+   {
+    "id": "ר׳ חנינא",
+    "type": "sage"
+   },
+   {
+    "id": "רב חביבא",
+    "type": "sage"
+   },
+   {
+    "id": "רב חביבא בר סורמקי",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:ההוא מרבנן",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "שמואל ירחינאה",
+    "type": "sage"
+   },
+   {
+    "id": "רב כהנא",
+    "type": "sage"
+   },
+   {
+    "id": "רב חמא בר ברתיה דחסא",
+    "type": "sage"
+   },
+   {
+    "id": "רבה בר נחמני",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:בני אושפיזא",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:הקדוש ברוך הוא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "מתיבתא דרקיעא",
+    "type": "group"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ שמעון בן חלפתא",
+    "type": "sage"
+   },
+   {
+    "id": "unnamed:ברתיה דר׳ שמעון בן חלפתא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "text:תהלים קד:כב",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים קד:כ",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים י:ט",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי כא:כג",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים טז:ט",
+    "type": "text"
+   },
+   {
+    "id": "text:שופטים ח:כא",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי כו:ד",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית מט:כב",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית מח:טז",
+    "type": "text"
+   },
+   {
+    "id": "text:ירמיהו מט:יא",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי לא:יד",
+    "type": "text"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "text:שמואל א כג:יז",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים קמה:ט",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי יא:ל",
+    "type": "text"
+   },
+   {
+    "id": "text:ירמיהו טו:יט",
+    "type": "text"
+   },
+   {
+    "id": "text:ישעיהו נט:כא",
+    "type": "text"
+   },
+   {
+    "id": "text:ירמיהו ט:יא",
+    "type": "text"
+   },
+   {
+    "id": "text:ירמיהו ט:יב",
+    "type": "text"
+   },
+   {
+    "id": "text:משלי יד:לג",
+    "type": "text"
+   },
+   {
+    "id": "text:איוב ג:יט",
+    "type": "text"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 174,
+   "segments": 98
+  }
  },
  "voices": [
   {
    "id": "a2581",
-   "name_he": "רבה בר נחמני",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "רבה בר נחמני",
+   "labels": [
+    "רבה בר נחמני"
    ],
-   "authorityId": 2581,
-   "name_en": "Rabba bar Naḥmani",
-   "generation": 3,
-   "party": "רבה בר נחמני",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבה בר נחמני",
+   "authorityId": "2581",
+   "marker": {
+    "nameHe": "רַבָּה בַּר נַחְמָנִי",
+    "fullName": "Rabba bar Naḥmani",
+    "sageType": "amora",
+    "title": "Rabba bar Naḥmani, third-generation Amora",
+    "generation": 3
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_מתיבתא_דרקיעא",
-   "name_he": "מתיבתא דרקיעא",
-   "kind": "group",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "stam:gemara",
+   "label": "stam:gemara",
+   "labels": [
+    "stam:gemara"
    ],
-   "party": "מתיבתא דרקיעא",
-   "partyType": "group"
+   "type": "anonymous_voice",
+   "name": "gemara",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "stam",
-   "name_he": "סתמא דגמרא",
-   "era": "stam",
-   "kind": "anonymous",
-   "party": "stam:gemara",
-   "partyType": "anonymous_voice"
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
+   ],
+   "type": "unnamed_person",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "unnamed:הקדוש ברוך הוא",
+   "label": "unnamed:הקדוש ברוך הוא",
+   "labels": [
+    "unnamed:הקדוש ברוך הוא"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "unnamed_person"
+   "type": "unnamed_person",
+   "name": "הקדוש ברוך הוא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_הקדוש_ברוך_הוא",
-   "name_he": "הקדוש ברוך הוא",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "מתיבתא דרקיעא",
+   "label": "מתיבתא דרקיעא",
+   "labels": [
+    "מתיבתא דרקיעא"
    ],
-   "party": "unnamed:הקדוש ברוך הוא",
-   "partyType": "unnamed_person"
+   "type": "group",
+   "name": "מתיבתא דרקיעא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e173",
-   "segment": "bava_metzia.86a.7",
-   "role": "align.disputes_with",
-   "stance": "implicit",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_הקדוש_ברוך_הוא",
-   "to": [
-    "p_מתיבתא_דרקיעא"
-   ],
-   "cue": "קא מיפלגי במתיבתא דרקיעא",
-   "about": "whether a doubt over which came first, the baheret or the white hair, is pure",
-   "text": "סָפֵק – הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר: טָהוֹר, וְכוּלְּהוּ מְתִיבְתָּא דִרְקִיעָא אָמְרִי: טָמֵא. וְאָמְרִי: מַאן נוֹכַח? נוֹכַח רַבָּה בַּר נַחְמָנִי. דְּאָמַר רַבָּה בַּר נַחְמָנִי: אֲנִי יָחִיד בִּנְגָעִים, אֲנִי יָחִיד בְּאֹהָלוֹת.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 173,
-    "edge": {
-     "agent": "unnamed:הקדוש ברוך הוא",
-     "predicate": "align.disputes_with",
-     "patient": "מתיבתא דרקיעא",
-     "stance": "implicit",
-     "certainty": "explicit",
-     "cueHe": "קא מיפלגי במתיבתא דרקיעא",
-     "about": "whether a doubt over which came first, the baheret or the white hair, is pure",
-     "segmentIds": [
-      "bava_metzia.86a.6",
-      "bava_metzia.86a.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e174",
-   "segment": "bava_metzia.86a.7",
-   "role": "transmit.cites_teaching_of",
-   "stance": "editorial",
-   "certainty": "explicit",
-   "moveRole": "assert.citation",
-   "speaker": "stam",
-   "to": [
-    "a2581"
-   ],
-   "cue": "דאמר רבה בר נחמני",
-   "about": "Rabba bar Nachmani's claim of preeminence in negaim and ohalot",
-   "text": "סָפֵק – הַקָּדוֹשׁ בָּרוּךְ הוּא אוֹמֵר: טָהוֹר, וְכוּלְּהוּ מְתִיבְתָּא דִרְקִיעָא אָמְרִי: טָמֵא. וְאָמְרִי: מַאן נוֹכַח? נוֹכַח רַבָּה בַּר נַחְמָנִי. דְּאָמַר רַבָּה בַּר נַחְמָנִי: אֲנִי יָחִיד בִּנְגָעִים, אֲנִי יָחִיד בְּאֹהָלוֹת.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 174,
-    "edge": {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רבה בר נחמני",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "דאמר רבה בר נחמני",
-     "about": "Rabba bar Nachmani's claim of preeminence in negaim and ohalot",
-     "segmentIds": [
-      "bava_metzia.86a.7"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e175",
-   "segment": "bava_metzia.86a.9",
-   "role": "align.agrees_with",
-   "stance": "implicit",
-   "certainty": "strong",
-   "moveRole": "respond.answer",
-   "speaker": "a2581",
-   "to": [
-    "u_הקדוש_ברוך_הוא"
-   ],
-   "cue": "אמר: טהור, טהור",
-   "about": "rules the doubtful case pure",
-   "text": "כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַר: טָהוֹר, טָהוֹר. יָצָאת בַּת קוֹל וְאָמְרָה: אַשְׁרֶיךָ רַבָּה בַּר נַחְמָנִי שֶׁגּוּפְךָ טָהוֹר, וְיָצָאתָה נִשְׁמָתְךָ בְּטָהוֹר. נְפַל פִּתְקָא מֵרְקִיעָא בְּפוּמְבְּדִיתָא: רַבָּה בַּר נַחְמָנִי נִתְבַּקֵּשׁ בִּיְשִׁיבָה שֶׁל מַעְלָה. נְפַקוּ אַבָּיֵי וְרָבָא וְכוּלְּהוּ רַבָּנַן לְאִיעֲסוֹקֵי בֵּיהּ. לָא הֲווֹ יָדְעִי דּוּכְתֵּיהּ. אֲזַלוּ לְאַגְמָא חֲזוֹ צִפְּרֵי דִּמְטַלְּלִי וְקָיְימִי, אָמְרִי: שְׁמַע מִינַּהּ הָתָם הוּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 175,
-    "edge": {
-     "agent": "רבה בר נחמני",
-     "predicate": "align.agrees_with",
-     "patient": "unnamed:הקדוש ברוך הוא",
-     "stance": "implicit",
-     "certainty": "strong",
-     "cueHe": "אמר: טהור, טהור",
-     "about": "rules the doubtful case pure",
-     "segmentIds": [
-      "bava_metzia.86a.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e176",
-   "segment": "bava_metzia.86a.9",
-   "role": "social.praised",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_בת_קול",
-   "to": [
-    "a2581"
-   ],
-   "cue": "יצאת בת קול ואמרה: אשריך",
-   "about": "his soul left in purity",
-   "text": "כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַר: טָהוֹר, טָהוֹר. יָצָאת בַּת קוֹל וְאָמְרָה: אַשְׁרֶיךָ רַבָּה בַּר נַחְמָנִי שֶׁגּוּפְךָ טָהוֹר, וְיָצָאתָה נִשְׁמָתְךָ בְּטָהוֹר. נְפַל פִּתְקָא מֵרְקִיעָא בְּפוּמְבְּדִיתָא: רַבָּה בַּר נַחְמָנִי נִתְבַּקֵּשׁ בִּיְשִׁיבָה שֶׁל מַעְלָה. נְפַקוּ אַבָּיֵי וְרָבָא וְכוּלְּהוּ רַבָּנַן לְאִיעֲסוֹקֵי בֵּיהּ. לָא הֲווֹ יָדְעִי דּוּכְתֵּיהּ. אֲזַלוּ לְאַגְמָא חֲזוֹ צִפְּרֵי דִּמְטַלְּלִי וְקָיְימִי, אָמְרִי: שְׁמַע מִינַּהּ הָתָם הוּא.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 176,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.praised",
-     "patient": "רבה בר נחמני",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "יצאת בת קול ואמרה: אשריך",
-     "about": "his soul left in purity",
-     "segmentIds": [
-      "bava_metzia.86a.9"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "86a.7",
-  "to": "86a.11"
- }
+ "entity": "bat-kol"
 }

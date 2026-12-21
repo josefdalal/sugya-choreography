@@ -1,5 +1,4 @@
 // Scene model: voices, sizes, home positions, and the role vocabulary.
-import { polar } from './geometry.js';
 
 // Waxman's interaction predicates (mi va-mi). Unknown keys show as-is.
 export const ROLE_LABELS = {
@@ -64,7 +63,57 @@ export const STANCE_LABELS = {
   direct_address: 'פנייה ישירה', reported: 'מדווח', editorial: 'עריכה', implicit: 'משתמע',
 };
 
-export const ERA_LABELS = { tanna: 'תנא', amora: 'אמורא', stam: 'סתמא', text: 'מקור כתוב', other: 'אחר' };
+export const ERA_LABELS = { tanna: 'תנא', amora: 'אמורא', stam: 'סתמא', text: 'מקור כתוב', other: 'ללא דור בנתונים' };
+
+// Waxman's party types (interactions/<sugya>.json parties[].type), in his terms.
+export const TYPE_LABELS = {
+  sage: 'חכם (sage)', group: 'קבוצה (group)', text: 'טקסט (text)',
+  unnamed_person: 'אדם לא בשם (unnamed_person)', anonymous_voice: 'קול אנונימי (anonymous_voice)',
+};
+
+const plainText = (h) => (h || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+
+// scene@3 -> the app's working model. Nothing here decides anything: every field is read
+// from Waxman's record (edges, endpoints, parties, name markers). See D1, D2.
+export function prepare(raw) {
+  if (raw.format !== 'sugya-choreography/scene@3') return raw;
+  const w = raw.waxman;
+  const segs = w.segments.map((sg) => ({ ...sg, plain: plainText(sg.he) }));
+  const segOrder = new Map(segs.map((sg, i) => [sg.id, i]));
+  const byLabel = {};
+  for (const v of raw.voices) for (const l of v.labels || [v.label]) byLabel[l] = v.id;
+  const idOf = (label, aid) => (aid ? 'a' + aid : byLabel[label] || label);
+  const voices = raw.voices.map((v) => {
+    const m = v.marker || {};
+    const era = v.type === 'text' ? 'text'
+      : m.sageType === 'tanna' || m.sageType === 'amora' ? m.sageType
+      : String(v.label).startsWith('stam:') ? 'stam' : 'other';
+    const kind = { unnamed_person: 'unnamed', anonymous_voice: 'anonymous' }[v.type] || v.type;
+    return {
+      // Hebrew display only for the anonymous Gemara's English token; his label is kept beside it
+      id: v.id, name_he: v.label === 'stam:gemara' ? 'סתמא' : v.name, label: v.label, labels: v.labels, type: v.type, kind, era,
+      generation: m.generation ?? null, authorityId: v.authorityId ?? null,
+      name_en: m.fullName || '', lexName: m.nameHe || '', title: m.title || '', hyman: v.hyman || [],
+    };
+  });
+  const edges = [...w.edges].sort((a, b) =>
+    (segOrder.get(a.segmentIds?.find((x) => segOrder.has(x))) ?? 1e9) - (segOrder.get(b.segmentIds?.find((x) => segOrder.has(x))) ?? 1e9) || a.index - b.index);
+  const beats = edges.map((e) => {
+    const segment = e.segmentIds?.find((x) => segOrder.has(x)) || segs[0]?.id;
+    const [ag, pa] = e.endpoints || [];
+    return {
+      id: 'e' + e.index, edgeIndex: e.index, segment,
+      role: e.predicate, stance: e.stance, certainty: e.certainty,
+      speaker: idOf(e.agent, ag), to: e.patient ? [idOf(e.patient, pa)] : [],
+      cue: e.cueHe || '', about: e.about || '', proposed: e.proposedPredicate || '',
+      text: segs[segOrder.get(segment)]?.plain || '', edge: e,
+    };
+  });
+  return {
+    ...raw, voices, beats, segments: segs,
+    source: { credit: raw.credit, waxman: { ...w.sugya, outsideWindow: w.outsideWindow, moves: w.moves, extras: w.extras, parties: w.parties } },
+  };
+}
 
 export const SIZE_MODES = {
   era: 'לפי תקופה (תנא / אמורא / סתמא)',
@@ -79,7 +128,7 @@ export function chronoIndex(v) {
   if (v.era === 'tanna') return v.generation ?? 3;
   if (v.era === 'amora') return 6 + (v.generation ?? 4);
   if (v.era === 'stam') return 15;
-  return -1; // no generation in the data (biblical figures, people in a story)
+  return 20; // Waxman gives no generation: outer ring (D4)
 }
 
 export function computeSizes(scene, cfg) {
@@ -96,7 +145,7 @@ export function computeSizes(scene, cfg) {
       const tier = { tanna: 1, amora: 0.55, stam: 0.1, other: 0.4 }[v.era] ?? 0.4;
       d = minD + (maxD - minD) * tier;
     } else if (mode === 'generation') {
-      const t = (chronoIndex(v) - 1) / 14;
+      const t = v.era === 'other' ? 0.5 : (chronoIndex(v) - 1) / 14;
       d = maxD - (maxD - minD) * Math.max(0, Math.min(1, t));
     } else if (mode === 'activity') {
       d = minD + (maxD - minD) * ((speakCount[v.id] || 0) / maxCount);
@@ -104,32 +153,6 @@ export function computeSizes(scene, cfg) {
     out[v.id] = d / 2; // radius
   }
   return out;
-}
-
-// Home positions: chronological order clockwise from the top on an inner ring.
-// The anonymous Gemara sits near the centre, a heavenly voice at the rim.
-export function computeHomes(scene) {
-  const R = scene.board.radius_mm;
-  const homes = {}, parks = {};
-  const ring = scene.voices.filter((v) => v.kind !== 'heavenly' && v.kind !== 'text' && v.era !== 'stam')
-    .sort((a, b) => chronoIndex(a) - chronoIndex(b) || a.id.localeCompare(b.id));
-  ring.forEach((v, i) => {
-    const ang = -Math.PI / 2 + (i / ring.length) * Math.PI * 2;
-    homes[v.id] = polar(R * 0.58, ang);
-    parks[v.id] = polar(R * 0.86, ang + Math.PI / ring.length);
-  });
-  // Written sources (mishna, baraita, verses) are fixed anchors along the lower rim.
-  const texts = scene.voices.filter((v) => v.kind === 'text');
-  texts.forEach((v, i) => {
-    const ang = Math.PI / 2 + (i - (texts.length - 1) / 2) * 0.32;
-    homes[v.id] = parks[v.id] = polar(R * 0.95, ang);
-  });
-  for (const v of scene.voices) {
-    if (homes[v.id]) continue;
-    if (v.kind === 'heavenly') { homes[v.id] = polar(R * 0.8, -Math.PI / 2 - 0.4); parks[v.id] = polar(R * 0.86, -Math.PI / 2 - 0.4); }
-    else { homes[v.id] = { x: 0, y: R * 0.3 }; parks[v.id] = polar(R * 0.86, Math.PI / 2 + 0.25); }
-  }
-  return { homes, parks };
 }
 
 // Apply the user's local edits (speaker, targets, role, motion) to a scene.

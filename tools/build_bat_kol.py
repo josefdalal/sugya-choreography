@@ -13,8 +13,11 @@ our own derived, fixed files:
 
 Two layers are kept apart on purpose:
   - Waxman's coding: who/whom/predicate/stance/certainty, used as is.
-  - Ours: the window rule, the function of each mention (keyword rules), parallel groups
-    (text similarity), and the outcome flag (only from explicit challenge/question edges).
+  - Waxman's discourse roles (discourse_roles.json, dr-tax-1) of the sentence that says Bat Kol:
+    the primary classification of every event and mention (D17). His layer is unreviewed; so is ours.
+  - Ours: the window rule, a secondary keyword function, parallel groups (text similarity),
+    and the outcome flag (only from explicit challenge/question edges).
+Identity is Waxman's: voices are his authorities (interaction_endpoints), see D15.
 Every field that is ours says so in the output.
 
 usage: python3 tools/build_bat_kol.py --root <folder containing main/> --scan <bat_kol_scan.json>
@@ -54,6 +57,41 @@ FUNCTIONS = [
 
 def plain(s):
     return re.sub(r"\s+", " ", NIKKUD.sub("", re.sub(r"<[^>]+>", "", s or ""))).strip()
+
+
+_DR = {}
+
+
+def discourse_role(root, mas, seg):
+    """Waxman's discourse role for the span of this segment that says Bat Kol (D17)."""
+    daf = seg["daf"]
+    if (mas, daf) not in _DR:
+        f = root / "main" / mas / daf / "discourse_roles.json"
+        _DR[(mas, daf)] = json.loads(f.read_text("utf-8")) if f.exists() else None
+    d = _DR[(mas, daf)]
+    if d is None:
+        return {"drRole": "", "drRole_he": "", "drFamily": "", "drConf": "", "drReviewed": "", "drAgree": "",
+                "drAlt": "", "drSpeaker": "", "drSpan": "", "drNote": "no discourse_roles.json for this daf in the local copy",
+                "drTaxonomy": ""}
+    best = None
+    for st in d.get("sentences", []):
+        for sp in st.get("spans", []):
+            if sp.get("seg") != seg.get("sentenceId"):
+                continue
+            hit = bool(BK.search(plain(sp.get("text", ""))))
+            if best is None or (hit and not best[2]):
+                best = (st, sp, hit)
+    if best is None:
+        return {"drRole": "", "drRole_he": "", "drFamily": "", "drConf": "", "drReviewed": "", "drAgree": "",
+                "drAlt": "", "drSpeaker": "", "drSpan": "", "drNote": "Waxman marks no span in this sentence",
+                "drTaxonomy": d.get("taxonomy", "")}
+    st, sp, hit = best
+    r = d.get("roles", {}).get(st.get("role"), {})
+    return {"drRole": st.get("role", ""), "drRole_he": r.get("he", ""), "drFamily": r.get("family", ""),
+            "drConf": st.get("conf", ""), "drReviewed": st.get("reviewed", ""), "drAgree": st.get("agree", ""),
+            "drAlt": st.get("alt", ""), "drSpeaker": st.get("speaker", ""), "drSpan": plain(sp.get("text", "")),
+            "drNote": "" if hit else "the marked span in this sentence does not itself contain the words Bat Kol",
+            "drTaxonomy": d.get("taxonomy", "")}
 
 
 def function_of(text):
@@ -124,6 +162,7 @@ def main():
         sug = json.loads((a.root / "main" / mas / "interactions" / f"{sugya}.json").read_text("utf-8"))
         seg_ids = [s["id"] for s in sug["segments"]]
         seg_he = {s["id"]: plain(s.get("he", "")) for s in sug["segments"]}
+        seg_obj = {s["id"]: s for s in sug["segments"]}
         # one scene per cluster of coded Bat Kol segments: a window of ±WINDOW around each,
         # windows that touch are merged, distant ones become separate scenes
         pos = sorted({seg_ids.index(x) for x in c["edgeSegs"]})
@@ -146,32 +185,47 @@ def main():
             scene["window"] = {"rule": f"each coded Bat Kol segment ±{WINDOW}, inside the sugya (ours)", "from": frm, "to": to}
             (out_sc / f"{sid}.json").write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
             V = {v["id"]: v for v in scene["voices"]}
-            bk_id = next((v["id"] for v in scene["voices"] if BK.search(v["name_he"])), None)
+            by_label = {l: v["id"] for v in scene["voices"] for l in v.get("labels", [v["label"]])}
+
+            def vid(label, aid):
+                return f"a{aid}" if aid else by_label.get(label, label)
+            bk = next((v for v in scene["voices"] if any(BK.search(l) for l in v.get("labels", [v["label"]]))), None)
+            bk_id = bk and bk["id"]
+            win = {x["id"] for x in scene["waxman"]["segments"]}
+            edges = []
+            for e in scene["waxman"]["edges"]:
+                ag, pa = e.get("endpoints") or [None, None]
+                edges.append({"e": e, "speaker": vid(e["agent"], ag), "to": vid(e["patient"], pa) if e.get("patient") else None,
+                              "segment": next((x for x in e.get("segmentIds", []) if x in win), "")})
             # outcome: only what an explicit edge says
-            against = [b for b in scene["beats"] if bk_id in (b["to"] or []) and b["role"].startswith("challenge")]
-            asked = [b for b in scene["beats"] if bk_id in (b["to"] or []) and b["role"].startswith("inquire")]
+            against = [b for b in edges if b["to"] == bk_id and b["e"]["predicate"].startswith("challenge")]
+            asked = [b for b in edges if b["to"] == bk_id and b["e"]["predicate"].startswith("inquire")]
             outcome = "נדחתה" if against else "נשאלה" if asked else "לא ערערו עליה"
             n_events = 0
-            for b in scene["beats"]:
-                if bk_id not in [b["speaker"], *(b["to"] or [])]:
+            for b in edges:
+                if bk_id not in (b["speaker"], b["to"]):
                     continue
+                e = b["e"]
                 role = "agent" if b["speaker"] == bk_id else "patient"
-                other = (b["to"] or [None])[0] if role == "agent" else b["speaker"]
+                other = b["to"] if role == "agent" else b["speaker"]
                 ov = V.get(other, {})
+                m = ov.get("marker") or {}
                 txt = seg_he.get(b["segment"], "")
                 fkey, fhe = function_of(txt)
                 events.append({
-                    "id": f"{sid}:{b['id']}", "scene": sid, "sugya": sugya, "masechet": mas,
+                    "id": f"{sid}:e{e['index']}", "scene": sid, "sugya": sugya, "masechet": mas,
                     "masechet_he": MASECHET_HE.get(mas, mas), "daf": b["segment"].split(".")[1],
-                    "segment": b["segment"], "batKolIs": role, "predicate": b["role"],
-                    "family": b["role"].split(".")[0], "stance": b.get("stance"), "certainty": b.get("certainty"),
-                    "counterpart": ov.get("name_he", other), "counterpartId": other,
-                    "counterpartKind": ov.get("kind"), "era": ov.get("era"), "generation": ov.get("generation"),
-                    "generationInferred": bool(ov.get("inferred")),
-                    "cue": b.get("cue", ""), "about": b.get("about", ""),
+                    "segment": b["segment"], "batKolIs": role, "batKolLabel": bk["label"], "batKolType": bk["type"],
+                    "predicate": e["predicate"], "family": e["predicate"].split(".")[0],
+                    "stance": e.get("stance"), "certainty": e.get("certainty"),
+                    "counterpart": ov.get("name", other), "counterpartLabel": e["patient"] if role == "agent" else e["agent"],
+                    "counterpartId": other, "counterpartAuthorityId": ov.get("authorityId") or "",
+                    "counterpartType": ov.get("type", ""), "era": m.get("sageType", ""), "generation": m.get("generation"),
+                    "cue": e.get("cueHe", ""), "about": e.get("about", ""),
+                    **discourse_role(a.root, mas, seg_obj[b["segment"]]),
                     "function": fkey, "function_he": fhe, "outcome": outcome,
-                    "edgeIndex": b["source"]["edgeIndex"], "proposed": b.get("proposed", ""),
-                    "decisions": "D1 D5 D6 D7 D8",
+                    "edgeIndex": e["index"], "proposed": e.get("proposedPredicate", ""),
+                    "decisions": "D1 D5 D6 D7 D8 D15 D17",
                     "_ctx": context(txt),
                 })
                 n_events += 1
@@ -179,29 +233,32 @@ def main():
                                  "title": title, "events": n_events, "outcome": outcome})
         for seg in c["textSegs"]:
             if seg not in covered:
-                extra_mentions.append((c, seg, seg_he.get(seg, "")))
+                extra_mentions.append((c, seg, seg_he.get(seg, ""), seg_obj[seg]))
 
     for c in scan["textual"]:
         mas = c["masechet"]
         sug = json.loads((a.root / "main" / mas / "interactions" / f"{c['sugya']}.json").read_text("utf-8"))
         seg_he = {s["id"]: plain(s.get("he", "")) for s in sug["segments"]}
+        seg_obj = {s["id"]: s for s in sug["segments"]}
         for seg in c["textSegs"]:
             txt = seg_he.get(seg, "")
             fkey, fhe = function_of(txt)
             mentions.append({
                 "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": mas,
                 "masechet_he": MASECHET_HE.get(mas, mas), "daf": seg.split(".")[1], "segment": seg,
+                **discourse_role(a.root, mas, seg_obj[seg]),
                 "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
-                "fullText": txt, "decisions": "D6 D7",
+                "fullText": txt, "decisions": "D6 D7 D17",
             })
 
-    for c, seg, txt in extra_mentions:
+    for c, seg, txt, so in extra_mentions:
         fkey, fhe = function_of(txt)
         mentions.append({
             "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": c["masechet"],
             "masechet_he": MASECHET_HE.get(c["masechet"], c["masechet"]), "daf": seg.split(".")[1], "segment": seg,
+            **discourse_role(a.root, c["masechet"], so),
             "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
-            "fullText": txt, "decisions": "D5 D6 D7",
+            "fullText": txt, "decisions": "D5 D6 D7 D17",
         })
     group_parallels(events + mentions)
     for x in events + mentions:
@@ -215,13 +272,15 @@ def main():
     entity = {
         "format": "sugya-choreography/entity@1",
         "id": "bat-kol", "name_he": "בת קול", "aliases": ["בת קול", "בת קלא", "ברת קלא"],
-        "kind": "heavenly",
-        "decisions": "see data/decisions.json (D1-D13)",
+        "types": "Waxman types Bat Kol differently across sugyot (see batKolType); kept as he has it.",
+        "decisions": "see data/decisions.json (D1-D17; superseded ones are marked)",
         "note": "Treated as an entity and as a phenomenon: one node across the corpus, made of events.",
         "sources": {
             "coded": "Waxman's mi va-mi edges in which Bat Kol is a party (Girsology). Used as is.",
             "mentions": "Segments whose text says Bat Kol (vowel points ignored) in sugyot with no such edge.",
-            "ours": "window rule, function (keyword rules), parallel groups (4-gram similarity of the text "
+            "discourseRoles": "Waxman's discourse_roles.json (dr-tax-1) for the span that says Bat Kol: drRole and the "
+                              "fields next to it. Primary classification (D17). Unreviewed in his data (drReviewed).",
+            "ours": "window rule, function (secondary keyword rules, D6), parallel groups (4-gram similarity of the text "
                     "around Bat Kol, threshold 0.28), outcome (only from explicit challenge/inquire edges).",
         },
         "counts": {"sugyot_coded": len(scan["coded"]), "scenes": len(scenes_index), "events": len(events),

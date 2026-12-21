@@ -47,6 +47,21 @@ export function resolveMotion(role, grammar) {
   return 'pulse';
 }
 
+// Reading pace for the full text of a segment (Hebrew speech synthesis, about 2.3 words/s).
+export const READ_WPS = 2.3;
+export function readTime(text) {
+  const words = (text || '').split(/\s+/).filter(Boolean).length;
+  return words ? 0.8 + words / READ_WPS : 0;
+}
+// Where in the segment an edge's cue is said, as a fraction of the reading (0 if not found).
+const strip = (x) => (x || '').replace(/[\u0591-\u05C7]/g, '').replace(/[^\u05D0-\u05EA ]/g, ' ').replace(/\s+/g, ' ').trim();
+export function cueFraction(text, cue) {
+  const T = strip(text), C = strip(cue).split(' ').slice(0, 3).join(' ');
+  if (!T || !C) return 0;
+  const i = T.indexOf(C);
+  return i < 0 ? 0 : i / T.length;
+}
+
 export function beatDuration(b) {
   const cue = b.cue || b.gloss || (b.text || '').slice(0, 60);
   return Math.max(3.5, Math.min(7, 2.8 + cue.length * 0.08));
@@ -192,8 +207,8 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
   let t = 1.0;
   const beats = [];
   const rulings = {}; // ruler -> voices its ruling moved in
-  for (const beat of scene.beats) {
-    if (!visible[beat.speaker]) continue;
+  const doBeat = (beat) => {
+    if (!visible[beat.speaker]) return;
     const to = (beat.to || []).filter((id) => visible[id]);
     const involved = [beat.speaker, ...to].filter((id) => !present.has(id));
     if (involved.length) {
@@ -244,7 +259,27 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
       }
     }
     t += D + (back ? 1.1 : 0.4);
+  };
+
+  // The act follows the text: every segment of the window is read in full, in order.
+  // A segment lasts as long as it takes to read it (READ_WPS words a second) or as long as
+  // its edges take, whichever is longer; each edge starts where its cue falls in the reading.
+  const segments = scene.segments || [];
+  const segTimes = [];
+  const bySeg = new Map(segments.map((sg) => [sg.id, []]));
+  const loose = [];
+  for (const b of scene.beats) (bySeg.get(b.segment) || loose).push(b);
+  for (const sg of segments) {
+    const t0 = t, read = readTime(sg.plain);
+    for (const b of bySeg.get(sg.id)) {
+      const at = cueFraction(sg.plain, b.cue);
+      t = Math.max(t, t0 + read * at);
+      doBeat(b);
+    }
+    t = Math.max(t, t0 + read);
+    segTimes.push({ id: sg.id, t0, t1: t, read });
   }
+  for (const b of loose) doBeat(b);
   // By default the act ends on the finished board: balls in place, every trace and line
   // kept, so the whole score can be read. Optionally (installation mode) the balls gather
   // at the rim and the rake renews the sand.
@@ -252,9 +287,9 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
   if (rake) {
     for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
     const rakeStart = t + 2.6, rakeEnd = rakeStart + 4;
-    timeline = { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };
+    timeline = { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks, segments: segTimes };
   } else {
-    timeline = { duration: t + 1.5, beats, tracks, rakeStart: Infinity, rakeEnd: Infinity, end: t, parks };
+    timeline = { duration: t + 1.5, beats, tracks, rakeStart: Infinity, rakeEnd: Infinity, end: t, parks, segments: segTimes };
   }
   const solid = scene.voices.filter((v) => visible[v.id] && v.kind !== 'text').map((v) => v.id);
   bakeCollisions(timeline, solid, radii, R);

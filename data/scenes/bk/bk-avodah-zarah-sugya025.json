@@ -1,19 +1,30 @@
 {
- "format": "sugya-choreography/scene@2",
+ "format": "sugya-choreography/scene@3",
  "id": "bk-avodah-zarah-sugya025",
  "title": "בת קול · עבודה זרה 10b",
- "source": {
-  "masechet": "avodah_zarah",
-  "sugya": "avodah_zarah.sugya025",
-  "segments": [
-   "10b.13",
-   "11a.1"
-  ],
-  "drivingQuestion": "What is the day of geinuseya, given that Romans do not crown a king's son?",
-  "outcome": "resolved",
-  "waxman": {
+ "masechet": "avodah_zarah",
+ "sugyaId": "avodah_zarah.sugya025",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "10b.13",
+  "to": "11a.1"
+ },
+ "links": {
+  "sugya": "https://www.girsology.com/sugya/avodah_zarah/sugya025",
+  "dafs": [
+   "https://www.girsology.com/avodah_zarah/10b",
+   "https://www.girsology.com/avodah_zarah/11a"
+  ]
+ },
+ "credit": "Girsology / Joshua Waxman (MIT License, see NOTICE in girsology_resources): mi va-mi interactions, segments, name identification. Used for academic research.",
+ "board": {
+  "radius_mm": 600
+ },
+ "waxman": {
+  "sugya": {
    "v": 1,
    "sugyaId": "avodah_zarah.sugya025",
+   "masechet": "avodah_zarah",
    "tractate": "Avodah Zarah",
    "division": "gemara",
    "startRef": "10a",
@@ -84,950 +95,963 @@
     "stated": 26,
     "anchored": 38
    },
-   "contract": "v3",
-   "extras": [
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_teaching_of",
-     "patient": "רב יוסף",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והתני רב יוסף",
-     "about": "Rome does not seat a king's son; has no script or language"
-    },
-    {
-     "agent": "stam:gemara",
-     "predicate": "transmit.cites_source",
-     "patient": "text:ברייתא",
-     "stance": "editorial",
-     "certainty": "explicit",
-     "cueHe": "והתניא",
-     "about": "baraitot listing gentile festivals"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.sent_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שדר ליה ״גרגירא״",
-     "about": "sends a rocket plant alluding to his daughter's promiscuity"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.sent_to",
-     "patient": "אנטונינוס",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שדר ליה ״כוסברתא״",
-     "about": "coriander (kill the daughter), then lettuce (have mercy)"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.sent_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שדר ליה ״כרתי״",
-     "about": "leeks: he would be cut off"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.sent_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "משדר ליה דהבא",
-     "about": "daily gift of gold hidden under wheat"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "אנטונינוס",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה רבי",
-     "about": "declines the gold"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.said_to",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר",
-     "about": "the gold is for Rabbi's descendants; also let no one be present when he visits"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.was_present_with",
-     "patient": "ר׳ חנינא בר חמא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אשכחיה לרבי חנינא בר חמא דהוה יתיב",
-     "about": "Antoninus found R' Hanina bar Hama sitting with Rabbi"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.rebuked",
-     "patient": "רבי",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "לא אמינא לך",
-     "about": "reproaches Rabbi for having a man present"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.said_to",
-     "patient": "ר׳ חנינא בר חמא",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: אימא ליה",
-     "about": "tells him to rouse the servant at the door"
-    },
-    {
-     "agent": "ר׳ חנינא בר חמא",
-     "predicate": "social.sent_to",
-     "patient": "אנטונינוס",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "ושדריה",
-     "about": "revives the slain servant and sends him"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "social.served",
-     "patient": "רבי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "הוה משמש לרבי",
-     "about": "Antoninus ministered to Rabbi daily"
-    },
-    {
-     "agent": "רבי",
-     "predicate": "social.said_to",
-     "patient": "אנטונינוס",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמר ליה: לאו אורח ארעא",
-     "about": "declines to step on the king"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "transmit.cites_source",
-     "patient": "text:עובדיה א:יח",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "והכתיב",
-     "about": "no remnant for Esau's house"
-    },
-    {
-     "agent": "אנטונינוס",
-     "predicate": "transmit.cites_source",
-     "patient": "text:יחזקאל לב:כט",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "והכתיב",
-     "about": "Edom's kings in the netherworld"
-    },
-    {
-     "agent": "unnamed:מטרוניתא",
-     "predicate": "social.said_to",
-     "patient": "קטיעה בר שלום",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרה ליה ההיא מטרוניתא",
-     "about": "woe to the ship that sails without paying the tax"
-    },
-    {
-     "agent": "קטיעה בר שלום",
-     "predicate": "social.interacts_with",
-     "patient": "ר׳ עקיבא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כל נכסאי לרבי עקיבא וחבריו",
-     "about": "bequeaths all his property to R' Akiva and colleagues"
-    },
-    {
-     "agent": "אדרכן",
-     "predicate": "social.served",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אדרכן שמשיה לרב",
-     "about": "Adrakan attended to Rav"
-    },
-    {
-     "agent": "אונקלוס בר קלונימוס",
-     "predicate": "transmit.cites_source",
-     "patient": "text:שמות יג:כא",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "דכתיב",
-     "about": "God goes before Israel with fire"
-    },
-    {
-     "agent": "אונקלוס בר קלונימוס",
-     "predicate": "transmit.cites_source",
-     "patient": "text:תהלים קכא:ח",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "שנאמר",
-     "about": "God guards Israel from outside"
-    }
-   ],
-   "parties": [
-    {
-     "id": "stam:gemara",
-     "type": "anonymous_voice"
-    },
-    {
-     "id": "רב יוסף",
-     "type": "sage"
-    },
-    {
-     "id": "רב יהודה",
-     "type": "sage"
-    },
-    {
-     "id": "text:עובדיה א:ב",
-     "type": "text"
-    },
-    {
-     "id": "text:ברייתא",
-     "type": "text"
-    },
-    {
-     "id": "אנטונינוס",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רבי",
-     "type": "sage"
-    },
-    {
-     "id": "text:קהלת י:כ",
-     "type": "text"
-    },
-    {
-     "id": "ר׳ חנינא בר חמא",
-     "type": "sage"
-    },
-    {
-     "id": "text:עובדיה א:יח",
-     "type": "text"
-    },
-    {
-     "id": "text:יחזקאל לב:כט",
-     "type": "text"
-    },
-    {
-     "id": "unnamed:קיסר",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:חשיבי דמלכותא",
-     "type": "group"
-    },
-    {
-     "id": "קטיעה בר שלום",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "text:זכריה ב:י",
-     "type": "text"
-    },
-    {
-     "id": "unnamed:מטרוניתא",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "ר׳ עקיבא",
-     "type": "sage"
-    },
-    {
-     "id": "text:שמות כט:כח",
-     "type": "text"
-    },
-    {
-     "id": "unnamed:בת קול",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "אדרכן",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "רב",
-     "type": "sage"
-    },
-    {
-     "id": "אונקלוס בר קלונימוס",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "unnamed:גונדא דרומאי",
-     "type": "group"
-    },
-    {
-     "id": "text:שמות יג:כא",
-     "type": "text"
-    },
-    {
-     "id": "text:תהלים קכא:ח",
-     "type": "text"
-    },
-    {
-     "id": "text:בראשית כה:כג",
-     "type": "text"
-    },
-    {
-     "id": "unnamed:מר",
-     "type": "unnamed_person"
-    },
-    {
-     "id": "stam:yeshiva",
-     "type": "anonymous_voice"
-    }
-   ],
-   "segments": [
-    {
-     "id": "avodah_zarah.10b.13",
-     "daf": "10b",
-     "sentenceId": 12,
-     "he": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
-     "en": "«Ketia, son of Shalom, said to them:» It is unwise to do so, for two reasons. «One» is «that you cannot» destroy «all of them, as it is written: “For I have spread you abroad as the four winds of the heaven,» says the Lord” (Zechariah 2:10). He clarified: «What is it saying? Shall we say that» the verse means that God has «scattered them to the four winds» of the world? If so, «this» phrase: «“As the four winds,”» is inaccurate, since «it should have» said: «To the four winds. Rather,» this is what the verse is saying: «Just as the world cannot» exist «without winds, so too, the world cannot» exist «without the Jewish people,» and they will never be destroyed. «And furthermore,» if you attempt to carry out the destruction of the Jews, «they will call you the severed kingdom,» as the Roman Empire would be devoid of Jews, but Jews would exist in other locations."
-    },
-    {
-     "id": "avodah_zarah.10b.14",
-     "daf": "10b",
-     "sentenceId": 13,
-     "he": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
-     "en": "The emperor «said to» Ketia: «You have spoken well» and your statement is correct; «but they throw anyone who defeats the king» in argument «into a house full of ashes [lekamonya ḥalila],» where he would die. «When they were seizing» Ketia «and going» to take him to his death, «a certain matron [matronita] said to him: Woe to the ship that goes without» paying the «tax.» Ketia «bent down over his foreskin, severed it,» and «said: I gave my tax; I» will «pass and enter. When they threw him» into the house of ashes, «he said: All of my property» is given «to Rabbi Akiva and his colleagues.» How was this inheritance to be divided? The Gemara relates: «Rabbi Akiva went out and taught» that the verse: «“And it shall be for Aaron and his sons”» (Exodus 29:28), means «half to Aaron and half to his sons.» Here too, as Rabbi Akiva is mentioned separately, he should receive half, while his colleagues receive the other half."
-    },
-    {
-     "id": "avodah_zarah.10b.15",
-     "daf": "10b",
-     "sentenceId": 14,
-     "he": "יָצְתָה בַּת קוֹל וְאָמְרָה: קְטִיעָה בַּר שָׁלוֹם מְזֻומָּן לְחַיֵּי הָעוֹלָם הַבָּא. בָּכָה רַבִּי וְאָמַר: יֵשׁ קוֹנֶה עוֹלָמוֹ בְּשָׁעָה אַחַת, וְיֵשׁ קוֹנֶה עוֹלָמוֹ בְּכַמָּה שָׁנִים.",
-     "en": "The Gemara returns to the story of Ketia. «A Divine Voice emerged and said: Ketia, son of Shalom, is destined for life in the World-to-Come.» When «Rabbi» Yehuda HaNasi heard this, «he wept, saying: There is» one who «acquires his» share in the «World»-to-Come «in one moment, and there is» one who «acquires his» share in the «World»-to-Come only «after many years» of toil."
-    },
-    {
-     "id": "avodah_zarah.10b.16",
-     "daf": "10b",
-     "sentenceId": 15,
-     "he": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
-     "en": "The Gemara relates: «Antoninus would attend to Rabbi» Yehuda HaNasi, and similarly the Persian king «Adrakan would attend to Rav. When Antoninus died, Rabbi» Yehuda HaNasi «said: The bundle is separated. When Adrakan died, Rav» likewise «said:»"
-    },
-    {
-     "id": "avodah_zarah.11a.1",
-     "daf": "11a",
-     "sentenceId": 0,
-     "he": "נִתְפָּרְדָה חֲבִילָה.",
-     "en": "«The bundle is separated.»"
-    }
-   ],
-   "moves": [
-    {
-     "ord": 28,
-     "i": 29,
-     "role": "probe.attack.rejection",
-     "actor": "קטיעה בר שלום",
-     "cueHe": "״לארבע רוחות״ מבעי ליה",
-     "off": 268,
-     "segmentId": "avodah_zarah.10b.13",
-     "daf": "10b",
-     "sentenceId": 12,
-     "summary": "Then it should say 'to' the four winds",
-     "parent": null,
-     "depth": 0,
-     "stated": true,
-     "certainty": "explicit",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 29,
-     "i": 30,
-     "role": "respond.answer",
-     "actor": "קטיעה בר שלום",
-     "cueHe": "אלא, כשם שאי אפשר לעולם בלא רוחות",
-     "off": 305,
-     "segmentId": "avodah_zarah.10b.13",
-     "daf": "10b",
-     "sentenceId": 12,
-     "summary": "The world cannot exist without Israel",
-     "parent": 28,
-     "depth": 1,
-     "stated": true,
-     "certainty": "strong",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 30,
-     "i": 28,
-     "role": "assert.suggestion",
-     "actor": "קטיעה בר שלום",
-     "cueHe": "אילימא",
-     "off": -1,
-     "segmentId": "avodah_zarah.10b.13",
-     "daf": "10b",
-     "sentenceId": 12,
-     "summary": "Suggested reading: scattered to the four winds",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 31,
-     "i": 31,
-     "role": "assert.exposition",
-     "actor": "ר׳ עקיבא",
-     "cueHe": "יצא רבי עקיבא ודרש",
-     "off": 396,
-     "segmentId": "avodah_zarah.10b.14",
-     "daf": "10b",
-     "sentenceId": 13,
-     "summary": "Half to Aaron and half to his sons: half to R' Akiva, half to colleagues",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "interpret.interprets_verse",
-     "target": "text:שמות כט:כח",
-     "stance": "reported",
-     "about": "'to Aaron and his sons' = half and half",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 32,
-     "i": 32,
-     "role": "assert.narrative",
-     "actor": "stam:gemara",
-     "cueHe": "יצתה בת קול ואמרה",
-     "off": 0,
-     "segmentId": "avodah_zarah.10b.15",
-     "daf": "10b",
-     "sentenceId": 14,
-     "summary": "Ketia destined for the World-to-Come; Rabbi weeps",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "social.praised",
-     "target": "קטיעה בר שלום",
-     "stance": "reported",
-     "about": "declared destined for the World-to-Come",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    },
-    {
-     "ord": 33,
-     "i": 33,
-     "role": "assert.narrative",
-     "actor": "stam:gemara",
-     "cueHe": "אנטונינוס שמשיה לרבי",
-     "off": 0,
-     "segmentId": "avodah_zarah.10b.16",
-     "daf": "10b",
-     "sentenceId": 15,
-     "summary": "Antoninus served Rabbi, Adrakan served Rav; 'the bundle is separated'",
-     "parent": null,
-     "depth": 0,
-     "stated": false,
-     "certainty": "",
-     "outOfUnit": null,
-     "answersStanding": false,
-     "open": false,
-     "predicate": "",
-     "target": "",
-     "stance": "",
-     "about": "",
-     "branch": null,
-     "actorVariant": null,
-     "respondsToProvenance": null
-    }
-   ],
-   "outsideWindow": {
-    "edges": 50,
-    "segments": 24
-   }
+   "contract": "v3"
   },
-  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-  "url": "https://www.girsology.com/avodah_zarah/10b"
- },
- "board": {
-  "radius_mm": 600
+  "segments": [
+   {
+    "id": "avodah_zarah.10b.13",
+    "daf": "10b",
+    "sentenceId": 12,
+    "he": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
+    "en": "«Ketia, son of Shalom, said to them:» It is unwise to do so, for two reasons. «One» is «that you cannot» destroy «all of them, as it is written: “For I have spread you abroad as the four winds of the heaven,» says the Lord” (Zechariah 2:10). He clarified: «What is it saying? Shall we say that» the verse means that God has «scattered them to the four winds» of the world? If so, «this» phrase: «“As the four winds,”» is inaccurate, since «it should have» said: «To the four winds. Rather,» this is what the verse is saying: «Just as the world cannot» exist «without winds, so too, the world cannot» exist «without the Jewish people,» and they will never be destroyed. «And furthermore,» if you attempt to carry out the destruction of the Jews, «they will call you the severed kingdom,» as the Roman Empire would be devoid of Jews, but Jews would exist in other locations."
+   },
+   {
+    "id": "avodah_zarah.10b.14",
+    "daf": "10b",
+    "sentenceId": 13,
+    "he": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
+    "en": "The emperor «said to» Ketia: «You have spoken well» and your statement is correct; «but they throw anyone who defeats the king» in argument «into a house full of ashes [lekamonya ḥalila],» where he would die. «When they were seizing» Ketia «and going» to take him to his death, «a certain matron [matronita] said to him: Woe to the ship that goes without» paying the «tax.» Ketia «bent down over his foreskin, severed it,» and «said: I gave my tax; I» will «pass and enter. When they threw him» into the house of ashes, «he said: All of my property» is given «to Rabbi Akiva and his colleagues.» How was this inheritance to be divided? The Gemara relates: «Rabbi Akiva went out and taught» that the verse: «“And it shall be for Aaron and his sons”» (Exodus 29:28), means «half to Aaron and half to his sons.» Here too, as Rabbi Akiva is mentioned separately, he should receive half, while his colleagues receive the other half."
+   },
+   {
+    "id": "avodah_zarah.10b.15",
+    "daf": "10b",
+    "sentenceId": 14,
+    "he": "יָצְתָה בַּת קוֹל וְאָמְרָה: קְטִיעָה בַּר שָׁלוֹם מְזֻומָּן לְחַיֵּי הָעוֹלָם הַבָּא. בָּכָה רַבִּי וְאָמַר: יֵשׁ קוֹנֶה עוֹלָמוֹ בְּשָׁעָה אַחַת, וְיֵשׁ קוֹנֶה עוֹלָמוֹ בְּכַמָּה שָׁנִים.",
+    "en": "The Gemara returns to the story of Ketia. «A Divine Voice emerged and said: Ketia, son of Shalom, is destined for life in the World-to-Come.» When «Rabbi» Yehuda HaNasi heard this, «he wept, saying: There is» one who «acquires his» share in the «World»-to-Come «in one moment, and there is» one who «acquires his» share in the «World»-to-Come only «after many years» of toil."
+   },
+   {
+    "id": "avodah_zarah.10b.16",
+    "daf": "10b",
+    "sentenceId": 15,
+    "he": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
+    "en": "The Gemara relates: «Antoninus would attend to Rabbi» Yehuda HaNasi, and similarly the Persian king «Adrakan would attend to Rav. When Antoninus died, Rabbi» Yehuda HaNasi «said: The bundle is separated. When Adrakan died, Rav» likewise «said:»"
+   },
+   {
+    "id": "avodah_zarah.11a.1",
+    "daf": "11a",
+    "sentenceId": 0,
+    "he": "נִתְפָּרְדָה חֲבִילָה.",
+    "en": "«The bundle is separated.»"
+   }
+  ],
+  "edges": [
+   {
+    "index": 29,
+    "agent": "אנטונינוס",
+    "predicate": "social.served",
+    "patient": "רבי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "הוה משמש לרבי",
+    "about": "Antoninus ministered to Rabbi daily",
+    "segmentIds": [
+     "avodah_zarah.10b.7",
+     "avodah_zarah.10b.16"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 41,
+    "agent": "קטיעה בר שלום",
+    "predicate": "challenge.raises_difficulty_against",
+    "patient": "unnamed:קיסר",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "אמר להו קטיעה בר שלום",
+    "about": "the Jews cannot be wholly destroyed, and Rome would be called a severed kingdom",
+    "segmentIds": [
+     "avodah_zarah.10b.13"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2557",
+     null
+    ]
+   },
+   {
+    "index": 42,
+    "agent": "קטיעה בר שלום",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:זכריה ב:י",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "מאי קאמר? אילימא",
+    "about": "'as the four winds': the world cannot exist without Israel",
+    "segmentIds": [
+     "avodah_zarah.10b.13"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2557",
+     null
+    ]
+   },
+   {
+    "index": 43,
+    "agent": "unnamed:קיסר",
+    "predicate": "respond.concedes_to",
+    "patient": "קטיעה בר שלום",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "מימר שפיר קאמרת",
+    "about": "concedes the argument yet condemns him",
+    "segmentIds": [
+     "avodah_zarah.10b.14"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2557"
+    ]
+   },
+   {
+    "index": 44,
+    "agent": "unnamed:מטרוניתא",
+    "predicate": "social.said_to",
+    "patient": "קטיעה בר שלום",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרה ליה ההיא מטרוניתא",
+    "about": "woe to the ship that sails without paying the tax",
+    "segmentIds": [
+     "avodah_zarah.10b.14"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2557"
+    ]
+   },
+   {
+    "index": 45,
+    "agent": "קטיעה בר שלום",
+    "predicate": "social.interacts_with",
+    "patient": "ר׳ עקיבא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כל נכסאי לרבי עקיבא וחבריו",
+    "about": "bequeaths all his property to R' Akiva and colleagues",
+    "segmentIds": [
+     "avodah_zarah.10b.14"
+    ],
+    "proposedPredicate": "social.bequeaths_to — «כל נכסאי ל…» — transfers his estate to another party by testament; sent_to is a message and served is attendance",
+    "endpoints": [
+     "2557",
+     "2465"
+    ]
+   },
+   {
+    "index": 46,
+    "agent": "ר׳ עקיבא",
+    "predicate": "interpret.interprets_verse",
+    "patient": "text:שמות כט:כח",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "יצא רבי עקיבא ודרש",
+    "about": "'to Aaron and his sons' = half and half",
+    "segmentIds": [
+     "avodah_zarah.10b.14"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     "2465",
+     null
+    ]
+   },
+   {
+    "index": 47,
+    "agent": "unnamed:בת קול",
+    "predicate": "social.praised",
+    "patient": "קטיעה בר שלום",
+    "stance": "reported",
+    "certainty": "strong",
+    "cueHe": "יצתה בת קול ואמרה",
+    "about": "declared destined for the World-to-Come",
+    "segmentIds": [
+     "avodah_zarah.10b.15"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2557"
+    ]
+   },
+   {
+    "index": 48,
+    "agent": "אדרכן",
+    "predicate": "social.served",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אדרכן שמשיה לרב",
+    "about": "Adrakan attended to Rav",
+    "segmentIds": [
+     "avodah_zarah.10b.16"
+    ],
+    "proposedPredicate": "",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   }
+  ],
+  "extras": [
+   {
+    "index": 59,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_teaching_of",
+    "patient": "רב יוסף",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והתני רב יוסף",
+    "about": "Rome does not seat a king's son; has no script or language",
+    "endpoints": [
+     null,
+     "1764"
+    ]
+   },
+   {
+    "index": 60,
+    "agent": "stam:gemara",
+    "predicate": "transmit.cites_source",
+    "patient": "text:ברייתא",
+    "stance": "editorial",
+    "certainty": "explicit",
+    "cueHe": "והתניא",
+    "about": "baraitot listing gentile festivals",
+    "endpoints": [
+     null,
+     null
+    ]
+   },
+   {
+    "index": 61,
+    "agent": "אנטונינוס",
+    "predicate": "social.sent_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שדר ליה ״גרגירא״",
+    "about": "sends a rocket plant alluding to his daughter's promiscuity",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 62,
+    "agent": "רבי",
+    "predicate": "social.sent_to",
+    "patient": "אנטונינוס",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שדר ליה ״כוסברתא״",
+    "about": "coriander (kill the daughter), then lettuce (have mercy)",
+    "endpoints": [
+     "1508",
+     "520"
+    ]
+   },
+   {
+    "index": 63,
+    "agent": "אנטונינוס",
+    "predicate": "social.sent_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שדר ליה ״כרתי״",
+    "about": "leeks: he would be cut off",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 64,
+    "agent": "אנטונינוס",
+    "predicate": "social.sent_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "משדר ליה דהבא",
+    "about": "daily gift of gold hidden under wheat",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 65,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "אנטונינוס",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה רבי",
+    "about": "declines the gold",
+    "endpoints": [
+     "1508",
+     "520"
+    ]
+   },
+   {
+    "index": 66,
+    "agent": "אנטונינוס",
+    "predicate": "social.said_to",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר",
+    "about": "the gold is for Rabbi's descendants; also let no one be present when he visits",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 67,
+    "agent": "אנטונינוס",
+    "predicate": "social.was_present_with",
+    "patient": "ר׳ חנינא בר חמא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אשכחיה לרבי חנינא בר חמא דהוה יתיב",
+    "about": "Antoninus found R' Hanina bar Hama sitting with Rabbi",
+    "endpoints": [
+     "520",
+     "1212"
+    ]
+   },
+   {
+    "index": 68,
+    "agent": "אנטונינוס",
+    "predicate": "social.rebuked",
+    "patient": "רבי",
+    "stance": "direct_address",
+    "certainty": "strong",
+    "cueHe": "לא אמינא לך",
+    "about": "reproaches Rabbi for having a man present",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 69,
+    "agent": "אנטונינוס",
+    "predicate": "social.said_to",
+    "patient": "ר׳ חנינא בר חמא",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: אימא ליה",
+    "about": "tells him to rouse the servant at the door",
+    "endpoints": [
+     "520",
+     "1212"
+    ]
+   },
+   {
+    "index": 70,
+    "agent": "ר׳ חנינא בר חמא",
+    "predicate": "social.sent_to",
+    "patient": "אנטונינוס",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "ושדריה",
+    "about": "revives the slain servant and sends him",
+    "endpoints": [
+     "1212",
+     "520"
+    ]
+   },
+   {
+    "index": 71,
+    "agent": "אנטונינוס",
+    "predicate": "social.served",
+    "patient": "רבי",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "הוה משמש לרבי",
+    "about": "Antoninus ministered to Rabbi daily",
+    "endpoints": [
+     "520",
+     "1508"
+    ]
+   },
+   {
+    "index": 72,
+    "agent": "רבי",
+    "predicate": "social.said_to",
+    "patient": "אנטונינוס",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמר ליה: לאו אורח ארעא",
+    "about": "declines to step on the king",
+    "endpoints": [
+     "1508",
+     "520"
+    ]
+   },
+   {
+    "index": 73,
+    "agent": "אנטונינוס",
+    "predicate": "transmit.cites_source",
+    "patient": "text:עובדיה א:יח",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "והכתיב",
+    "about": "no remnant for Esau's house",
+    "endpoints": [
+     "520",
+     null
+    ]
+   },
+   {
+    "index": 74,
+    "agent": "אנטונינוס",
+    "predicate": "transmit.cites_source",
+    "patient": "text:יחזקאל לב:כט",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "והכתיב",
+    "about": "Edom's kings in the netherworld",
+    "endpoints": [
+     "520",
+     null
+    ]
+   },
+   {
+    "index": 75,
+    "agent": "unnamed:מטרוניתא",
+    "predicate": "social.said_to",
+    "patient": "קטיעה בר שלום",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "אמרה ליה ההיא מטרוניתא",
+    "about": "woe to the ship that sails without paying the tax",
+    "endpoints": [
+     null,
+     "2557"
+    ]
+   },
+   {
+    "index": 76,
+    "agent": "קטיעה בר שלום",
+    "predicate": "social.interacts_with",
+    "patient": "ר׳ עקיבא",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "כל נכסאי לרבי עקיבא וחבריו",
+    "about": "bequeaths all his property to R' Akiva and colleagues",
+    "endpoints": [
+     "2557",
+     "2465"
+    ]
+   },
+   {
+    "index": 77,
+    "agent": "אדרכן",
+    "predicate": "social.served",
+    "patient": "רב",
+    "stance": "reported",
+    "certainty": "explicit",
+    "cueHe": "אדרכן שמשיה לרב",
+    "about": "Adrakan attended to Rav",
+    "endpoints": [
+     null,
+     "2578"
+    ]
+   },
+   {
+    "index": 78,
+    "agent": "אונקלוס בר קלונימוס",
+    "predicate": "transmit.cites_source",
+    "patient": "text:שמות יג:כא",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "דכתיב",
+    "about": "God goes before Israel with fire",
+    "endpoints": [
+     "2472",
+     null
+    ]
+   },
+   {
+    "index": 79,
+    "agent": "אונקלוס בר קלונימוס",
+    "predicate": "transmit.cites_source",
+    "patient": "text:תהלים קכא:ח",
+    "stance": "direct_address",
+    "certainty": "explicit",
+    "cueHe": "שנאמר",
+    "about": "God guards Israel from outside",
+    "endpoints": [
+     "2472",
+     null
+    ]
+   }
+  ],
+  "moves": [
+   {
+    "ord": 28,
+    "i": 29,
+    "role": "probe.attack.rejection",
+    "actor": "קטיעה בר שלום",
+    "cueHe": "״לארבע רוחות״ מבעי ליה",
+    "off": 268,
+    "segmentId": "avodah_zarah.10b.13",
+    "daf": "10b",
+    "sentenceId": 12,
+    "summary": "Then it should say 'to' the four winds",
+    "parent": null,
+    "depth": 0,
+    "stated": true,
+    "certainty": "explicit",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 29,
+    "i": 30,
+    "role": "respond.answer",
+    "actor": "קטיעה בר שלום",
+    "cueHe": "אלא, כשם שאי אפשר לעולם בלא רוחות",
+    "off": 305,
+    "segmentId": "avodah_zarah.10b.13",
+    "daf": "10b",
+    "sentenceId": 12,
+    "summary": "The world cannot exist without Israel",
+    "parent": 28,
+    "depth": 1,
+    "stated": true,
+    "certainty": "strong",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 30,
+    "i": 28,
+    "role": "assert.suggestion",
+    "actor": "קטיעה בר שלום",
+    "cueHe": "אילימא",
+    "off": -1,
+    "segmentId": "avodah_zarah.10b.13",
+    "daf": "10b",
+    "sentenceId": 12,
+    "summary": "Suggested reading: scattered to the four winds",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 31,
+    "i": 31,
+    "role": "assert.exposition",
+    "actor": "ר׳ עקיבא",
+    "cueHe": "יצא רבי עקיבא ודרש",
+    "off": 396,
+    "segmentId": "avodah_zarah.10b.14",
+    "daf": "10b",
+    "sentenceId": 13,
+    "summary": "Half to Aaron and half to his sons: half to R' Akiva, half to colleagues",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "interpret.interprets_verse",
+    "target": "text:שמות כט:כח",
+    "stance": "reported",
+    "about": "'to Aaron and his sons' = half and half",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 32,
+    "i": 32,
+    "role": "assert.narrative",
+    "actor": "stam:gemara",
+    "cueHe": "יצתה בת קול ואמרה",
+    "off": 0,
+    "segmentId": "avodah_zarah.10b.15",
+    "daf": "10b",
+    "sentenceId": 14,
+    "summary": "Ketia destined for the World-to-Come; Rabbi weeps",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "social.praised",
+    "target": "קטיעה בר שלום",
+    "stance": "reported",
+    "about": "declared destined for the World-to-Come",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   },
+   {
+    "ord": 33,
+    "i": 33,
+    "role": "assert.narrative",
+    "actor": "stam:gemara",
+    "cueHe": "אנטונינוס שמשיה לרבי",
+    "off": 0,
+    "segmentId": "avodah_zarah.10b.16",
+    "daf": "10b",
+    "sentenceId": 15,
+    "summary": "Antoninus served Rabbi, Adrakan served Rav; 'the bundle is separated'",
+    "parent": null,
+    "depth": 0,
+    "stated": false,
+    "certainty": "",
+    "outOfUnit": null,
+    "answersStanding": false,
+    "open": false,
+    "predicate": "",
+    "target": "",
+    "stance": "",
+    "about": "",
+    "branch": null,
+    "actorVariant": null,
+    "respondsToProvenance": null
+   }
+  ],
+  "parties": [
+   {
+    "id": "stam:gemara",
+    "type": "anonymous_voice"
+   },
+   {
+    "id": "רב יוסף",
+    "type": "sage"
+   },
+   {
+    "id": "רב יהודה",
+    "type": "sage"
+   },
+   {
+    "id": "text:עובדיה א:ב",
+    "type": "text"
+   },
+   {
+    "id": "text:ברייתא",
+    "type": "text"
+   },
+   {
+    "id": "אנטונינוס",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רבי",
+    "type": "sage"
+   },
+   {
+    "id": "text:קהלת י:כ",
+    "type": "text"
+   },
+   {
+    "id": "ר׳ חנינא בר חמא",
+    "type": "sage"
+   },
+   {
+    "id": "text:עובדיה א:יח",
+    "type": "text"
+   },
+   {
+    "id": "text:יחזקאל לב:כט",
+    "type": "text"
+   },
+   {
+    "id": "unnamed:קיסר",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:חשיבי דמלכותא",
+    "type": "group"
+   },
+   {
+    "id": "קטיעה בר שלום",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "text:זכריה ב:י",
+    "type": "text"
+   },
+   {
+    "id": "unnamed:מטרוניתא",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "ר׳ עקיבא",
+    "type": "sage"
+   },
+   {
+    "id": "text:שמות כט:כח",
+    "type": "text"
+   },
+   {
+    "id": "unnamed:בת קול",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "אדרכן",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "רב",
+    "type": "sage"
+   },
+   {
+    "id": "אונקלוס בר קלונימוס",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "unnamed:גונדא דרומאי",
+    "type": "group"
+   },
+   {
+    "id": "text:שמות יג:כא",
+    "type": "text"
+   },
+   {
+    "id": "text:תהלים קכא:ח",
+    "type": "text"
+   },
+   {
+    "id": "text:בראשית כה:כג",
+    "type": "text"
+   },
+   {
+    "id": "unnamed:מר",
+    "type": "unnamed_person"
+   },
+   {
+    "id": "stam:yeshiva",
+    "type": "anonymous_voice"
+   }
+  ],
+  "outsideWindow": {
+   "edges": 50,
+   "segments": 24
+  }
  },
  "voices": [
   {
-   "id": "a2465",
-   "name_he": "רבי עקיבא",
-   "kind": "sage",
-   "era": "tanna",
-   "match": "prefix:רבי עקיבא בן יוסף",
-   "decisions": [
-    "D2"
+   "id": "a1508",
+   "label": "רבי",
+   "labels": [
+    "רבי"
    ],
-   "authorityId": 2465,
-   "name_en": "Rabbi Akiva I",
-   "generation": 4,
-   "party": "ר׳ עקיבא",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רבי",
+   "authorityId": "1508",
+   "marker": {
+    "nameHe": "רבי יהודה הנשיא",
+    "fullName": "Rabbi Yehuda HaNasi",
+    "sageType": "tanna",
+    "title": "Rabbi Yehuda HaNasi, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": []
+  },
+  {
+   "id": "a2465",
+   "label": "ר׳ עקיבא",
+   "labels": [
+    "ר׳ עקיבא"
+   ],
+   "type": "sage",
+   "name": "ר׳ עקיבא",
+   "authorityId": "2465",
+   "marker": {
+    "nameHe": "רבי עקיבא בן יוסף",
+    "fullName": "Rabbi Akiva I",
+    "sageType": "tanna",
+    "title": "Rabbi Akiva I, fourth-generation Tanna",
+    "generation": 4
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a2557",
-   "name_he": "קטיעה בר שלום",
-   "kind": "sage",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "קטיעה בר שלום",
+   "labels": [
+    "קטיעה בר שלום"
    ],
-   "authorityId": 2557,
-   "name_en": "Ketia bar Shalom",
-   "generation": 4,
-   "party": "קטיעה בר שלום",
-   "partyType": "unnamed_person"
+   "type": "unnamed_person",
+   "name": "קטיעה בר שלום",
+   "authorityId": "2557",
+   "marker": {
+    "nameHe": "קטיעה בר שלום",
+    "fullName": "Ketia bar Shalom",
+    "sageType": "tanna",
+    "title": "Ketia bar Shalom, fourth-generation Tanna",
+    "generation": 4
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a2578",
-   "name_he": "רב",
-   "kind": "sage",
-   "era": "amora",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "רב",
+   "labels": [
+    "רב"
    ],
-   "authorityId": 2578,
-   "name_en": "of Rav",
-   "generation": 1,
-   "party": "רב",
-   "partyType": "sage"
+   "type": "sage",
+   "name": "רב",
+   "authorityId": "2578",
+   "marker": {
+    "nameHe": "רב",
+    "fullName": "of Rav",
+    "sageType": "amora",
+    "title": "of Rav, first-generation Amora",
+    "generation": 1
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
    "id": "a520",
-   "name_he": "אנטונינוס",
-   "kind": "sage",
-   "era": "tanna",
-   "match": "exact",
-   "decisions": [
-    "D2"
+   "label": "אנטונינוס",
+   "labels": [
+    "אנטונינוס"
    ],
-   "authorityId": 520,
-   "name_en": "Antoninos",
-   "generation": 6,
-   "party": "אנטונינוס",
-   "partyType": "unnamed_person"
+   "type": "unnamed_person",
+   "name": "אנטונינוס",
+   "authorityId": "520",
+   "marker": {
+    "nameHe": "אנטונינוס",
+    "fullName": "Antoninos",
+    "sageType": "tanna",
+    "title": "Antoninos, sixth-generation Tanna",
+    "generation": 6
+   },
+   "markerFrom": "sugya",
+   "hyman": []
   },
   {
-   "id": "p_אדרכן",
-   "name_he": "אדרכן",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:זכריה ב:י",
+   "label": "text:זכריה ב:י",
+   "labels": [
+    "text:זכריה ב:י"
    ],
-   "party": "אדרכן",
-   "partyType": "unnamed_person"
+   "type": "text",
+   "name": "זכריה ב:י",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "p_רבי",
-   "name_he": "רבי",
-   "kind": "sage",
-   "era": "other",
-   "match": "none",
-   "decisions": [
-    "D2"
+   "id": "text:שמות כט:כח",
+   "label": "text:שמות כט:כח",
+   "labels": [
+    "text:שמות כט:כח"
    ],
-   "party": "רבי",
-   "partyType": "sage"
+   "type": "text",
+   "name": "שמות כט:כח",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "t_זכריה_ב_י",
-   "name_he": "זכריה ב:י",
-   "era": "text",
-   "kind": "text",
-   "party": "text:זכריה ב:י",
-   "partyType": "text"
-  },
-  {
-   "id": "t_שמות_כט_כח",
-   "name_he": "שמות כט:כח",
-   "era": "text",
-   "kind": "text",
-   "party": "text:שמות כט:כח",
-   "partyType": "text"
-  },
-  {
-   "id": "u_בת_קול",
-   "name_he": "בת קול",
-   "era": "other",
-   "kind": "heavenly",
-   "decisions": [
-    "D4"
+   "id": "unnamed:בת קול",
+   "label": "unnamed:בת קול",
+   "labels": [
+    "unnamed:בת קול"
    ],
-   "party": "unnamed:בת קול",
-   "partyType": "unnamed_person"
+   "type": "unnamed_person",
+   "name": "בת קול",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_מטרוניתא",
-   "name_he": "מטרוניתא",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:מטרוניתא",
-   "partyType": "unnamed_person"
+   "id": "unnamed:מטרוניתא",
+   "label": "unnamed:מטרוניתא",
+   "labels": [
+    "unnamed:מטרוניתא"
+   ],
+   "type": "unnamed_person",
+   "name": "מטרוניתא",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   },
   {
-   "id": "u_קיסר",
-   "name_he": "קיסר",
-   "era": "other",
-   "kind": "unnamed",
-   "party": "unnamed:קיסר",
-   "partyType": "unnamed_person"
+   "id": "unnamed:קיסר",
+   "label": "unnamed:קיסר",
+   "labels": [
+    "unnamed:קיסר"
+   ],
+   "type": "unnamed_person",
+   "name": "קיסר",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
+  },
+  {
+   "id": "אדרכן",
+   "label": "אדרכן",
+   "labels": [
+    "אדרכן"
+   ],
+   "type": "unnamed_person",
+   "name": "אדרכן",
+   "authorityId": null,
+   "marker": null,
+   "markerFrom": null,
+   "hyman": []
   }
  ],
- "beats": [
-  {
-   "id": "e29",
-   "segment": "avodah_zarah.10b.16",
-   "role": "social.served",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a520",
-   "to": [
-    "p_רבי"
-   ],
-   "cue": "הוה משמש לרבי",
-   "about": "Antoninus ministered to Rabbi daily",
-   "text": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 29,
-    "edge": {
-     "agent": "אנטונינוס",
-     "predicate": "social.served",
-     "patient": "רבי",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "הוה משמש לרבי",
-     "about": "Antoninus ministered to Rabbi daily",
-     "segmentIds": [
-      "avodah_zarah.10b.7",
-      "avodah_zarah.10b.16"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e41",
-   "segment": "avodah_zarah.10b.13",
-   "role": "challenge.raises_difficulty_against",
-   "stance": "direct_address",
-   "certainty": "strong",
-   "moveRole": "probe.attack.rejection",
-   "speaker": "a2557",
-   "to": [
-    "u_קיסר"
-   ],
-   "cue": "אמר להו קטיעה בר שלום",
-   "about": "the Jews cannot be wholly destroyed, and Rome would be called a severed kingdom",
-   "text": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 41,
-    "edge": {
-     "agent": "קטיעה בר שלום",
-     "predicate": "challenge.raises_difficulty_against",
-     "patient": "unnamed:קיסר",
-     "stance": "direct_address",
-     "certainty": "strong",
-     "cueHe": "אמר להו קטיעה בר שלום",
-     "about": "the Jews cannot be wholly destroyed, and Rome would be called a severed kingdom",
-     "segmentIds": [
-      "avodah_zarah.10b.13"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e42",
-   "segment": "avodah_zarah.10b.13",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": "probe.attack.rejection",
-   "speaker": "a2557",
-   "to": [
-    "t_זכריה_ב_י"
-   ],
-   "cue": "מאי קאמר? אילימא",
-   "about": "'as the four winds': the world cannot exist without Israel",
-   "text": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 42,
-    "edge": {
-     "agent": "קטיעה בר שלום",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:זכריה ב:י",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "מאי קאמר? אילימא",
-     "about": "'as the four winds': the world cannot exist without Israel",
-     "segmentIds": [
-      "avodah_zarah.10b.13"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e43",
-   "segment": "avodah_zarah.10b.14",
-   "role": "respond.concedes_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_קיסר",
-   "to": [
-    "a2557"
-   ],
-   "cue": "מימר שפיר קאמרת",
-   "about": "concedes the argument yet condemns him",
-   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 43,
-    "edge": {
-     "agent": "unnamed:קיסר",
-     "predicate": "respond.concedes_to",
-     "patient": "קטיעה בר שלום",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "מימר שפיר קאמרת",
-     "about": "concedes the argument yet condemns him",
-     "segmentIds": [
-      "avodah_zarah.10b.14"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e44",
-   "segment": "avodah_zarah.10b.14",
-   "role": "social.said_to",
-   "stance": "direct_address",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "u_מטרוניתא",
-   "to": [
-    "a2557"
-   ],
-   "cue": "אמרה ליה ההיא מטרוניתא",
-   "about": "woe to the ship that sails without paying the tax",
-   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 44,
-    "edge": {
-     "agent": "unnamed:מטרוניתא",
-     "predicate": "social.said_to",
-     "patient": "קטיעה בר שלום",
-     "stance": "direct_address",
-     "certainty": "explicit",
-     "cueHe": "אמרה ליה ההיא מטרוניתא",
-     "about": "woe to the ship that sails without paying the tax",
-     "segmentIds": [
-      "avodah_zarah.10b.14"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e45",
-   "segment": "avodah_zarah.10b.14",
-   "role": "social.interacts_with",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "a2557",
-   "to": [
-    "a2465"
-   ],
-   "cue": "כל נכסאי לרבי עקיבא וחבריו",
-   "about": "bequeaths all his property to R' Akiva and colleagues",
-   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
-   "coding": "girsology",
-   "proposed": "social.bequeaths_to — «כל נכסאי ל…» — transfers his estate to another party by testament; sent_to is a message and served is attendance",
-   "source": {
-    "edgeIndex": 45,
-    "edge": {
-     "agent": "קטיעה בר שלום",
-     "predicate": "social.interacts_with",
-     "patient": "ר׳ עקיבא",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "כל נכסאי לרבי עקיבא וחבריו",
-     "about": "bequeaths all his property to R' Akiva and colleagues",
-     "segmentIds": [
-      "avodah_zarah.10b.14"
-     ],
-     "proposedPredicate": "social.bequeaths_to — «כל נכסאי ל…» — transfers his estate to another party by testament; sent_to is a message and served is attendance"
-    }
-   }
-  },
-  {
-   "id": "e46",
-   "segment": "avodah_zarah.10b.14",
-   "role": "interpret.interprets_verse",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": "assert.exposition",
-   "speaker": "a2465",
-   "to": [
-    "t_שמות_כט_כח"
-   ],
-   "cue": "יצא רבי עקיבא ודרש",
-   "about": "'to Aaron and his sons' = half and half",
-   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 46,
-    "edge": {
-     "agent": "ר׳ עקיבא",
-     "predicate": "interpret.interprets_verse",
-     "patient": "text:שמות כט:כח",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "יצא רבי עקיבא ודרש",
-     "about": "'to Aaron and his sons' = half and half",
-     "segmentIds": [
-      "avodah_zarah.10b.14"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e47",
-   "segment": "avodah_zarah.10b.15",
-   "role": "social.praised",
-   "stance": "reported",
-   "certainty": "strong",
-   "moveRole": null,
-   "speaker": "u_בת_קול",
-   "to": [
-    "a2557"
-   ],
-   "cue": "יצתה בת קול ואמרה",
-   "about": "declared destined for the World-to-Come",
-   "text": "יָצְתָה בַּת קוֹל וְאָמְרָה: קְטִיעָה בַּר שָׁלוֹם מְזֻומָּן לְחַיֵּי הָעוֹלָם הַבָּא. בָּכָה רַבִּי וְאָמַר: יֵשׁ קוֹנֶה עוֹלָמוֹ בְּשָׁעָה אַחַת, וְיֵשׁ קוֹנֶה עוֹלָמוֹ בְּכַמָּה שָׁנִים.",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 47,
-    "edge": {
-     "agent": "unnamed:בת קול",
-     "predicate": "social.praised",
-     "patient": "קטיעה בר שלום",
-     "stance": "reported",
-     "certainty": "strong",
-     "cueHe": "יצתה בת קול ואמרה",
-     "about": "declared destined for the World-to-Come",
-     "segmentIds": [
-      "avodah_zarah.10b.15"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  },
-  {
-   "id": "e48",
-   "segment": "avodah_zarah.10b.16",
-   "role": "social.served",
-   "stance": "reported",
-   "certainty": "explicit",
-   "moveRole": null,
-   "speaker": "p_אדרכן",
-   "to": [
-    "a2578"
-   ],
-   "cue": "אדרכן שמשיה לרב",
-   "about": "Adrakan attended to Rav",
-   "text": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
-   "coding": "girsology",
-   "source": {
-    "edgeIndex": 48,
-    "edge": {
-     "agent": "אדרכן",
-     "predicate": "social.served",
-     "patient": "רב",
-     "stance": "reported",
-     "certainty": "explicit",
-     "cueHe": "אדרכן שמשיה לרב",
-     "about": "Adrakan attended to Rav",
-     "segmentIds": [
-      "avodah_zarah.10b.16"
-     ],
-     "proposedPredicate": ""
-    }
-   }
-  }
- ],
- "links": [],
  "decisions": [
   "D1",
-  "D2",
-  "D4",
-  "D13"
+  "D15",
+  "D16",
+  "D14"
  ],
- "entity": "bat-kol",
- "window": {
-  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
-  "from": "10b.13",
-  "to": "11a.1"
- }
+ "entity": "bat-kol"
 }

@@ -194,13 +194,20 @@ export class Board {
         const h = Math.max(4 * this.dpr, r);
         ctx.strokeStyle = '#f3efe6'; ctx.lineWidth = 1 * this.dpr;
         ctx.strokeRect(p.x - h, p.y - h, h * 2, h * 2);
-      } else if (v.kind === 'heavenly') {
+      } else if (v.kind === 'unnamed' || v.kind === 'anonymous') {
+        // Waxman's unnamed_person: dashed ring; anonymous_voice: solid ring
         ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+        if (v.kind === 'unnamed') ctx.setLineDash([r * 0.35, r * 0.25]);
         ctx.strokeStyle = '#f3efe6'; ctx.lineWidth = Math.max(1.5, r * 0.12); ctx.stroke();
+        ctx.setLineDash([]);
       } else {
         const g = ctx.createRadialGradient(p.x - r * 0.35, p.y - r * 0.35, r * 0.1, p.x, p.y, r);
         g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#cfc9bd');
         ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, Math.PI * 2); ctx.fillStyle = g; ctx.fill();
+        if (v.kind === 'group') { // Waxman's group: a ball with an inner ring
+          ctx.beginPath(); ctx.arc(p.x, p.y, r * 0.55, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(0,0,0,0.45)'; ctx.lineWidth = Math.max(1, r * 0.08); ctx.stroke();
+        }
       }
       if (speaking) {
         ctx.beginPath(); ctx.arc(p.x, p.y, r + 7 * this.dpr, 0, Math.PI * 2);

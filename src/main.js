@@ -3,8 +3,8 @@ import { Sound } from './audio.js';
 import { PathEditor } from './editor.js';
 import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
 import { layout, MODES } from './layout.js';
-import { renderLegend } from './legend.js';
-import { computeSizes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
+import { renderLegend, markLegend } from './legend.js';
+import { computeSizes, applyEdits, prepare, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
 
 const $ = (s) => document.querySelector(s);
 const STORE = 'sugya-choreography:v2';
@@ -46,14 +46,14 @@ board.overlay = (ctx, S, b) => editor.draw(ctx, S, b);
 // The index is small; a scene file is fetched only when it is chosen, then kept.
 async function loadIndex() {
   if (window.__INDEX__) {
-    for (const s of window.__SCENES__) cache[s.id] = s;
+    for (const s of window.__SCENES__) cache[s.id] = prepare(s);
     return window.__INDEX__;
   }
   return (await fetch('data/scenes/index.json')).json();
 }
 async function getScene(id) {
   const e = index.find((x) => x.id === id) || index[0];
-  return (cache[e.id] ||= await (await fetch('data/scenes/' + e.file)).json());
+  return (cache[e.id] ||= prepare(await (await fetch('data/scenes/' + e.file)).json()));
 }
 // #s=<scene>&m=<reading>: a view can be linked to (the atlas and the entity page do)
 function readHash() {
@@ -87,6 +87,8 @@ async function selectScene(id) {
   base = await getScene(id);
   $('#scene-select').value = base.id;
   $('#scene-credit').textContent = base.source?.credit || '';
+  const L = base.links || {};
+  $('#scene-links').innerHTML = L.sugya ? `עמוד ווקסמן: <a href="${esc(L.sugya)}" target="_blank" rel="noopener">הסוגיה</a>${(L.dafs || []).map((u) => ` · <a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.split('/').pop())}</a>`).join('')}` : '';
   rebuild(false);
   writeHash();
 }
@@ -154,9 +156,21 @@ function editBeat(b, k, v) {
   save(); rebuild();
 }
 
-let lastCur = null;
+let lastCur = null, lastNow = null, spokenSeg = null;
+const segAt = (x) => (timeline.segments || []).findIndex((sg) => x >= sg.t0 && x < sg.t1);
 function highlightBeat() {
   const cur = beatAt(timeline, t);
+  // the pointer in the legend, and the full reading of each segment (D14)
+  const si = segAt(t), seg = si >= 0 ? scene.segments[si] : null;
+  const live = cur && t <= cur.t1 + 0.4 ? cur.beat : null;
+  const key = `${si}|${live?.id}|${t >= (timeline.end ?? timeline.duration)}`;
+  if (key !== lastNow) {
+    lastNow = key;
+    markLegend($('#legend'), { beat: live, index: scene.beats.indexOf(live), total: scene.beats.length,
+      seg, segIndex: si, segTotal: scene.segments?.length || 0, voiceName, ended: t >= (timeline.end ?? timeline.duration) });
+  }
+  if (playing && seg && spokenSeg !== seg.id) { spokenSeg = seg.id; sound.speakSegment(seg, speed); }
+  if (!seg) spokenSeg = null;
   const id = cur && t <= cur.t1 + 0.4 ? cur.beat.id : null;
   if (id !== lastCur) {
     document.querySelectorAll('#beat-list li').forEach((li) => li.classList.toggle('cur', li.dataset.id === id));
@@ -165,15 +179,16 @@ function highlightBeat() {
   if (cur && t <= cur.t1 + 0.4) {
     const b = cur.beat;
     $('#cap-meta').textContent = `${voiceName(b.speaker)} · ${roleLabel(b.role)}${b.to?.length ? ' ' + b.to.map(voiceName).join(', ') : ''}${b.stance ? ' · ' + (STANCE_LABELS[b.stance] || b.stance) : ''}`;
-    $('#cap-text').textContent = b.cue || b.text;
+    $('#cap-text').textContent = seg?.plain || b.cue || b.text;
   } else {
-    $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : '';
-    $('#cap-text').textContent = '';
+    $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : seg ? 'קריאה' : '';
+    $('#cap-text').textContent = seg?.plain || '';
   }
 }
 
 // ---------- legend tab
 function renderKey() {
+  lastNow = null;
   renderLegend($('#legend'), {
     scene, grammar: state.grammar, hues: board.hues, focus: board.focus, decisions,
     onFocus: (id) => { board.focus = board.focus === id ? null : id; renderKey(); },
@@ -305,8 +320,12 @@ document.querySelectorAll('[data-opt]').forEach((el) => el.addEventListener('cha
   board.opts[el.dataset.opt] = el.checked;
   if (el.dataset.opt === 'grooves') board.rebuildTrails(t);
 }));
-function play() { if (t >= timeline.duration) seek(0); sound.ensure(); firedBeat = beatAt(timeline, t); playing = true; $('#play').textContent = '❚❚'; }
-function pause() { playing = false; sound.stop(); $('#play').textContent = '▶'; }
+function play() {
+  if (t >= timeline.duration) seek(0);
+  const si = segAt(t);
+  if (si >= 0 && (sound.mode === 'speech' || sound.mode === 'both')) seek(timeline.segments[si].t0);
+  spokenSeg = null; sound.ensure(); firedBeat = beatAt(timeline, t); playing = true; $('#play').textContent = '❚❚'; }
+function pause() { playing = false; spokenSeg = null; sound.stop(); $('#play').textContent = '▶'; }
 function seek(v) { t = Math.max(0, Math.min(timeline.duration, v)); board.advance(t); }
 $('#play').addEventListener('click', () => (playing ? pause() : play()));
 $('#scrub').addEventListener('input', (e) => { seek((e.target.value / 1000) * timeline.duration); });

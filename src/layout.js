@@ -10,7 +10,7 @@ export const MODES = {
   time: {
     title: 'זמן: טבעות הגזע',
     text: [
-      'הלוח הוא חתך של גזע. במרכז הדור המוקדם ביותר, וכל טבעת החוצה היא דור מאוחר יותר. הסתמא, שכבת העריכה, יושב בטבעת החיצונית. בת קול והמקורות הכתובים עומדים מחוץ לזמן, על השפה.',
+      'הלוח הוא חתך של גזע. במרכז הדור המוקדם ביותר, וכל טבעת החוצה היא דור מאוחר יותר. הסתמא, שכבת העריכה, יושב בטבעת מאוחרת. קולות שאין להם דור בנתונים של ווקסמן יושבים בטבעת החיצונית, והמקורות הכתובים עומדים על השפה.',
       'קו בתוך אותה טבעת הוא מסירה אופקית, בין עמיתים. קו בין טבעות סמוכות הוא מסירה אנכית, מרב לתלמיד. קו שמדלג על טבעות הוא מסירה אלכסונית: קשר עם מי שלא נפגש מעולם, דרך טקסט.',
     ],
     cite: 'קוואלי ספורצה ופלדמן, כפי שהותאם בסמינר, פרק ב; "טבעת אחת בגזע", סיכום.',
@@ -38,7 +38,9 @@ const ringLabel = (v) => v.era === 'stam' ? 'סתמא'
   : v.era === 'tanna' || v.era === 'amora' ? (v.era === 'tanna' ? 'תנאים' : 'אמוראים') + (v.generation ? `, דור ${v.generation}` : '')
   : 'ללא דור בנתונים';
 
-const isFree = (v) => v.kind !== 'text' && v.kind !== 'heavenly';
+const isFree = (v) => v.kind !== 'text';
+// Ring order: Waxman's generation; voices he gives no generation share the outer ring (D4).
+const ringOf = (v) => (v.era === 'stam' ? 99 : chronoIndex(v));
 
 // Written sources: fixed anchors along the lower rim, in every mode.
 function placeTexts(scene, R, homes, parks) {
@@ -60,7 +62,6 @@ function timeLayout(scene, R) {
   const homes = {}, parks = {}, guides = [];
   placeTexts(scene, R, homes, parks);
   const free = scene.voices.filter(isFree);
-  const ringOf = (v) => (v.era === 'stam' ? 99 : chronoIndex(v));
   const rings = [...new Set(free.map(ringOf))].sort((a, b) => a - b);
   const radius = (k) => R * (0.12 + (0.66 * (k + 0.5)) / rings.length);
   rings.forEach((g, k) => {
@@ -74,7 +75,6 @@ function timeLayout(scene, R) {
     const label = ringLabel(sample);
     guides.push({ type: 'ring', r: radius(k), label });
   });
-  scene.voices.filter((v) => v.kind === 'heavenly').forEach((v, i) => { homes[v.id] = polar(R * 0.9, -Math.PI / 2 - 0.4 + i * 0.8); });
   for (const v of scene.voices) parks[v.id] ??= parkFor(homes[v.id], R);
   return { homes, parks, guides };
 }
@@ -88,7 +88,6 @@ function networkLayout(scene, R, radii) {
   placeTexts(scene, R, homes, parks);
   const s = R / 480; // his canvas is centred at x=480 px
   const free = scene.voices.filter((v) => v.kind !== 'text');
-  const ringOf = (v) => (v.kind === 'heavenly' ? 100 : v.era === 'stam' ? 99 : chronoIndex(v));
   const rings = [...new Set(free.map(ringOf))].sort((a, b) => a - b);
   const ringR = (k) => R * (0.12 + (0.66 * (k + 0.5)) / rings.length);
   const nodes = free.map((v, o) => {
@@ -98,7 +97,7 @@ function networkLayout(scene, R, radii) {
   });
   rings.forEach((g, k) => {
     const v = free.find((x) => ringOf(x) === g);
-    const label = g === 100 ? 'מחוץ לזמן' : ringLabel(v);
+    const label = ringLabel(v);
     guides.push({ type: 'ring', r: ringR(k), label });
   });
   const ids = new Set(nodes.map((n) => n.id));
@@ -143,7 +142,9 @@ function disputeLayout(scene, R) {
   // others beside the pole they are linked with most
   const above = [], below = [];
   const pull = {};
-  let heavenly = 0;
+  // whoever rules on the dispute (align.rules_like in Waxman's edges) stands above it
+  const rulers = new Set(scene.beats.filter((b) => b.role === 'align.rules_like' && [A, B].includes(b.to?.[0])).map((b) => b.speaker));
+  let k = 0;
   for (const b of scene.beats) {
     for (const to of b.to || []) {
       for (const [x, y] of [[b.speaker, to], [to, b.speaker]]) {
@@ -155,7 +156,7 @@ function disputeLayout(scene, R) {
   }
   for (const v of scene.voices) {
     if (homes[v.id] || v.kind === 'text') continue;
-    if (v.kind === 'heavenly') { const k = heavenly++; homes[v.id] = { x: (k % 2 ? 1 : -1) * Math.ceil(k / 2) * R * 0.3, y: -R * 0.72 }; continue; }
+    if (rulers.has(v.id)) { const j = k++; homes[v.id] = { x: (j % 2 ? 1 : -1) * Math.ceil(j / 2) * R * 0.3, y: -R * 0.72 }; continue; }
     if (v.era === 'stam') { below.push(v.id); continue; }
     const p = pull[v.id];
     if (p && (p[A] || p[B])) homes[v.id] = { x: (p[A] >= p[B] ? 1 : -1) * R * 0.5, y: R * 0.38 };
