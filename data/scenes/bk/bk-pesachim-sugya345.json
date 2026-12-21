@@ -1,0 +1,301 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-pesachim-sugya345",
+ "title": "בת קול · פסחים 94a",
+ "source": {
+  "masechet": "pesachim",
+  "sugya": "pesachim.sugya345",
+  "segments": [
+   "94a.11",
+   "94b.3"
+  ],
+  "drivingQuestion": "Is the world six thousand parasangs and the firmament one thousand?",
+  "outcome": "refuted",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/pesachim/94a"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1583",
+   "name_he": "רבן יוחנן בן זכאי",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 1583,
+   "name_en": "Rabban Yoḥanan ben Zakkai",
+   "generation": 2
+  },
+  {
+   "id": "a2582",
+   "name_he": "רבא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2582,
+   "name_en": "Rava",
+   "generation": 4
+  },
+  {
+   "id": "p_חכמי_אומות_העולם",
+   "name_he": "חכמי אומות העולם",
+   "kind": "group",
+   "era": "other"
+  },
+  {
+   "id": "p_חכמי_ישראל",
+   "name_he": "חכמי ישראל",
+   "kind": "group",
+   "era": "other"
+  },
+  {
+   "id": "p_רבי",
+   "name_he": "רבי",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_ברייתא",
+   "name_he": "ברייתא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_ישעיהו_יד_טו",
+   "name_he": "ישעיהו יד:טו",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_ישעיהו_יד_יד",
+   "name_he": "ישעיהו יד:יד",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_תהלים_צ_י",
+   "name_he": "תהלים צ:י",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_נבוכדנצר",
+   "name_he": "נבוכדנצר",
+   "era": "other",
+   "kind": "unnamed"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e16",
+   "segment": "pesachim.94a.11",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.objection",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "תא שמע",
+   "about": "the settlement lies between Ursa Major and Scorpio and is one hour of the sun's day",
+   "text": "תָּא שְׁמַע: עֲגָלָה בַּצָּפוֹן, וְעַקְרָב בַּדָּרוֹם, וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ יוֹשֵׁב אֶלָּא בֵּין עֲגָלָה לְעַקְרָב. וְכׇל הַיִּשּׁוּב כּוּלּוֹ אֵינוֹ הֹוֶה אֶלָּא שָׁעָה אַחַת בַּיּוֹם, שֶׁאֵין חַמָּה נִכְנֶסֶת לַיִּשּׁוּב אֶלָּא שָׁעָה אַחַת בַּיּוֹם.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e17",
+   "segment": "pesachim.94a.12",
+   "role": "challenge.objects_to",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "a2582"
+   ],
+   "cue": "תא שמע ... תיובתא",
+   "about": "the settlement is one-twelfth of the world, so the world exceeds six thousand parasangs",
+   "text": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e18",
+   "segment": "pesachim.94a.12",
+   "role": "challenge.refutes",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "a2582"
+   ],
+   "cue": "תיובתא",
+   "about": "size of the world",
+   "text": "תֵּדַע, שֶׁבְּחָמֵשׁ חַמָּה בַּמִּזְרָח, וּבְשֶׁבַע חַמָּה בַּמַּעֲרָב, חֲצִי שֵׁשׁ וַחֲצִי שֶׁבַע חַמָּה עוֹמֶדֶת בְּרֹאשׁ כׇּל אָדָם. תְּיוּבְתָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e19",
+   "segment": "pesachim.94a.13",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.objection",
+   "speaker": "stam",
+   "to": [
+    "a1583"
+   ],
+   "cue": "תא שמע, דאמר רבן יוחנן בן זכאי",
+   "about": "the Divine Voice's answer to Nebuchadnezzar on the distance to the firmament",
+   "text": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
+   "coding": "girsology"
+  },
+  {
+   "id": "e20",
+   "segment": "pesachim.94a.13",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1583",
+   "to": [
+    "t_ישעיהו_יד_יד"
+   ],
+   "cue": "בשעה שאמר",
+   "about": "Nebuchadnezzar's boast to ascend above the clouds",
+   "text": "תָּא שְׁמַע, דְּאָמַר רַבָּן יוֹחָנָן בֶּן זַכַּאי: מָה תְּשׁוּבָה הֱשִׁיבַתּוּ בַּת קוֹל לְאוֹתוֹ רָשָׁע בְּשָׁעָה שֶׁאָמַר ״אֶעֱלֶה עַל בָּמֳתֵי עָב אֶדַּמֶּה לְעֶלְיוֹן״, יָצְתָה בַּת קוֹל וְאָמְרָה לוֹ: רָשָׁע בֶּן רָשָׁע,",
+   "coding": "girsology"
+  },
+  {
+   "id": "e21",
+   "segment": "pesachim.94b.1",
+   "role": "social.said_to",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "u_נבוכדנצר"
+   ],
+   "cue": "יצתה בת קול ואמרה לו",
+   "about": "the Divine Voice rebuts Nebuchadnezzar's boast",
+   "text": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
+   "coding": "girsology"
+  },
+  {
+   "id": "e22",
+   "segment": "pesachim.94b.1",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1583",
+   "to": [
+    "t_תהלים_צ_י"
+   ],
+   "cue": "שנאמר",
+   "about": "a man's lifespan is seventy or eighty years",
+   "text": "בֶּן בְּנוֹ שֶׁל נִמְרוֹד הָרָשָׁע, שֶׁהִמְרִיד אֶת כָּל הָעוֹלָם כּוּלּוֹ עָלַי בְּמַלְכוּתוֹ. כַּמָּה שְׁנוֹתָיו שֶׁל אָדָם? שִׁבְעִים שָׁנָה, וְאִם בִּגְבוּרוֹת — שְׁמוֹנִים שָׁנָה, שֶׁנֶּאֱמַר: ״יְמֵי שְׁנוֹתֵינוּ בָהֶם שִׁבְעִים שָׁנָה וְאִם בִּגְבוּרוֹת שְׁמוֹנִים שָׁנָה״,",
+   "coding": "girsology"
+  },
+  {
+   "id": "e23",
+   "segment": "pesachim.94b.2",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "a1583",
+   "to": [
+    "t_ישעיהו_יד_טו"
+   ],
+   "cue": "אך אל שאול תורד",
+   "about": "you shall be brought down to the pit",
+   "text": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e24",
+   "segment": "pesachim.94b.2",
+   "role": "challenge.refutes",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "a2582"
+   ],
+   "cue": "תיובתא",
+   "about": "the firmament's thickness is five hundred years' walk, not one thousand parasangs",
+   "text": "מִן הָאָרֶץ עַד לָרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְעוֹבְיוֹ שֶׁל רָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וּבֵין (כׇּל) רָקִיעַ לְרָקִיעַ מַהֲלַךְ חֲמֵשׁ מֵאוֹת שָׁנָה, וְכֵן בֵּין כׇּל רָקִיעַ וְרָקִיעַ, ״אַךְ אֶל שְׁאוֹל תּוּרָד אֶל יַרְכְּתֵי בוֹר״. תְּיוּבְתָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e25",
+   "segment": "pesachim.94b.3",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "תנו רבנן",
+   "about": "Jewish and gentile sages on the celestial sphere and the sun at night",
+   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e26",
+   "segment": "pesachim.94b.3",
+   "role": "align.disputes_with",
+   "stance": "implicit",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "p_חכמי_אומות_העולם",
+   "to": [
+    "p_חכמי_ישראל"
+   ],
+   "cue": "וחכמי אומות העולם אומרים",
+   "about": "whether the sphere is fixed and the constellations revolve, or the sphere revolves",
+   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e27",
+   "segment": "pesachim.94b.3",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.difficulty",
+   "speaker": "p_רבי",
+   "to": [
+    "p_חכמי_אומות_העולם"
+   ],
+   "cue": "אמר רבי: תשובה לדבריהם",
+   "about": "Ursa Major is never found in the south, so the whole sphere cannot revolve",
+   "text": "תָּנוּ רַבָּנַן, חַכְמֵי יִשְׂרָאֵל אוֹמְרִים: גַּלְגַּל קָבוּעַ, וּמַזָּלוֹת חוֹזְרִין. וְחַכְמֵי אוּמּוֹת הָעוֹלָם אוֹמְרִים: גַּלְגַּל חוֹזֵר, וּמַזָּלוֹת קְבוּעִין. אָמַר רַבִּי: תְּשׁוּבָה לְדִבְרֵיהֶם — מֵעוֹלָם לֹא מָצִינוּ עֲגָלָה בַּדָּרוֹם וְעַקְרָב בַּצָּפוֹן.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "94a.11",
+  "to": "94b.3"
+ }
+}

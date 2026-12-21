@@ -1,1 +1,239 @@
-[{"id":"eruvin-13b-elu-veelu","file":"eruvin-13b-elu-veelu.json"},{"id":"bm-59b-achnai","file":"bm-59b-achnai.json"}]
+[
+ {
+  "id": "eruvin-13b-elu-veelu",
+  "file": "eruvin-13b-elu-veelu.json",
+  "group": "מקרי הסמינר",
+  "title": "אלו ואלו – עירובין יג ע\"ב"
+ },
+ {
+  "id": "bm-59b-achnai",
+  "file": "bm-59b-achnai.json",
+  "group": "מקרי הסמינר",
+  "title": "תנורו של עכנאי – בבא מציעא נט ע\"ב"
+ },
+ {
+  "id": "bk-bava-batra-sugya172",
+  "masechet": "bava_batra",
+  "file": "bk/bk-bava-batra-sugya172.json",
+  "group": "בת קול",
+  "title": "בת קול · בבא בתרא 58a",
+  "events": 4,
+  "outcome": "נדחתה"
+ },
+ {
+  "id": "bk-bava-metzia-sugya473",
+  "masechet": "bava_metzia",
+  "file": "bk/bk-bava-metzia-sugya473.json",
+  "group": "בת קול",
+  "title": "בת קול · בבא מציעא 114b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-bava-metzia-sugya240",
+  "masechet": "bava_metzia",
+  "file": "bk/bk-bava-metzia-sugya240.json",
+  "group": "בת קול",
+  "title": "בת קול · בבא מציעא 59b",
+  "events": 2,
+  "outcome": "נדחתה"
+ },
+ {
+  "id": "bk-bava-metzia-sugya357",
+  "masechet": "bava_metzia",
+  "file": "bk/bk-bava-metzia-sugya357.json",
+  "group": "בת קול",
+  "title": "בת קול · בבא מציעא 86a",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-berakhot-sugya487",
+  "masechet": "berakhot",
+  "file": "bk/bk-berakhot-sugya487.json",
+  "group": "בת קול",
+  "title": "בת קול · ברכות 61b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-gittin-sugya212",
+  "masechet": "gittin",
+  "file": "bk/bk-gittin-sugya212.json",
+  "group": "בת קול",
+  "title": "בת קול · גיטין 56b",
+  "events": 3,
+  "outcome": "נשאלה"
+ },
+ {
+  "id": "bk-chullin-sugya252",
+  "masechet": "chullin",
+  "file": "bk/bk-chullin-sugya252.json",
+  "group": "בת קול",
+  "title": "בת קול · חולין 86a",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-chullin-sugya258",
+  "masechet": "chullin",
+  "file": "bk/bk-chullin-sugya258.json",
+  "group": "בת קול",
+  "title": "בת קול · חולין 87a",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-yoma-sugya047-1",
+  "masechet": "yoma",
+  "file": "bk/bk-yoma-sugya047-1.json",
+  "group": "בת קול",
+  "title": "בת קול · יומא 22b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-yoma-sugya047-2",
+  "masechet": "yoma",
+  "file": "bk/bk-yoma-sugya047-2.json",
+  "group": "בת קול",
+  "title": "בת קול · יומא 22b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-keritot-sugya010",
+  "masechet": "keritot",
+  "file": "bk/bk-keritot-sugya010.json",
+  "group": "בת קול",
+  "title": "בת קול · כריתות 5b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-ketubot-sugya475",
+  "masechet": "ketubot",
+  "file": "bk/bk-ketubot-sugya475.json",
+  "group": "בת קול",
+  "title": "בת קול · כתובות 103b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-ketubot-sugya342",
+  "masechet": "ketubot",
+  "file": "bk/bk-ketubot-sugya342.json",
+  "group": "בת קול",
+  "title": "בת קול · כתובות 77b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-megillah-sugya004",
+  "masechet": "megillah",
+  "file": "bk/bk-megillah-sugya004.json",
+  "group": "בת קול",
+  "title": "בת קול · מגילה 3a",
+  "events": 3,
+  "outcome": "נשאלה"
+ },
+ {
+  "id": "bk-sanhedrin-sugya498",
+  "masechet": "sanhedrin",
+  "file": "bk/bk-sanhedrin-sugya498.json",
+  "group": "בת קול",
+  "title": "בת קול · סנהדרין 99b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-avodah-zarah-sugya025",
+  "masechet": "avodah_zarah",
+  "file": "bk/bk-avodah-zarah-sugya025.json",
+  "group": "בת קול",
+  "title": "בת קול · עבודה זרה 10b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-eruvin-sugya025",
+  "masechet": "eruvin",
+  "file": "bk/bk-eruvin-sugya025.json",
+  "group": "בת קול",
+  "title": "בת קול · עירובין 13b",
+  "events": 2,
+  "outcome": "נשאלה"
+ },
+ {
+  "id": "bk-eruvin-sugya213",
+  "masechet": "eruvin",
+  "file": "bk/bk-eruvin-sugya213.json",
+  "group": "בת קול",
+  "title": "בת קול · עירובין 54b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-pesachim-sugya345",
+  "masechet": "pesachim",
+  "file": "bk/bk-pesachim-sugya345.json",
+  "group": "בת קול",
+  "title": "בת קול · פסחים 94a",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-rosh-hashanah-sugya043",
+  "masechet": "rosh_hashanah",
+  "file": "bk/bk-rosh-hashanah-sugya043.json",
+  "group": "בת קול",
+  "title": "בת קול · ראש השנה 21b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-shabbat-sugya052",
+  "masechet": "shabbat",
+  "file": "bk/bk-shabbat-sugya052.json",
+  "group": "בת קול",
+  "title": "בת קול · שבת 14b",
+  "events": 2,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-shabbat-sugya167",
+  "masechet": "shabbat",
+  "file": "bk/bk-shabbat-sugya167.json",
+  "group": "בת קול",
+  "title": "בת קול · שבת 33b",
+  "events": 3,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-taanit-sugya099-1",
+  "masechet": "taanit",
+  "file": "bk/bk-taanit-sugya099-1.json",
+  "group": "בת קול",
+  "title": "בת קול · תענית 24b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-taanit-sugya099-2",
+  "masechet": "taanit",
+  "file": "bk/bk-taanit-sugya099-2.json",
+  "group": "בת קול",
+  "title": "בת קול · תענית 25b",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ },
+ {
+  "id": "bk-taanit-sugya131",
+  "masechet": "taanit",
+  "file": "bk/bk-taanit-sugya131.json",
+  "group": "בת קול",
+  "title": "בת קול · תענית 29a",
+  "events": 1,
+  "outcome": "לא ערערו עליה"
+ }
+]

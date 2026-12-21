@@ -1,0 +1,260 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-taanit-sugya131",
+ "title": "בת קול · תענית 29a",
+ "source": {
+  "masechet": "taanit",
+  "sugya": "taanit.sugya131",
+  "segments": [
+   "29a.13",
+   "29a.17"
+  ],
+  "drivingQuestion": "From where do we know the dates of the mishna's calamities?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/taanit/29a"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a829",
+   "name_he": "רבן גמליאל",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 829,
+   "name_en": "Rabban Gamliel II",
+   "generation": 3
+  },
+  {
+   "id": "p_stam:mishna",
+   "name_he": "stam:mishna",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "p_פרחי_כהונה",
+   "name_he": "פרחי כהונה",
+   "kind": "group",
+   "era": "other"
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_ברייתא",
+   "name_he": "ברייתא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_ישעיהו_כב_א",
+   "name_he": "ישעיהו כב:א",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_ישעיהו_כב_ה",
+   "name_he": "ישעיהו כב:ה",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_אותו_הגמון",
+   "name_he": "אותו הגמון",
+   "era": "other",
+   "kind": "unnamed"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_הקדוש_ברוך_הוא",
+   "name_he": "הקדוש ברוך הוא",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_תנא_דברייתא",
+   "name_he": "תנא דברייתא",
+   "era": "other",
+   "kind": "unnamed"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e38",
+   "segment": "taanit.29a.13",
+   "role": "transmit.transmits",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [
+    "p_stam:mishna"
+   ],
+   "cue": "גמרא",
+   "about": "that Beitar fell on 9 Av is a received tradition",
+   "text": "נִלְכְּדָה בֵּיתֵּר — גְּמָרָא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e39",
+   "segment": "taanit.29a.14",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "נחרשה העיר — תניא",
+   "about": "",
+   "text": "נֶחֶרְשָׁה הָעִיר — תַּנְיָא: כְּשֶׁחָרַשׁ טוֹרָנוּסְרוּפוּס הָרָשָׁע אֶת הַהֵיכָל, נִגְזְרָה גְּזֵרָה עַל רַבָּן גַּמְלִיאֵל לַהֲרִיגָה. בָּא אוֹתוֹ הֶגְמוֹן וְעָמַד בְּבֵית הַמִּדְרָשׁ, וְאָמַר: בַּעַל הַחוֹטֶם מִתְבַּקֵּשׁ, בַּעַל הַחוֹטֶם מִתְבַּקֵּשׁ. שָׁמַע רַבָּן גַּמְלִיאֵל, אֲזַל טְשָׁא מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e40",
+   "segment": "taanit.29a.15",
+   "role": "inquire.asks",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_אותו_הגמון",
+   "to": [
+    "a829"
+   ],
+   "cue": "אמר ליה: אי מצילנא לך מייתית לי לעלמא דאתי",
+   "about": "whether Rabban Gamliel would bring him to the World-to-Come if he saved him",
+   "text": "אֲזַל לְגַבֵּיהּ בְּצִנְעָא אֲמַר לֵיהּ: אִי מַצֵּילְנָא לָךְ מַיְיתֵית לִי לְעָלְמָא דְּאָתֵי? אֲמַר לֵיהּ: הֵן. אָמַר לֵיהּ: אִשְׁתְּבַע לִי. אִשְׁתְּבַע לֵיהּ. סְלֵיק לְאִיגָּרָא נָפֵיל וּמִית. וּגְמִירִי, דְּכִי גָּזְרִי גְּזֵירְתָּא וּמִית חַד מִינַּיְיהוּ מְבַטְּלִי לִגְזֵרְתַּיְיהוּ. יָצְתָה בַּת קוֹל וְאָמְרָה: אוֹתוֹ הֶגְמוֹן מְזוּמָּן לְחַיֵּי הָעוֹלָם הַבָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e41",
+   "segment": "taanit.29a.15",
+   "role": "respond.answers",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a829",
+   "to": [
+    "u_אותו_הגמון"
+   ],
+   "cue": "אמר ליה: הן",
+   "about": "",
+   "text": "אֲזַל לְגַבֵּיהּ בְּצִנְעָא אֲמַר לֵיהּ: אִי מַצֵּילְנָא לָךְ מַיְיתֵית לִי לְעָלְמָא דְּאָתֵי? אֲמַר לֵיהּ: הֵן. אָמַר לֵיהּ: אִשְׁתְּבַע לִי. אִשְׁתְּבַע לֵיהּ. סְלֵיק לְאִיגָּרָא נָפֵיל וּמִית. וּגְמִירִי, דְּכִי גָּזְרִי גְּזֵירְתָּא וּמִית חַד מִינַּיְיהוּ מְבַטְּלִי לִגְזֵרְתַּיְיהוּ. יָצְתָה בַּת קוֹל וְאָמְרָה: אוֹתוֹ הֶגְמוֹן מְזוּמָּן לְחַיֵּי הָעוֹלָם הַבָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e42",
+   "segment": "taanit.29a.15",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_אותו_הגמון",
+   "to": [
+    "a829"
+   ],
+   "cue": "אמר ליה: אשתבע לי",
+   "about": "",
+   "text": "אֲזַל לְגַבֵּיהּ בְּצִנְעָא אֲמַר לֵיהּ: אִי מַצֵּילְנָא לָךְ מַיְיתֵית לִי לְעָלְמָא דְּאָתֵי? אֲמַר לֵיהּ: הֵן. אָמַר לֵיהּ: אִשְׁתְּבַע לִי. אִשְׁתְּבַע לֵיהּ. סְלֵיק לְאִיגָּרָא נָפֵיל וּמִית. וּגְמִירִי, דְּכִי גָּזְרִי גְּזֵירְתָּא וּמִית חַד מִינַּיְיהוּ מְבַטְּלִי לִגְזֵרְתַּיְיהוּ. יָצְתָה בַּת קוֹל וְאָמְרָה: אוֹתוֹ הֶגְמוֹן מְזוּמָּן לְחַיֵּי הָעוֹלָם הַבָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e43",
+   "segment": "taanit.29a.15",
+   "role": "social.praised",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "u_אותו_הגמון"
+   ],
+   "cue": "יצתה בת קול ואמרה",
+   "about": "",
+   "text": "אֲזַל לְגַבֵּיהּ בְּצִנְעָא אֲמַר לֵיהּ: אִי מַצֵּילְנָא לָךְ מַיְיתֵית לִי לְעָלְמָא דְּאָתֵי? אֲמַר לֵיהּ: הֵן. אָמַר לֵיהּ: אִשְׁתְּבַע לִי. אִשְׁתְּבַע לֵיהּ. סְלֵיק לְאִיגָּרָא נָפֵיל וּמִית. וּגְמִירִי, דְּכִי גָּזְרִי גְּזֵירְתָּא וּמִית חַד מִינַּיְיהוּ מְבַטְּלִי לִגְזֵרְתַּיְיהוּ. יָצְתָה בַּת קוֹל וְאָמְרָה: אוֹתוֹ הֶגְמוֹן מְזוּמָּן לְחַיֵּי הָעוֹלָם הַבָּא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e44",
+   "segment": "taanit.29a.16",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "תנו רבנן",
+   "about": "",
+   "text": "תָּנוּ רַבָּנַן: מִשֶּׁחָרַב הַבַּיִת בָּרִאשׁוֹנָה, נִתְקַבְּצוּ כִּיתּוֹת כִּיתּוֹת שֶׁל פִּרְחֵי כְּהוּנָּה וּמַפְתְּחוֹת הַהֵיכָל בְּיָדָן, וְעָלוּ לְגַג הַהֵיכָל, וְאָמְרוּ לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם! הוֹאִיל וְלָא זָכִינוּ לִהְיוֹת גִּזְבָּרִין נֶאֱמָנִים — יִהְיוּ מַפְתְּחוֹת מְסוּרוֹת לָךְ. וּזְרָקוּם כְּלַפֵּי מַעְלָה. וְיָצְתָה כְּעֵין פִּיסַּת יָד וְקִיבְּלָתַן מֵהֶם. וְהֵם קָפְצוּ וְנָפְלוּ לְתוֹךְ הָאוּר.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e45",
+   "segment": "taanit.29a.16",
+   "role": "social.said_to",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "p_פרחי_כהונה",
+   "to": [
+    "u_הקדוש_ברוך_הוא"
+   ],
+   "cue": "ואמרו לפניו: רבונו של עולם",
+   "about": "",
+   "text": "תָּנוּ רַבָּנַן: מִשֶּׁחָרַב הַבַּיִת בָּרִאשׁוֹנָה, נִתְקַבְּצוּ כִּיתּוֹת כִּיתּוֹת שֶׁל פִּרְחֵי כְּהוּנָּה וּמַפְתְּחוֹת הַהֵיכָל בְּיָדָן, וְעָלוּ לְגַג הַהֵיכָל, וְאָמְרוּ לְפָנָיו: רִבּוֹנוֹ שֶׁל עוֹלָם! הוֹאִיל וְלָא זָכִינוּ לִהְיוֹת גִּזְבָּרִין נֶאֱמָנִים — יִהְיוּ מַפְתְּחוֹת מְסוּרוֹת לָךְ. וּזְרָקוּם כְּלַפֵּי מַעְלָה. וְיָצְתָה כְּעֵין פִּיסַּת יָד וְקִיבְּלָתַן מֵהֶם. וְהֵם קָפְצוּ וְנָפְלוּ לְתוֹךְ הָאוּר.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e46",
+   "segment": "taanit.29a.17",
+   "role": "interpret.interprets_verse",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": "assert.exposition",
+   "speaker": "u_תנא_דברייתא",
+   "to": [
+    "t_ישעיהו_כב_א"
+   ],
+   "cue": "ועליהן קונן ישעיהו הנביא",
+   "about": "Isaiah's lament over those on the roofs refers to the young priests",
+   "text": "וַעֲלֵיהֶן קוֹנֵן יְשַׁעְיָהוּ הַנָּבִיא: ״מַשָּׂא גֵּיא חִזָּיוֹן מַה לָּךְ אֵפוֹא כִּי עָלִית כֻּלָּךְ לַגַּגּוֹת. תְּשֻׁאוֹת מְלֵאָה עִיר הוֹמִיָּה קִרְיָה עַלִּיזָה חֲלָלַיִךְ לֹא חַלְלֵי חֶרֶב וְלֹא מֵתֵי מִלְחָמָה״. אַף בְּהַקָּדוֹשׁ בָּרוּךְ הוּא נֶאֱמַר: ״מְקַרְקַר קִר וְשׁוֹעַ אֶל הָהָר״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e47",
+   "segment": "taanit.29a.17",
+   "role": "interpret.interprets_verse",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": "assert.exposition",
+   "speaker": "u_תנא_דברייתא",
+   "to": [
+    "t_ישעיהו_כב_ה"
+   ],
+   "cue": "אף בהקדוש ברוך הוא נאמר",
+   "about": "even God cries out over the destruction",
+   "text": "וַעֲלֵיהֶן קוֹנֵן יְשַׁעְיָהוּ הַנָּבִיא: ״מַשָּׂא גֵּיא חִזָּיוֹן מַה לָּךְ אֵפוֹא כִּי עָלִית כֻּלָּךְ לַגַּגּוֹת. תְּשֻׁאוֹת מְלֵאָה עִיר הוֹמִיָּה קִרְיָה עַלִּיזָה חֲלָלַיִךְ לֹא חַלְלֵי חֶרֶב וְלֹא מֵתֵי מִלְחָמָה״. אַף בְּהַקָּדוֹשׁ בָּרוּךְ הוּא נֶאֱמַר: ״מְקַרְקַר קִר וְשׁוֹעַ אֶל הָהָר״.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "29a.13",
+  "to": "29a.17"
+ }
+}

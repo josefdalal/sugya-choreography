@@ -1,0 +1,411 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-shabbat-sugya052",
+ "title": "בת קול · שבת 14b",
+ "source": {
+  "masechet": "shabbat",
+  "sugya": "shabbat.sugya052",
+  "segments": [
+   "14b.5",
+   "15a.2"
+  ],
+  "drivingQuestion": "What is the reason and who is the author of each of the decrees listed in the mishna?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/shabbat/14b"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1394",
+   "name_he": "רב יהודה",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1394,
+   "name_en": "Rav Yehuda bar Yeḥezkel",
+   "generation": 2
+  },
+  {
+   "id": "a2763",
+   "name_he": "שמואל",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2763,
+   "name_en": "Shmuel II",
+   "generation": 1
+  },
+  {
+   "id": "a371",
+   "name_he": "אילפא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 371,
+   "name_en": "Ilfa",
+   "generation": 2
+  },
+  {
+   "id": "a895",
+   "name_he": "רב הונא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 895,
+   "name_en": "Rav Huna",
+   "generation": 3
+  },
+  {
+   "id": "p_stam:mishna",
+   "name_he": "stam:mishna",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_ברייתא",
+   "name_he": "ברייתא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_משלי_כג_טו",
+   "name_he": "משלי כג:טו",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_משלי_כז_יא",
+   "name_he": "משלי כז:יא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e44",
+   "segment": "shabbat.14b.5",
+   "role": "challenge.objects_to",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.objection",
+   "speaker": "stam",
+   "to": [
+    "p_stam:mishna"
+   ],
+   "cue": "וידים תלמידי שמאי והלל גזור? שמאי והלל גזור",
+   "about": "whether the disciples of Shammai and Hillel or Shammai and Hillel themselves decreed impurity of hands",
+   "text": "וְיָדַיִם תַּלְמִידֵי שַׁמַּאי וְהִלֵּל גְּזוּר? שַׁמַּאי וְהִלֵּל גְּזוּר! דְּתַנְיָא: יוֹסֵי בֶּן יוֹעֶזֶר אִישׁ צְרֵידָה וְיוֹסֵי בֶּן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם גְּזַרוּ טוּמְאָה עַל אֶרֶץ הָעַמִּים וְעַל כְּלֵי זְכוּכִית. שִׁמְעוֹן בֶּן שָׁטַח תִּיקֵּן כְּתוּבָּה לָאִשָּׁה, וְגָזַר טוּמְאָה עַל כְּלֵי מַתָּכוֹת. שַׁמַּאי וְהִלֵּל גָּזְרוּ טוּמְאָה עַל הַיָּדַיִם!",
+   "coding": "girsology"
+  },
+  {
+   "id": "e45",
+   "segment": "shabbat.14b.5",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.objection",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "דתניא",
+   "about": "baraita listing the decrees of the pairs, ending with Shammai and Hillel on hands",
+   "text": "וְיָדַיִם תַּלְמִידֵי שַׁמַּאי וְהִלֵּל גְּזוּר? שַׁמַּאי וְהִלֵּל גְּזוּר! דְּתַנְיָא: יוֹסֵי בֶּן יוֹעֶזֶר אִישׁ צְרֵידָה וְיוֹסֵי בֶּן יוֹחָנָן אִישׁ יְרוּשָׁלַיִם גְּזַרוּ טוּמְאָה עַל אֶרֶץ הָעַמִּים וְעַל כְּלֵי זְכוּכִית. שִׁמְעוֹן בֶּן שָׁטַח תִּיקֵּן כְּתוּבָּה לָאִשָּׁה, וְגָזַר טוּמְאָה עַל כְּלֵי מַתָּכוֹת. שַׁמַּאי וְהִלֵּל גָּזְרוּ טוּמְאָה עַל הַיָּדַיִם!",
+   "coding": "girsology"
+  },
+  {
+   "id": "e46",
+   "segment": "shabbat.14b.6",
+   "role": "challenge.rejects_proposal_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [],
+   "cue": "וכי תימא ... והאמר",
+   "about": "reading the baraita as Shammai and Hillel with their factions fails since they themselves disputed only three matters",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e47",
+   "segment": "shabbat.14b.6",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [
+    "a1394"
+   ],
+   "cue": "והאמר רב יהודה",
+   "about": "eighteen matters decreed and eighteen disputed",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e48",
+   "segment": "shabbat.14b.6",
+   "role": "transmit.transmits_from",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1394",
+   "to": [
+    "a2763"
+   ],
+   "cue": "אמר רב יהודה אמר שמואל",
+   "about": "eighteen matters decreed and eighteen disputed",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e49",
+   "segment": "shabbat.14b.6",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [
+    "a895"
+   ],
+   "cue": "דאמר רב הונא",
+   "about": "Shammai and Hillel disputed in only three places",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e50",
+   "segment": "shabbat.14b.6",
+   "role": "challenge.rejects_proposal_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [],
+   "cue": "וכי תימא: אתו אינהו גזור לתלות ... והאמר אילפא",
+   "about": "that the masters decreed suspension and the disciples burning fails, since Ilfa says hands were for burning from the start",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e51",
+   "segment": "shabbat.14b.6",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [
+    "a371"
+   ],
+   "cue": "והאמר אילפא",
+   "about": "the decree on hands was for burning from the outset",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e52",
+   "segment": "shabbat.14b.6",
+   "role": "respond.answers",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.suggestion",
+   "speaker": "stam",
+   "to": [],
+   "cue": "אלא אתו אינהו גזור ולא קבלו מינייהו",
+   "about": "Shammai and Hillel decreed but were not accepted; their disciples decreed and were accepted",
+   "text": "וְכִי תֵּימָא שַׁמַּאי וְסִיעָתוֹ וְהִלֵּל וְסִיעָתוֹ, וְהָאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר דָּבָר גָּזְרוּ, וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְאִילּוּ הִלֵּל וְשַׁמַּאי לֹא נֶחְלְקוּ אֶלָּא בִּשְׁלֹשָׁה מְקוֹמוֹת, דְּאָמַר רַב הוּנָא: בִּשְׁלֹשָׁה מְקוֹמוֹת נֶחְלְקוּ וְתוּ לָא. וְכִי תֵימָא: אֲתוֹ אִינְהוּ גְּזוּר לִתְלוֹת, וַאֲתוֹ תַּלְמִידַיְיהוּ וּגְזַרוּ לִשְׂרוֹף. וְהָאָמַר אִילְפָא: יָדַיִם תְּחִלַּת גְּזֵירָתָן לִשְׂרֵיפָה! אֶלָּא אֲתוֹ אִינְהוּ גְּזוּר וְלָא קַבִּלוּ מִינַּיְיהוּ, וַאֲתוֹ תַּלְמִידַיְיהוּ גְּזַרוּ וְקַבִּלוּ מִינַּיְיהוּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e53",
+   "segment": "shabbat.14b.7",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.difficulty",
+   "speaker": "stam",
+   "to": [],
+   "cue": "ואכתי, שלמה גזר",
+   "about": "Solomon already instituted hand-washing, so neither the pair nor their disciples originated it",
+   "text": "וְאַכַּתִּי, שְׁלֹמֹה גְּזַר! דְּאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: בְּשָׁעָה שֶׁתִּיקֵּן שְׁלֹמֹה עֵירוּבִין וּנְטִילַת יָדַיִם, יָצְתָה בַּת קוֹל וְאָמְרָה: ״בְּנִי אִם חָכַם לִבֶּךָ יִשְׂמַח לִבִּי גַם אָנִי״, ״חֲכַם בְּנִי וְשַׂמַּח לִבִּי וְאָשִׁיבָה חוֹרְפִי דָבָר״! — אֲתָא",
+   "coding": "girsology"
+  },
+  {
+   "id": "e54",
+   "segment": "shabbat.14b.7",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.difficulty",
+   "speaker": "stam",
+   "to": [
+    "a1394"
+   ],
+   "cue": "דאמר רב יהודה",
+   "about": "Solomon instituted eiruv and hand-washing",
+   "text": "וְאַכַּתִּי, שְׁלֹמֹה גְּזַר! דְּאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: בְּשָׁעָה שֶׁתִּיקֵּן שְׁלֹמֹה עֵירוּבִין וּנְטִילַת יָדַיִם, יָצְתָה בַּת קוֹל וְאָמְרָה: ״בְּנִי אִם חָכַם לִבֶּךָ יִשְׂמַח לִבִּי גַם אָנִי״, ״חֲכַם בְּנִי וְשַׂמַּח לִבִּי וְאָשִׁיבָה חוֹרְפִי דָבָר״! — אֲתָא",
+   "coding": "girsology"
+  },
+  {
+   "id": "e55",
+   "segment": "shabbat.14b.7",
+   "role": "transmit.transmits_from",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1394",
+   "to": [
+    "a2763"
+   ],
+   "cue": "אמר רב יהודה אמר שמואל",
+   "about": "Solomon's ordinances of eiruv and hand-washing and the Divine Voice's praise",
+   "text": "וְאַכַּתִּי, שְׁלֹמֹה גְּזַר! דְּאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: בְּשָׁעָה שֶׁתִּיקֵּן שְׁלֹמֹה עֵירוּבִין וּנְטִילַת יָדַיִם, יָצְתָה בַּת קוֹל וְאָמְרָה: ״בְּנִי אִם חָכַם לִבֶּךָ יִשְׂמַח לִבִּי גַם אָנִי״, ״חֲכַם בְּנִי וְשַׂמַּח לִבִּי וְאָשִׁיבָה חוֹרְפִי דָבָר״! — אֲתָא",
+   "coding": "girsology"
+  },
+  {
+   "id": "e56",
+   "segment": "shabbat.14b.7",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "t_משלי_כג_טו"
+   ],
+   "cue": "יצתה בת קול ואמרה",
+   "about": "praise of Solomon's wisdom",
+   "text": "וְאַכַּתִּי, שְׁלֹמֹה גְּזַר! דְּאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: בְּשָׁעָה שֶׁתִּיקֵּן שְׁלֹמֹה עֵירוּבִין וּנְטִילַת יָדַיִם, יָצְתָה בַּת קוֹל וְאָמְרָה: ״בְּנִי אִם חָכַם לִבֶּךָ יִשְׂמַח לִבִּי גַם אָנִי״, ״חֲכַם בְּנִי וְשַׂמַּח לִבִּי וְאָשִׁיבָה חוֹרְפִי דָבָר״! — אֲתָא",
+   "coding": "girsology"
+  },
+  {
+   "id": "e57",
+   "segment": "shabbat.14b.7",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "t_משלי_כז_יא"
+   ],
+   "cue": "״חכם בני ושמח לבי״",
+   "about": "praise of Solomon's wisdom",
+   "text": "וְאַכַּתִּי, שְׁלֹמֹה גְּזַר! דְּאָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: בְּשָׁעָה שֶׁתִּיקֵּן שְׁלֹמֹה עֵירוּבִין וּנְטִילַת יָדַיִם, יָצְתָה בַּת קוֹל וְאָמְרָה: ״בְּנִי אִם חָכַם לִבֶּךָ יִשְׂמַח לִבִּי גַם אָנִי״, ״חֲכַם בְּנִי וְשַׂמַּח לִבִּי וְאָשִׁיבָה חוֹרְפִי דָבָר״! — אֲתָא",
+   "coding": "girsology"
+  },
+  {
+   "id": "e58",
+   "segment": "shabbat.15a.1",
+   "role": "respond.answers",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [],
+   "cue": "אתא שלמה גזר לקדשים",
+   "about": "Solomon decreed for consecrated items; Shammai, Hillel and their disciples extended it to teruma",
+   "text": "שְׁלֹמֹה גְּזַר לְקׇדָשִׁים, וַאֲתוֹ אִינְהוּ וּגְזוּר אַף לִתְרוּמָה.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e59",
+   "segment": "shabbat.15a.2",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [
+    "a1394"
+   ],
+   "cue": "גופא, אמר רב יהודה",
+   "about": "returning to the eighteen-matters dictum",
+   "text": "גּוּפָא, אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר גָּזְרוּ וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְהָתַנְיָא הוּשְׁווּ! בּוֹ בַּיּוֹם נֶחְלְקוּ, וּלְמָחָר הוּשְׁווּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e60",
+   "segment": "shabbat.15a.2",
+   "role": "transmit.transmits_from",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1394",
+   "to": [
+    "a2763"
+   ],
+   "cue": "אמר רב יהודה אמר שמואל",
+   "about": "eighteen matters decreed and eighteen disputed",
+   "text": "גּוּפָא, אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר גָּזְרוּ וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְהָתַנְיָא הוּשְׁווּ! בּוֹ בַּיּוֹם נֶחְלְקוּ, וּלְמָחָר הוּשְׁווּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e61",
+   "segment": "shabbat.15a.2",
+   "role": "challenge.objects_to",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [
+    "a1394"
+   ],
+   "cue": "והתניא הושוו",
+   "about": "a baraita says they reached consensus on the eighteen, not that they disputed",
+   "text": "גּוּפָא, אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר גָּזְרוּ וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְהָתַנְיָא הוּשְׁווּ! בּוֹ בַּיּוֹם נֶחְלְקוּ, וּלְמָחָר הוּשְׁווּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e62",
+   "segment": "shabbat.15a.2",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "והתניא",
+   "about": "baraita that they reached consensus",
+   "text": "גּוּפָא, אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר גָּזְרוּ וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְהָתַנְיָא הוּשְׁווּ! בּוֹ בַּיּוֹם נֶחְלְקוּ, וּלְמָחָר הוּשְׁווּ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e63",
+   "segment": "shabbat.15a.2",
+   "role": "respond.resolves_contradiction",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": "assert.citation",
+   "speaker": "stam",
+   "to": [],
+   "cue": "בו ביום נחלקו, ולמחר הושוו",
+   "about": "they disputed that day and reached consensus the next",
+   "text": "גּוּפָא, אָמַר רַב יְהוּדָה אָמַר שְׁמוּאֵל: שְׁמֹנָה עָשָׂר גָּזְרוּ וּבִשְׁמֹנָה עָשָׂר נֶחְלְקוּ. וְהָתַנְיָא הוּשְׁווּ! בּוֹ בַּיּוֹם נֶחְלְקוּ, וּלְמָחָר הוּשְׁווּ.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "14b.5",
+  "to": "15a.2"
+ }
+}

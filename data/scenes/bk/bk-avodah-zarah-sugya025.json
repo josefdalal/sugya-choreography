@@ -1,0 +1,253 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-avodah-zarah-sugya025",
+ "title": "בת קול · עבודה זרה 10b",
+ "source": {
+  "masechet": "avodah_zarah",
+  "sugya": "avodah_zarah.sugya025",
+  "segments": [
+   "10b.13",
+   "11a.1"
+  ],
+  "drivingQuestion": "What is the day of geinuseya, given that Romans do not crown a king's son?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/avodah_zarah/10b"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a2465",
+   "name_he": "רבי עקיבא",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 2465,
+   "name_en": "Rabbi Akiva I",
+   "generation": 4
+  },
+  {
+   "id": "a2557",
+   "name_he": "קטיעה בר שלום",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 2557,
+   "name_en": "Ketia bar Shalom",
+   "generation": 4
+  },
+  {
+   "id": "a2578",
+   "name_he": "רב",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2578,
+   "name_en": "of Rav",
+   "generation": 1
+  },
+  {
+   "id": "a520",
+   "name_he": "אנטונינוס",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 520,
+   "name_en": "Antoninos",
+   "generation": 6
+  },
+  {
+   "id": "p_אדרכן",
+   "name_he": "אדרכן",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "p_רבי",
+   "name_he": "רבי",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "t_זכריה_ב_י",
+   "name_he": "זכריה ב:י",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_שמות_כט_כח",
+   "name_he": "שמות כט:כח",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_מטרוניתא",
+   "name_he": "מטרוניתא",
+   "era": "other",
+   "kind": "unnamed"
+  },
+  {
+   "id": "u_קיסר",
+   "name_he": "קיסר",
+   "era": "other",
+   "kind": "unnamed"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e29",
+   "segment": "avodah_zarah.10b.16",
+   "role": "social.served",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a520",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "הוה משמש לרבי",
+   "about": "Antoninus ministered to Rabbi daily",
+   "text": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
+   "coding": "girsology"
+  },
+  {
+   "id": "e41",
+   "segment": "avodah_zarah.10b.13",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "direct_address",
+   "certainty": "strong",
+   "moveRole": "probe.attack.rejection",
+   "speaker": "a2557",
+   "to": [
+    "u_קיסר"
+   ],
+   "cue": "אמר להו קטיעה בר שלום",
+   "about": "the Jews cannot be wholly destroyed, and Rome would be called a severed kingdom",
+   "text": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e42",
+   "segment": "avodah_zarah.10b.13",
+   "role": "interpret.interprets_verse",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": "probe.attack.rejection",
+   "speaker": "a2557",
+   "to": [
+    "t_זכריה_ב_י"
+   ],
+   "cue": "מאי קאמר? אילימא",
+   "about": "'as the four winds': the world cannot exist without Israel",
+   "text": "אֲמַר לְהוּ קְטִיעָה בַּר שָׁלוֹם: חֲדָא, דְּלָא יָכְלַתְּ לְהוּ לְכוּלְּהוּ, דִּכְתִיב: ״כִּי כְּאַרְבַּע רוּחוֹת הַשָּׁמַיִם פֵּרַשְׂתִּי אֶתְכֶם״. מַאי קָאָמַר? אִלֵּימָא (דְּבַדַּרְתְּהוֹן) [דְּבַדַּרִית יָתְכוֹן] בְּאַרְבַּע רוּחוֹת, הַאי ״כְּאַרְבַּע רוּחוֹת״ — ״לְאַרְבַּע רוּחוֹת״ מִבְּעֵי לֵיהּ! אֶלָּא, כְּשֵׁם שֶׁאִי אֶפְשָׁר לָעוֹלָם בְּלֹא רוּחוֹת, כָּךְ אִי אֶפְשָׁר לָעוֹלָם בְּלֹא יִשְׂרָאֵל. וְעוֹד, קָרוּ לָךְ מַלְכוּתָא קְטִיעָה.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e43",
+   "segment": "avodah_zarah.10b.14",
+   "role": "respond.concedes_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_קיסר",
+   "to": [
+    "a2557"
+   ],
+   "cue": "מימר שפיר קאמרת",
+   "about": "concedes the argument yet condemns him",
+   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e44",
+   "segment": "avodah_zarah.10b.14",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_מטרוניתא",
+   "to": [
+    "a2557"
+   ],
+   "cue": "אמרה ליה ההיא מטרוניתא",
+   "about": "woe to the ship that sails without paying the tax",
+   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e45",
+   "segment": "avodah_zarah.10b.14",
+   "role": "social.interacts_with",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a2557",
+   "to": [
+    "a2465"
+   ],
+   "cue": "כל נכסאי לרבי עקיבא וחבריו",
+   "about": "bequeaths all his property to R' Akiva and colleagues",
+   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e46",
+   "segment": "avodah_zarah.10b.14",
+   "role": "interpret.interprets_verse",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": "assert.exposition",
+   "speaker": "a2465",
+   "to": [
+    "t_שמות_כט_כח"
+   ],
+   "cue": "יצא רבי עקיבא ודרש",
+   "about": "'to Aaron and his sons' = half and half",
+   "text": "אֲמַר לֵיהּ: מֵימָר שַׁפִּיר קָאָמְרַתְּ, מִיהוּ כֹּל דְּזָכֵי מַלְכָּא שָׁדוּ לֵיהּ לְקָמוֹנְיָא חֲלִילָא. כַּד הֲוָה נָקְטִין לֵיהּ וְאָזְלִין, אֲמַרָה לֵיהּ הָהִיא מַטְרוֹנִיתָא: וַוי לֵיהּ לְאִילְפָא דְּאָזְלָא בְּלָא מִכְסָא. נְפַל עַל רֵישָׁא דְּעוּרְלְתֵיהּ קַטְּעַהּ, אֲמַר: יְהַבִית מִכְסַי חֲלֵפִית וַעֲבַרִית. כִּי קָא שָׁדוּ לֵיהּ, אֲמַר: כֹּל נִכְסַאי לְרַבִּי עֲקִיבָא וַחֲבֵירָיו. יָצָא רַבִּי עֲקִיבָא וְדָרַשׁ: ״וְהָיָה לְאַהֲרֹן וּלְבָנָיו״ — מֶחֱצָה לְאַהֲרֹן וּמֶחֱצָה לְבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e47",
+   "segment": "avodah_zarah.10b.15",
+   "role": "social.praised",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "a2557"
+   ],
+   "cue": "יצתה בת קול ואמרה",
+   "about": "declared destined for the World-to-Come",
+   "text": "יָצְתָה בַּת קוֹל וְאָמְרָה: קְטִיעָה בַּר שָׁלוֹם מְזֻומָּן לְחַיֵּי הָעוֹלָם הַבָּא. בָּכָה רַבִּי וְאָמַר: יֵשׁ קוֹנֶה עוֹלָמוֹ בְּשָׁעָה אַחַת, וְיֵשׁ קוֹנֶה עוֹלָמוֹ בְּכַמָּה שָׁנִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e48",
+   "segment": "avodah_zarah.10b.16",
+   "role": "social.served",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "p_אדרכן",
+   "to": [
+    "a2578"
+   ],
+   "cue": "אדרכן שמשיה לרב",
+   "about": "Adrakan attended to Rav",
+   "text": "אַנְטוֹנִינוּס שַׁמְּשֵׁיהּ לְרַבִּי, אַדַּרְכָּן שַׁמְּשֵׁיהּ לְרַב. כִּי שְׁכֵיב אַנְטוֹנִינוּס, אָמַר רַבִּי: נִתְפָּרְדָה חֲבִילָה. כִּי שָׁכֵיב אַדַּרְכָּן, אָמַר רַב:",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "10b.13",
+  "to": "11a.1"
+ }
+}

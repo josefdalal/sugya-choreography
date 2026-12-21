@@ -9,8 +9,10 @@ const idx = JSON.parse(readFileSync(root + 'data/scenes/index.json', 'utf8'));
 const scenes = idx.map((e) => JSON.parse(readFileSync(root + 'data/scenes/' + e.file, 'utf8')));
 let html = readFileSync(root + 'index.html', 'utf8');
 html = html.replace('<link rel="stylesheet" href="css/app.css">', () => `<style>\n${css}\n</style>`);
+// the single file holds the scene board only: no links to the entity and atlas pages
+html = html.replace(/<link rel="stylesheet" href="css\/views.css">\n?/, '').replace(/<nav class="views">.*?<\/nav>\n?/, '');
 html = html.replace('<script type="module" src="src/main.js"></script>', () =>
-  `<script>window.__SCENES__ = ${JSON.stringify(scenes).replace(/</g, '\\u003c')};</script>\n<script type="module">\n${js.replace(/<\/script/g, '<\\/script')}\n</script>`);
+  `<script>window.__INDEX__ = ${JSON.stringify(idx).replace(/</g, '\\u003c')}; window.__SCENES__ = ${JSON.stringify(scenes).replace(/</g, '\\u003c')};</script>\n<script type="module">\n${js.replace(/<\/script/g, '<\\/script')}\n</script>`);
 mkdirSync(root + 'dist', { recursive: true });
 writeFileSync(root + 'dist/index.html', html);
 console.log('dist/index.html', html.length, 'bytes');

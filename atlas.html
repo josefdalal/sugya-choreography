@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אטלס הסיומות – כוריאוגרפיה של שיח</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/views.css">
+</head>
+<body style="overflow:auto">
+<nav class="views"><a href="index.html">לוח הסצנה</a><a href="entity.html">ישות: בת קול</a><a href="atlas.html" class="on">אטלס הסיומות</a></nav>
+<main id="atlas">
+  <header>
+    <div>
+      <h1>אטלס הסיומות</h1>
+      <p>כל סצנה במצבה הסופי: הכדורים במקומם, כל העקבות וכל הקווים. אותם חוקים לכל הסצנות, כך שההבדל בין שני לוחות הוא הבדל בסוגיה ולא בעיצוב. לחיצה על לוח פותחת אותו.</p>
+    </div>
+    <div class="ctl">
+      <label>קריאה <select id="reading"><option value="time">זמן</option><option value="network">רשת</option><option value="dispute">מחלוקת</option></select></label>
+      <label>קיבוץ <select id="group-by">
+        <option value="group">אוסף</option>
+        <option value="function">תפקיד בת הקול (שלנו)</option>
+        <option value="family">משפחת הפועל (ווקסמן)</option>
+        <option value="outcome">מה קרה לדבריה</option>
+        <option value="ring">דור מי שמולה</option>
+        <option value="masechet">מסכת</option>
+      </select></label>
+    </div>
+  </header>
+  <div id="groups"></div>
+</main>
+<script type="module" src="src/atlas.js"></script>
+</body>
+</html>

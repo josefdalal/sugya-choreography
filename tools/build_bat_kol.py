@@ -1,0 +1,245 @@
+"""
+Bat Kol across the Bavli: one entity, read across every sugya where it appears.
+
+Reads a LOCAL copy of Waxman's girsology_resources (never fetched, never committed) and the
+scan made on the user's machine (girsology_resources/_scan/bat_kol_scan.json), and writes
+our own derived, fixed files:
+
+  data/entities/bat-kol/entity.json   the entity: events (coded), mentions (uncoded), groups
+  data/entities/bat-kol/events.csv    one row per coded edge where Bat Kol is a party
+  data/entities/bat-kol/mentions.csv  one row per segment that says "בת קול" but has no such edge
+  data/scenes/bk/<id>.json            one scene per coded sugya, cut by one window rule
+  data/scenes/index.json              scene list (grouped)
+
+Two layers are kept apart on purpose:
+  - Waxman's coding: who/whom/predicate/stance/certainty, used as is.
+  - Ours: the window rule, the function of each mention (keyword rules), parallel groups
+    (text similarity), and the outcome flag (only from explicit challenge/question edges).
+Every field that is ours says so in the output.
+
+usage: python3 tools/build_bat_kol.py --root <folder containing main/> --scan <bat_kol_scan.json>
+"""
+import argparse
+import csv
+import json
+import re
+from pathlib import Path
+
+from import_girsology import build_scene, seg_key
+
+WINDOW = 2  # segments before the first and after the last Bat Kol segment, inside the sugya
+NIKKUD = re.compile(r"[\u0591-\u05C7]")
+BK = re.compile(r"(בת[ -]?קול|בת[ -]?קלא|ברת[ -]?קלא)")
+
+MASECHET_HE = {
+    "avodah_zarah": "עבודה זרה", "bava_batra": "בבא בתרא", "bava_metzia": "בבא מציעא", "berakhot": "ברכות",
+    "chagigah": "חגיגה", "chullin": "חולין", "eruvin": "עירובין", "gittin": "גיטין", "horayot": "הוריות",
+    "keritot": "כריתות", "ketubot": "כתובות", "makkot": "מכות", "megillah": "מגילה", "menachot": "מנחות",
+    "moed_katan": "מועד קטן", "pesachim": "פסחים", "rosh_hashanah": "ראש השנה", "sanhedrin": "סנהדרין",
+    "shabbat": "שבת", "sotah": "סוטה", "taanit": "תענית", "yevamot": "יבמות", "yoma": "יומא",
+}
+
+# Our reading of what Bat Kol does in a passage, by keyword. Ordered: first match wins.
+FUNCTIONS = [
+    ("doctrine", "עמדה כלפיה: אין משגיחין", re.compile(r"(אין|לא) (משגיחין|משגח|משגיח) ב?בת קול")),
+    ("epoch", "סמן זמן: לפני ואחרי בת הקול", re.compile(r"(קודם|לאחר) בת קול|דהא (נפקא|נפיק|יצתה) בת קול")),
+    ("evidence", "עדות: משיאין על פיה", re.compile(r"על פי בת קול")),
+    ("succession", "אחרי הנביאים", re.compile(r"נביאים|רוח הקודש")),
+    ("recurring", "קבועה: בכל יום", re.compile(r"בכל יום.{0,20}בת קול|בת קול יוצאת")),
+    ("ruling", "הכרעה בהלכה", re.compile(r"הלכה כ")),
+    ("heard", "נשמעת לאדם", re.compile(r"שמע(תי|ו)? (ה)?בת (קול|קלא)|שמע ההוא גברא")),
+    ("announce", "יוצאת ומכריזה", re.compile(r"(יצתה|יצאה|יצאת|נפקא|נפלה|נתנה) (ה)?בת (קול|קלא)|נתנה עליה[םן] בת קול|בת קול (ו)?אמרה")),
+]
+
+
+def plain(s):
+    return re.sub(r"\s+", " ", NIKKUD.sub("", re.sub(r"<[^>]+>", "", s or ""))).strip()
+
+
+def function_of(text):
+    for key, he, rx in FUNCTIONS:
+        if rx.search(text):
+            return key, he
+    return "other", "אחר"
+
+
+def grams(s, n=4):
+    s = re.sub(r"[^\u05D0-\u05EA ]", "", s)
+    return {s[i:i + n] for i in range(max(0, len(s) - n + 1))}
+
+
+def group_parallels(items, threshold=0.28):
+    """Union-find on 4-gram Jaccard of the text around Bat Kol. Ours, not Waxman's."""
+    parent = list(range(len(items)))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+    G = [grams(x["_ctx"]) for x in items]
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            if items[i]["sugya"] == items[j]["sugya"]:
+                continue
+            a, b = G[i], G[j]
+            if a and b and len(a & b) / len(a | b) >= threshold:
+                parent[find(i)] = find(j)
+    roots = {}
+    for i in range(len(items)):
+        roots.setdefault(find(i), []).append(i)
+    k = 0
+    for members in roots.values():
+        if len({items[i]["sugya"] for i in members}) < 2:
+            continue
+        k += 1
+        for i in members:
+            items[i]["parallelGroup"] = f"P{k}"
+
+
+def context(seg_text):
+    """The sentence around the first Bat Kol mention: what parallels are compared on."""
+    m = BK.search(seg_text)
+    if not m:
+        return seg_text[:160]
+    return seg_text[max(0, m.start() - 70): m.end() + 110]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--root", required=True, type=Path)
+    ap.add_argument("--scan", required=True, type=Path)
+    ap.add_argument("--repo", default=Path(__file__).resolve().parent.parent, type=Path)
+    a = ap.parse_args()
+    scan = json.loads(a.scan.read_text("utf-8"))
+    out_ent = a.repo / "data" / "entities" / "bat-kol"
+    out_sc = a.repo / "data" / "scenes" / "bk"
+    out_ent.mkdir(parents=True, exist_ok=True)
+    out_sc.mkdir(parents=True, exist_ok=True)
+
+    events, mentions, scenes_index = [], [], []
+    extra_mentions = []  # Bat Kol in the text of a coded sugya, outside every coded window
+    for c in scan["coded"]:
+        mas, sugya = c["masechet"], c["sugya"]
+        sug = json.loads((a.root / "main" / mas / "interactions" / f"{sugya}.json").read_text("utf-8"))
+        seg_ids = [s["id"] for s in sug["segments"]]
+        seg_he = {s["id"]: plain(s.get("he", "")) for s in sug["segments"]}
+        # one scene per cluster of coded Bat Kol segments: a window of ±WINDOW around each,
+        # windows that touch are merged, distant ones become separate scenes
+        pos = sorted({seg_ids.index(x) for x in c["edgeSegs"]})
+        clusters = []
+        for p_ in pos:
+            if clusters and p_ - clusters[-1][1] <= 2 * WINDOW + 1:
+                clusters[-1][1] = p_
+            else:
+                clusters.append([p_, p_])
+        covered = set()
+        for k, (q0, q1) in enumerate(clusters):
+            i0, i1 = max(0, q0 - WINDOW), min(len(seg_ids) - 1, q1 + WINDOW)
+            covered.update(seg_ids[i0:i1 + 1])
+            frm, to = seg_ids[i0].split(".", 1)[1], seg_ids[i1].split(".", 1)[1]
+            daf = seg_ids[q0].split(".")[1]
+            sid = "bk-" + sugya.replace("_", "-").replace(".", "-") + (f"-{k + 1}" if len(clusters) > 1 else "")
+            title = f"בת קול · {MASECHET_HE.get(mas, mas)} {daf}"
+            scene = build_scene(a.root, mas, sugya, frm, to, sid, title)
+            scene["entity"] = "bat-kol"
+            scene["window"] = {"rule": f"each coded Bat Kol segment ±{WINDOW}, inside the sugya (ours)", "from": frm, "to": to}
+            (out_sc / f"{sid}.json").write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
+            V = {v["id"]: v for v in scene["voices"]}
+            bk_id = next((v["id"] for v in scene["voices"] if BK.search(v["name_he"])), None)
+            # outcome: only what an explicit edge says
+            against = [b for b in scene["beats"] if bk_id in (b["to"] or []) and b["role"].startswith("challenge")]
+            asked = [b for b in scene["beats"] if bk_id in (b["to"] or []) and b["role"].startswith("inquire")]
+            outcome = "נדחתה" if against else "נשאלה" if asked else "לא ערערו עליה"
+            n_events = 0
+            for b in scene["beats"]:
+                if bk_id not in [b["speaker"], *(b["to"] or [])]:
+                    continue
+                role = "agent" if b["speaker"] == bk_id else "patient"
+                other = (b["to"] or [None])[0] if role == "agent" else b["speaker"]
+                ov = V.get(other, {})
+                txt = seg_he.get(b["segment"], "")
+                fkey, fhe = function_of(txt)
+                events.append({
+                    "id": f"{sid}:{b['id']}", "scene": sid, "sugya": sugya, "masechet": mas,
+                    "masechet_he": MASECHET_HE.get(mas, mas), "daf": b["segment"].split(".")[1],
+                    "segment": b["segment"], "batKolIs": role, "predicate": b["role"],
+                    "family": b["role"].split(".")[0], "stance": b.get("stance"), "certainty": b.get("certainty"),
+                    "counterpart": ov.get("name_he", other), "counterpartId": other,
+                    "counterpartKind": ov.get("kind"), "era": ov.get("era"), "generation": ov.get("generation"),
+                    "generationInferred": bool(ov.get("inferred")),
+                    "cue": b.get("cue", ""), "about": b.get("about", ""),
+                    "function": fkey, "function_he": fhe, "outcome": outcome,
+                    "_ctx": context(txt),
+                })
+                n_events += 1
+            scenes_index.append({"id": sid, "masechet": mas, "file": f"bk/{sid}.json", "group": "בת קול",
+                                 "title": title, "events": n_events, "outcome": outcome})
+        for seg in c["textSegs"]:
+            if seg not in covered:
+                extra_mentions.append((c, seg, seg_he.get(seg, "")))
+
+    for c in scan["textual"]:
+        mas = c["masechet"]
+        sug = json.loads((a.root / "main" / mas / "interactions" / f"{c['sugya']}.json").read_text("utf-8"))
+        seg_he = {s["id"]: plain(s.get("he", "")) for s in sug["segments"]}
+        for seg in c["textSegs"]:
+            txt = seg_he.get(seg, "")
+            fkey, fhe = function_of(txt)
+            mentions.append({
+                "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": mas,
+                "masechet_he": MASECHET_HE.get(mas, mas), "daf": seg.split(".")[1], "segment": seg,
+                "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
+            })
+
+    for c, seg, txt in extra_mentions:
+        fkey, fhe = function_of(txt)
+        mentions.append({
+            "id": f"{c['sugya']}:{seg}", "sugya": c["sugya"], "masechet": c["masechet"],
+            "masechet_he": MASECHET_HE.get(c["masechet"], c["masechet"]), "daf": seg.split(".")[1], "segment": seg,
+            "function": fkey, "function_he": fhe, "text": context(txt), "_ctx": context(txt),
+        })
+    group_parallels(events + mentions)
+    for x in events + mentions:
+        x.setdefault("parallelGroup", "")
+
+    def strip(x):
+        return {k: v for k, v in x.items() if not k.startswith("_")}
+    for x in events:
+        x["text"] = x["_ctx"]
+
+    entity = {
+        "format": "sugya-choreography/entity@1",
+        "id": "bat-kol", "name_he": "בת קול", "aliases": ["בת קול", "בת קלא", "ברת קלא"],
+        "kind": "heavenly",
+        "note": "Treated as an entity and as a phenomenon: one node across the corpus, made of events.",
+        "sources": {
+            "coded": "Waxman's mi va-mi edges in which Bat Kol is a party (Girsology). Used as is.",
+            "mentions": "Segments whose text says Bat Kol (vowel points ignored) in sugyot with no such edge.",
+            "ours": "window rule, function (keyword rules), parallel groups (4-gram similarity of the text "
+                    "around Bat Kol, threshold 0.28), outcome (only from explicit challenge/inquire edges).",
+        },
+        "counts": {"sugyot_coded": len(scan["coded"]), "scenes": len(scenes_index), "events": len(events),
+                   "sugyot_uncoded": len(scan["textual"]), "mentions": len(mentions)},
+        "events": [strip(x) for x in events],
+        "mentions": [strip(x) for x in mentions],
+    }
+    (out_ent / "entity.json").write_text(json.dumps(entity, ensure_ascii=False, indent=1), "utf-8")
+    for name, rows in (("events", entity["events"]), ("mentions", entity["mentions"])):
+        with (out_ent / f"{name}.csv").open("w", encoding="utf-8-sig", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+            w.writeheader()
+            w.writerows(rows)
+
+    idx_path = a.repo / "data" / "scenes" / "index.json"
+    idx = [x for x in json.loads(idx_path.read_text("utf-8")) if not x.get("file", "").startswith("bk/")]
+    for x in idx:
+        x.setdefault("group", "מקרי הסמינר")
+        x.setdefault("title", json.loads((a.repo / "data" / "scenes" / x["file"]).read_text("utf-8"))["title"])
+    scenes_index.sort(key=lambda x: x["title"])
+    idx_path.write_text(json.dumps(idx + scenes_index, ensure_ascii=False, indent=1), "utf-8")
+    print(f"{len(scenes_index)} scenes, {len(events)} events, {len(mentions)} mentions")
+
+
+if __name__ == "__main__":
+    main()

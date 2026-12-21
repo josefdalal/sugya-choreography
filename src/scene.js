@@ -3,6 +3,7 @@ import { polar } from './geometry.js';
 
 // Waxman's interaction predicates (mi va-mi). Unknown keys show as-is.
 export const ROLE_LABELS = {
+  'align.agrees_with': 'מסכים עם',
   'align': 'עמדה',
   'align.disputes_with': 'חולק על',
   'align.rules_like': 'פוסק כ־',
@@ -15,6 +16,7 @@ export const ROLE_LABELS = {
   'challenge.raises_difficulty_against': 'מתקיף',
   'challenge.refutes': 'מפריך',
   'challenge.rejects_proposal_of': 'דוחה את הצעת',
+  'challenge.proposes_alternative_derivation': 'מציע לימוד אחר',
   'inquire': 'שאלה',
   'inquire.asks': 'שואל',
   'inquire.asks_meaning_of': 'שואל לפירוש',
@@ -27,10 +29,19 @@ export const ROLE_LABELS = {
   'interpret.establishes_case_of': 'מעמיד את',
   'interpret.infers_from': 'מדייק מ־',
   'interpret.interprets': 'מפרש את',
+  'interpret.interprets_verse': 'דורש פסוק',
   'respond': 'מענה',
   'respond.answers': 'משיב',
+  'respond.proposes_resolution': 'מציע יישוב',
+  'respond.concedes_to': 'מודה ל־',
+  'respond.falls_silent': 'שותק',
   'respond.defends_position_of': 'מגן על שיטת',
   'respond.resolves_contradiction': 'מיישב סתירה',
+  'social.sat_before': 'יושב לפני',
+  'social.taught_before': 'שונה לפני',
+  'social.was_present_with': 'נוכח עם',
+  'social.appointed': 'מינה את',
+  'social.interacts_with': 'פוגש את',
   'social': 'יחס',
   'social.came_before': 'בא לפני',
   'social.praised': 'משבח את',
@@ -38,6 +49,7 @@ export const ROLE_LABELS = {
   'social.said_to': 'אומר ל־',
   'social.served': 'שימש את',
   'social.studied_under': 'למד אצל',
+  'transmit.transmits': 'מוסר',
   'transmit': 'מסירה',
   'transmit.attributes_position_to': 'מייחס שיטה ל־',
   'transmit.cites_source': 'מביא מקור',
@@ -67,7 +79,7 @@ export function chronoIndex(v) {
   if (v.era === 'tanna') return v.generation ?? 3;
   if (v.era === 'amora') return 6 + (v.generation ?? 4);
   if (v.era === 'stam') return 15;
-  return 0;
+  return -1; // no generation in the data (biblical figures, people in a story)
 }
 
 export function computeSizes(scene, cfg) {

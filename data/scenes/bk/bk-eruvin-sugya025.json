@@ -1,0 +1,295 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-eruvin-sugya025",
+ "title": "בת קול · עירובין 13b",
+ "source": {
+  "masechet": "eruvin",
+  "sugya": "eruvin.sugya025",
+  "segments": [
+   "13b.8",
+   "13b.13"
+  ],
+  "drivingQuestion": "How does R' Akiva differ from the first tanna, and what did R' Akiva really rule about the disciple's statement?",
+  "outcome": "inconclusive",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/eruvin/13b"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1581",
+   "name_he": "רבי יוחנן בן החורנית",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 1581,
+   "name_en": "Rabbi Yoḥanan ben HaḤoranit",
+   "generation": 2
+  },
+  {
+   "id": "a2647",
+   "name_he": "רבינא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2647,
+   "name_en": "Ravina II",
+   "generation": 6
+  },
+  {
+   "id": "a2756",
+   "name_he": "בית שמאי",
+   "kind": "group",
+   "era": "tanna",
+   "authorityId": 2756,
+   "name_en": "Beit Shammai",
+   "generation": 1
+  },
+  {
+   "id": "a2763",
+   "name_he": "שמואל",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2763,
+   "name_en": "Shmuel II",
+   "generation": 1
+  },
+  {
+   "id": "a6",
+   "name_he": "רבי אבא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 6,
+   "name_en": "Rabbi (א)Ba I",
+   "generation": 2
+  },
+  {
+   "id": "a963",
+   "name_he": "בית הלל",
+   "kind": "group",
+   "era": "tanna",
+   "authorityId": 963,
+   "name_en": "Beit Hillel",
+   "generation": 1
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_משנה",
+   "name_he": "משנה",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e66",
+   "segment": "eruvin.13b.9",
+   "role": "challenge.rejects_proposal_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.rejection",
+   "speaker": "stam",
+   "to": [
+    "a2647"
+   ],
+   "cue": "ולא היא",
+   "about": "Ravina's a fortiori fails: a snake kills like a thorn, which is not impure",
+   "text": "וְלָא הִיא — מַעֲשֶׂה קוֹץ בְּעָלְמָא קָעָבֵיד.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e67",
+   "segment": "eruvin.13b.10",
+   "role": "transmit.transmits_from",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a6",
+   "to": [
+    "a2763"
+   ],
+   "cue": "אמר רבי אבא אמר שמואל",
+   "about": "the three-year dispute of Beit Shammai and Beit Hillel and the Divine Voice",
+   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e68",
+   "segment": "eruvin.13b.10",
+   "role": "align.disputes_with",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a2756",
+   "to": [
+    "a963"
+   ],
+   "cue": "נחלקו בית שמאי ובית הלל",
+   "about": "whose view is the halakha (in general)",
+   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e69",
+   "segment": "eruvin.13b.10",
+   "role": "align.rules_like",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "a963"
+   ],
+   "cue": "והלכה כבית הלל",
+   "about": "both are words of the living God but the halakha follows Beit Hillel",
+   "text": "אָמַר רַבִּי אַבָּא אָמַר שְׁמוּאֵל: שָׁלֹשׁ שָׁנִים נֶחְלְקוּ בֵּית שַׁמַּאי וּבֵית הִלֵּל, הַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ, וְהַלָּלוּ אוֹמְרִים: הֲלָכָה כְּמוֹתֵנוּ. יָצְאָה בַּת קוֹל וְאָמְרָה: אֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים הֵן, וַהֲלָכָה כְּבֵית הִלֵּל.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e70",
+   "segment": "eruvin.13b.11",
+   "role": "inquire.asks_reason_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.question.reason",
+   "speaker": "stam",
+   "to": [
+    "u_בת_קול"
+   ],
+   "cue": "מפני מה זכו בית הלל",
+   "about": "why Beit Hillel merited that the halakha follow them if both are words of the living God",
+   "text": "וְכִי מֵאַחַר שֶׁאֵלּוּ וָאֵלּוּ דִּבְרֵי אֱלֹהִים חַיִּים, מִפְּנֵי מָה זָכוּ בֵּית הִלֵּל לִקְבּוֹעַ הֲלָכָה כְּמוֹתָן? מִפְּנֵי שֶׁנּוֹחִין וַעֲלוּבִין הָיוּ, וְשׁוֹנִין דִּבְרֵיהֶן וְדִבְרֵי בֵּית שַׁמַּאי, וְלֹא עוֹד אֶלָּא שֶׁמַּקְדִּימִין דִּבְרֵי בֵּית שַׁמַּאי לְדִבְרֵיהֶן.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e71",
+   "segment": "eruvin.13b.12",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "adduce.proof",
+   "speaker": "stam",
+   "to": [
+    "t_משנה"
+   ],
+   "cue": "כאותה ששנינו",
+   "about": "Sukka mishna where Beit Hillel mention Beit Shammai's elders first",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e72",
+   "segment": "eruvin.13b.12",
+   "role": "respond.defends_position_of",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": "adduce.proof",
+   "speaker": "stam",
+   "to": [
+    "a963"
+   ],
+   "cue": "כאותה ששנינו",
+   "about": "the Sukka mishna shows Beit Hillel putting Beit Shammai's words first",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e73",
+   "segment": "eruvin.13b.12",
+   "role": "align.disputes_with",
+   "stance": "implicit",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a2756",
+   "to": [
+    "a963"
+   ],
+   "cue": "בית שמאי פוסלין ובית הלל מכשירין",
+   "about": "validity of a sukka where one's head and most of his body are inside but his table is in the house",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e74",
+   "segment": "eruvin.13b.12",
+   "role": "challenge.objects_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a963",
+   "to": [
+    "a2756"
+   ],
+   "cue": "אמרו בית הלל לבית שמאי: לא כך היה מעשה",
+   "about": "the incident of R' Yohanan ben HaHoranit sitting with his table in the house",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e75",
+   "segment": "eruvin.13b.12",
+   "role": "transmit.reports_practice_of",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a963",
+   "to": [
+    "a1581"
+   ],
+   "cue": "ומצאוהו יושב ראשו ורובו בסוכה",
+   "about": "he sat with head and most of body in the sukka and table in the house",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e76",
+   "segment": "eruvin.13b.12",
+   "role": "challenge.rejects_proposal_of",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a2756",
+   "to": [
+    "a963"
+   ],
+   "cue": "אמרו להן בית שמאי: אי משם ראיה",
+   "about": "the incident is no proof, since the elders told him he had never fulfilled the mitzva",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e77",
+   "segment": "eruvin.13b.12",
+   "role": "social.rebuked",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "a2756",
+   "to": [
+    "a1581"
+   ],
+   "cue": "אף הן אמרו לו: אם כך היית נוהג",
+   "about": "if that was his practice he never fulfilled the mitzva of sukka",
+   "text": "כְּאוֹתָהּ שֶׁשָּׁנִינוּ: מִי שֶׁהָיָה רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת, בֵּית שַׁמַּאי פּוֹסְלִין וּבֵית הִלֵּל מַכְשִׁירִין. אָמְרוּ בֵּית הִלֵּל לְבֵית שַׁמַּאי: לֹא כָּךְ הָיָה מַעֲשֶׂה, שֶׁהָלְכוּ זִקְנֵי בֵּית שַׁמַּאי וְזִקְנֵי בֵּית הִלֵּל לְבַקֵּר אֶת רַבִּי יוֹחָנָן בֶּן הַחוֹרָנִית וּמְצָאוּהוּ יוֹשֵׁב רֹאשׁוֹ וְרוּבּוֹ בַּסּוּכָּה וְשֻׁלְחָנוֹ בְּתוֹךְ הַבַּיִת. אָמְרוּ לָהֶן בֵּית שַׁמַּאי: אִי מִשָּׁם רְאָיָה?! אַף הֵן אָמְרוּ לוֹ: אִם כָּךְ הָיִיתָ נוֹהֵג, לֹא קִיַּימְתָּ מִצְוַת סוּכָּה מִיָּמֶיךָ.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "13b.8",
+  "to": "13b.13"
+ }
+}

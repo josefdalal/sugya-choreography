@@ -1,0 +1,421 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-ketubot-sugya342",
+ "title": "בת קול · כתובות 77b",
+ "source": {
+  "masechet": "ketubot",
+  "sugya": "ketubot.sugya342",
+  "segments": [
+   "77b.6",
+   "77b.10"
+  ],
+  "drivingQuestion": "In which cases does the court compel a husband to divorce his wife?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/ketubot/77b"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1017",
+   "name_he": "רבי זירא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1017,
+   "name_en": "Rabbi Zeira I",
+   "generation": 3
+  },
+  {
+   "id": "a1275",
+   "name_he": "רבי חנינא בר פפא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1275,
+   "name_en": "Rabbi Ḥanina bar Pappa",
+   "generation": 3
+  },
+  {
+   "id": "a1544",
+   "name_he": "רבי יהושע בן לוי",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1544,
+   "name_en": "Rabbi Yehoshua ben Levi",
+   "generation": 1
+  },
+  {
+   "id": "a1570",
+   "name_he": "רבי יוחנן",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1570,
+   "name_en": "Rabbi Yoḥanan II",
+   "generation": 2
+  },
+  {
+   "id": "a2830",
+   "name_he": "רבי שמעון בן יוחאי",
+   "kind": "sage",
+   "era": "tanna",
+   "authorityId": 2830,
+   "name_en": "Rabbi Shimon ben Yoḥai",
+   "generation": 5
+  },
+  {
+   "id": "a467",
+   "name_he": "רבי אלעזר",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 467,
+   "name_en": "Rabbi Elazar ben Pedat",
+   "generation": 2
+  },
+  {
+   "id": "a495",
+   "name_he": "רבי אמי",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 495,
+   "name_en": "Rabbi Ami I",
+   "generation": 3
+  },
+  {
+   "id": "a535",
+   "name_he": "רבי אסי",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 535,
+   "name_en": "Rabbi Asi II",
+   "generation": 3
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_משלי_ה_יט",
+   "name_he": "משלי ה:יט",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_אליהו",
+   "name_he": "אליהו",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_מלאך_המות",
+   "name_he": "מלאך המות",
+   "era": "other",
+   "kind": "unnamed"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e32",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a1017"
+   ],
+   "cue": "רבי זירא לא הוה יתיב בזיקיה",
+   "about": "R' Zeira avoided sitting downwind of a ra'atan sufferer",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e33",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a467"
+   ],
+   "cue": "רבי אלעזר לא עייל באהליה",
+   "about": "R' Elazar avoided entering a ra'atan sufferer's tent",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e34",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a495"
+   ],
+   "cue": "רבי אמי ורבי אסי לא הוו אכלי",
+   "about": "R' Ami would not eat eggs from a ra'atan sufferer's alley",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e35",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a535"
+   ],
+   "cue": "רבי אמי ורבי אסי לא הוו אכלי",
+   "about": "R' Asi would not eat eggs from a ra'atan sufferer's alley",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e36",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a1544"
+   ],
+   "cue": "רבי יהושע בן לוי מיכרך בהו ועסיק בתורה",
+   "about": "R' Yehoshua ben Levi attached himself to ra'atan sufferers while studying Torah",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e37",
+   "segment": "ketubot.77b.6",
+   "role": "align.disputes_with",
+   "stance": "implicit",
+   "certainty": "inferred",
+   "moveRole": "assert.narrative",
+   "speaker": "a1544",
+   "to": [
+    "a1570"
+   ],
+   "cue": "מכריז רבי יוחנן ... רבי יהושע בן לוי מיכרך בהו",
+   "about": "whether one must keep away from those afflicted with ra'atan",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e38",
+   "segment": "ketubot.77b.6",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "a1544",
+   "to": [
+    "t_משלי_ה_יט"
+   ],
+   "cue": "אמר: אילת אהבים ויעלת חן",
+   "about": "Torah as a loving hind and graceful doe",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e39",
+   "segment": "ketubot.77b.6",
+   "role": "interpret.interprets_verse",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": "assert.narrative",
+   "speaker": "a1544",
+   "to": [
+    "t_משלי_ה_יט"
+   ],
+   "cue": "אם חן מעלה על לומדיה, אגוני לא מגנא",
+   "about": "Torah that bestows grace on its learners also protects them from illness",
+   "text": "מַכְרִיז רַבִּי יוֹחָנָן: הִזָּהֲרוּ מִזְּבוּבֵי (שֶׁל) בַּעֲלֵי רָאתָן. רַבִּי זֵירָא לָא הֲוָה יָתֵיב בְּזִיקֵיהּ. רַבִּי אֶלְעָזָר לָא עָיֵיל בְּאֻהְלֵיהּ. רַבִּי אַמֵּי וְרַבִּי אַסִּי לָא הֲווֹ אָכְלִי מִבֵּיעֵי דְּהָהִיא מְבוֹאָה. רַבִּי יְהוֹשֻׁעַ בֶּן לֵוִי מִיכְרָךְ בְּהוּ וְעָסֵיק בַּתּוֹרָה. אָמַר: ״אַיֶּלֶת אֲהָבִים וְיַעֲלַת חֵן״, אִם חֵן מַעֲלָה עַל לוֹמְדֶיהָ, אַגּוֹנֵי לָא מַגְּנָא?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e40",
+   "segment": "ketubot.77b.8",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "a1544"
+   ],
+   "cue": "כי הוה שכיב",
+   "about": "narrative of R' Yehoshua ben Levi's death and entry into paradise",
+   "text": "נַקְטֵיהּ בְּקַרְנָא דִגְלִימֵיהּ. אֲמַר לֵיהּ: בִּשְׁבוּעֲתָא דְּלָא אָתֵינָא. אֲמַר קוּדְשָׁא בְּרִיךְ הוּא: אִי אִיתְּשִׁיל אַשְּׁבוּעֲתָא — נֶיהְדַּר. אִי לָא — לָא נֶיהְדַּר. אֲמַר לֵיהּ: הַב לִי סַכִּינַאי. לָא הֲוָה קָא יָהֵיב לֵיהּ. נְפַקָא בַּת קָלָא וַאֲמַרָה לֵיהּ: הַב נִיהֲלֵיהּ, דְּמִיתַּבְעָא לְבִרְיָיתָא. מַכְרִיז אֵלִיָּהוּ קַמֵּיהּ: פַּנּוּ מָקוֹם לְבַר לֵיוַאי! פַּנּוּ מָקוֹם לְבַר לֵיוַאי!",
+   "coding": "girsology"
+  },
+  {
+   "id": "e41",
+   "segment": "ketubot.77b.7",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1544",
+   "to": [
+    "u_מלאך_המות"
+   ],
+   "cue": "אמר ליה: אחוי לי דוכתאי",
+   "about": "asks to be shown his place and handed the knife",
+   "text": "כִּי הֲוָה שָׁכֵיב, אֲמַרוּ לֵיהּ לְמַלְאַךְ הַמָּוֶת: זִיל, עֲבֵיד לֵיהּ רְעוּתֵיהּ. אֲזַל אִיתְחֲזִי לֵיהּ. אֲמַר לֵיהּ: אַחְוִי לִי דּוּכְתַּאי. אֲמַר לֵיהּ: לְחַיֵּי. אֲמַר לֵיהּ: הַב לִי סַכִּינָךְ, דִּלְמָא מְבַעֲתַתְּ לִי בְּאוֹרְחָא. יַהֲבַהּ נִיהֲלֵיהּ. כִּי מְטָא לְהָתָם דַּלְיַיהּ, קָא מַחְוֵי לֵיהּ. שְׁוַור נְפַל לְהָהוּא גִּיסָא.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e42",
+   "segment": "ketubot.77b.8",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "a1544"
+   ],
+   "cue": "נפקא בת קלא ואמרה ליה",
+   "about": "orders him to return the knife to the Angel of Death",
+   "text": "נַקְטֵיהּ בְּקַרְנָא דִגְלִימֵיהּ. אֲמַר לֵיהּ: בִּשְׁבוּעֲתָא דְּלָא אָתֵינָא. אֲמַר קוּדְשָׁא בְּרִיךְ הוּא: אִי אִיתְּשִׁיל אַשְּׁבוּעֲתָא — נֶיהְדַּר. אִי לָא — לָא נֶיהְדַּר. אֲמַר לֵיהּ: הַב לִי סַכִּינַאי. לָא הֲוָה קָא יָהֵיב לֵיהּ. נְפַקָא בַּת קָלָא וַאֲמַרָה לֵיהּ: הַב נִיהֲלֵיהּ, דְּמִיתַּבְעָא לְבִרְיָיתָא. מַכְרִיז אֵלִיָּהוּ קַמֵּיהּ: פַּנּוּ מָקוֹם לְבַר לֵיוַאי! פַּנּוּ מָקוֹם לְבַר לֵיוַאי!",
+   "coding": "girsology"
+  },
+  {
+   "id": "e43",
+   "segment": "ketubot.77b.8",
+   "role": "social.praised",
+   "stance": "direct_address",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "u_אליהו",
+   "to": [
+    "a1544"
+   ],
+   "cue": "מכריז אליהו קמיה: פנו מקום לבר ליואי",
+   "about": "Elijah heralds R' Yehoshua ben Levi's entry",
+   "text": "נַקְטֵיהּ בְּקַרְנָא דִגְלִימֵיהּ. אֲמַר לֵיהּ: בִּשְׁבוּעֲתָא דְּלָא אָתֵינָא. אֲמַר קוּדְשָׁא בְּרִיךְ הוּא: אִי אִיתְּשִׁיל אַשְּׁבוּעֲתָא — נֶיהְדַּר. אִי לָא — לָא נֶיהְדַּר. אֲמַר לֵיהּ: הַב לִי סַכִּינַאי. לָא הֲוָה קָא יָהֵיב לֵיהּ. נְפַקָא בַּת קָלָא וַאֲמַרָה לֵיהּ: הַב נִיהֲלֵיהּ, דְּמִיתַּבְעָא לְבִרְיָיתָא. מַכְרִיז אֵלִיָּהוּ קַמֵּיהּ: פַּנּוּ מָקוֹם לְבַר לֵיוַאי! פַּנּוּ מָקוֹם לְבַר לֵיוַאי!",
+   "coding": "girsology"
+  },
+  {
+   "id": "e44",
+   "segment": "ketubot.77b.9",
+   "role": "inquire.asks",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a2830",
+   "to": [
+    "a1544"
+   ],
+   "cue": "אמר ליה: את הוא בר ליואי",
+   "about": "whether he is ben Levi and whether a rainbow appeared in his days",
+   "text": "אֲזַל, אַשְׁכְּחֵיהּ לְרַבִּי שִׁמְעוֹן בֶּן יוֹחַאי דַּהֲוָה יָתֵיב עַל תְּלָת עֲשַׂר תַּכְטָקֵי פִּיזָּא. אֲמַר לֵיהּ: אַתְּ הוּא בַּר לֵיוַאי? אֲמַר לֵיהּ: הֵן. נִרְאֲתָה קֶשֶׁת בְּיָמֶיךָ? אֲמַר לֵיהּ: הֵן. אִם כֵּן, אִי אַתָּה בַּר לֵיוַאי. וְלָא הִיא, דְּלָא הֲוַאי מִידֵּי. אֶלָּא סָבַר: לָא אַחְזֵיק טֵיבוּתָא לְנַפְשַׁאי.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e45",
+   "segment": "ketubot.77b.9",
+   "role": "respond.answers",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1544",
+   "to": [
+    "a2830"
+   ],
+   "cue": "אמר ליה: הן",
+   "about": "affirms he is ben Levi and that a rainbow was seen",
+   "text": "אֲזַל, אַשְׁכְּחֵיהּ לְרַבִּי שִׁמְעוֹן בֶּן יוֹחַאי דַּהֲוָה יָתֵיב עַל תְּלָת עֲשַׂר תַּכְטָקֵי פִּיזָּא. אֲמַר לֵיהּ: אַתְּ הוּא בַּר לֵיוַאי? אֲמַר לֵיהּ: הֵן. נִרְאֲתָה קֶשֶׁת בְּיָמֶיךָ? אֲמַר לֵיהּ: הֵן. אִם כֵּן, אִי אַתָּה בַּר לֵיוַאי. וְלָא הִיא, דְּלָא הֲוַאי מִידֵּי. אֶלָּא סָבַר: לָא אַחְזֵיק טֵיבוּתָא לְנַפְשַׁאי.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e46",
+   "segment": "ketubot.77b.9",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "direct_address",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "a2830",
+   "to": [
+    "a1544"
+   ],
+   "cue": "אם כן, אי אתה בר ליואי",
+   "about": "a rainbow in his days is incompatible with his reputed righteousness",
+   "text": "אֲזַל, אַשְׁכְּחֵיהּ לְרַבִּי שִׁמְעוֹן בֶּן יוֹחַאי דַּהֲוָה יָתֵיב עַל תְּלָת עֲשַׂר תַּכְטָקֵי פִּיזָּא. אֲמַר לֵיהּ: אַתְּ הוּא בַּר לֵיוַאי? אֲמַר לֵיהּ: הֵן. נִרְאֲתָה קֶשֶׁת בְּיָמֶיךָ? אֲמַר לֵיהּ: הֵן. אִם כֵּן, אִי אַתָּה בַּר לֵיוַאי. וְלָא הִיא, דְּלָא הֲוַאי מִידֵּי. אֶלָּא סָבַר: לָא אַחְזֵיק טֵיבוּתָא לְנַפְשַׁאי.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e47",
+   "segment": "ketubot.77b.9",
+   "role": "transmit.attributes_position_to",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "stam",
+   "to": [
+    "a1544"
+   ],
+   "cue": "ולא היא ... אלא סבר",
+   "about": "he said yes out of humility, not because a rainbow was seen",
+   "text": "אֲזַל, אַשְׁכְּחֵיהּ לְרַבִּי שִׁמְעוֹן בֶּן יוֹחַאי דַּהֲוָה יָתֵיב עַל תְּלָת עֲשַׂר תַּכְטָקֵי פִּיזָּא. אֲמַר לֵיהּ: אַתְּ הוּא בַּר לֵיוַאי? אֲמַר לֵיהּ: הֵן. נִרְאֲתָה קֶשֶׁת בְּיָמֶיךָ? אֲמַר לֵיהּ: הֵן. אִם כֵּן, אִי אַתָּה בַּר לֵיוַאי. וְלָא הִיא, דְּלָא הֲוַאי מִידֵּי. אֶלָּא סָבַר: לָא אַחְזֵיק טֵיבוּתָא לְנַפְשַׁאי.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e48",
+   "segment": "ketubot.77b.10",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1275",
+   "to": [
+    "u_מלאך_המות"
+   ],
+   "cue": "אמר ליה: שבקי תלתין יום",
+   "about": "asks for thirty days to review his learning, then to be shown his place and given the knife",
+   "text": "רַבִּי חֲנִינָא בַּר פָּפָּא שׁוֹשְׁבִינֵיהּ הֲוָה. כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַרוּ לֵיהּ לְמַלְאַךְ הַמָּוֶת: זִיל עָבֵיד לֵיהּ רְעוּתֵיהּ. אֲזַל לְגַבֵּיהּ וְאִיתְחֲזִי לֵיהּ. אֲמַר לֵיהּ: שִׁבְקַי תְּלָתִין יוֹם עַד דְּנַהְדַּר תַּלְמוּדַאי. דְּאָמְרִי: אַשְׁרֵי מִי שֶׁבָּא לְכָאן וְתַלְמוּדוֹ בְּיָדוֹ. שַׁבְקֵיהּ, לְבָתַר תְּלָתִין יוֹמִין אֲזַל אִיתְחֲזִי לֵיהּ. אֲמַר לֵיהּ: אַחְוִי לִי דּוּכְתַּאי. אֲמַר לֵיהּ: לְחַיֵּי. אֲמַר לֵיהּ: הַב לִי סַכִּינָךְ דִּלְמָא מְבַעֲתַתְּ לִי בְּאוֹרְחָא. אֲמַר לֵיהּ: כְּחַבְרָךְ בָּעֵית לְמִיעְבַּד לִי?",
+   "coding": "girsology"
+  },
+  {
+   "id": "e49",
+   "segment": "ketubot.77b.10",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "direct_address",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "u_מלאך_המות",
+   "to": [
+    "a1275"
+   ],
+   "cue": "כחברך בעית למיעבד לי",
+   "about": "suspects he means to escape as R' Yehoshua ben Levi did",
+   "text": "רַבִּי חֲנִינָא בַּר פָּפָּא שׁוֹשְׁבִינֵיהּ הֲוָה. כִּי הֲוָה קָא נָיְחָא נַפְשֵׁיהּ, אֲמַרוּ לֵיהּ לְמַלְאַךְ הַמָּוֶת: זִיל עָבֵיד לֵיהּ רְעוּתֵיהּ. אֲזַל לְגַבֵּיהּ וְאִיתְחֲזִי לֵיהּ. אֲמַר לֵיהּ: שִׁבְקַי תְּלָתִין יוֹם עַד דְּנַהְדַּר תַּלְמוּדַאי. דְּאָמְרִי: אַשְׁרֵי מִי שֶׁבָּא לְכָאן וְתַלְמוּדוֹ בְּיָדוֹ. שַׁבְקֵיהּ, לְבָתַר תְּלָתִין יוֹמִין אֲזַל אִיתְחֲזִי לֵיהּ. אֲמַר לֵיהּ: אַחְוִי לִי דּוּכְתַּאי. אֲמַר לֵיהּ: לְחַיֵּי. אֲמַר לֵיהּ: הַב לִי סַכִּינָךְ דִּלְמָא מְבַעֲתַתְּ לִי בְּאוֹרְחָא. אֲמַר לֵיהּ: כְּחַבְרָךְ בָּעֵית לְמִיעְבַּד לִי?",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "77b.6",
+  "to": "77b.10"
+ }
+}

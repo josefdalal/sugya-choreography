@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בת קול – ישות לאורך הבבלי</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/views.css">
+</head>
+<body>
+<nav class="views"><a href="index.html">לוח הסצנה</a><a href="entity.html" class="on">ישות: בת קול</a><a href="atlas.html">אטלס הסיומות</a></nav>
+<div id="ent">
+  <section id="ent-stage">
+    <canvas id="ent-board"></canvas>
+    <div id="ent-tip" hidden></div>
+    <div id="ent-ctl">
+      <label class="check"><input type="checkbox" id="show-mentions" checked> הופעות שלא קודדו (על השפה)</label>
+      <label class="check"><input type="checkbox" id="show-parallels" checked> מקבילות</label>
+      <label>צבע הקו <select id="color-by"><option value="family">משפחת הפועל (ווקסמן)</option><option value="function">תפקיד בת הקול (שלנו)</option></select></label>
+    </div>
+  </section>
+  <aside id="ent-side"></aside>
+</div>
+<script type="module" src="src/entity.js"></script>
+</body>
+</html>

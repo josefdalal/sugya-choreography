@@ -34,6 +34,10 @@ export const MODES = {
   },
 };
 
+const ringLabel = (v) => v.era === 'stam' ? 'סתמא'
+  : v.era === 'tanna' || v.era === 'amora' ? (v.era === 'tanna' ? 'תנאים' : 'אמוראים') + (v.generation ? `, דור ${v.generation}` : '')
+  : 'ללא דור בנתונים';
+
 const isFree = (v) => v.kind !== 'text' && v.kind !== 'heavenly';
 
 // Written sources: fixed anchors along the lower rim, in every mode.
@@ -67,7 +71,7 @@ function timeLayout(scene, R) {
       homes[v.id] = polar(r, ang);
     });
     const sample = members[0];
-    const label = sample.era === 'stam' ? 'סתמא' : (sample.era === 'tanna' ? 'תנאים' : 'אמוראים') + (sample.generation ? `, דור ${sample.generation}` : '');
+    const label = ringLabel(sample);
     guides.push({ type: 'ring', r: radius(k), label });
   });
   scene.voices.filter((v) => v.kind === 'heavenly').forEach((v, i) => { homes[v.id] = polar(R * 0.9, -Math.PI / 2 - 0.4 + i * 0.8); });
@@ -94,7 +98,7 @@ function networkLayout(scene, R, radii) {
   });
   rings.forEach((g, k) => {
     const v = free.find((x) => ringOf(x) === g);
-    const label = g === 100 ? 'ללא דור' : v.era === 'stam' ? 'סתמא' : (v.era === 'tanna' ? 'תנאים' : 'אמוראים') + (v.generation ? `, דור ${v.generation}` : '');
+    const label = g === 100 ? 'מחוץ לזמן' : ringLabel(v);
     guides.push({ type: 'ring', r: ringR(k), label });
   });
   const ids = new Set(nodes.map((n) => n.id));

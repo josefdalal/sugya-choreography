@@ -69,14 +69,16 @@ def seg_key(seg_id):
     return (int(daf[:-1]), 0 if daf.endswith("a") else 1, int(n))
 
 
-OUTSIDE_TIME = {"בת קול", "אליהו"}
+OUTSIDE_TIME = {"בת קול", "אליהו", "הקדוש ברוך הוא"}
 
 
 def infer_eras(voices, beats):
     """A group such as "חכמים" has no generation of its own in the data. Place it with the
     sages it argues with (the median of their generations) and mark it as inferred."""
     for v in voices.values():
-        if v["kind"] not in ("group", "sage") or v.get("generation") or v["era"] != "other":
+        # only groups: an individual without a generation (King Saul, a Roman, a washer) is
+        # not placed by the sages who tell about him; he stays without a generation
+        if v["kind"] != "group" or v.get("generation") or v["era"] != "other":
             continue
         partners = [voices[x] for b in beats for x in [b["speaker"], *b["to"]]
                     if v["id"] in (b["speaker"], *b["to"]) and x != v["id"]]
@@ -100,6 +102,8 @@ def voice_for(party, ptype, auth):
         return {"id": "u_" + party.replace(" ", "_"), "name_he": party, "era": "other", "kind": "heavenly"}
     key = norm_name(party)
     a = auth.get(key)
+    if not a:  # "חנינא בן דוסא" on the daf as "רבי חנינא בן דוסא"
+        a = auth.get("רבי " + key)
     if not a:  # "רבי אליעזר" -> the one marker named "רבי אליעזר בן הורקנוס" on these dafs
         longer = [k for k in auth if k.startswith(key + " ")]
         a = auth[longer[0]] if len(longer) == 1 else None
@@ -122,11 +126,21 @@ def main():
     ap.add_argument("--title", required=True)
     ap.add_argument("--out", required=True, type=Path)
     a = ap.parse_args()
+    old = json.loads(a.out.read_text("utf-8")) if a.out.exists() else {}
+    scene = build_scene(a.root, a.masechet, a.sugya, a.from_seg, a.to_seg, a.id, a.title, old)
+    a.out.parent.mkdir(parents=True, exist_ok=True)
+    a.out.write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
+    print(f"{a.out}: {len(scene['voices'])} voices, {len(scene['beats'])} beats")
 
-    base = a.root / "main" / a.masechet
-    sug = json.loads((base / "interactions" / f"{a.sugya}.json").read_text("utf-8"))
-    lo = seg_key(f"{a.masechet}.{a.from_seg}")
-    hi = seg_key(f"{a.masechet}.{a.to_seg}")
+
+def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=None):
+    """Waxman's edges in a segment range of one sugya -> one scene (beats = his edges)."""
+    root = Path(root)
+    old = old or {}
+    base = root / "main" / masechet
+    sug = json.loads((base / "interactions" / f"{sugya}.json").read_text("utf-8"))
+    lo = seg_key(f"{masechet}.{from_seg}")
+    hi = seg_key(f"{masechet}.{to_seg}")
     in_range = lambda sid: lo <= seg_key(sid) <= hi
 
     segs = {s["id"]: s for s in sug["segments"] if in_range(s["id"])}
@@ -164,17 +178,16 @@ def main():
         })
 
     infer_eras(voices, beats)
-    old = json.loads(a.out.read_text("utf-8")) if a.out.exists() else {}
     scene = {
         "format": "sugya-choreography/scene@2",
-        "id": a.id,
-        "title": a.title,
+        "id": scene_id,
+        "title": title,
         "source": {
-            "masechet": a.masechet, "sugya": a.sugya, "segments": [a.from_seg, a.to_seg],
+            "masechet": masechet, "sugya": sugya, "segments": [from_seg, to_seg],
             "drivingQuestion": sug.get("drivingQuestion"), "outcome": sug.get("outcome"),
             "credit": "Interactions (who to whom, predicate, stance), segments and name references: "
                       "Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
-            "url": f"https://www.girsology.com/{a.masechet}/{dafs[0]}" if dafs else "",
+            "url": f"https://www.girsology.com/{masechet}/{dafs[0]}" if dafs else "",
         },
         "board": {"radius_mm": 600},
         "voices": sorted(voices.values(), key=lambda v: v["id"]),
@@ -183,9 +196,7 @@ def main():
     }
     if old.get("readings"):  # hand-written "what to look for" per reading is kept on re-import
         scene["readings"] = old["readings"]
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    a.out.write_text(json.dumps(scene, ensure_ascii=False, indent=1), "utf-8")
-    print(f"{a.out}: {len(voices)} voices, {len(beats)} beats")
+    return scene
 
 
 if __name__ == "__main__":

@@ -30,7 +30,8 @@ const state = Object.assign({
 }, loadStore());
 const save = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} };
 
-let scenes = [];
+let index = [];
+const cache = {};
 let base, scene, timeline, radii, visible;
 let t = 0, playing = false, speed = 1, lastFrame = null, openBeat = null;
 
@@ -41,10 +42,25 @@ const editor = new PathEditor(board, () => {});
 board.overlay = (ctx, S, b) => editor.draw(ctx, S, b);
 
 // ---------- loading
-async function loadScenes() {
-  if (window.__SCENES__) return window.__SCENES__;
-  const idx = await (await fetch('data/scenes/index.json')).json();
-  return Promise.all(idx.map(async (e) => (await fetch('data/scenes/' + e.file)).json()));
+// The index is small; a scene file is fetched only when it is chosen, then kept.
+async function loadIndex() {
+  if (window.__INDEX__) {
+    for (const s of window.__SCENES__) cache[s.id] = s;
+    return window.__INDEX__;
+  }
+  return (await fetch('data/scenes/index.json')).json();
+}
+async function getScene(id) {
+  const e = index.find((x) => x.id === id) || index[0];
+  return (cache[e.id] ||= await (await fetch('data/scenes/' + e.file)).json());
+}
+// #s=<scene>&m=<reading>: a view can be linked to (the atlas and the entity page do)
+function readHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  return { s: h.get('s'), m: h.get('m') };
+}
+function writeHash() {
+  history.replaceState(null, '', `#s=${encodeURIComponent(base.id)}&m=${state.mode}`);
 }
 
 function rebuild(keepTime = true) {
@@ -66,10 +82,12 @@ function rebuild(keepTime = true) {
   renderBeats(); renderVoices(); renderGrammar(); renderPaths(); renderKey();
 }
 
-function selectScene(id) {
-  base = scenes.find((s) => s.id === id) || scenes[0];
+async function selectScene(id) {
+  base = await getScene(id);
+  $('#scene-select').value = base.id;
   $('#scene-credit').textContent = base.source?.credit || '';
   rebuild(false);
+  writeHash();
 }
 
 // ---------- beats tab
@@ -269,7 +287,7 @@ function renderMode() {
   $('#desc-cite').textContent = m.cite;
 }
 document.querySelectorAll('#modes button').forEach((b) => b.addEventListener('click', () => {
-  state.mode = b.dataset.mode; save(); rebuild();
+  state.mode = b.dataset.mode; save(); rebuild(); writeHash();
 }));
 $('#desc-toggle').addEventListener('click', () => $('#desc').classList.toggle('closed'));
 $('#rake').addEventListener('change', (e) => { state.rake = e.target.checked; save(); rebuild(); });
@@ -320,10 +338,15 @@ function frame(now) {
 }
 
 // ---------- start
-scenes = await loadScenes();
-$('#scene-select').innerHTML = scenes.map((s) => `<option value="${s.id}">${s.title}</option>`).join('');
+index = await loadIndex();
+const groups = [...new Set(index.map((e) => e.group || ''))];
+$('#scene-select').innerHTML = groups.map((g) => `<optgroup label="${esc(g)}">${index.filter((e) => (e.group || '') === g)
+  .map((e) => `<option value="${e.id}">${esc(e.title)}</option>`).join('')}</optgroup>`).join('');
+const fromHash = readHash();
+if (fromHash.m && MODES[fromHash.m]) state.mode = fromHash.m;
 $('#return-home').checked = state.returnHome !== false;
 $('#rake').checked = !!state.rake;
-selectScene(scenes[0].id);
+await selectScene(fromHash.s || index[0].id);
+window.addEventListener('hashchange', () => { const h = readHash(); if (h.m && MODES[h.m]) state.mode = h.m; if (h.s && h.s !== base.id) selectScene(h.s); else rebuild(); });
 window.__app = { get t() { return t; }, seek, play, pause, get timeline() { return timeline; }, board, state, sound };
 requestAnimationFrame(frame);

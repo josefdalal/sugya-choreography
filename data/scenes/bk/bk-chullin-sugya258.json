@@ -1,0 +1,364 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-chullin-sugya258",
+ "title": "בת קול · חולין 87a",
+ "source": {
+  "masechet": "chullin",
+  "sugya": "chullin.sugya258",
+  "segments": [
+   "87a.6",
+   "87a.9"
+  ],
+  "drivingQuestion": "Are the ten gold coins Rabban Gamliel imposed compensation for the stolen mitzva or for the stolen blessing?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/chullin/87a"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1885",
+   "name_he": "רבי יצחק",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1885,
+   "name_en": "Rabbi Yitzḥak bar Nappaḥa II",
+   "generation": 3
+  },
+  {
+   "id": "p_רבי",
+   "name_he": "רבי",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_ברייתא",
+   "name_he": "ברייתא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_עמוס_ד_יג",
+   "name_he": "עמוס ד:יג",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "t_תהלים_סט_כב",
+   "name_he": "תהלים סט:כב",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_אמרו_ליה",
+   "name_he": "אמרו ליה",
+   "era": "other",
+   "kind": "unnamed"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  },
+  {
+   "id": "u_ההוא_מינא",
+   "name_he": "ההוא מינא",
+   "era": "other",
+   "kind": "unnamed"
+  },
+  {
+   "id": "u_מין_מבשר",
+   "name_he": "מין מבשר",
+   "era": "other",
+   "kind": "unnamed"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e12",
+   "segment": "chullin.87a.6",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "adduce.proof",
+   "speaker": "stam",
+   "to": [
+    "t_ברייתא"
+   ],
+   "cue": "תא שמע",
+   "about": "adducing the incident of Rabbi and the heretic as evidence bearing on the dilemma",
+   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e13",
+   "segment": "chullin.87a.8",
+   "role": "respond.proposes_resolution",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [],
+   "cue": "תא שמע",
+   "about": "offering the incident of the cup of blessing as a candidate resolution of whether the ten coins pay for the mitzva or the blessing",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e14",
+   "segment": "chullin.87a.6",
+   "role": "challenge.raises_difficulty_against",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "probe.attack",
+   "speaker": "u_ההוא_מינא",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "אמר ליה ההוא מינא לרבי",
+   "about": "whether the verse He Who forms the mountains and He Who creates the wind proves that there are two separate creators",
+   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e15",
+   "segment": "chullin.87a.6",
+   "role": "transmit.cites_source",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "probe.attack",
+   "speaker": "u_ההוא_מינא",
+   "to": [
+    "t_עמוס_ד_יג"
+   ],
+   "cue": "דכתיב",
+   "about": "citing For behold He Who forms the mountains and He Who creates the wind in support of the dualist claim",
+   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e16",
+   "segment": "chullin.87a.6",
+   "role": "respond.answers",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "respond.answer",
+   "speaker": "p_רבי",
+   "to": [
+    "u_ההוא_מינא"
+   ],
+   "cue": "אמר ליה: שוטה, שפיל לסיפיה דקרא",
+   "about": "the end of the same verse, the Lord of hosts is His name, shows that one God both forms and creates",
+   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e17",
+   "segment": "chullin.87a.6",
+   "role": "interpret.interprets_verse",
+   "stance": "direct_address",
+   "certainty": "strong",
+   "moveRole": "respond.answer",
+   "speaker": "p_רבי",
+   "to": [
+    "t_עמוס_ד_יג"
+   ],
+   "cue": "שפיל לסיפיה דקרא",
+   "about": "reading the verse's conclusion as naming a single God who is both the former and the creator",
+   "text": "תָּא שְׁמַע, דַּאֲמַר לֵיהּ הָהוּא מִינָא לְרַבִּי: מִי שֶׁיָּצַר הָרִים לֹא בָּרָא רוּחַ, וּמִי שֶׁבָּרָא רוּחַ לֹא יָצַר הָרִים, דִּכְתִיב: ״כִּי הִנֵּה יוֹצֵר הָרִים וּבֹרֵא רוּחַ״. אֲמַר לֵיהּ: שׁוֹטֶה, שְׁפֵיל לְסֵיפֵיהּ דִּקְרָא – ״ה׳ צְבָאוֹת שְׁמוֹ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e18",
+   "segment": "chullin.87a.7",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "u_ההוא_מינא",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "אמר ליה: נקוט לי זימנא תלתא יומי",
+   "about": "asking Rabbi for three days in which to prepare a rebuttal",
+   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e19",
+   "segment": "chullin.87a.7",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "יתיב רבי תלת תעניתא",
+   "about": "Rabbi fasting three days while awaiting the heretic's promised rebuttal",
+   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e20",
+   "segment": "chullin.87a.7",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "u_אמרו_ליה",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "אמרו ליה: מינא קאי אבבא",
+   "about": "reporting to Rabbi that the heretic is standing at the doorway",
+   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e21",
+   "segment": "chullin.87a.7",
+   "role": "transmit.cites_source",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "p_רבי",
+   "to": [
+    "t_תהלים_סט_כב"
+   ],
+   "cue": "אמר: ״ויתנו בברותי רוש וגו׳״",
+   "about": "applying the verse they put gall into my food to his own meal embittered by the heretic's arrival",
+   "text": "אֲמַר לֵיהּ: נְקוֹט לִי זִימְנָא תְּלָתָא יוֹמֵי וּמַהְדַּרְנָא לָךְ תְּיוּבְתָּא. יְתֵיב רַבִּי תְּלָת תַּעֲנִיָּתָא. כִּי הֲוָה קָא בָּעֵי מִיבְרָא, אֲמַרוּ לֵיהּ: מִינָא קָאֵי אַבָּבָא. אֲמַר: ״וַיִּתְּנוּ בְּבָרוּתִי רוֹשׁ וְגוֹ׳״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e22",
+   "segment": "chullin.87a.8",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "u_מין_מבשר",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "אמר ליה: רבי, מבשר טובות אני לך",
+   "about": "announcing that Rabbi's opponent found no answer and threw himself from the roof and died",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e23",
+   "segment": "chullin.87a.8",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "probe.question",
+   "speaker": "p_רבי",
+   "to": [
+    "u_מין_מבשר"
+   ],
+   "cue": "אמר לו: רצונך שתסעוד אצלי?",
+   "about": "inviting the bearer of the good news to dine with him",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e24",
+   "segment": "chullin.87a.8",
+   "role": "inquire.asks",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "probe.question",
+   "speaker": "p_רבי",
+   "to": [
+    "u_מין_מבשר"
+   ],
+   "cue": "אמר לו: כוס של ברכה אתה שותה או ארבעים זהובים אתה נוטל?",
+   "about": "whether the guest prefers to drink the cup of blessing or instead to take forty gold coins",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e25",
+   "segment": "chullin.87a.8",
+   "role": "social.said_to",
+   "stance": "direct_address",
+   "certainty": "explicit",
+   "moveRole": "assert.narrative",
+   "speaker": "u_מין_מבשר",
+   "to": [
+    "p_רבי"
+   ],
+   "cue": "אמר לו: כוס של ברכה אני שותה",
+   "about": "choosing to drink the cup of blessing rather than take the forty gold coins",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e26",
+   "segment": "chullin.87a.8",
+   "role": "transmit.reports_practice_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "u_בת_קול"
+   ],
+   "cue": "יצתה בת קול ואמרה",
+   "about": "a Divine Voice going out and declaring the cup of blessing worth forty gold coins",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e27",
+   "segment": "chullin.87a.8",
+   "role": "interpret.infers_from",
+   "stance": "editorial",
+   "certainty": "inferred",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "u_בת_קול"
+   ],
+   "cue": "",
+   "about": "inferring from forty coins for the four blessings of Grace after Meals that ten coins compensate one blessing, not the mitzva",
+   "text": "אֲמַר לֵיהּ: רַבִּי, מְבַשֵּׂר טוֹבוֹת אֲנִי לָךְ, לֹא מָצָא תְּשׁוּבָה אוֹיִבְךָ וְנָפַל מִן הַגָּג וָמֵת. אָמַר לוֹ: רְצוֹנְךָ שֶׁתִּסְעוֹד אֶצְלִי? אָמַר לוֹ: הֵן. לְאַחַר שֶׁאָכְלוּ וְשָׁתוּ, אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אַתָּה שׁוֹתֶה אוֹ אַרְבָּעִים זְהוּבִים אַתָּה נוֹטֵל? אָמַר לוֹ: כּוֹס שֶׁל בְּרָכָה אֲנִי שׁוֹתֶה. יָצְתָה בַּת קוֹל וְאָמְרָה: כּוֹס שֶׁל בְּרָכָה שָׁוֶה אַרְבָּעִים זְהוּבִים.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e28",
+   "segment": "chullin.87a.9",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "stam",
+   "to": [
+    "a1885"
+   ],
+   "cue": "אמר רבי יצחק",
+   "about": "appending Rabbi Yitzhak's report that the heretic's family survives among the notables of Rome",
+   "text": "אָמַר רַבִּי יִצְחָק: עֲדַיִין יֶשְׁנָהּ לְאוֹתָהּ מִשְׁפָּחָה בֵּין גְּדוֹלֵי רוֹמִי, וְקוֹרְאִין אוֹתָהּ מִשְׁפַּחַת בַּר לוּיָאנוּס.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "87a.6",
+  "to": "87a.9"
+ }
+}

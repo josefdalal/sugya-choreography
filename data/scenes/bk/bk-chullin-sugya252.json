@@ -1,0 +1,259 @@
+{
+ "format": "sugya-choreography/scene@2",
+ "id": "bk-chullin-sugya252",
+ "title": "בת קול · חולין 86a",
+ "source": {
+  "masechet": "chullin",
+  "sugya": "chullin.sugya252",
+  "segments": [
+   "86a.3",
+   "86a.5"
+  ],
+  "drivingQuestion": "Is an act of slaughter that cannot render the meat permitted — e.g. the slaughter of a tereifa — nonetheless called an act of slaughter, and for which halakhot?",
+  "outcome": "resolved",
+  "credit": "Interactions (who to whom, predicate, stance), segments and name references: Girsology / mi va-mi, Prof. Yehoshua (Josh) Waxman. Used for academic research.",
+  "url": "https://www.girsology.com/chullin/86a"
+ },
+ "board": {
+  "radius_mm": 600
+ },
+ "voices": [
+  {
+   "id": "a1091",
+   "name_he": "רבי חייא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1091,
+   "name_en": "Rabbi Ḥiyya bar Abba",
+   "generation": 3
+  },
+  {
+   "id": "a1394",
+   "name_he": "רב יהודה",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 1394,
+   "name_en": "Rav Yehuda bar Yeḥezkel",
+   "generation": 2
+  },
+  {
+   "id": "a159",
+   "name_he": "רבי אבין בר שבא",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 159,
+   "name_en": "Rabbi Avin bar Sheva",
+   "generation": 4
+  },
+  {
+   "id": "a2578",
+   "name_he": "רב",
+   "kind": "sage",
+   "era": "amora",
+   "authorityId": 2578,
+   "name_en": "of Rav",
+   "generation": 1
+  },
+  {
+   "id": "p_חנינא_בן_דוסא",
+   "name_he": "חנינא בן דוסא",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "p_רבין_בר_אבא",
+   "name_he": "רבין בר אבא",
+   "kind": "sage",
+   "era": "other"
+  },
+  {
+   "id": "p_רבנן",
+   "name_he": "רבנן",
+   "kind": "group",
+   "era": "amora",
+   "generation": 3,
+   "inferred": "era and generation from the sages it interacts with"
+  },
+  {
+   "id": "stam",
+   "name_he": "סתמא דגמרא",
+   "era": "stam",
+   "kind": "anonymous"
+  },
+  {
+   "id": "t_דברים_יב_כא",
+   "name_he": "דברים יב:כא",
+   "era": "text",
+   "kind": "text"
+  },
+  {
+   "id": "u_בת_קול",
+   "name_he": "בת קול",
+   "era": "other",
+   "kind": "heavenly"
+  }
+ ],
+ "beats": [
+  {
+   "id": "e85",
+   "segment": "chullin.86a.3",
+   "role": "respond.answers",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": "respond.answer",
+   "speaker": "stam",
+   "to": [],
+   "cue": "לא מיבעיא קאמר: לא מיבעיא ״צא טרוף״",
+   "about": "Ravin too speaks in the 'it is not necessary' style, teaching the less obvious case of tearing loose the simanim",
+   "text": "לָא מִיבַּעְיָא קָאָמַר: לָא מִיבַּעְיָא ״צֵא טְרוֹף״, דִּשְׁחִיטָה שֶׁאֵינָהּ רְאוּיָה לֹא שְׁמָהּ שְׁחִיטָה, אֲבָל ״צֵא נְחוֹר״ – אֵימָא: אֵין שְׁחִיטָה לָעוֹף מִן הַתּוֹרָה, וּנְחִירָתוֹ זוֹ הִיא שְׁחִיטָתוֹ, וְלִיבְעֵי כִּסּוּי, קָא מַשְׁמַע לַן ״כַּאֲשֶׁר צִוִּיתִיךְ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e86",
+   "segment": "chullin.86a.3",
+   "role": "transmit.cites_source",
+   "stance": "editorial",
+   "certainty": "strong",
+   "moveRole": "respond.answer",
+   "speaker": "stam",
+   "to": [
+    "t_דברים_יב_כא"
+   ],
+   "cue": "קא משמע לן ״כאשר צויתיך״",
+   "about": "Ravin's version teaches, from 'as I have commanded you', that a bird does require slaughter by Torah law",
+   "text": "לָא מִיבַּעְיָא קָאָמַר: לָא מִיבַּעְיָא ״צֵא טְרוֹף״, דִּשְׁחִיטָה שֶׁאֵינָהּ רְאוּיָה לֹא שְׁמָהּ שְׁחִיטָה, אֲבָל ״צֵא נְחוֹר״ – אֵימָא: אֵין שְׁחִיטָה לָעוֹף מִן הַתּוֹרָה, וּנְחִירָתוֹ זוֹ הִיא שְׁחִיטָתוֹ, וְלִיבְעֵי כִּסּוּי, קָא מַשְׁמַע לַן ״כַּאֲשֶׁר צִוִּיתִיךְ״.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e87",
+   "segment": "chullin.86a.4",
+   "role": "challenge.contradicts",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.contradiction",
+   "speaker": "stam",
+   "to": [],
+   "cue": "ומי נפל ליה יאניבא בכיתניה? והאמר רבין בר אבא",
+   "about": "the narrative that moths infested R' Ḥiyya's flax against the tradition that flax was never stricken once the exiles ascended",
+   "text": "וּמִי נְפַל לֵיהּ יָאנִיבָא בְּכִיתָּנֵיהּ? וְהָאָמַר רָבִין בַּר אַבָּא, וְאָמְרִי לַהּ אָמַר רַבִּי אָבִין בַּר שְׁבָא: מִשֶּׁעָלוּ בְּנֵי הַגּוֹלָה פָּסְקוּ הַזִּיקִין וְהַזְּוָעוֹת וְהָרוּחוֹת וְהָרְעָמִים, וְלֹא הֶחְמִיץ יֵינָם, וְלֹא לָקָה פִּשְׁתָּנָם, וְנָתְנוּ חֲכָמִים עֵינֵיהֶם בְּרַבִּי חִיָּיא וּבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e88",
+   "segment": "chullin.86a.4",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.contradiction",
+   "speaker": "stam",
+   "to": [
+    "p_רבין_בר_אבא"
+   ],
+   "cue": "והאמר רבין בר אבא",
+   "about": "the tradition that afflictions ceased in Eretz Yisrael once the exiles ascended",
+   "text": "וּמִי נְפַל לֵיהּ יָאנִיבָא בְּכִיתָּנֵיהּ? וְהָאָמַר רָבִין בַּר אַבָּא, וְאָמְרִי לַהּ אָמַר רַבִּי אָבִין בַּר שְׁבָא: מִשֶּׁעָלוּ בְּנֵי הַגּוֹלָה פָּסְקוּ הַזִּיקִין וְהַזְּוָעוֹת וְהָרוּחוֹת וְהָרְעָמִים, וְלֹא הֶחְמִיץ יֵינָם, וְלֹא לָקָה פִּשְׁתָּנָם, וְנָתְנוּ חֲכָמִים עֵינֵיהֶם בְּרַבִּי חִיָּיא וּבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e89",
+   "segment": "chullin.86a.4",
+   "role": "transmit.reports_variant_attribution",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "probe.attack.contradiction",
+   "speaker": "stam",
+   "to": [
+    "a159"
+   ],
+   "cue": "ואמרי לה אמר רבי אבין בר שבא",
+   "about": "the alternative attribution of the same tradition to R' Avin bar Sheva rather than to Ravin bar Abba",
+   "text": "וּמִי נְפַל לֵיהּ יָאנִיבָא בְּכִיתָּנֵיהּ? וְהָאָמַר רָבִין בַּר אַבָּא, וְאָמְרִי לַהּ אָמַר רַבִּי אָבִין בַּר שְׁבָא: מִשֶּׁעָלוּ בְּנֵי הַגּוֹלָה פָּסְקוּ הַזִּיקִין וְהַזְּוָעוֹת וְהָרוּחוֹת וְהָרְעָמִים, וְלֹא הֶחְמִיץ יֵינָם, וְלֹא לָקָה פִּשְׁתָּנָם, וְנָתְנוּ חֲכָמִים עֵינֵיהֶם בְּרַבִּי חִיָּיא וּבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e90",
+   "segment": "chullin.86a.4",
+   "role": "social.praised",
+   "stance": "reported",
+   "certainty": "inferred",
+   "moveRole": null,
+   "speaker": "p_רבנן",
+   "to": [
+    "a1091"
+   ],
+   "cue": "ונתנו חכמים עיניהם ברבי חייא ובניו",
+   "about": "the Sages credited the cessation of these afflictions in Eretz Yisrael to the merit of R' Ḥiyya and his sons",
+   "text": "וּמִי נְפַל לֵיהּ יָאנִיבָא בְּכִיתָּנֵיהּ? וְהָאָמַר רָבִין בַּר אַבָּא, וְאָמְרִי לַהּ אָמַר רַבִּי אָבִין בַּר שְׁבָא: מִשֶּׁעָלוּ בְּנֵי הַגּוֹלָה פָּסְקוּ הַזִּיקִין וְהַזְּוָעוֹת וְהָרוּחוֹת וְהָרְעָמִים, וְלֹא הֶחְמִיץ יֵינָם, וְלֹא לָקָה פִּשְׁתָּנָם, וְנָתְנוּ חֲכָמִים עֵינֵיהֶם בְּרַבִּי חִיָּיא וּבָנָיו.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e91",
+   "segment": "chullin.86a.5",
+   "role": "respond.answers",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "respond.answer",
+   "speaker": "stam",
+   "to": [],
+   "cue": "כי מהניא זכותייהו – אעלמא, אדידהו – לא",
+   "about": "their merit availed for the world at large but not for themselves, so R' Ḥiyya's own flax could be infested",
+   "text": "כִּי מַהְנְיָא זְכוּתַיְיהוּ – אַעָלְמָא, אַדִּידְהוּ – לָא, כִּדְרַב יְהוּדָה אָמַר רַב, דְּאָמַר רַב יְהוּדָה אָמַר רַב: בְּכׇל יוֹם וָיוֹם בַּת קוֹל יוֹצֵאת וְאוֹמֶרֶת: כָּל הָעוֹלָם כּוּלּוֹ נִיזּוֹן בִּשְׁבִיל חֲנִינָא בְּנִי, וַחֲנִינָא בְּנִי דַּי לוֹ בְּקַב חָרוּבִין מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e92",
+   "segment": "chullin.86a.5",
+   "role": "transmit.cites_teaching_of",
+   "stance": "editorial",
+   "certainty": "explicit",
+   "moveRole": "respond.answer",
+   "speaker": "stam",
+   "to": [
+    "a1394"
+   ],
+   "cue": "כדרב יהודה אמר רב, דאמר רב יהודה אמר רב",
+   "about": "adducing Rav Yehuda's tradition about Ḥanina as support for merit availing others but not oneself",
+   "text": "כִּי מַהְנְיָא זְכוּתַיְיהוּ – אַעָלְמָא, אַדִּידְהוּ – לָא, כִּדְרַב יְהוּדָה אָמַר רַב, דְּאָמַר רַב יְהוּדָה אָמַר רַב: בְּכׇל יוֹם וָיוֹם בַּת קוֹל יוֹצֵאת וְאוֹמֶרֶת: כָּל הָעוֹלָם כּוּלּוֹ נִיזּוֹן בִּשְׁבִיל חֲנִינָא בְּנִי, וַחֲנִינָא בְּנִי דַּי לוֹ בְּקַב חָרוּבִין מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e93",
+   "segment": "chullin.86a.5",
+   "role": "transmit.transmits_from",
+   "stance": "reported",
+   "certainty": "explicit",
+   "moveRole": null,
+   "speaker": "a1394",
+   "to": [
+    "a2578"
+   ],
+   "cue": "דאמר רב יהודה אמר רב",
+   "about": "the daily Divine Voice proclaiming that the world is sustained in Ḥanina's merit while he subsists on a kav of carobs",
+   "text": "כִּי מַהְנְיָא זְכוּתַיְיהוּ – אַעָלְמָא, אַדִּידְהוּ – לָא, כִּדְרַב יְהוּדָה אָמַר רַב, דְּאָמַר רַב יְהוּדָה אָמַר רַב: בְּכׇל יוֹם וָיוֹם בַּת קוֹל יוֹצֵאת וְאוֹמֶרֶת: כָּל הָעוֹלָם כּוּלּוֹ נִיזּוֹן בִּשְׁבִיל חֲנִינָא בְּנִי, וַחֲנִינָא בְּנִי דַּי לוֹ בְּקַב חָרוּבִין מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת.",
+   "coding": "girsology"
+  },
+  {
+   "id": "e94",
+   "segment": "chullin.86a.5",
+   "role": "social.praised",
+   "stance": "reported",
+   "certainty": "strong",
+   "moveRole": null,
+   "speaker": "u_בת_קול",
+   "to": [
+    "p_חנינא_בן_דוסא"
+   ],
+   "cue": "בת קול יוצאת ואומרת: כל העולם כולו ניזון בשביל חנינא בני",
+   "about": "the Divine Voice declaring daily that the whole world is sustained for the sake of Ḥanina, who himself needs only a kav of carobs",
+   "text": "כִּי מַהְנְיָא זְכוּתַיְיהוּ – אַעָלְמָא, אַדִּידְהוּ – לָא, כִּדְרַב יְהוּדָה אָמַר רַב, דְּאָמַר רַב יְהוּדָה אָמַר רַב: בְּכׇל יוֹם וָיוֹם בַּת קוֹל יוֹצֵאת וְאוֹמֶרֶת: כָּל הָעוֹלָם כּוּלּוֹ נִיזּוֹן בִּשְׁבִיל חֲנִינָא בְּנִי, וַחֲנִינָא בְּנִי דַּי לוֹ בְּקַב חָרוּבִין מֵעֶרֶב שַׁבָּת לְעֶרֶב שַׁבָּת.",
+   "coding": "girsology"
+  }
+ ],
+ "links": [],
+ "entity": "bat-kol",
+ "window": {
+  "rule": "each coded Bat Kol segment ±2, inside the sugya (ours)",
+  "from": "86a.3",
+  "to": "86a.5"
+ }
+}
