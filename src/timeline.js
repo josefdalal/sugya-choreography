@@ -31,7 +31,17 @@ const best = (s, src) => (XW[s.id]?.[src] || []).find((r) => r.best) || null;
 // p = -1: Sefaria's Zugot (years only); 0-5 tannaim 1-6; 6-13 amoraim 1-8; 14 gap; 15 no generation.
 const NT = 6, NA = 8, NOGEN = NT + NA + 1, PMIN = -1, PMAX = NOGEN;
 const posOfGen = (at, n) => at === 'tanna' ? n - 1 : NT + n - 1;
+// Placement is one source's claim, switchable (D26): Waxman is the coding reference (ids, names, the
+// key every source is matched on), not the truth about when a sage lived.
+const sefGen = (s) => best(s, 'sefaria')?.generation || null;
+function pOfCode(code) {
+  const ps = code.split('/').map((c) => c[0] === 'Z' ? -1 : c === 'TA' ? 5.5 : c[0] === 'T' ? +c.slice(1) - 1 : c[0] === 'A' ? NT + +c.slice(1) - 1 : null);
+  if (ps.some((x) => x == null || Number.isNaN(x))) return NOGEN;
+  return (Math.min(...ps) + Math.max(...ps)) / 2;
+}
+const hollowOf = (s) => opts.place === 'sefaria' ? /\//.test(sefGen(s) || '') : s.genKind === 'range' || s.genKind === 'either';
 function slotOf(s) {
+  if (opts.place === 'sefaria') { const c = sefGen(s); return c ? pOfCode(c) : NOGEN; }
   if (!s.gens.length || (s.at !== 'tanna' && s.at !== 'amora')) return NOGEN;
   const ps = s.gens.map((n) => posOfGen(s.at, n));
   return (Math.min(...ps) + Math.max(...ps)) / 2;
@@ -205,7 +215,7 @@ for (const e of data.edges) { push(OUT, e[0], e); push(IN, e[1], e); }
 for (const e of data.edgesOther) push(OTHER, e[0], e);
 
 // ---- state ----
-const opts = { color: 'region', size: 'degree', years: true, links: true, lane: true, wd: true, sdh: true };
+const opts = { place: 'waxman', color: 'region', size: 'degree', years: true, links: true, lane: true, wd: true, sdh: true };
 let sel = null, hover = null, hoverItem = null, query = '', matches = null;
 const canvas = $('#tl-board'), ctx = canvas.getContext('2d');
 let dpr = 1, cw = 0, ch = 0;
@@ -233,13 +243,15 @@ function buildBlocks() {
     const list = (groups.get(p) || []).slice().sort((a, b) => (b.d || 0) - (a.d || 0));
     const cols = Math.ceil(list.length / ROWS);
     let w;
-    if (p === -1) w = 3 * CW;                         // Sefaria's Zugot: years only
+    const hidden = p === NOGEN && opts.place !== 'waxman'; // sages with no claim from this source: a count, not dots
+    if (hidden) w = 260;
+    else if (p === -1) w = Math.max(3, cols) * CW;    // Sefaria's Zugot
     else if (p === NT + NA) w = 70;                   // gap before 'no generation'
     else if (p === 5.5) w = Math.max(90, cols * CW + PAD); // also holds Sefaria's transition period TA
     else if (isHalf(p)) w = list.length ? cols * CW + PAD : 22;
     else w = Math.max(cols, 1) * CW + 2 * PAD;
     const [pr0, pr1] = blockRange(p);
-    return { p, list, cols, w, pr0, pr1 };
+    return { p, list, cols, w, pr0, pr1, hidden };
   });
   WORLD_W = BLOCKS.reduce((a, b) => a + b.w, 0);
   let right = WORLD_W;                               // RTL: earliest on the right
@@ -262,12 +274,14 @@ let nodes = [], laneTop = 0, cloudTop = 0, cloudBottom = 0, laneItems = [];
 function layout() {
   buildBlocks();
   nodes = [];
+  for (const s of SAGES) s._n = null;
   for (const b of BLOCKS) {
+    if (b.hidden) continue;
     const pad = isHalf(b.p) ? PAD / 2 : PAD;
     b.list.forEach((s, i) => {
       const row = Math.floor(i / b.cols), col = i % b.cols;
       const right = b.x1 - pad - col * CW;
-      nodes.push({ s, p: b.p, r: radius(s), x: right - 9, y: row * CH + CH / 2, right, hollow: s.genKind === 'range' || s.genKind === 'either' });
+      nodes.push({ s, p: b.p, r: radius(s), x: right - 9, y: row * CH + CH / 2, right, hollow: hollowOf(s) });
     });
   }
   for (const n of nodes) n.s._n = n;
@@ -356,7 +370,7 @@ function drawAxis() {
       if (b.p === 5.5 && opts.years && PERIODS.TA?.years) { ctx.direction = 'ltr'; lab(`${PERIODS.TA.years[0]}–${PERIODS.TA.years[1]}`, HEAD - 29, '#8a7444', FONT(10.5)); ctx.direction = 'rtl'; lab('מעבר', HEAD - 44, '#8a7444', FONT(10.5)); }
       continue;
     }
-    if (b.p === NOGEN) { lab(`ללא דור אצל ווקסמן · ${b.list.length}`, HEAD - 44, '#e9e5dc', FONT(12.5, 600), 'ללא דור'); continue; }
+    if (b.p === NOGEN) { lab(opts.place === 'waxman' ? `ללא דור אצל ווקסמן · ${b.list.length}` : `אין דור בספריא · ${b.list.length}`, HEAD - 44, '#e9e5dc', FONT(12.5, 600), 'ללא דור'); if (b.hidden) lab('לא מוצגים: למקור הזה אין טענה עליהם', HEAD - 29, '#8d887d', FONT(11)); continue; }
     if (b.p === -1) { lab('לפני תנאים 1', HEAD - 44, '#8d887d', FONT(12), 'זוגות'); lab('לנתיב השנים בלבד', HEAD - 29, '#6d6a63', FONT(11)); continue; }
     const at = b.p < NT ? 'tanna' : 'amora', n = b.p < NT ? b.p + 1 : b.p - NT + 1;
     lab(`דור ${n} · ${b.list.length}`, HEAD - 44, '#e9e5dc', FONT(12.5, 600), String(n));
@@ -444,7 +458,7 @@ function drawLane(dim) {
       ctx.fillText(label, lx, y + 3.5);
     }
     if (it === hoverItem || it.s === sel || it.s === hover) {
-      const n = it.s._n;
+      const n = it.s._n; if (!n) continue;
       ctx.strokeStyle = c; ctx.globalAlpha = 0.7; ctx.lineWidth = 1; ctx.setLineDash([2, 3]);
       ctx.beginPath(); ctx.moveTo((xa + xb) / 2, y + 5); ctx.lineTo(sx(n.x), sy(n.y)); ctx.stroke(); ctx.setLineDash([]);
     }
@@ -471,7 +485,7 @@ function draw() {
   const rel = sel ? related(sel.id) : null;
   const dim = (s) => (matches && !matches.has(s.id)) || (sel && s !== sel && !rel.has(s.id));
   drawLane(dim);
-  if (sel && opts.links) {
+  if (sel && sel._n && opts.links) {
     const a = sel._n;
     for (const [id, fam] of rel) {
       const b = BY_ID.get(id)?._n; if (!b) continue;
@@ -583,7 +597,8 @@ canvas.addEventListener('wheel', (e) => {
 }, { passive: false });
 
 function focusOn(s) {
-  const n = s._n, k = Math.min(1.3, Math.max(view.k, 0.95)); // reading size, not a magnifier (D24)
+  const n = s._n; if (!n) return;
+  const k = Math.min(1.3, Math.max(view.k, 0.95)); // reading size, not a magnifier (D24)
   view.k = k; view.tx = cw / 2 - n.x * k; view.ty = (HEAD + ch - FOOT - RULER) / 2 - n.y * k;
 }
 function select(s, { focus = false } = {}) {
@@ -605,6 +620,7 @@ $('#tl-search').addEventListener('keydown', (e) => {
   select(b, { focus: true });
 });
 $('#tl-color').addEventListener('change', (e) => { opts.color = e.target.value; draw(); if (!sel) renderSide(); });
+$('#tl-place').addEventListener('change', (e) => { opts.place = e.target.value; layout(); if (sel?._n) focusOn(sel); else fit(false); draw(); renderSide(); });
 $('#tl-size').addEventListener('change', (e) => { opts.size = e.target.value; layout(); draw(); });
 $('#tl-years').addEventListener('change', (e) => { opts.years = e.target.checked; draw(); renderSide(); });
 $('#tl-links').addEventListener('change', (e) => { opts.links = e.target.checked; draw(); });
@@ -662,13 +678,13 @@ function crossHtml() {
 
 function renderHome() {
   const c = data.counts, noGen = SAGES.filter((s) => slotOf(s) === NOGEN).length;
-  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23', 'D24', 'D25'].includes(d.id));
+  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23', 'D24', 'D25', 'D26'].includes(d.id));
   $('#tl-side').innerHTML = `
     <h1>ציר הזמן של החכמים</h1>
     <p>כל ${c.sages.toLocaleString()} הדמויות שבגרף החכמים של ווקסמן, מסודרות לפי הדור שהוא נותן להן ולא לפי מסכת או דף. מימין התנאים הקדומים, משמאל האמוראים האחרונים, ובקצה עמודה של ${noGen} דמויות שאין להן דור בנתונים שלו. אף דמות לא הושמטה.</p>
     <p>כל חכם הוא תא אחד: נקודה ושם. רוחב כל דור נקבע לפי מספר החכמים שבו ולא לפי משך הזמן, ובתוך הדור הם מסודרים לפי מספר הקשרים אצל ווקסמן. במבט מלא רואים נקודות; בקירוב השמות נפתחים. בתוך כל דור מסומנים עשורים לפי טווח השנים שספריא נותנת לדור, בשנה לספירה ובשנה העברית. מעל הרצועה עובר נתיב השנים: מי שיש לו שנה במקור כלשהו מופיע שם בעשור שלו, וקו מקווקו מקשר אותו לדורו. גלגלת מקרבת, Shift עם גלגלת או גרירה מזיזים.</p>
     <h2>רבדים ומקורות</h2>
-    <p class="layer"><b>דור, תנא/אמורא, כינויים, הערה</b> · ווקסמן, kg/explorerGraph.json. המקור הקובע.</p>
+    <p class="layer"><b>דור, תנא/אמורא, כינויים, הערה</b> · ווקסמן, kg/explorerGraph.json. ווקסמן הוא מקור הייחוס לקידוד: המזהים, השמות והמפתח שכל מקור אחר מותאם אליו. הדור שלו הוא טענה אחת מכמה, לא האמת; אפשר למקם לפי ספריא במתג "מיקום" (D26).</p>
     <p class="layer"><b>קשרים</b> (${c.edges.toLocaleString()} בין חכמים, ${c.edgesOther.toLocaleString()} למקומות, משרות ודמויות לא מזוהות) · הגרף של ווקסמן.</p>
     <p class="layer"><b>סדר הדורות</b> · יחיאל היילפרין, חלק "סדר ימות עולם", דרך ה־API של ספריא (מהדורת ורשה). ${sdh ? `${sdh.counts.paragraphs} פסקאות ב־${sdh.counts.years} שנים; ל־${sdh.counts.proposed} הוצע חכם לפי פתיחת הפסקה, ${LANE.filter((i) => i.kind === 'sdh').length} חד־משמעיות מוצגות בנתיב השנים` : 'לא נטען'}. השנה היא של היילפרין, החכם הוא הצעה.</p>
     <p class="layer"><b>ביוגרפיה, מקומות, תאריכים מתועדים</b> · היימן, תולדות תנאים ואמוראים, כפי שווקסמן חילץ (bio/, hyman/). כל תאריך מסומן מדווח או מוסק, עם המקור.</p>
@@ -743,6 +759,16 @@ function sourcesHtml(s) {
   return h;
 }
 
+// The generation as claims, one per source (D26). None is the default truth; disagreement is shown, not resolved.
+const CHECK_TXT = { same: 'זהה לווקסמן', overlap: 'חופף חלקית לווקסמן', different: 'שונה מווקסמן' };
+function genClaimRows(s) {
+  const r = best(s, 'sefaria');
+  if (!r) return `<tr><th>דור</th><td class="s">אין התאמה מוצעת בספריא</td><td class="src">ספריא</td></tr>`;
+  if (!r.generation) return `<tr><th>דור</th><td class="s">יש התאמה מוצעת (${esc(r.en)}), אבל לספריא אין דור לדמות</td><td class="src">ספריא</td></tr>`;
+  const ck = r.generationCheck, cls = ck === 'same' ? 'ok' : ck === 'different' ? 'bad' : '';
+  return `<tr><th>דור</th><td>${esc(r.generation)} <span class="s">${esc(r.timePeriod?.name?.he || '')}</span>${CHECK_TXT[ck] ? ` · <span class="${cls}">${CHECK_TXT[ck]}</span>` : ''}<br><span class="s">התאמת שם מוצעת: ${esc(r.en)}</span></td><td class="src">ספריא</td></tr>`;
+}
+
 function sdhHtml(s) {
   const list = SDH_BY.get(s.id) || [];
   if (!list.length) return '';
@@ -766,6 +792,7 @@ async function renderSage(s) {
     <table class="mx kv">
       <tr><th>סוג</th><td>${TYPE_HE[s.at] || esc(s.at)}</td><td class="src">ווקסמן</td></tr>
       <tr><th>דור</th><td>${s.ag ? esc(s.ag) : 'אין דור בנתונים'}${KIND_HE[s.genKind] ? ` <span class="s">(${KIND_HE[s.genKind]})</span>` : ''}</td><td class="src">ווקסמן</td></tr>
+      ${genClaimRows(s)}
       ${s.g ? `<tr><th>הערה</th><td>${esc(s.g)}</td><td class="src">ווקסמן</td></tr>` : ''}
       <tr><th>שנים</th><td>${estText ? `<span class="est">שיעור: ${esc(estText)}</span>` : '<span class="s">אין שיעור: אין דור לחשב ממנו</span>'}</td><td class="src">ספריא</td></tr>
       ${s.al.length ? `<tr><th>כינויים</th><td>${s.al.map(esc).join(' · ')}</td><td class="src">ווקסמן</td></tr>` : ''}
