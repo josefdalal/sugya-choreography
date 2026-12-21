@@ -30,6 +30,10 @@
   <label><input id="nikkud" type="checkbox" checked> עם ניקוד</label>
 </div>
 <p id="text" class="seg"></p>
+<h2>הפקת כל הקטעים</h2>
+<p class="note">מפיק קובץ שמע לכל קטע בכל הסצנות, בקול ובמהירות שנבחרו, ואורז אותם לקובץ zip אחד. שמור את הקובץ בתיקייה girsology_resources שבריפו המקומי, ואני אכניס אותו לאתר.</p>
+<div class="row"><label>קול <select id="allvoice"><option value="">טען קולות קודם</option></select></label>
+  <button id="all">הפק הכול</button> <span id="allstatus" class="note"></span></div>
 <table><thead><tr><th>קול</th><th>סוג</th><th>מין</th><th></th><th>שמע</th></tr></thead><tbody id="list"></tbody></table>
 <script type="module">
 const $ = (s) => document.querySelector(s);
@@ -59,9 +63,60 @@ $('#load').onclick = async () => {
   if (d.error) { $('#status').innerHTML = `<span class="err">${d.error.message}</span>`; return; }
   const voices = d.voices.sort((a, b) => kind(a.name).localeCompare(kind(b.name)) || a.name.localeCompare(b.name));
   $('#status').textContent = `${voices.length} קולות`;
+  $('#allvoice').innerHTML = voices.map((v) => `<option>${v.name}</option>`).join('');
   $('#list').innerHTML = voices.map((v) => `<tr><td dir="ltr">${v.name}</td><td>${kind(v.name)}</td><td>${v.ssmlGender === 'FEMALE' ? 'אישה' : v.ssmlGender === 'MALE' ? 'גבר' : v.ssmlGender}</td>
     <td><button data-v="${v.name}">השמע</button></td><td><audio controls></audio> <span class="note err"></span></td></tr>`).join('');
   document.querySelectorAll('[data-v]').forEach((b) => b.onclick = () => speak(b));
+};
+
+async function synth(text, name) {
+  const body = { input: { text }, voice: { languageCode: 'he-IL', name }, audioConfig: { audioEncoding: 'MP3', speakingRate: +$('#rate').value } };
+  if (/Chirp/.test(name)) delete body.audioConfig.speakingRate;
+  for (let a = 0; a < 4; a++) {
+    const r = await fetch('https://texttospeech.googleapis.com/v1/text:synthesize', {
+      method: 'POST', headers: { 'X-Goog-Api-Key': $('#key').value.trim(), 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await r.json();
+    if (!d.error) return Uint8Array.from(atob(d.audioContent), (c) => c.charCodeAt(0));
+    if (r.status !== 429 && r.status < 500) throw new Error(d.error.message);
+    await new Promise((ok) => setTimeout(ok, 2000 * (a + 1)));
+  }
+  throw new Error('נכשל אחרי כמה ניסיונות');
+}
+
+// minimal zip writer (stored, no compression: mp3 is already compressed)
+const CRC = Array.from({ length: 256 }, (_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });
+const crc32 = (b) => { let c = 0xFFFFFFFF; for (const x of b) c = CRC[(c ^ x) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function zip(files) {
+  const enc = new TextEncoder(), parts = [], central = []; let off = 0;
+  const u16 = (v) => [v & 255, (v >> 8) & 255], u32 = (v) => [v & 255, (v >> 8) & 255, (v >> 16) & 255, (v >>> 24) & 255];
+  for (const [name, data] of files) {
+    const n = enc.encode(name), c = crc32(data);
+    const head = [...u32(0x04034b50), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0), ...u32(c), ...u32(data.length), ...u32(data.length), ...u16(n.length), ...u16(0)];
+    parts.push(new Uint8Array(head), n, data);
+    central.push(new Uint8Array([...u32(0x02014b50), ...u16(20), ...u16(20), ...u16(0x0800), ...u16(0), ...u16(0), ...u16(0), ...u32(c), ...u32(data.length), ...u32(data.length), ...u16(n.length), ...u16(0), ...u16(0), ...u16(0), ...u16(0), ...u32(0), ...u32(off)]), n);
+    off += head.length + n.length + data.length;
+  }
+  const size = central.reduce((s, x) => s + x.length, 0);
+  return new Blob([...parts, ...central, new Uint8Array([...u32(0x06054b50), ...u16(0), ...u16(0), ...u16(files.length), ...u16(files.length), ...u32(size), ...u32(off), ...u16(0)])], { type: 'application/zip' });
+}
+
+$('#all').onclick = async () => {
+  const name = $('#allvoice').value; if (!name) return;
+  const idx = await (await fetch('../data/scenes/index.json')).json();
+  const segs = new Map();
+  for (const e of idx) {
+    const s = await (await fetch('../data/scenes/' + e.file)).json();
+    for (const g of s.waxman.segments) segs.set(g.id, g.he.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim());
+  }
+  const files = [['voice.json', new TextEncoder().encode(JSON.stringify({ voice: name, rate: +$('#rate').value, nikkud: true, made: new Date().toISOString() }))]];
+  let i = 0, failed = [];
+  for (const [id, text] of segs) {
+    $('#allstatus').textContent = `${++i}/${segs.size} ${id}`;
+    try { files.push([id + '.mp3', await synth(text, name)]); } catch (e) { failed.push(id + ': ' + e.message); }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(zip(files)); a.download = `tts-${name}.zip`; a.click();
+  $('#allstatus').textContent = `הסתיים: ${files.length - 1} קבצים` + (failed.length ? `, ${failed.length} נכשלו: ${failed.join(' | ')}` : '');
 };
 
 async function speak(btn) {
