@@ -867,7 +867,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "אהרן",
@@ -880,7 +882,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "רב כהנא",
@@ -893,14 +897,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

@@ -1767,7 +1767,39 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabba bar Naḥmani, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "2581",
+     "match": "authorityId",
+     "basis": "amora, 3rd generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A3",
+     "source": "sefaria",
+     "slug": "rabbah-b-nachmani",
+     "match": "label",
+     "years": " 290 – 320 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1793,7 +1825,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:הקדוש ברוך הוא",
@@ -1806,7 +1840,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "מתיבתא דרקיעא",
@@ -1819,14 +1855,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

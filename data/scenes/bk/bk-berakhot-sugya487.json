@@ -676,7 +676,31 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rabbi Akiva I, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2465",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2531",
@@ -700,7 +724,39 @@
      "entryId": "h-b28c579f0209e382",
      "name": "פפוס בן יהודה"
     }
-   ]
+   ],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Pappos ben Yehuda, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2531",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "T4",
+     "source": "sefaria",
+     "slug": "pappos-b-yehudah",
+     "match": "label",
+     "years": " 110 – 135 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "text:דברים ו:ה",
@@ -752,7 +808,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:הקדוש ברוך הוא",
@@ -765,7 +823,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "מלאכי השרת",
@@ -778,7 +838,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "תלמידי ר׳ עקיבא",
@@ -791,14 +853,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

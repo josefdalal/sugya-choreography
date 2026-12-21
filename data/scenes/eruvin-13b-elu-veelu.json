@@ -1235,7 +1235,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yoḥanan ben HaḤoranit, second-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1581",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2763",
@@ -1254,7 +1278,31 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "Shmuel II, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2763",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a6",
@@ -1273,7 +1321,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi (א)Ba I, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "6",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1325,7 +1397,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "בית הלל",
@@ -1338,7 +1412,24 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 1,
+     "generationText": "1-2",
+     "source": "waxman:graph",
+     "authorityId": "963",
+     "match": "exact-name",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 1,
+    "source": "waxman:graph"
+   }
   },
   {
    "id": "בית שמאי",
@@ -1351,17 +1442,35 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 1,
+     "generationText": "1-2",
+     "source": "waxman:graph",
+     "authorityId": "2756",
+     "match": "exact-name",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 1,
+    "source": "waxman:graph"
+   }
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "readings": {
-  "time": "מה לחפש: ר׳ אבא ושמואל, בטבעות האמוראים, מוסרים מחלוקת בין בית שמאי לבית הלל. אצל ווקסמן לבתים אין מזהה ואין דור, ולכן הם, ובת הקול שמכריעה, יושבים בטבעת 'ללא דור בנתונים'. הפער בין מה שידוע (הבתים קודמים לכל השאר) לבין מה שבנתונים הוא עצמו ממצא.",
+  "time": "מה לחפש: ר׳ אבא ושמואל, בטבעות האמוראים, מוסרים מחלוקת שמתרחשת בלב הגזע, בין בית שמאי לבית הלל. בקידוד של ווקסמן לבתים אין מזהה בקשת; את הדור (תנאים, דור 1-2) לקחנו מגרף החכמים שלו, לפי השם, וזה מסומן במקרא. בת הקול, שאין עליה דור באף מקור, בטבעת החיצונית.",
   "network": "מה לחפש: בסצנה של תשעה קולות הכוחות כמעט לא מזיזים את הטבעות. ההבדל מקריאת הזמן קטן, וזה עצמו ממצא: הרשת מתחילה לדבר רק כשיש בה יותר קשרים מקולות.",
   "dispute": "מה לחפש: בת הקול פוסקת כבית הלל, והקו שלה נוחת על המחלוקת. בית הלל עולה אל המרכז, ובית שמאי נשאר בקוטב שלו, בגודלו המלא: אלו ואלו."
  }

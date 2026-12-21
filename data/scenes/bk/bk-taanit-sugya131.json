@@ -1023,7 +1023,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabban Gamliel II, third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "829",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1101,7 +1125,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:בת קול",
@@ -1114,7 +1140,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:תנא דברייתא",
@@ -1127,7 +1155,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "הקדוש ברוך הוא",
@@ -1140,7 +1170,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "פרחי כהונה",
@@ -1153,14 +1185,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

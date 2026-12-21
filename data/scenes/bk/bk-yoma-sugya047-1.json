@@ -1539,7 +1539,24 @@
    "authorityId": "1206",
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1206",
+     "match": "authorityId",
+     "basis": "amora, 2nd generation (Babylonia)"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:graph"
+   }
   },
   {
    "id": "a2075",
@@ -1563,7 +1580,31 @@
      "entryId": "h-795d0788a64641e7",
      "name": "ר' מנא או מונא"
     }
-   ]
+   ],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rabbi Mani, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "2075",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2696",
@@ -1582,7 +1623,31 @@
     "generation": 5
    },
    "markerFrom": "elsewhere",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "source": "waxman:marker",
+     "basis": "Abba Shaul I, fifth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "generationText": "5",
+     "source": "waxman:graph",
+     "authorityId": "2696",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 5,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2763",
@@ -1601,7 +1666,31 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "Shmuel II, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2763",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a895",
@@ -1620,7 +1709,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rav Huna (רב הונא) — second/third-generation Amora, principal disciple of Rav and head of Sura"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "895",
+     "match": "authorityId",
+     "basis": "amora, 2nd generation (Babylonia)"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1698,7 +1811,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "דואג",
@@ -1711,7 +1826,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "הקדוש ברוך הוא",
@@ -1724,14 +1841,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

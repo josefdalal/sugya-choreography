@@ -334,7 +334,31 @@
     "generation": 6
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yehuda HaNasi, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "1508",
+     "match": "authorityId",
+     "basis": "tanna, 5th generation (Eretz Yisrael); redactor of the Mishnah"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -373,7 +397,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:כובס",
@@ -386,14 +412,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

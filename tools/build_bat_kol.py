@@ -209,7 +209,7 @@ def main():
                 role = "agent" if b["speaker"] == bk_id else "patient"
                 other = b["to"] if role == "agent" else b["speaker"]
                 ov = V.get(other, {})
-                m = ov.get("marker") or {}
+                pl = ov.get("placement") or {}  # with its source (D27)
                 txt = seg_he.get(b["segment"], "")
                 fkey, fhe = function_of(txt)
                 events.append({
@@ -220,12 +220,13 @@ def main():
                     "stance": e.get("stance"), "certainty": e.get("certainty"),
                     "counterpart": ov.get("name", other), "counterpartLabel": e["patient"] if role == "agent" else e["agent"],
                     "counterpartId": other, "counterpartAuthorityId": ov.get("authorityId") or "",
-                    "counterpartType": ov.get("type", ""), "era": m.get("sageType", ""), "generation": m.get("generation"),
+                    "counterpartType": ov.get("type", ""), "era": pl.get("era", ""), "generation": pl.get("generation"),
+                    "generationSource": pl.get("source", ""),
                     "cue": e.get("cueHe", ""), "about": e.get("about", ""),
                     **discourse_role(a.root, mas, seg_obj[b["segment"]]),
                     "function": fkey, "function_he": fhe, "outcome": outcome,
                     "edgeIndex": e["index"], "proposed": e.get("proposedPredicate", ""),
-                    "decisions": "D1 D5 D6 D7 D8 D15 D17",
+                    "decisions": "D1 D5 D6 D7 D8 D15 D17 D27",
                     "_ctx": context(txt),
                 })
                 n_events += 1

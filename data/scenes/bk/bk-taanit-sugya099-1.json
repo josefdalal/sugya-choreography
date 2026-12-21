@@ -2045,7 +2045,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi Ḥanina ben Dosa, second-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1243",
+     "match": "authorityId",
+     "basis": "tanna, 1st generation (Eretz Yisrael) — Second-Temple era, student of Rabban Yochanan ben Zakkai"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1394",
@@ -2064,7 +2088,39 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rav Yehuda bar Yeḥezkel, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1394",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A2",
+     "source": "sefaria",
+     "slug": "rav-yehudah-b-yechezkel",
+     "match": "label",
+     "years": " 250 – 290 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1764",
@@ -2083,7 +2139,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rav Yosef I, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "1764",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2578",
@@ -2102,7 +2182,39 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "of Rav, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2578",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A1",
+     "source": "sefaria",
+     "slug": "rav",
+     "match": "alias",
+     "years": " 220 – 250 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a297",
@@ -2121,7 +2233,39 @@
     "generation": 6
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rav Aḥa, son of Rav, sixth-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "297",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A6/A7",
+     "source": "sefaria",
+     "slug": "rav-aha-b-rava",
+     "match": "alias",
+     "years": " 375 – 460 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -2173,7 +2317,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:דביתהו דר׳ חנינא בן דוסא",
@@ -2186,7 +2332,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:שיבבתא בישתא",
@@ -2199,7 +2347,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "רבא בר אדא",
@@ -2212,7 +2362,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "רבין בר אדא",
@@ -2225,14 +2377,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

@@ -60,6 +60,17 @@ function decisionsHtml(scene, decisions) {
     ${old.length ? `<details><summary class="lg-sub">${old.length} החלטות שבוטלו (נשמרות ביומן)</summary><ul class="lg-list">${old.map((d) => `<li class="lg-sub"><b>${d.id}</b> → ${esc(d.superseded.by)}: ${esc(d.superseded.why)}</li>`).join('')}</ul></details>` : ''}`;
 }
 
+// What is known about the voice, each value with its source; disagreements stay side by side (D27).
+const SRC_HE = { 'waxman:marker': 'ווקסמן, סמן השם בדף', 'waxman:graph': 'ווקסמן, גרף החכמים', sefaria: 'ספריא' };
+function knowHtml(v) {
+  const rows = v.knowledge || [];
+  if (!rows.length) return v.type === 'text' || v.era === 'stam' ? '' : '<br><span class="lg-sub">דור: אין מידע באף מקור שבידינו</span>';
+  const val = (r) => r.code ? `${r.code}${r.years ? ' (' + r.years.trim() + ')' : ''}`
+    : `${ERA_LABELS[r.era] || r.era || ''} ${r.generationText || r.generation || ''}`.trim();
+  const match = (r) => r.match === 'exact-name' ? ', התאמה מוצעת לפי שם' : r.match && r.source === 'sefaria' ? `, התאמה לפי ${r.match === 'label' ? 'שם' : 'כינוי'}` : '';
+  return `<br><span class="lg-sub">${rows.map((r) => `${esc(val(r))} <span class="lg-code">${esc(SRC_HE[r.source] || r.source)}${esc(match(r))}</span>${r.source === v.genSource ? ' ●' : ''}`).join(' · ')}</span>`;
+}
+
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fam = (role) => (role || '').split('.')[0];
 const count = (arr) => arr.reduce((m, k) => ((m[k] = (m[k] || 0) + 1), m), {});
@@ -104,7 +115,8 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus, decisio
       <br><span class="lg-sub">בקידוד: ${(v.labels || [v.label]).map((x) => `<bdi>${esc(x)}</bdi>`).join(' · ')}</span>
       <br><span class="lg-sub">${v.type === 'text' ? '' : v.authorityId
         ? `מאגר השמות של ווקסמן #${esc(v.authorityId)}${v.lexName ? ` · <bdi>${esc(v.lexName)}</bdi>` : ''}${v.name_en ? ` · <bdi>${esc(v.name_en)}</bdi>` : ''}${v.hyman?.length ? ` · היימן ${v.hyman.length}` : ''}`
-        : 'לא מזוהה אצל ווקסמן (אין מזהה בקצוות הקשת), נשאר בשם שבקידוד'}</span>
+        : 'לא מזוהה בקידוד של ווקסמן (אין מזהה בקצוות הקשת), נשאר בשם שבקידוד'}</span>
+      ${knowHtml(v)}
       <br><span class="lg-sub">${said.length ? `פועל ${said.length}: ${esc(acts)}` : 'אינו פועל'} · ${heard.length ? `נמען ${heard.length}` : 'אינו נמען'}</span></li>`;
   }).join('');
 
@@ -128,7 +140,7 @@ export function renderLegend(el, { scene, grammar, hues, onFocus, focus, decisio
       <li><span class="lg-trace"></span><b>עקבה</b> <span class="lg-sub">התנועה של כל קול נחרטת בחול בצבע שלו.</span></li>
     </ul>
     <h3>הקולות <span class="lg-n">${scene.voices.length}</span></h3>
-    <p class="note">לחיצה על קול מדגישה אותו על הלוח; לחיצה נוספת מבטלת.</p>
+    <p class="note">ווקסמן הוא מקור הייחוס של הקידוד (מי, אל מי, באיזה פועל), לא מקור האמת של הידע. ליד כל קול מופיע מה שידוע עליו, כל ערך עם מקורו; ● מסמן את הערך שלפיו הכדור ממוקם בטבעת. לחיצה על קול מדגישה אותו על הלוח; לחיצה נוספת מבטלת.</p>
     <ul class="lg-list">${voices}</ul>
     ${waxmanNotes(scene)}
     ${kept(scene)}

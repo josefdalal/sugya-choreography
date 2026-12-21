@@ -1180,7 +1180,24 @@
    "authorityId": "2205",
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "2205",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:graph"
+   }
   },
   {
    "id": "a2879",
@@ -1199,7 +1216,39 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi Shimon ben Lakish, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "2879",
+     "match": "authorityId",
+     "basis": "amora, 2nd generation (Eretz Yisrael)"
+    },
+    {
+     "field": "generation",
+     "code": "A2",
+     "source": "sefaria",
+     "slug": "rabbi-shimon-b-lakish",
+     "match": "alias",
+     "years": " 250 – 290 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a535",
@@ -1218,7 +1267,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Asi II, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "535",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1387,7 +1460,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "מנשה בן חזקיה",
@@ -1400,7 +1475,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "רבנן",
@@ -1413,14 +1490,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

@@ -1113,7 +1113,39 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Ḥiyya bar Abba, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "1091",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A3",
+     "source": "sefaria",
+     "slug": "rabbi-chiyya-b-abba",
+     "match": "label",
+     "years": " 290 – 320 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1339",
@@ -1137,7 +1169,31 @@
      "entryId": "h-ca67ac911a81d315",
      "name": "רב חננאל"
     }
-   ]
+   ],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rav Ḥananel, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1339",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1527",
@@ -1156,7 +1212,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yehoshua ben Ḥananya, second and third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "generationText": "2-3",
+     "source": "waxman:graph",
+     "authorityId": "1527",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1637",
@@ -1175,7 +1255,31 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "Yonatan ben Uzziel, first-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "1637",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1952",
@@ -1194,7 +1298,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yirmeya bar Taḥlifa II, third and fourth-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3-4",
+     "source": "waxman:graph",
+     "authorityId": "1952",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2578",
@@ -1213,7 +1341,39 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "of Rav, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2578",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A1",
+     "source": "sefaria",
+     "slug": "rav",
+     "match": "alias",
+     "years": " 220 – 250 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a388",
@@ -1232,7 +1392,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rav Ika bar Avin, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "388",
+     "match": "authorityId",
+     "basis": "amora (Babylonia)"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a417",
@@ -1251,7 +1435,31 @@
     "generation": 3
    },
    "markerFrom": "elsewhere",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Eliezer ben Hyrcanus, third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "417",
+     "match": "authorityId",
+     "basis": "tanna, 2nd generation (Land of Israel / Yavneh)"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1303,7 +1511,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "אונקלוס הגר",
@@ -1316,7 +1526,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "חגי זכריה ומלאכי",
@@ -1329,14 +1541,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

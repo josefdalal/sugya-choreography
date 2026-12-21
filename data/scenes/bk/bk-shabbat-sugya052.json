@@ -1371,7 +1371,39 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rav Yehuda bar Yeḥezkel, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1394",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A2",
+     "source": "sefaria",
+     "slug": "rav-yehudah-b-yechezkel",
+     "match": "label",
+     "years": " 250 – 290 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2763",
@@ -1390,7 +1422,31 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "Shmuel II, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2763",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a371",
@@ -1409,7 +1465,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Ilfa, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "371",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a895",
@@ -1428,7 +1508,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rav Huna (רב הונא) — second/third-generation Amora, principal disciple of Rav and head of Sura"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "895",
+     "match": "authorityId",
+     "basis": "amora, 2nd generation (Babylonia)"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1506,14 +1610,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

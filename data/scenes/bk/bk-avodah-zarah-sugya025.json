@@ -890,7 +890,31 @@
     "generation": 6
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yehuda HaNasi, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "1508",
+     "match": "authorityId",
+     "basis": "tanna, 5th generation (Eretz Yisrael); redactor of the Mishnah"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2465",
@@ -909,7 +933,31 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rabbi Akiva I, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2465",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2557",
@@ -928,7 +976,31 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Ketia bar Shalom, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2557",
+     "match": "authorityId",
+     "basis": "tannaitic-era (contemporary of R. Akiva)"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2578",
@@ -947,7 +1019,39 @@
     "generation": 1
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "source": "waxman:marker",
+     "basis": "of Rav, first-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 1,
+     "generationText": "1",
+     "source": "waxman:graph",
+     "authorityId": "2578",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "A1",
+     "source": "sefaria",
+     "slug": "rav",
+     "match": "alias",
+     "years": " 220 – 250 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 1,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a520",
@@ -966,7 +1070,31 @@
     "generation": 6
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Antoninos, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "520",
+     "match": "authorityId",
+     "basis": "tannaitic-era, contemporary of R. Yehuda HaNasi (c. 200 CE)"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "text:זכריה ב:י",
@@ -1005,7 +1133,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:מטרוניתא",
@@ -1018,7 +1148,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:קיסר",
@@ -1031,7 +1163,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "אדרכן",
@@ -1044,14 +1178,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

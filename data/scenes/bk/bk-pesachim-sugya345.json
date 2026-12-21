@@ -716,7 +716,31 @@
     "generation": 6
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yehuda HaNasi, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "1508",
+     "match": "authorityId",
+     "basis": "tanna, 5th generation (Eretz Yisrael); redactor of the Mishnah"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1583",
@@ -735,7 +759,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabban Yoḥanan ben Zakkai, second-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "1583",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2582",
@@ -754,7 +802,39 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rava, fourth-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2582",
+     "match": "authorityId",
+     "basis": "amora, 4th generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A4",
+     "source": "sefaria",
+     "slug": "rava",
+     "match": "label",
+     "years": " 320 – 350 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -832,7 +912,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:נבוכדנצר",
@@ -845,7 +927,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "חכמי אומות העולם",
@@ -858,7 +942,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "חכמי ישראל",
@@ -871,14 +957,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

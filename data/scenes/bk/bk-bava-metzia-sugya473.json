@@ -1619,7 +1619,39 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rava, fourth-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2582",
+     "match": "authorityId",
+     "basis": "amora, 4th generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A4",
+     "source": "sefaria",
+     "slug": "rava",
+     "match": "label",
+     "years": " 320 – 350 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2586",
@@ -1638,7 +1670,39 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabba bar Avuh, second-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 2,
+     "generationText": "2",
+     "source": "waxman:graph",
+     "authorityId": "2586",
+     "match": "authorityId",
+     "basis": "amora, 2nd generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A2",
+     "source": "sefaria",
+     "slug": "rabbah-b-avuha",
+     "match": "label",
+     "years": " 250 – 290 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2830",
@@ -1657,7 +1721,31 @@
     "generation": 5
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "source": "waxman:marker",
+     "basis": "Rabbi Shimon ben Yoḥai, fifth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "generationText": "5",
+     "source": "waxman:graph",
+     "authorityId": "2830",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 5,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2938",
@@ -1676,7 +1764,39 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rav Sheshet, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "2938",
+     "match": "authorityId",
+     "basis": "amora, 3rd generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A3",
+     "source": "sefaria",
+     "slug": "rav-sheshet",
+     "match": "label",
+     "years": " 290 – 320 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1741,7 +1861,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "אליהו",
@@ -1754,14 +1876,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

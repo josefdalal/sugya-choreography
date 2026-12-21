@@ -1736,7 +1736,31 @@
     "generation": 2
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yehoshua ben Ḥananya, second and third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 2,
+     "generationText": "2-3",
+     "source": "waxman:graph",
+     "authorityId": "1527",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 2,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a1952",
@@ -1755,7 +1779,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Yirmeya bar Taḥlifa II, third and fourth-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3-4",
+     "source": "waxman:graph",
+     "authorityId": "1952",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2330",
@@ -1774,7 +1822,31 @@
     "generation": 5
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "source": "waxman:marker",
+     "basis": "Rabbi Natan I, fifth and sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "generationText": "5-6",
+     "source": "waxman:graph",
+     "authorityId": "2330",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 5,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2465",
@@ -1793,7 +1865,31 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rabbi Akiva I, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2465",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a417",
@@ -1812,7 +1908,31 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Eliezer ben Hyrcanus, third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "417",
+     "match": "authorityId",
+     "basis": "tanna, 2nd generation (Land of Israel / Yavneh)"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -1864,7 +1984,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "אליהו",
@@ -1877,7 +1999,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "חכמים",
@@ -1890,14 +2014,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

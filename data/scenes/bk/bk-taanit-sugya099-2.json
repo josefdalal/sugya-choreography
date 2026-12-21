@@ -2050,7 +2050,31 @@
      "entryId": "h-2513721b4b57ebdd",
      "name": "רבי מאיר"
     }
-   ]
+   ],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "source": "waxman:marker",
+     "basis": "Rabbi Meir, fifth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 5,
+     "generationText": "5",
+     "source": "waxman:graph",
+     "authorityId": "2068",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 5,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2465",
@@ -2069,7 +2093,31 @@
     "generation": 4
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "source": "waxman:marker",
+     "basis": "Rabbi Akiva I, fourth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 4,
+     "generationText": "4",
+     "source": "waxman:graph",
+     "authorityId": "2465",
+     "match": "authorityId",
+     "basis": null
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 4,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2596",
@@ -2088,7 +2136,39 @@
     "generation": 3
    },
    "markerFrom": "sugya",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabba bar Rav Huna, third-generation Amora"
+    },
+    {
+     "field": "generation",
+     "era": "amora",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "2596",
+     "match": "authorityId",
+     "basis": "amora, 3rd generation (Babylonia)"
+    },
+    {
+     "field": "generation",
+     "code": "A3",
+     "source": "sefaria",
+     "slug": "rabbah-b-rav-huna",
+     "match": "label",
+     "years": " 290 – 320 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "amora",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a2846",
@@ -2112,7 +2192,39 @@
      "entryId": "h-bdf10e693818805f",
      "name": "רבי שמעון בן אלעזר"
     }
-   ]
+   ],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "source": "waxman:marker",
+     "basis": "Rabbi Shmvn ben Lzr, sixth-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 6,
+     "generationText": "6",
+     "source": "waxman:graph",
+     "authorityId": "2846",
+     "match": "authorityId",
+     "basis": null
+    },
+    {
+     "field": "generation",
+     "code": "T6",
+     "source": "sefaria",
+     "slug": "rabbi-shimon-b-elazar",
+     "match": "label",
+     "years": " 170 – 200 לספירה בקירוב"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 6,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "a417",
@@ -2131,7 +2243,31 @@
     "generation": 3
    },
    "markerFrom": "elsewhere",
-   "hyman": []
+   "hyman": [],
+   "knowledge": [
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "source": "waxman:marker",
+     "basis": "Rabbi Eliezer ben Hyrcanus, third-generation Tanna"
+    },
+    {
+     "field": "generation",
+     "era": "tanna",
+     "generation": 3,
+     "generationText": "3",
+     "source": "waxman:graph",
+     "authorityId": "417",
+     "match": "authorityId",
+     "basis": "tanna, 2nd generation (Land of Israel / Yavneh)"
+    }
+   ],
+   "placement": {
+    "era": "tanna",
+    "generation": 3,
+    "source": "waxman:marker"
+   }
   },
   {
    "id": "stam:gemara",
@@ -2183,7 +2319,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "unnamed:הציבור",
@@ -2196,7 +2334,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "חכמים",
@@ -2209,7 +2349,9 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   },
   {
    "id": "ר׳ חייא בר לולייני",
@@ -2222,14 +2364,17 @@
    "authorityId": null,
    "marker": null,
    "markerFrom": null,
-   "hyman": []
+   "hyman": [],
+   "knowledge": [],
+   "placement": null
   }
  ],
  "decisions": [
   "D1",
   "D15",
   "D16",
-  "D14"
+  "D14",
+  "D27"
  ],
  "entity": "bat-kol"
 }

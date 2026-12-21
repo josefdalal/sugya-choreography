@@ -64,6 +64,58 @@ def markers_by_authority(core_paths):
 
 
 _LEX = {}
+_PEOPLE = {}
+
+
+def _people():
+    """Our own derived people files (data/people, built in the timeline work): Waxman's authority
+    graph (sages.json) and the Sefaria/Wikidata crosswalk. Knowledge, not coding (D27)."""
+    if not _PEOPLE:
+        base = Path(__file__).resolve().parent.parent / "data" / "people"
+        sg = json.loads((base / "sages.json").read_text("utf-8"))["sages"] if (base / "sages.json").exists() else []
+        cw = json.loads((base / "crosswalk.json").read_text("utf-8"))["byAuthority"] if (base / "crosswalk.json").exists() else {}
+        by_label = {}
+        for e in sg:
+            by_label.setdefault(plain(e["l"]), []).append(e)
+        _PEOPLE.update(byId={e["id"]: e for e in sg}, byLabel=by_label, cw=cw)
+    return _PEOPLE
+
+
+def knowledge_for(label, aid, mk):
+    """Every value we hold about who this voice is and when, each with its source. Nothing decided
+    here: the list keeps disagreements side by side. `placement` is only the value the board uses
+    to put the ball on a ring, taken in a fixed, logged order (D27) and always shown with its source."""
+    P = _people()
+    rows = []
+    if mk:
+        rows.append({"field": "generation", "era": mk.get("sageType"), "generation": mk.get("generation"),
+                     "source": "waxman:marker", "basis": mk.get("title")})
+    g, basis = None, None
+    if aid:
+        g, basis = P["byId"].get(aid), "authorityId"
+    else:
+        cands = P["byLabel"].get(plain(re.sub(r"^(unnamed|text|stam):", "", label)), [])
+        if len(cands) == 1:
+            g, basis = cands[0], "exact-name"  # a proposed match by name, not Waxman's coding
+    if g and g.get("ag"):
+        rows.append({"field": "generation", "era": g.get("at"), "generation": (g.get("gens") or [None])[0],
+                     "generationText": g.get("ag"), "source": "waxman:graph", "authorityId": g["id"],
+                     "match": basis, "basis": g.get("g")})
+    cw = P["cw"].get(aid or (g or {}).get("id") or "", {})
+    for m in (cw.get("sefaria") or [])[:1]:
+        if m.get("generation"):
+            rows.append({"field": "generation", "code": m["generation"], "source": "sefaria",
+                         "slug": m.get("slug"), "match": m.get("tier"),
+                         "years": ((m.get("timePeriod") or {}).get("yearRange") or {}).get("he")})
+    place = next(({"era": r["era"], "generation": r.get("generation"), "source": r["source"]}
+                  for r in rows if r["source"].startswith("waxman") and r.get("era") in ("tanna", "amora")), None)
+    if place is None:
+        for r in rows:
+            m = re.fullmatch(r"([TA])(\d)", r.get("code") or "")
+            if m:
+                place = {"era": "tanna" if m.group(1) == "T" else "amora", "generation": int(m.group(2)), "source": "sefaria"}
+                break
+    return rows, place
 
 
 def _lexicon(root):
@@ -138,6 +190,8 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
                     "markerFrom": mk_from,  # 'sugya' = on the sugya's own dafs; 'elsewhere' = same authority id on another daf
                     "hyman": hyman.get(aid, []) if aid else [],
                 }
+                if ptypes.get(label) != "text" and not label.startswith("stam:"):
+                    v["knowledge"], v["placement"] = knowledge_for(label, aid, mk)
             elif label not in v["labels"]:
                 v["labels"].append(label)
                 if not v.get("type"):
@@ -166,7 +220,7 @@ def build_scene(root, masechet, sugya, from_seg, to_seg, scene_id, title, old=No
             "outsideWindow": {"edges": outside, "segments": len(sug["segments"]) - len(segments)},
         },
         "voices": sorted(voices.values(), key=lambda v: v["id"]),
-        "decisions": ["D1", "D15", "D16", "D14"],
+        "decisions": ["D1", "D15", "D16", "D14", "D27"],
     }
     for k in ("readings",):
         if old.get(k):

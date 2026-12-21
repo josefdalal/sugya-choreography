@@ -85,14 +85,18 @@ export function prepare(raw) {
   const idOf = (label, aid) => (aid ? 'a' + aid : byLabel[label] || label);
   const voices = raw.voices.map((v) => {
     const m = v.marker || {};
+    // Ring placement: the value the importer chose by a fixed, logged order (D27), with its source.
+    // Waxman is the reference for the coding; knowledge of who and when comes with its source.
+    const pl = v.placement || (m.sageType ? { era: m.sageType, generation: m.generation, source: 'waxman:marker' } : null);
     const era = v.type === 'text' ? 'text'
-      : m.sageType === 'tanna' || m.sageType === 'amora' ? m.sageType
+      : pl?.era === 'tanna' || pl?.era === 'amora' ? pl.era
       : String(v.label).startsWith('stam:') ? 'stam' : 'other';
     const kind = { unnamed_person: 'unnamed', anonymous_voice: 'anonymous' }[v.type] || v.type;
     return {
       // Hebrew display only for the anonymous Gemara's English token; his label is kept beside it
       id: v.id, name_he: v.label === 'stam:gemara' ? 'סתמא' : v.name, label: v.label, labels: v.labels, type: v.type, kind, era,
-      generation: m.generation ?? null, authorityId: v.authorityId ?? null,
+      generation: pl?.generation ?? null, genSource: pl?.source || null, knowledge: v.knowledge || [],
+      authorityId: v.authorityId ?? null,
       name_en: m.fullName || '', lexName: m.nameHe || '', title: m.title || '', hyman: v.hyman || [],
     };
   });
