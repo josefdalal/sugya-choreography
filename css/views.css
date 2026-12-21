@@ -94,3 +94,4 @@ ul.rel .other { color: #b9b3a6; }
 .sw.dia { background: #ff8a6a; border-radius: 1px; transform: rotate(45deg); width: 8px; height: 8px; }
 .sw.bar { background: #7fc6e0; height: 3px; border-radius: 0; vertical-align: 2px; }
 .sw.box { background: none; border: 1px solid #e0605a; border-radius: 0; }
+.sw.sq { background: #d9b85c; border-radius: 1px; width: 7px; height: 7px; }
