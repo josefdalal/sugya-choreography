@@ -1,6 +1,8 @@
 # Prof. Waxman's girsology_resources stays local only. Never commit or push it.
 girsology_resources/
 girsology_resources-*/
+girsology_resources*.zip
+*.zip
 girsology/
 vendor/
 external/
