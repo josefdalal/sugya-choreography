@@ -5,7 +5,6 @@
 // add a cross-check and, where a source gives a year, a place on a decade scale inside each
 // generation (D22, D23). Nothing is invented: what is missing is shown as missing, and every value
 // carries its source and the kind of knowledge it is.
-import { forceSimulation, forceX, forceY, forceCollide } from './vendor/d3-force.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -30,9 +29,6 @@ const best = (s, src) => (XW[s.id]?.[src] || []).find((r) => r.best) || null;
 // ---- slots (D18) ----
 // p = -1: Sefaria's Zugot (years only); 0-5 tannaim 1-6; 6-13 amoraim 1-8; 14 gap; 15 no generation.
 const NT = 6, NA = 8, NOGEN = NT + NA + 1, PMIN = -1, PMAX = NOGEN;
-const W = 170;                                   // world width of one slot
-const xOf = (p) => (PMAX - p + 0.5) * W;          // RTL: earliest on the right
-const WORLD_W = (PMAX - PMIN + 1) * W;
 const posOfGen = (at, n) => at === 'tanna' ? n - 1 : NT + n - 1;
 function slotOf(s) {
   if (!s.gens.length || (s.at !== 'tanna' && s.at !== 'amora')) return NOGEN;
@@ -46,15 +42,17 @@ const codeOf = (at, n) => (at === 'tanna' ? 'T' : 'A') + n;
 const SEG = [];
 {
   const Z = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5'].map((c) => PERIODS[c]?.years).filter(Boolean);
-  if (Z.length) SEG.push({ y0: Math.min(...Z.map((y) => y[0])), y1: Math.max(...Z.map((y) => y[1])), p0: -1.5, p1: -0.5, code: 'Z' });
+  // p ranges follow the blocks (see layout): a generation's years run across its own block and half of
+  // the in-between block on each side, where the sages written as a range sit.
+  if (Z.length) SEG.push({ y0: Math.min(...Z.map((y) => y[0])), y1: Math.max(...Z.map((y) => y[1])), p0: -1.4, p1: -0.6, code: 'Z' });
   for (let n = 1; n <= 6; n++) {
     const y = PERIODS['T' + n]?.years; if (!y) continue;
-    SEG.push({ y0: y[0], y1: y[1], p0: n - 1.5, p1: n === 6 ? 5.38 : n - 0.5, code: 'T' + n });
+    SEG.push({ y0: y[0], y1: y[1], p0: n === 1 ? -0.4 : n - 1.5, p1: n === 6 ? 5.4 : n - 0.5, code: 'T' + n });
   }
-  if (PERIODS.TA?.years) SEG.push({ y0: PERIODS.TA.years[0], y1: PERIODS.TA.years[1], p0: 5.38, p1: 5.62, code: 'TA' });
+  if (PERIODS.TA?.years) SEG.push({ y0: PERIODS.TA.years[0], y1: PERIODS.TA.years[1], p0: 5.4, p1: 5.6, code: 'TA' });
   for (let n = 1; n <= 8; n++) {
     const y = PERIODS['A' + n]?.years; if (!y) continue;
-    SEG.push({ y0: y[0], y1: y[1], p0: n === 1 ? 5.62 : NT + n - 1.5, p1: NT + n - 0.5, code: 'A' + n });
+    SEG.push({ y0: y[0], y1: y[1], p0: n === 1 ? 5.6 : NT + n - 1.5, p1: NT + n - 0.5, code: 'A' + n });
   }
 }
 const Y_MIN = SEG[0]?.y0 ?? 0, Y_MAX = SEG[SEG.length - 1]?.y1 ?? 500;
@@ -168,9 +166,9 @@ function colorKey(s, by) {
   return ['same', 'overlap', 'different'].includes(r.generationCheck) ? r.generationCheck : 'nogen';
 }
 const ERA = [
-  { p0: -1.5, p1: -0.5, he: 'זוגות (ספריא)', c: '#3d7fa6' },
-  { p0: -0.5, p1: 5.5, he: 'תנאים', c: '#2f8f62' },
-  { p0: 5.5, p1: 13.5, he: 'אמוראים', c: '#c8692e' },
+  { p0: -1.4, p1: -0.6, he: 'זוגות (ספריא)', c: '#3d7fa6' },
+  { p0: -0.4, p1: 5.4, he: 'תנאים', c: '#2f8f62' },
+  { p0: 5.6, p1: 13.4, he: 'אמוראים', c: '#c8692e' },
 ];
 const PRED_HE = {
   studentOf: 'תלמיד של', teacherOf: 'רבו של', transmitsFrom: 'מוסר בשם', transmitsTo: 'נמסר ממנו אל',
@@ -204,35 +202,65 @@ const view = { k: 1, tx: 0, ty: 0 };
 const HEAD = 92;        // screen px reserved for the axis at the top
 const RULER = 48;       // ruler at the bottom
 let FOOT = 58;          // controls bar (measured)
-const radius = (s) => opts.size === 'uniform' ? 3.2 : Math.min(10, 2.2 + Math.sqrt(s.d || 0) * 0.42);
+const radius = (s) => opts.size === 'uniform' ? 3.4 : Math.min(7, 2.4 + Math.sqrt(s.d || 0) * 0.32);
 
-// ---- layout ----
-let nodes = [], laneTop = 0, cloudTop = 0, cloudBottom = 0, laneItems = [];
-function layout() {
+// ---- layout (D24): one readable name per cell. A generation's width follows how many sages it holds,
+// not its length in years; inside it, sages fill rows from the right, the most connected first. ----
+const ROWS = 26, CW = 126, CH = 21, PAD = 16;
+let BLOCKS = [], WORLD_W = 0, TOP_D = 0;
+function blockRange(p) {
+  if (p === NT + NA) return [13.6, 14.4];
+  return isHalf(p) ? [p - 0.1, p + 0.1] : [p - 0.4, p + 0.4];
+}
+function buildBlocks() {
   const groups = new Map();
   for (const s of SAGES) push(groups, slotOf(s), s);
+  const ps = [];
+  for (let p = PMIN; p <= NT + NA - 0.5; p += 0.5) ps.push(p);
+  ps.push(NT + NA, NOGEN);
+  BLOCKS = ps.map((p) => {
+    const list = (groups.get(p) || []).slice().sort((a, b) => (b.d || 0) - (a.d || 0));
+    const cols = Math.ceil(list.length / ROWS);
+    let w;
+    if (p === -1) w = 3 * CW;                         // Sefaria's Zugot: years only
+    else if (p === NT + NA) w = 70;                   // gap before 'no generation'
+    else if (p === 5.5) w = Math.max(90, cols * CW + PAD); // also holds Sefaria's transition period TA
+    else if (isHalf(p)) w = list.length ? cols * CW + PAD : 22;
+    else w = Math.max(cols, 1) * CW + 2 * PAD;
+    const [pr0, pr1] = blockRange(p);
+    return { p, list, cols, w, pr0, pr1 };
+  });
+  WORLD_W = BLOCKS.reduce((a, b) => a + b.w, 0);
+  let right = WORLD_W;                               // RTL: earliest on the right
+  for (const b of BLOCKS) { b.x1 = right; b.x0 = right - b.w; right = b.x0; }
+  const ds = SAGES.map((x) => x.d || 0).sort((a, b) => b - a);
+  TOP_D = ds[Math.floor(ds.length * 0.04)] || 1;
+}
+const blockOf = (p) => BLOCKS.find((b) => b.p === p);
+function pToX(p) {
+  let b = BLOCKS.find((g) => p >= g.pr0 && p <= g.pr1);
+  if (!b) { // in a hole between ranges: snap to the nearer edge
+    let bd = Infinity;
+    for (const g of BLOCKS) for (const e of [g.pr0, g.pr1]) if (Math.abs(e - p) < bd) { bd = Math.abs(e - p); b = g; p = e; }
+  }
+  return b.x1 - (p - b.pr0) / (b.pr1 - b.pr0) * b.w;
+}
+const xOf = pToX;
+
+let nodes = [], laneTop = 0, cloudTop = 0, cloudBottom = 0, laneItems = [];
+function layout() {
+  buildBlocks();
   nodes = [];
-  for (const [p, list] of groups) {
-    list.sort((a, b) => (b.d || 0) - (a.d || 0));
-    const cx = xOf(p);
-    const half = (p === NOGEN ? 0.44 : isHalf(p) ? 0.07 : 0.42) * W;
-    list.forEach((s, i) => {
-      const j = Math.ceil(i / 2) * (i % 2 ? 1 : -1);
-      nodes.push({ s, p, cx, half, r: radius(s), x: cx + ((i * 37) % 23 - 11) * (half / 12), y: j * 1.2, hollow: s.genKind === 'range' || s.genKind === 'either' });
+  for (const b of BLOCKS) {
+    const pad = isHalf(b.p) ? PAD / 2 : PAD;
+    b.list.forEach((s, i) => {
+      const row = Math.floor(i / b.cols), col = i % b.cols;
+      const right = b.x1 - pad - col * CW;
+      nodes.push({ s, p: b.p, r: radius(s), x: right - 9, y: row * CH + CH / 2, right, hollow: s.genKind === 'range' || s.genKind === 'either' });
     });
   }
-  const sim = forceSimulation(nodes)
-    .force('x', forceX((n) => n.cx).strength(0.015))
-    .force('y', forceY(0).strength(0.1))
-    .force('c', forceCollide((n) => n.r + 0.9).iterations(2))
-    .stop();
-  for (let i = 0; i < 300; i++) {
-    sim.tick();
-    for (const n of nodes) n.x = Math.max(n.cx - n.half, Math.min(n.cx + n.half, n.x));
-  }
   for (const n of nodes) n.s._n = n;
-  cloudTop = Math.min(...nodes.map((n) => n.y - n.r));
-  cloudBottom = Math.max(...nodes.map((n) => n.y + n.r));
+  cloudTop = 0; cloudBottom = ROWS * CH;
   layoutLane();
 }
 // year lane rows above the clouds: greedy rows by x extent, leaving room for the name on the left
@@ -260,7 +288,7 @@ function fit(all = true) {
   const top = opts.lane ? laneTop - 24 : cloudTop - 10, bottom = cloudBottom + 10;
   const availH = ch - HEAD - RULER - FOOT, wh = bottom - top;
   const kH = availH / wh, kW = (cw - 20) / WORLD_W;
-  view.k = all ? Math.min(kH, kW) : Math.max(kW, Math.min(kH, 240 / W)); // not all: wider cells, start at the earliest
+  view.k = all ? Math.min(kH, kW) : Math.min(1.05, kH); // reading view: names at full size, start at the earliest
   view.ty = HEAD + (availH - wh * view.k) / 2 - top * view.k;
   view.tx = all ? (cw - WORLD_W * view.k) / 2 : cw - WORLD_W * view.k - 10;
 }
@@ -294,24 +322,37 @@ function drawAxis() {
     const lo = Math.max(xb + 50, 50), hi = Math.min(xa - 50, cw - 50);
     if (hi >= lo) ctx.fillText(e.he, (lo + hi) / 2, HEAD - 67);
   }
-  // generation labels and slot separators
+  // generation labels and block separators
   ctx.font = FONT(12); ctx.textAlign = 'center';
-  for (let p = PMIN; p <= PMAX; p++) {
-    if (p === NT + NA) continue;
-    const x0 = sx(xOf(p) + W / 2), x1 = sx(xOf(p) - W / 2), xm = (x0 + x1) / 2;
-    ctx.strokeStyle = '#1f1e1b'; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(x1, HEAD - 58); ctx.lineTo(x1, ch - FOOT - RULER); ctx.stroke();
-    if (x0 < -40 || x1 > cw + 40) continue;
-    ctx.fillStyle = '#e9e5dc';
-    if (p === NOGEN) { ctx.fillText('ללא דור', xm, HEAD - 44); ctx.fillStyle = '#8d887d'; ctx.fillText('אצל ווקסמן', xm, HEAD - 29); continue; }
-    if (p === -1) { ctx.fillStyle = '#8d887d'; ctx.fillText('לפני תנאים 1', xm, HEAD - 44); ctx.fillText('(לנתיב השנים)', xm, HEAD - 29); continue; }
-    const at = p < NT ? 'tanna' : 'amora', n = p < NT ? p + 1 : p - NT + 1;
-    ctx.fillText(`דור ${n}`, xm, HEAD - 44);
+  for (const b of BLOCKS) {
+    const x0 = sx(b.x1), x1 = sx(b.x0), xm = (x0 + x1) / 2;
+    if (!isHalf(b.p)) {
+      ctx.strokeStyle = '#26241f'; ctx.lineWidth = 1;
+      for (const x of [x0, x1]) { ctx.beginPath(); ctx.moveTo(x, HEAD - 58); ctx.lineTo(x, ch - FOOT - RULER); ctx.stroke(); }
+    }
+    if (x0 < -40 || x1 > cw + 40 || b.p === NT + NA) continue;
+    const room = x0 - x1 - 8; // labels only where the block is wide enough on screen (D24)
+    const lab = (t, y, c, f, short) => {
+      ctx.fillStyle = c; ctx.font = f;
+      let w = ctx.measureText(t).width;
+      if (w > room && short) { t = short; w = ctx.measureText(t).width; }
+      if (w > room) return;
+      const half = w / 2 + 6;
+      ctx.fillText(t, Math.min(Math.max(xm, Math.max(x1, 0) + half), Math.min(x0, cw) - half), y);
+    };
+    if (isHalf(b.p)) {
+      if (b.list.length && x0 - x1 > 30) lab('בין הדורות', HEAD - 44, '#6d6a63', FONT(10));
+      if (b.p === 5.5 && opts.years && PERIODS.TA?.years) { ctx.direction = 'ltr'; lab(`${PERIODS.TA.years[0]}–${PERIODS.TA.years[1]}`, HEAD - 29, '#8a7444', FONT(10.5)); ctx.direction = 'rtl'; lab('מעבר', HEAD - 44, '#8a7444', FONT(10.5)); }
+      continue;
+    }
+    if (b.p === NOGEN) { lab(`ללא דור אצל ווקסמן · ${b.list.length}`, HEAD - 44, '#e9e5dc', FONT(12.5, 600), 'ללא דור'); continue; }
+    if (b.p === -1) { lab('לפני תנאים 1', HEAD - 44, '#8d887d', FONT(12), 'זוגות'); lab('לנתיב השנים בלבד', HEAD - 29, '#6d6a63', FONT(11)); continue; }
+    const at = b.p < NT ? 'tanna' : 'amora', n = b.p < NT ? b.p + 1 : b.p - NT + 1;
+    lab(`דור ${n} · ${b.list.length}`, HEAD - 44, '#e9e5dc', FONT(12.5, 600), String(n));
     if (opts.years) {
       const per = PERIODS[codeOf(at, n)];
-      ctx.fillStyle = per ? '#c9a75a' : '#5f5c55';
       ctx.direction = per?.years ? 'ltr' : 'rtl';
-      ctx.fillText(per?.years ? `${yr(per.years[0])}–${yr(per.years[1])}` : 'אין שנים בספריא', xm, HEAD - 29);
+      lab(per?.years ? `${yr(per.years[0])}–${yr(per.years[1])}` : 'אין שנים בספריא', HEAD - 29, per ? '#c9a75a' : '#5f5c55', FONT(11.5), per?.years ? '' : null);
       ctx.direction = 'rtl';
     }
   }
@@ -412,46 +453,52 @@ function draw() {
     for (const [id, fam] of rel) {
       const b = BY_ID.get(id)?._n; if (!b) continue;
       const x0 = sx(a.x), y0 = sy(a.y), x1 = sx(b.x), y1 = sy(b.y);
-      const mx = (x0 + x1) / 2, my = Math.min(y0, y1) - Math.abs(x1 - x0) * 0.25 - 10;
-      ctx.strokeStyle = FAMILY_COLOR[fam]; ctx.globalAlpha = 0.55; ctx.lineWidth = 1.1;
+      const mx = (x0 + x1) / 2, my = Math.min(y0, y1) - Math.min(70, Math.abs(x1 - x0) * 0.12) - 8;
+      ctx.strokeStyle = FAMILY_COLOR[fam]; ctx.globalAlpha = 0.4; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(x0, y0); ctx.quadraticCurveTo(mx, my, x1, y1); ctx.stroke();
     }
     ctx.globalAlpha = 1;
   }
+  // D24: one sage = one cell (dot + name). Names appear once the cell is wide enough to read.
+  const k = view.k, cellW = (CW - 24) * k, fs = Math.min(13, 11.5 * Math.min(k, 1.15));
+  const showAll = cellW >= 60;
+  ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.direction = 'rtl';
   for (const n of nodes) {
-    const s = n.s, x = sx(n.x), y = sy(n.y), r = Math.max(1.2, n.r * view.k);
-    if (x < -20 || x > cw + 20 || y < HEAD - 20 || y > ch + 20) continue;
+    const s = n.s, x = sx(n.x), y = sy(n.y), r = Math.max(1.2, n.r * Math.min(k, 1.3));
+    if (x < -CW * k || x > cw + 20 || y < HEAD - 20 || y > ch + 20) continue;
     const c = COLORS[opts.color][colorKey(s, opts.color)];
-    ctx.globalAlpha = dim(s) ? 0.14 : 1;
+    const dm = dim(s);
+    ctx.globalAlpha = dm ? 0.14 : 1;
     ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
     if (n.hollow) { ctx.strokeStyle = c; ctx.lineWidth = Math.max(1, r * 0.35); ctx.stroke(); }
     else { ctx.fillStyle = c; ctx.fill(); }
     if (s === sel || s === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.stroke(); }
+    const forced = s === sel || s === hover || (rel && rel.has(s.id)) || (matches && matches.has(s.id) && matches.size < 60);
+    if (!(showAll || forced)) continue;
+    const top = s.d >= TOP_D;
+    ctx.font = FONT(forced && !showAll ? 11.5 : fs, top ? 700 : 400);
+    let t = bare(s.l) || s.en || '';
+    if (showAll && !(s === sel || s === hover)) {
+      if (ctx.measureText(t).width > cellW) { while (t.length > 1 && ctx.measureText(t + '…').width > cellW) t = t.slice(0, -1); t += '…'; }
+    }
+    const tx = x - r - 5;
+    if (!showAll || s === sel || s === hover) { ctx.lineWidth = 3; ctx.strokeStyle = '#0b0b0a'; ctx.strokeText(t, tx, y); }
+    ctx.fillStyle = s === sel ? '#fff' : dm ? '#6d6a64' : top ? '#f1ece2' : '#c9c3b8';
+    ctx.fillText(t, tx, y);
   }
-  ctx.globalAlpha = 1;
-  ctx.font = FONT(11.5); ctx.textAlign = 'center';
-  for (const n of nodes) {
-    const s = n.s, r = n.r * view.k;
-    const show = s === sel || s === hover || (rel && rel.has(s.id) && view.k > 0.9) || (r > 6.5 && !dim(s)) || (matches && matches.has(s.id) && matches.size < 40);
-    if (!show) continue;
-    const x = sx(n.x), y = sy(n.y) - r - 4;
-    if (x < 0 || x > cw || y < HEAD) continue;
-    const t = bare(s.l) || s.en;
-    ctx.lineWidth = 3; ctx.strokeStyle = '#0b0b0a'; ctx.strokeText(t, x, y);
-    ctx.fillStyle = s === sel ? '#fff' : '#d8d3c8'; ctx.fillText(t, x, y);
-  }
+  ctx.globalAlpha = 1; ctx.textBaseline = 'alphabetic'; ctx.direction = 'inherit';
   ctx.restore();
   drawRuler();
 }
 
 // ---- interaction ----
-function pick(mx, my) {
-  let b = null, bd = Infinity;
+function pick(mx, my) { // D24: the whole cell (dot + name) is the hit area
+  const k = view.k;
   for (const n of nodes) {
-    const d = Math.hypot(sx(n.x) - mx, sy(n.y) - my);
-    if (d < Math.max(4, n.r * view.k + 2) && d < bd) { b = n.s; bd = d; }
+    const x1 = sx(n.right), x0 = sx(n.right - CW + 8), y = sy(n.y);
+    if (mx >= x0 && mx <= x1 + 4 && Math.abs(my - y) <= Math.max(3, CH * k / 2)) return n.s;
   }
-  return b;
+  return null;
 }
 function pickLane(mx, my) {
   if (!opts.lane) return null;
@@ -512,7 +559,7 @@ canvas.addEventListener('wheel', (e) => {
 }, { passive: false });
 
 function focusOn(s) {
-  const n = s._n, k = Math.max(view.k, 2.2);
+  const n = s._n, k = Math.min(1.3, Math.max(view.k, 0.95)); // reading size, not a magnifier (D24)
   view.k = k; view.tx = cw / 2 - n.x * k; view.ty = (HEAD + ch - FOOT - RULER) / 2 - n.y * k;
 }
 function select(s, { focus = false } = {}) {
@@ -589,11 +636,11 @@ function crossHtml() {
 
 function renderHome() {
   const c = data.counts, noGen = SAGES.filter((s) => slotOf(s) === NOGEN).length;
-  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23'].includes(d.id));
+  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23', 'D24'].includes(d.id));
   $('#tl-side').innerHTML = `
     <h1>ציר הזמן של החכמים</h1>
     <p>כל ${c.sages.toLocaleString()} הדמויות שבגרף החכמים של ווקסמן, מסודרות לפי הדור שהוא נותן להן ולא לפי מסכת או דף. מימין התנאים הקדומים, משמאל האמוראים האחרונים, ובקצה עמודה של ${noGen} דמויות שאין להן דור בנתונים שלו. אף דמות לא הושמטה.</p>
-    <p>בתוך כל דור מסומנים עשורים לפי טווח השנים שספריא נותנת לדור, בשנה לספירה ובשנה העברית. מעל העננים עובר נתיב השנים: מי שיש לו שנה במקור כלשהו מופיע שם בעשור שלו, וקו מקווקו מקשר אותו לדורו. גלגלת מקרבת, Shift עם גלגלת או גרירה מזיזים.</p>
+    <p>כל חכם הוא תא אחד: נקודה ושם. רוחב כל דור נקבע לפי מספר החכמים שבו ולא לפי משך הזמן, ובתוך הדור הם מסודרים לפי מספר הקשרים אצל ווקסמן. במבט מלא רואים נקודות; בקירוב השמות נפתחים. בתוך כל דור מסומנים עשורים לפי טווח השנים שספריא נותנת לדור, בשנה לספירה ובשנה העברית. מעל הרצועה עובר נתיב השנים: מי שיש לו שנה במקור כלשהו מופיע שם בעשור שלו, וקו מקווקו מקשר אותו לדורו. גלגלת מקרבת, Shift עם גלגלת או גרירה מזיזים.</p>
     <h2>רבדים ומקורות</h2>
     <p class="layer"><b>דור, תנא/אמורא, כינויים, הערה</b> · ווקסמן, kg/explorerGraph.json. המקור הקובע.</p>
     <p class="layer"><b>קשרים</b> (${c.edges.toLocaleString()} בין חכמים, ${c.edgesOther.toLocaleString()} למקומות, משרות ודמויות לא מזוהות) · הגרף של ווקסמן.</p>
