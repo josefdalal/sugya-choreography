@@ -221,10 +221,84 @@ export function compile(scene, { grammar, paths, radii, homes, parks, visible })
   for (const id of present) if (kinds[id] !== 'text') push(id, [pos[id], parks[id]], t, t + 2.2, false);
   const rakeStart = t + 2.6;
   const rakeEnd = rakeStart + 4;
-  return { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };
+  const timeline = { duration: rakeEnd + 0.5, beats, tracks, rakeStart, rakeEnd, parks };
+  const solid = scene.voices.filter((v) => visible[v.id] && v.kind !== 'text').map((v) => v.id);
+  bakeCollisions(timeline, solid, radii, R);
+  return timeline;
+}
+
+// Balls are solid: simulate the whole timeline once at a fixed rate and keep them apart.
+// Each ball follows its planned path; where two would overlap they are pushed apart along
+// the line between them, the faster-moving ball yielding more, so it slides around the other.
+// The push is carried to the next frame and fades, which keeps the detour smooth.
+const BAKE_RATE = 30;
+const CLEARANCE = 8; // mm between ball surfaces
+function bakeCollisions(tl, ids, radii, R) {
+  const N = Math.ceil(tl.duration * BAKE_RATE) + 1;
+  const baked = {}, off = {}, prevPlan = {}, prevCur = {};
+  for (const id of ids) {
+    baked[id] = new Float32Array(N * 2);
+    off[id] = { x: 0, y: 0 };
+    prevPlan[id] = plannedAt(tl, id, 0);
+    prevCur[id] = prevPlan[id];
+  }
+  const cur = {}, speed = {};
+  for (let k = 0; k < N; k++) {
+    const t = k / BAKE_RATE;
+    for (const id of ids) {
+      const p = plannedAt(tl, id, t);
+      speed[id] = Math.hypot(p.x - prevPlan[id].x, p.y - prevPlan[id].y);
+      cur[id] = { x: p.x + off[id].x * 0.92, y: p.y + off[id].y * 0.92, plan: p };
+      prevPlan[id] = p;
+    }
+    for (let it = 0; it < 8; it++) {
+      for (let a = 0; a < ids.length; a++) {
+        for (let b = a + 1; b < ids.length; b++) {
+          const A = cur[ids[a]], B = cur[ids[b]];
+          let dx = B.x - A.x, dy = B.y - A.y;
+          let d = Math.hypot(dx, dy);
+          const min = radii[ids[a]] + radii[ids[b]] + CLEARANCE;
+          if (d >= min) continue;
+          if (d < 1e-6) {
+            dx = prevCur[ids[b]].x - prevCur[ids[a]].x; dy = prevCur[ids[b]].y - prevCur[ids[a]].y;
+            d = Math.hypot(dx, dy);
+            if (d < 1e-6) { dx = 1; dy = 0; d = 1; }
+          }
+          const nx = dx / d, ny = dy / d, over = min - Math.hypot(B.x - A.x, B.y - A.y);
+          const va = speed[ids[a]] + 0.2, vb = speed[ids[b]] + 0.2;
+          const wa = va / (va + vb);
+          A.x -= nx * over * wa; A.y -= ny * over * wa;
+          B.x += nx * over * (1 - wa); B.y += ny * over * (1 - wa);
+        }
+      }
+      for (const id of ids) {
+        const c = cur[id], lim = R - radii[id] - 4, l = Math.hypot(c.x, c.y);
+        if (l > lim) { c.x *= lim / l; c.y *= lim / l; }
+      }
+    }
+    for (const id of ids) {
+      const c = cur[id];
+      baked[id][2 * k] = c.x; baked[id][2 * k + 1] = c.y;
+      off[id] = { x: c.x - c.plan.x, y: c.y - c.plan.y };
+      prevCur[id] = { x: c.x, y: c.y };
+    }
+  }
+  tl.baked = baked;
+  tl.bakedN = N;
 }
 
 export function positionAt(timeline, id, t) {
+  const b = timeline.baked?.[id];
+  if (b) {
+    const f = Math.max(0, Math.min(timeline.bakedN - 1, t * BAKE_RATE));
+    const i = Math.floor(f), u = f - i, j = Math.min(i + 1, timeline.bakedN - 1);
+    return { x: b[2 * i] + (b[2 * j] - b[2 * i]) * u, y: b[2 * i + 1] + (b[2 * j + 1] - b[2 * i + 1]) * u };
+  }
+  return plannedAt(timeline, id, t);
+}
+
+// Where the choreography wants a ball, before collisions are resolved.
+function plannedAt(timeline, id, t) {
   const segs = timeline.tracks[id];
   let p = timeline.parks[id];
   for (const sg of segs) {

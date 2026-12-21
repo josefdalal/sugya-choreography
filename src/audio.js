@@ -1,0 +1,121 @@
+// Basic sound, for understanding rather than for the exhibition.
+// Each voice has its own pitch: earlier generations lower, the anonymous Gemara higher,
+// the Bat Kol highest. When a beat starts, the speaker sounds, then the addressee, and the
+// interval between them follows the predicate family. Optionally the cue is read aloud.
+import { chronoIndex } from './scene.js';
+
+const SCALE = [0, 2, 4, 7, 9]; // pentatonic steps, so any two voices sit well together
+const midiToHz = (m) => 440 * Math.pow(2, (m - 69) / 12);
+
+export class Sound {
+  constructor() {
+    this.mode = 'tones'; // 'off' | 'tones' | 'speech' | 'both'
+    this.ctx = null;
+  }
+
+  ensure() {
+    if (this.ctx) { if (this.ctx.state === 'suspended') this.ctx.resume(); return; }
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    this.ctx = new AC();
+    this.out = this.ctx.createGain();
+    this.out.gain.value = 0.5;
+    // a short feedback delay gives the tones some room without a reverb file
+    const delay = this.ctx.createDelay(1);
+    delay.delayTime.value = 0.23;
+    const fb = this.ctx.createGain(); fb.gain.value = 0.28;
+    const wet = this.ctx.createGain(); wet.gain.value = 0.35;
+    this.out.connect(this.ctx.destination);
+    this.out.connect(delay); delay.connect(fb); fb.connect(delay); delay.connect(wet); wet.connect(this.ctx.destination);
+  }
+
+  setScene(scene) {
+    this.pitch = {};
+    for (const v of scene.voices) {
+      let m;
+      if (v.kind === 'heavenly') m = 84;
+      else if (v.kind === 'text') m = 79;
+      else if (v.era === 'stam') m = 74;
+      else {
+        const i = Math.max(0, Math.min(14, chronoIndex(v) - 1));
+        m = 48 + 12 * Math.floor(i / 5) + SCALE[i % 5];
+      }
+      this.pitch[v.id] = m;
+    }
+  }
+
+  tone(midi, at, dur, { type = 'sine', gain = 0.22, glideTo = null, detune = 0 } = {}) {
+    const c = this.ctx, o = c.createOscillator(), g = c.createGain();
+    o.type = type;
+    o.frequency.setValueAtTime(midiToHz(midi), at);
+    if (glideTo != null) o.frequency.exponentialRampToValueAtTime(midiToHz(glideTo), at + dur * 0.6);
+    o.detune.value = detune;
+    g.gain.setValueAtTime(0.0001, at);
+    g.gain.exponentialRampToValueAtTime(gain, at + 0.02);
+    g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+    o.connect(g); g.connect(this.out);
+    o.start(at); o.stop(at + dur + 0.05);
+  }
+
+  click(at) {
+    const c = this.ctx, n = c.createBufferSource(), g = c.createGain();
+    const buf = c.createBuffer(1, c.sampleRate * 0.03, c.sampleRate);
+    const d = buf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+    n.buffer = buf; g.gain.value = 0.25;
+    n.connect(g); g.connect(this.out); n.start(at);
+  }
+
+  beat(b, voiceName) {
+    if (this.mode === 'off') return;
+    if (this.mode === 'tones' || this.mode === 'both') this.playTones(b);
+    if (this.mode === 'speech' || this.mode === 'both') this.speak(b, voiceName);
+  }
+
+  playTones(b) {
+    this.ensure();
+    if (!this.ctx) return;
+    const t = this.ctx.currentTime + 0.02;
+    const s = this.pitch[b.speaker] ?? 60;
+    const to = b.to?.[0];
+    const r = to != null ? (this.pitch[to] ?? 60) : null;
+    const fam = (b.role || '').split('.')[0];
+    const pred = b.role || '';
+    this.tone(s, t, 1.4, { type: 'triangle' });
+    if (r == null) return;
+    if (pred === 'align.disputes_with') {
+      // two voices at once, slightly apart: they beat against each other
+      this.tone(s, t, 3.2, { gain: 0.16, detune: -9 });
+      this.tone(r, t, 3.2, { gain: 0.16, detune: 9 });
+    } else if (pred === 'align.rules_like') {
+      this.tone(r, t + 0.35, 2.4); this.tone(r + 12, t + 0.35, 2.4, { gain: 0.12 });
+    } else if (fam === 'challenge') {
+      this.tone(s + 6, t + 0.18, 0.6, { type: 'square', gain: 0.07 }); // tritone: tension
+      this.tone(r, t + 0.45, 1.0, { gain: 0.14 });
+    } else if (fam === 'inquire') {
+      this.tone(s, t + 0.25, 0.9, { glideTo: s + 5, gain: 0.16 }); // rising, like a question
+      this.tone(r, t + 0.9, 1.0, { gain: 0.12 });
+    } else if (fam === 'respond') {
+      this.tone(r, t + 0.3, 1.2); this.tone(r + 7, t + 0.3, 1.6, { gain: 0.14 }); // fifth: resolution
+    } else if (fam === 'transmit') {
+      if (to.startsWith('t_')) this.click(t + 0.35);
+      [0.35, 0.65, 0.95].forEach((d, i) => this.tone(r, t + d, 0.5, { gain: 0.14 / (i + 1) })); // echo of the source
+    } else {
+      this.tone(r, t + 0.35, 1.2, { gain: 0.14 });
+    }
+  }
+
+  speak(b, voiceName) {
+    const ss = window.speechSynthesis;
+    if (!ss) return;
+    ss.cancel();
+    const u = new SpeechSynthesisUtterance(b.cue || '');
+    u.lang = 'he-IL';
+    const he = ss.getVoices().find((v) => v.lang?.toLowerCase().startsWith('he'));
+    if (he) u.voice = he;
+    u.rate = 0.95;
+    ss.speak(u);
+  }
+
+  stop() { window.speechSynthesis?.cancel(); }
+}

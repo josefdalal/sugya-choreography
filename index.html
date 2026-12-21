@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>כוריאוגרפיה של שיח – פיילוט</title>
 <meta name="claude:search" content="A round black board seen from above, where white balls stand for the voices of a Talmudic passage and move according to the type of each statement, leaving grooves in simulated sand. The viewer plays a timeline of the passage, edits who speaks to whom, maps discourse roles to motion templates and draws reusable motion paths. A choreography or score of a multi-generational Talmudic discussion.">
+<link rel="icon" href="data:,">
 <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -81,6 +82,12 @@
       <label class="check"><input type="checkbox" data-opt="links" checked> קשרים</label>
       <label class="check"><input type="checkbox" data-opt="history" checked> קשרים מצטברים</label>
       <label class="check"><input type="checkbox" data-opt="grooves" checked> עקבות בחול</label>
+      <select id="sound-mode" aria-label="סאונד">
+        <option value="off">סאונד כבוי</option>
+        <option value="tones" selected>צלילים</option>
+        <option value="speech">הקראה</option>
+        <option value="both">צלילים והקראה</option>
+      </select>
     </div>
     <div id="caption">
       <div id="cap-meta"></div>

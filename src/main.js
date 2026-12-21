@@ -1,4 +1,5 @@
 import { Board } from './board.js';
+import { Sound } from './audio.js';
 import { PathEditor } from './editor.js';
 import { compile, beatAt, TEMPLATES, DEFAULT_GRAMMAR, resolveMotion } from './motion.js';
 import { computeSizes, computeHomes, applyEdits, ROLE_LABELS, ERA_LABELS, SIZE_MODES, STANCE_LABELS } from './scene.js';
@@ -29,6 +30,8 @@ let base, scene, timeline, radii, visible;
 let t = 0, playing = false, speed = 1, lastFrame = null, openBeat = null;
 
 const board = new Board($('#board'));
+const sound = new Sound();
+let firedBeat = null;
 const editor = new PathEditor(board, () => {});
 board.overlay = (ctx, S, b) => editor.draw(ctx, S, b);
 
@@ -47,6 +50,7 @@ function rebuild(keepTime = true) {
   const { homes, parks } = computeHomes(scene);
   timeline = compile(scene, { grammar: state.grammar, paths: state.paths, radii, homes, parks, visible });
   board.visible = visible;
+  sound.setScene(scene);
   board.setScene(scene, timeline, radii);
   board.resize();
   if (!keepTime) t = 0;
@@ -250,12 +254,13 @@ document.querySelectorAll('[data-opt]').forEach((el) => el.addEventListener('cha
   board.opts[el.dataset.opt] = el.checked;
   if (el.dataset.opt === 'grooves') board.rebuildTrails(t);
 }));
-function play() { if (t >= timeline.duration) seek(0); playing = true; $('#play').textContent = '❚❚'; }
-function pause() { playing = false; $('#play').textContent = '▶'; }
+function play() { if (t >= timeline.duration) seek(0); sound.ensure(); firedBeat = beatAt(timeline, t); playing = true; $('#play').textContent = '❚❚'; }
+function pause() { playing = false; sound.stop(); $('#play').textContent = '▶'; }
 function seek(v) { t = Math.max(0, Math.min(timeline.duration, v)); board.advance(t); }
 $('#play').addEventListener('click', () => (playing ? pause() : play()));
 $('#scrub').addEventListener('input', (e) => { seek((e.target.value / 1000) * timeline.duration); });
 $('#speed').addEventListener('change', (e) => { speed = +e.target.value; });
+$('#sound-mode').addEventListener('change', (e) => { sound.mode = e.target.value; sound.stop(); if (sound.mode !== 'off') sound.ensure(); });
 $('#scene-select').addEventListener('change', (e) => selectScene(e.target.value));
 window.addEventListener('keydown', (e) => {
   if (e.target.closest('input, select, textarea')) return;
@@ -269,6 +274,9 @@ function frame(now) {
     t += ((now - lastFrame) / 1000) * speed;
     if (t >= timeline.duration) { t = timeline.duration; pause(); }
     board.advance(t);
+    const cb = beatAt(timeline, t);
+    if (cb && cb !== firedBeat && t - cb.t0 < 0.5) sound.beat(cb.beat, voiceName);
+    firedBeat = cb;
   }
   lastFrame = now;
   board.draw(t);
