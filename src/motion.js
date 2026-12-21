@@ -270,7 +270,8 @@ export function compile(scene, { grammar, paths, radii, homes: homes0, parks, vi
   const loose = [];
   for (const b of scene.beats) (bySeg.get(b.segment) || loose).push(b);
   for (const sg of segments) {
-    const t0 = t, read = readTime(sg.plain);
+    // a recording sets the pace when there is one; otherwise the estimated reading time
+    const t0 = t, read = sg.audio ? sg.audio.dur + 0.4 : readTime(sg.plain);
     for (const b of bySeg.get(sg.id)) {
       const at = cueFraction(sg.plain, b.cue);
       t = Math.max(t, t0 + read * at);

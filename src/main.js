@@ -44,16 +44,26 @@ board.overlay = (ctx, S, b) => editor.draw(ctx, S, b);
 
 // ---------- loading
 // The index is small; a scene file is fetched only when it is chosen, then kept.
+// Recordings of every segment (data/audio, made with tools/voices.html), if there are any.
+let audioIndex = null;
+async function loadAudio() {
+  try { audioIndex = window.__AUDIO__ || await (await fetch('data/audio/index.json')).json(); } catch { audioIndex = null; }
+}
+function withAudio(sc) {
+  const d = audioIndex?.durations || {};
+  for (const sg of sc.segments || []) if (d[sg.id]) sg.audio = { src: `data/audio/${sg.id}.mp3`, dur: d[sg.id] };
+  return sc;
+}
 async function loadIndex() {
   if (window.__INDEX__) {
-    for (const s of window.__SCENES__) cache[s.id] = prepare(s);
+    for (const s of window.__SCENES__) cache[s.id] = withAudio(prepare(s));
     return window.__INDEX__;
   }
   return (await fetch('data/scenes/index.json')).json();
 }
 async function getScene(id) {
   const e = index.find((x) => x.id === id) || index[0];
-  return (cache[e.id] ||= prepare(await (await fetch('data/scenes/' + e.file)).json()));
+  return (cache[e.id] ||= withAudio(prepare(await (await fetch('data/scenes/' + e.file)).json())));
 }
 // #s=<scene>&m=<reading>: a view can be linked to (the atlas and the entity page do)
 function readHash() {
@@ -359,6 +369,7 @@ function frame(now) {
 }
 
 // ---------- start
+await loadAudio();
 index = await loadIndex();
 try { decisions = window.__DECISIONS__ || await (await fetch('data/decisions.json')).json(); } catch { decisions = null; }
 const groups = [...new Set(index.map((e) => e.group || ''))];

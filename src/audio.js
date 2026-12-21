@@ -9,7 +9,7 @@ const midiToHz = (m) => 440 * Math.pow(2, (m - 69) / 12);
 
 export class Sound {
   constructor() {
-    this.mode = 'tones'; // 'off' | 'tones' | 'speech' | 'both'
+    this.mode = 'both'; // 'off' | 'tones' | 'speech' | 'both'
     this.ctx = null;
   }
 
@@ -77,7 +77,16 @@ export class Sound {
   // The whole segment is read, not just the cue (the act follows the text, D14).
   speakSegment(seg, rate = 1) {
     if (this.mode !== 'speech' && this.mode !== 'both') return;
+    if (seg?.audio) { this.playFile(seg.audio.src, rate); return; }
     this.say(seg?.plain || '', rate);
+  }
+
+  // A recorded segment (Google he-IL voice, see data/audio/index.json).
+  playFile(src, rate = 1) {
+    this.stop();
+    this.el = new Audio(src);
+    this.el.playbackRate = Math.max(0.5, Math.min(4, rate));
+    this.el.play().catch(() => {});
   }
 
   playTones(b) {
@@ -126,7 +135,7 @@ export class Sound {
     ss.speak(u);
   }
 
-  stop() { window.speechSynthesis?.cancel(); }
+  stop() { window.speechSynthesis?.cancel(); if (this.el) { this.el.pause(); this.el = null; } }
 
   // Called from a click: plays a short phrase right away and reports what the browser allows.
   test() {
