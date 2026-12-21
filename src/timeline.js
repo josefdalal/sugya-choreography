@@ -1,15 +1,21 @@
 // Timeline of the sages: every authority in Waxman's sage graph, placed by the generation he gives
 // (D18), with Sefaria's approximate years per generation as a separate layer (D19), region colour
 // read only from his own note (D20), his graph's relations drawn for the selected sage, and the
-// Hyman-based bio record shown verbatim beside it. Nothing is invented: what is missing is shown
-// as missing.
+// Hyman-based bio record shown verbatim beside it. Proposed matches to Sefaria and Wikidata (D21)
+// add a cross-check and, where a source gives a year, a place on a decade scale inside each
+// generation (D22, D23). Nothing is invented: what is missing is shown as missing, and every value
+// carries its source and the kind of knowledge it is.
 import { forceSimulation, forceX, forceY, forceCollide } from './vendor/d3-force.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const plain = (s) => String(s ?? '').replace(/[\u0591-\u05C7]/g, '').replace(/['"׳״]/g, '').toLowerCase().trim();
+const bare = (s) => String(s ?? '').replace(/[\u0591-\u05C7]/g, '');
 
-const data = await (await fetch('data/people/sages.json')).json();
+const [data, xw] = await Promise.all([
+  fetch('data/people/sages.json').then((r) => r.json()),
+  fetch('data/people/crosswalk.json').then((r) => r.json()).catch(() => null),
+]);
 let decisions = null;
 try { decisions = await (await fetch('data/decisions.json')).json(); } catch {}
 let bio = null; // loaded on first open
@@ -18,12 +24,15 @@ const loadBio = async () => bio ??= (await (await fetch('data/people/bio.json'))
 const SAGES = data.sages;
 const BY_ID = new Map(SAGES.map((s) => [s.id, s]));
 const PERIODS = data.sefariaPeriods;
+const XW = xw?.byAuthority || {};
+const best = (s, src) => (XW[s.id]?.[src] || []).find((r) => r.best) || null;
 
 // ---- slots (D18) ----
-const NT = 6, NA = 8, GAP = 1;
-const NOGEN = NT + NA + GAP;          // column of those with no generation in Waxman's data
-const SLOTS = NOGEN + 1;
-const W = 100;                         // world width of one slot
+// p = -1: Sefaria's Zugot (years only); 0-5 tannaim 1-6; 6-13 amoraim 1-8; 14 gap; 15 no generation.
+const NT = 6, NA = 8, NOGEN = NT + NA + 1, PMIN = -1, PMAX = NOGEN;
+const W = 170;                                   // world width of one slot
+const xOf = (p) => (PMAX - p + 0.5) * W;          // RTL: earliest on the right
+const WORLD_W = (PMAX - PMIN + 1) * W;
 const posOfGen = (at, n) => at === 'tanna' ? n - 1 : NT + n - 1;
 function slotOf(s) {
   if (!s.gens.length || (s.at !== 'tanna' && s.at !== 'amora')) return NOGEN;
@@ -32,6 +41,29 @@ function slotOf(s) {
 }
 const isHalf = (p) => p % 1 !== 0;
 const codeOf = (at, n) => (at === 'tanna' ? 'T' : 'A') + n;
+
+// ---- years inside generations (D23): piecewise scale, each slot calibrated to Sefaria's span ----
+const SEG = [];
+{
+  const Z = ['Z1', 'Z2', 'Z3', 'Z4', 'Z5'].map((c) => PERIODS[c]?.years).filter(Boolean);
+  if (Z.length) SEG.push({ y0: Math.min(...Z.map((y) => y[0])), y1: Math.max(...Z.map((y) => y[1])), p0: -1.5, p1: -0.5, code: 'Z' });
+  for (let n = 1; n <= 6; n++) {
+    const y = PERIODS['T' + n]?.years; if (!y) continue;
+    SEG.push({ y0: y[0], y1: y[1], p0: n - 1.5, p1: n === 6 ? 5.38 : n - 0.5, code: 'T' + n });
+  }
+  if (PERIODS.TA?.years) SEG.push({ y0: PERIODS.TA.years[0], y1: PERIODS.TA.years[1], p0: 5.38, p1: 5.62, code: 'TA' });
+  for (let n = 1; n <= 8; n++) {
+    const y = PERIODS['A' + n]?.years; if (!y) continue;
+    SEG.push({ y0: y[0], y1: y[1], p0: n === 1 ? 5.62 : NT + n - 1.5, p1: NT + n - 0.5, code: 'A' + n });
+  }
+}
+const Y_MIN = SEG[0]?.y0 ?? 0, Y_MAX = SEG[SEG.length - 1]?.y1 ?? 500;
+function yearP(y) {
+  if (y < Y_MIN) return { p: SEG[0].p0, out: 'before' };
+  if (y > Y_MAX) return { p: SEG[SEG.length - 1].p1, out: 'after' };
+  const s = SEG.find((g) => y >= g.y0 && y <= g.y1) || SEG[SEG.length - 1];
+  return { p: s.p0 + (y - s.y0) / (s.y1 - s.y0) * (s.p1 - s.p0), seg: s.code };
+}
 
 // Sefaria estimate for one sage, or null (D19)
 function sefariaFor(s) {
@@ -44,6 +76,11 @@ function sefariaFor(s) {
   if (ps.some((p) => !p)) return { codes, missing: codes.filter((c) => !PERIODS[c]), p: ps.filter(Boolean) };
   return { codes, p: ps };
 }
+function genSpan(s) {
+  const e = sefariaFor(s); if (!e?.p?.length) return null;
+  const ys = e.p.map((p) => p.years).filter(Boolean); if (!ys.length) return null;
+  return [Math.min(...ys.map((y) => y[0])), Math.max(...ys.map((y) => y[1]))];
+}
 const yr = (y) => y < 0 ? `${-y} לפנה"ס` : `${y}`;
 const LRI = '\u2066', PDI = '\u2069'; // keep year ranges left-to-right inside Hebrew text
 const span = (a, b) => `${LRI}${a}–${b}${PDI}`;
@@ -55,27 +92,86 @@ function sefariaText(est) {
   const names = est.p.map((p) => p.name.he).join(' + ');
   return `בערך ${span(yr(a), yr(b))} לספירה · ${names}` + (est.missing?.length ? ` (אין לספריא ${est.missing.join(', ')})` : '');
 }
+// Hebrew year (anno mundi = CE + 3760; no year 0) in letters, e.g. 240 -> ד'תתקא
+function heYear(ce) {
+  const am = ce + 3760 + (ce < 0 ? 1 : 0);
+  const th = Math.floor(am / 1000); let r = am % 1000, s = '';
+  for (const [v, l] of [[400, 'ת'], [300, 'ש'], [200, 'ר'], [100, 'ק']]) while (r >= v) { s += l; r -= v; }
+  if (r === 15) s += 'טו'; else if (r === 16) s += 'טז';
+  else {
+    const T = ['', 'י', 'כ', 'ל', 'מ', 'נ', 'ס', 'ע', 'פ', 'צ'], U = ['', 'א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ז', 'ח', 'ט'];
+    s += T[Math.floor(r / 10)] + U[r % 10];
+  }
+  return `${'אבגדהוזחט'[th - 1] || ''}'${s}`;
+}
+
+// ---- documented and proposed years per sage (D22) ----
+const PREC_HE = { 6: 'אלף', 7: 'מאה', 8: 'עשור', 9: 'שנה', 10: 'חודש', 11: 'יום' };
+function wdYears(r, key) {
+  return (r?.[key] || []).map((v) => {
+    const [t, p] = v.split('|');
+    const m = t.match(/^(-?)0*(\d+)-/);
+    const y = m ? (m[1] ? -1 : 1) * parseInt(m[2], 10) : null;
+    return { y, prec: +p, raw: v };
+  }).filter((x) => x.y != null);
+}
+function hymanYear(ev) {
+  const m = String(ev.ceDisplay || '').match(/(\d+)/);
+  if (!m) return null;
+  return /BCE/.test(ev.ceDisplay) ? -parseInt(m[1], 10) : parseInt(m[1], 10);
+}
+const datedOf = (s) => s.bio?.chronology?.datedEvents || [];
+
+// Items for the year lane: Hyman's dated events (documented, via Waxman) and Wikidata lives (proposed match)
+const LANE = [];
+for (const s of SAGES) {
+  for (const ev of datedOf(s)) {
+    const y = hymanYear(ev); if (y == null) continue;
+    LANE.push({ s, kind: 'hyman', y0: y, y1: y, lo: y, hi: y, ev });
+  }
+  const w = best(s, 'wikidata');
+  if (w) {
+    const b = wdYears(w, 'birth').filter((x) => x.prec >= 8), d = wdYears(w, 'death').filter((x) => x.prec >= 8);
+    if (b.length || d.length) {
+      const all = [...b, ...d].map((x) => x.y);
+      LANE.push({ s, kind: 'wikidata', y0: b.length ? Math.min(...b.map((x) => x.y)) : null, y1: d.length ? Math.max(...d.map((x) => x.y)) : null, lo: Math.min(...all), hi: Math.max(...all), w });
+    }
+  }
+}
+for (const it of LANE) {
+  const g = genSpan(it.s);
+  it.mismatch = g ? (it.hi < g[0] - 10 || it.lo > g[1] + 10) : false; // a decade of slack
+}
 
 // ---- appearance ----
 const COLORS = {
   region: { bavel: '#7fb0e0', ey: '#e0b36a', both: '#b49ce0', none: '#5f5c55' },
-  type: { tanna: '#e0b36a', amora: '#7fb0e0', unknown: '#5f5c55' },
+  type: { tanna: '#4fbf8a', amora: '#e9894a', unknown: '#5f5c55' },
   bio: { full: '#e9e5dc', hyman: '#9c978b', none: '#4a4842' },
-  dated: { yes: '#ff8a6a', no: '#4a4842' },
+  dated: { yes: '#ff8a6a', wd: '#7fc6e0', no: '#4a4842' },
+  check: { same: '#5fc48a', overlap: '#e0b36a', different: '#e0605a', nomatch: '#4a4842', nogen: '#8d887d' },
 };
 const LEGEND = {
   region: [['bavel', 'בבל'], ['ey', 'ארץ ישראל'], ['both', 'בבל וארץ ישראל'], ['none', 'לא צוין בהערה שלו']],
   type: [['tanna', 'תנא'], ['amora', 'אמורא'], ['unknown', 'לא ידוע']],
   bio: [['full', 'כרטיס ביוגרפיה (היימן, אצל ווקסמן)'], ['hyman', 'ערך אצל היימן בלי כרטיס'], ['none', 'אין']],
-  dated: [['yes', 'אירוע מתוארך (מניין שטרות)'], ['no', 'אין תאריך']],
+  dated: [['yes', 'אירוע מתוארך אצל היימן'], ['wd', 'שנים בוויקידאטה (התאמה מוצעת)'], ['no', 'אין שנה']],
+  check: [['same', 'הדור זהה לספריא'], ['overlap', 'חפיפה חלקית'], ['different', 'דור אחר בספריא'], ['nogen', 'הותאם, בלי בדיקת דור'], ['nomatch', 'אין התאמה לספריא']],
 };
-const datedOf = (s) => s.bio?.chronology?.datedEvents || [];
 function colorKey(s, by) {
   if (by === 'region') return s.region || 'none';
   if (by === 'type') return s.at === 'tanna' || s.at === 'amora' ? s.at : 'unknown';
   if (by === 'bio') return s.bio ? 'full' : s.hyman ? 'hyman' : 'none';
-  return datedOf(s).length ? 'yes' : 'no';
+  if (by === 'dated') return datedOf(s).length ? 'yes' : LANE.some((i) => i.s === s && i.kind === 'wikidata') ? 'wd' : 'no';
+  const r = best(s, 'sefaria');
+  if (!r) return 'nomatch';
+  return ['same', 'overlap', 'different'].includes(r.generationCheck) ? r.generationCheck : 'nogen';
 }
+const ERA = [
+  { p0: -1.5, p1: -0.5, he: 'זוגות (ספריא)', c: '#3d7fa6' },
+  { p0: -0.5, p1: 5.5, he: 'תנאים', c: '#2f8f62' },
+  { p0: 5.5, p1: 13.5, he: 'אמוראים', c: '#c8692e' },
+];
 const PRED_HE = {
   studentOf: 'תלמיד של', teacherOf: 'רבו של', transmitsFrom: 'מוסר בשם', transmitsTo: 'נמסר ממנו אל',
   colleagueOf: 'חבר של', contemporaryOf: 'בן דורו של', disputesWith: 'חולק עם',
@@ -89,69 +185,90 @@ const FAMILY_OF = (p) => /^(studentOf|teacherOf|transmits)/.test(p) ? 'learn'
   : /^(has|descendantOf|relatedTo)/.test(p) ? 'kin' : /^(colleagueOf|contemporaryOf)$/.test(p) ? 'peer'
   : p === 'disputesWith' ? 'dispute' : 'other';
 const FAMILY_COLOR = { learn: '#ffe9c7', kin: '#c49ae0', peer: '#7fb0e0', dispute: '#e07a6a', other: '#8d887d' };
-const FAMILY_HE = { learn: 'לימוד ומסירה', kin: 'משפחה', peer: 'חברים ובני דור', dispute: 'מחלוקת', other: 'אחר' };
 const TYPE_HE = { tanna: 'תנא', amora: 'אמורא', unknown: 'לא ידוע' };
 const KIND_HE = { single: '', sub: 'תת־דור', range: 'טווח דורות', either: 'ספק בין שני דורות', none: 'אין דור', unparsed: 'לא פוענח' };
+const CHECK_HE = { same: 'זהה', overlap: 'חפיפה חלקית', different: 'שונה', waxman_no_generation: 'לווקסמן אין דור' };
 
 // ---- adjacency from Waxman's graph ----
 const OUT = new Map(), IN = new Map(), OTHER = new Map();
-for (const e of data.edges) {
-  (OUT.get(e[0]) || OUT.set(e[0], []).get(e[0])).push(e);
-  (IN.get(e[1]) || IN.set(e[1], []).get(e[1])).push(e);
-}
-for (const e of data.edgesOther) (OTHER.get(e[0]) || OTHER.set(e[0], []).get(e[0])).push(e);
+const push = (m, k, v) => (m.get(k) || m.set(k, []).get(k)).push(v);
+for (const e of data.edges) { push(OUT, e[0], e); push(IN, e[1], e); }
+for (const e of data.edgesOther) push(OTHER, e[0], e);
 
 // ---- state ----
-const opts = { color: 'region', size: 'degree', years: true, links: true };
-let sel = null, hover = null, query = '', matches = null;
+const opts = { color: 'region', size: 'degree', years: true, links: true, lane: true, wd: true };
+let sel = null, hover = null, hoverItem = null, query = '', matches = null;
 const canvas = $('#tl-board'), ctx = canvas.getContext('2d');
 let dpr = 1, cw = 0, ch = 0;
 const view = { k: 1, tx: 0, ty: 0 };
-const HEAD = 96; // screen px reserved for the axis
-
+const HEAD = 92;        // screen px reserved for the axis at the top
+const RULER = 48;       // ruler at the bottom
+let FOOT = 58;          // controls bar (measured)
 const radius = (s) => opts.size === 'uniform' ? 3.2 : Math.min(10, 2.2 + Math.sqrt(s.d || 0) * 0.42);
 
-// ---- layout: each sage held inside its slot, packed by collision; well-connected ones toward the middle ----
-let nodes = [];
+// ---- layout ----
+let nodes = [], laneTop = 0, cloudTop = 0, cloudBottom = 0, laneItems = [];
 function layout() {
   const groups = new Map();
-  for (const s of SAGES) {
-    const p = slotOf(s);
-    (groups.get(p) || groups.set(p, []).get(p)).push(s);
-  }
+  for (const s of SAGES) push(groups, slotOf(s), s);
   nodes = [];
   for (const [p, list] of groups) {
     list.sort((a, b) => (b.d || 0) - (a.d || 0));
-    const cx = (SLOTS - p - 0.5) * W; // RTL: earliest on the right
-    const half = (p === NOGEN ? 0.42 : isHalf(p) ? 0.09 : 0.38) * W;
+    const cx = xOf(p);
+    const half = (p === NOGEN ? 0.44 : isHalf(p) ? 0.07 : 0.42) * W;
     list.forEach((s, i) => {
       const j = Math.ceil(i / 2) * (i % 2 ? 1 : -1);
-      nodes.push({ s, p, cx, half, r: radius(s), x: cx + ((i * 37) % 11 - 5), y: j * 2.2, hollow: s.genKind === 'range' || s.genKind === 'either' });
+      nodes.push({ s, p, cx, half, r: radius(s), x: cx + ((i * 37) % 23 - 11) * (half / 12), y: j * 1.2, hollow: s.genKind === 'range' || s.genKind === 'either' });
     });
   }
   const sim = forceSimulation(nodes)
-    .force('x', forceX((n) => n.cx).strength(0.6))
-    .force('y', forceY(0).strength(0.035))
+    .force('x', forceX((n) => n.cx).strength(0.015))
+    .force('y', forceY(0).strength(0.1))
     .force('c', forceCollide((n) => n.r + 0.9).iterations(2))
     .stop();
-  for (let i = 0; i < 260; i++) {
+  for (let i = 0; i < 300; i++) {
     sim.tick();
     for (const n of nodes) n.x = Math.max(n.cx - n.half, Math.min(n.cx + n.half, n.x));
   }
   for (const n of nodes) n.s._n = n;
+  cloudTop = Math.min(...nodes.map((n) => n.y - n.r));
+  cloudBottom = Math.max(...nodes.map((n) => n.y + n.r));
+  layoutLane();
+}
+// year lane rows above the clouds: greedy rows by x extent, leaving room for the name on the left
+function layoutLane() {
+  const items = LANE.filter((i) => opts.wd || i.kind !== 'wikidata');
+  for (const it of items) {
+    const a = yearP(it.lo), b = yearP(it.hi);
+    it.xa = xOf(a.p); it.xb = xOf(b.p); it.out = a.out || b.out;
+  }
+  items.sort((u, v) => Math.max(v.xa, v.xb) - Math.max(u.xa, u.xb)); // from the right (earliest)
+  const rows = [];
+  for (const it of items) {
+    const right = Math.max(it.xa, it.xb) + 6, left = Math.min(it.xa, it.xb) - 80;
+    let r = rows.findIndex((end) => end > right);
+    if (r < 0) { rows.push(left); r = rows.length - 1; } else rows[r] = left;
+    it.row = r;
+  }
+  const ROW = 14;
+  laneTop = cloudTop - 34 - rows.length * ROW;
+  for (const it of items) it.wy = cloudTop - 34 - it.row * ROW;
+  laneItems = items;
 }
 
-function fit() {
-  let y0 = Infinity, y1 = -Infinity;
-  for (const n of nodes) { y0 = Math.min(y0, n.y - n.r); y1 = Math.max(y1, n.y + n.r); }
-  const ww = SLOTS * W, wh = y1 - y0;
-  const k = Math.min((cw - 30) / ww, (ch - HEAD - 50) / wh);
-  view.k = k; view.tx = (cw - ww * k) / 2; view.ty = HEAD + 10 + (ch - HEAD - 50 - wh * k) / 2 - y0 * k;
+function fit(all = true) {
+  const top = opts.lane ? laneTop - 24 : cloudTop - 10, bottom = cloudBottom + 10;
+  const availH = ch - HEAD - RULER - FOOT, wh = bottom - top;
+  const kH = availH / wh, kW = (cw - 20) / WORLD_W;
+  view.k = all ? Math.min(kH, kW) : Math.max(kW, Math.min(kH, 240 / W)); // not all: wider cells, start at the earliest
+  view.ty = HEAD + (availH - wh * view.k) / 2 - top * view.k;
+  view.tx = all ? (cw - WORLD_W * view.k) / 2 : cw - WORLD_W * view.k - 10;
 }
 const sx = (x) => x * view.k + view.tx, sy = (y) => y * view.k + view.ty;
 
 function resize() {
   dpr = window.devicePixelRatio || 1;
+  FOOT = ($('#tl-ctl')?.offsetHeight || 40) + 18;
   const r = canvas.getBoundingClientRect();
   cw = r.width; ch = r.height;
   canvas.width = cw * dpr; canvas.height = ch * dpr;
@@ -164,57 +281,132 @@ function related(id) {
   for (const e of IN.get(id) || []) if (!set.has(e[0])) set.set(e[0], FAMILY_OF(e[2]));
   return set;
 }
+const FONT = (px, w = 400) => `${w} ${px}px system-ui, Segoe UI, Arial`;
+
+function drawAxis() {
+  // era ribbons
+  for (const e of ERA) {
+    const xa = sx(xOf(e.p0)), xb = sx(xOf(e.p1));
+    if (xa < 0 || xb > cw) { if (xa < 0 && xb < 0) continue; if (xa > cw && xb > cw) continue; }
+    ctx.fillStyle = e.c; ctx.globalAlpha = 0.9;
+    ctx.fillRect(xb + 2, HEAD - 80, xa - xb - 4, 17);
+    ctx.globalAlpha = 1; ctx.fillStyle = '#fff'; ctx.font = FONT(12, 600); ctx.textAlign = 'center';
+    const lo = Math.max(xb + 50, 50), hi = Math.min(xa - 50, cw - 50);
+    if (hi >= lo) ctx.fillText(e.he, (lo + hi) / 2, HEAD - 67);
+  }
+  // generation labels and slot separators
+  ctx.font = FONT(12); ctx.textAlign = 'center';
+  for (let p = PMIN; p <= PMAX; p++) {
+    if (p === NT + NA) continue;
+    const x0 = sx(xOf(p) + W / 2), x1 = sx(xOf(p) - W / 2), xm = (x0 + x1) / 2;
+    ctx.strokeStyle = '#1f1e1b'; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(x1, HEAD - 58); ctx.lineTo(x1, ch - FOOT - RULER); ctx.stroke();
+    if (x0 < -40 || x1 > cw + 40) continue;
+    ctx.fillStyle = '#e9e5dc';
+    if (p === NOGEN) { ctx.fillText('ללא דור', xm, HEAD - 44); ctx.fillStyle = '#8d887d'; ctx.fillText('אצל ווקסמן', xm, HEAD - 29); continue; }
+    if (p === -1) { ctx.fillStyle = '#8d887d'; ctx.fillText('לפני תנאים 1', xm, HEAD - 44); ctx.fillText('(לנתיב השנים)', xm, HEAD - 29); continue; }
+    const at = p < NT ? 'tanna' : 'amora', n = p < NT ? p + 1 : p - NT + 1;
+    ctx.fillText(`דור ${n}`, xm, HEAD - 44);
+    if (opts.years) {
+      const per = PERIODS[codeOf(at, n)];
+      ctx.fillStyle = per ? '#c9a75a' : '#5f5c55';
+      ctx.direction = per?.years ? 'ltr' : 'rtl';
+      ctx.fillText(per?.years ? `${yr(per.years[0])}–${yr(per.years[1])}` : 'אין שנים בספריא', xm, HEAD - 29);
+      ctx.direction = 'rtl';
+    }
+  }
+  if (opts.years) {
+    ctx.fillStyle = '#6d6a63'; ctx.textAlign = 'right'; ctx.font = FONT(11);
+    ctx.fillText('שנים: שיעור לפי ספריא · קנה המידה משתנה מדור לדור', cw - 14, HEAD - 11); ctx.textAlign = 'center';
+  }
+}
+
+function drawRuler() {
+  if (!opts.years) return;
+  const y0 = ch - FOOT - RULER;
+  ctx.fillStyle = '#0e0e0d'; ctx.fillRect(0, y0, cw, RULER);
+  SEG.forEach((g, i) => {
+    const xa = sx(xOf(g.p0)), xb = sx(xOf(g.p1));
+    ctx.fillStyle = g.code === 'Z' ? '#3d7fa6' : g.code === 'TA' ? '#7a8a50' : g.code[0] === 'T' ? '#2f8f62' : '#c8692e';
+    ctx.globalAlpha = i % 2 ? 0.5 : 0.8;
+    ctx.fillRect(xb, y0, xa - xb, 14);
+    ctx.globalAlpha = 1;
+  });
+  // decade ticks; centuries and period edges stronger; labels where there is room (CE + Hebrew year)
+  ctx.textAlign = 'center';
+  const ticks = [];
+  for (const g of SEG) for (let d = Math.ceil(g.y0 / 10) * 10; d <= g.y1; d += 10) ticks.push({ d, x: sx(xOf(yearP(d).p)), edge: d === g.y0 || d === g.y1 });
+  ticks.sort((a, b) => b.x - a.x);
+  let lastX = Infinity;
+  for (const t of ticks) {
+    if (t.x < -20 || t.x > cw + 20) continue;
+    const century = t.d % 100 === 0;
+    ctx.strokeStyle = century || t.edge ? '#cfc9bd' : '#6d6a63'; ctx.lineWidth = century ? 1.4 : 1;
+    ctx.beginPath(); ctx.moveTo(t.x, y0 + 14); ctx.lineTo(t.x, y0 + (century || t.edge ? 22 : 18)); ctx.stroke();
+    ctx.font = FONT(10.5, century ? 600 : 400);
+    const w = Math.max(ctx.measureText(yr(t.d)).width, 34);
+    if (t.x + w / 2 + 8 < lastX) {
+      ctx.fillStyle = century ? '#e9e5dc' : '#a9a397';
+      ctx.direction = 'ltr'; ctx.fillText(yr(t.d), t.x, y0 + 33); ctx.direction = 'rtl';
+      ctx.fillStyle = '#7d796f'; ctx.font = FONT(9.5); ctx.fillText(heYear(t.d), t.x, y0 + 45);
+      lastX = t.x - w / 2;
+    }
+  }
+}
+
+function drawLane(dim) {
+  if (!opts.lane) return;
+  ctx.font = FONT(10.5);
+  const yl = sy(laneTop) - 8;
+  if (yl > HEAD + 4) { ctx.fillStyle = '#6d6a63'; ctx.textAlign = 'right'; ctx.fillText('נתיב השנים: אירועים מתוארכים (היימן) ושנות חיים (ויקידאטה, התאמה מוצעת)', cw - 14, yl); }
+  for (const it of laneItems) {
+    const y = sy(it.wy), xa = sx(it.xa), xb = sx(it.xb);
+    if (Math.max(xa, xb) < -100 || Math.min(xa, xb) > cw + 100 || y < HEAD) continue;
+    const faded = dim(it.s) && it !== hoverItem;
+    ctx.globalAlpha = faded ? 0.18 : 1;
+    const c = it.kind === 'hyman' ? '#ff8a6a' : '#7fc6e0';
+    if (it.kind === 'hyman') {
+      ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(xa, y - 4.5); ctx.lineTo(xa + 4.5, y); ctx.lineTo(xa, y + 4.5); ctx.lineTo(xa - 4.5, y); ctx.fill();
+    } else {
+      ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.setLineDash(it.y0 != null && it.y1 != null ? [] : [3, 3]);
+      ctx.beginPath(); ctx.moveTo(xa, y); ctx.lineTo(Math.abs(xa - xb) < 2 ? xa - 2 : xb, y); ctx.stroke(); ctx.setLineDash([]);
+      ctx.fillStyle = c;
+      if (it.y0 != null) { ctx.beginPath(); ctx.arc(sx(xOf(yearP(it.y0).p)), y, 2.6, 0, 7); ctx.fill(); }
+      if (it.y1 != null) { ctx.beginPath(); ctx.arc(sx(xOf(yearP(it.y1).p)), y, 2.6, 0, 7); ctx.fill(); }
+    }
+    if (it.mismatch) { ctx.strokeStyle = '#e0605a'; ctx.lineWidth = 1.2; ctx.strokeRect(Math.min(xa, xb) - 6, y - 6.5, Math.abs(xa - xb) + 12, 13); }
+    if (view.k > 0.85 || it === hoverItem || it.s === sel) {
+      ctx.fillStyle = faded ? '#8d887d' : '#d8d3c8'; ctx.textAlign = 'right';
+      ctx.fillText(bare(it.s.l), Math.min(xa, xb) - 8, y + 3.5);
+    }
+    if (it === hoverItem || it.s === sel || it.s === hover) {
+      const n = it.s._n;
+      ctx.strokeStyle = c; ctx.globalAlpha = 0.7; ctx.lineWidth = 1; ctx.setLineDash([2, 3]);
+      ctx.beginPath(); ctx.moveTo((xa + xb) / 2, y + 5); ctx.lineTo(sx(n.x), sy(n.y)); ctx.stroke(); ctx.setLineDash([]);
+    }
+  }
+  ctx.globalAlpha = 1;
+}
 
 function draw() {
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
   ctx.clearRect(0, 0, cw, ch);
   ctx.fillStyle = '#0b0b0a'; ctx.fillRect(0, 0, cw, ch);
-
-  // slot separators and axis
-  ctx.font = '12px system-ui, Segoe UI, Arial';
-  ctx.textAlign = 'center';
-  for (let p = 0; p < SLOTS; p++) {
-    if (p === NT + NA) continue;
-    const x0 = sx((SLOTS - p) * W), x1 = sx((SLOTS - p - 1) * W), xm = (x0 + x1) / 2;
-    ctx.strokeStyle = '#1d1c1a'; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.moveTo(x1, HEAD - 30); ctx.lineTo(x1, ch); ctx.stroke();
-    if (x0 < -40 || x1 > cw + 40) continue;
-    ctx.fillStyle = '#e9e5dc';
-    if (p === NOGEN) { ctx.fillText('ללא דור', xm, HEAD - 38); ctx.fillStyle = '#8d887d'; ctx.fillText('אצל ווקסמן', xm, HEAD - 22); continue; }
-    const at = p < NT ? 'tanna' : 'amora', n = p < NT ? p + 1 : p - NT + 1;
-    ctx.fillText(`דור ${n}`, xm, HEAD - 38);
-    if (opts.years) {
-      const per = PERIODS[codeOf(at, n)];
-      ctx.fillStyle = per ? '#c9a75a' : '#5f5c55';
-      ctx.direction = per?.years ? 'ltr' : 'rtl';
-      ctx.fillText(per?.years ? `${yr(per.years[0])}–${yr(per.years[1])}` : 'אין שנים בספריא', xm, HEAD - 22);
-      ctx.direction = 'rtl';
-    }
-  }
-  // era bands
-  const band = (p0, p1, label) => {
-    const xa = sx((SLOTS - p0) * W), xb = sx((SLOTS - p1) * W);
-    ctx.strokeStyle = '#3a3833'; ctx.beginPath(); ctx.moveTo(xa - 4, HEAD - 64); ctx.lineTo(xb + 4, HEAD - 64); ctx.stroke();
-    ctx.fillStyle = '#ffe9c7'; ctx.font = '600 13px system-ui, Segoe UI, Arial';
-    ctx.fillText(label, (xa + xb) / 2, HEAD - 70); ctx.font = '12px system-ui, Segoe UI, Arial';
-  };
-  band(0, NT, 'תנאים'); band(NT, NT + NA, 'אמוראים');
-  if (opts.years) {
-    const ta = PERIODS.TA;
-    if (ta?.years) {
-      const xb = sx((SLOTS - NT) * W);
-      ctx.fillStyle = '#8a7444'; ctx.font = '10.5px system-ui, Segoe UI, Arial';
-      ctx.fillText(`מעבר ${span(ta.years[0], ta.years[1])}`, xb, HEAD - 8); ctx.font = '12px system-ui, Segoe UI, Arial';
-    }
-    ctx.fillStyle = '#6d6a63'; ctx.textAlign = 'right'; ctx.font = '11px system-ui, Segoe UI, Arial';
-    ctx.fillText('שנים: שיעור לפי ספריא', cw - 14, HEAD - 8); ctx.textAlign = 'center';
-  }
+  drawAxis();
 
   ctx.save();
-  ctx.beginPath(); ctx.rect(0, HEAD, cw, ch - HEAD); ctx.clip();
-
+  ctx.beginPath(); ctx.rect(0, HEAD, cw, ch - HEAD - FOOT - RULER); ctx.clip();
+  if (opts.years) { // faint decade lines through the field
+    ctx.strokeStyle = '#141413'; ctx.lineWidth = 1;
+    for (const g of SEG) for (let d = Math.ceil(g.y0 / 10) * 10; d <= g.y1; d += 10) {
+      const x = sx(xOf(yearP(d).p)); if (x < 0 || x > cw) continue;
+      ctx.strokeStyle = d % 100 === 0 ? '#1d1c1a' : '#141413';
+      ctx.beginPath(); ctx.moveTo(x, HEAD); ctx.lineTo(x, ch - FOOT - RULER); ctx.stroke();
+    }
+  }
   const rel = sel ? related(sel.id) : null;
-  // links of the selected sage
+  const dim = (s) => (matches && !matches.has(s.id)) || (sel && s !== sel && !rel.has(s.id));
+  drawLane(dim);
   if (sel && opts.links) {
     const a = sel._n;
     for (const [id, fam] of rel) {
@@ -226,7 +418,6 @@ function draw() {
     }
     ctx.globalAlpha = 1;
   }
-  const dim = (s) => (matches && !matches.has(s.id)) || (sel && s !== sel && !rel.has(s.id));
   for (const n of nodes) {
     const s = n.s, x = sx(n.x), y = sy(n.y), r = Math.max(1.2, n.r * view.k);
     if (x < -20 || x > cw + 20 || y < HEAD - 20 || y > ch + 20) continue;
@@ -238,41 +429,59 @@ function draw() {
     if (s === sel || s === hover) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, y, r + 3, 0, Math.PI * 2); ctx.stroke(); }
   }
   ctx.globalAlpha = 1;
-  // names: when there is room, or for the selected sage and its relations
-  ctx.font = '11.5px system-ui, Segoe UI, Arial'; ctx.textAlign = 'center';
+  ctx.font = FONT(11.5); ctx.textAlign = 'center';
   for (const n of nodes) {
     const s = n.s, r = n.r * view.k;
     const show = s === sel || s === hover || (rel && rel.has(s.id) && view.k > 0.9) || (r > 6.5 && !dim(s)) || (matches && matches.has(s.id) && matches.size < 40);
     if (!show) continue;
     const x = sx(n.x), y = sy(n.y) - r - 4;
     if (x < 0 || x > cw || y < HEAD) continue;
-    const t = plain(s.l) ? s.l.replace(/[\u0591-\u05C7]/g, '') : s.en;
+    const t = bare(s.l) || s.en;
     ctx.lineWidth = 3; ctx.strokeStyle = '#0b0b0a'; ctx.strokeText(t, x, y);
     ctx.fillStyle = s === sel ? '#fff' : '#d8d3c8'; ctx.fillText(t, x, y);
   }
   ctx.restore();
+  drawRuler();
 }
 
 // ---- interaction ----
 function pick(mx, my) {
-  let best = null, bd = Infinity;
+  let b = null, bd = Infinity;
   for (const n of nodes) {
-    const dx = sx(n.x) - mx, dy = sy(n.y) - my, d = Math.hypot(dx, dy);
-    const r = Math.max(4, n.r * view.k + 2);
-    if (d < r && d < bd) { best = n.s; bd = d; }
+    const d = Math.hypot(sx(n.x) - mx, sy(n.y) - my);
+    if (d < Math.max(4, n.r * view.k + 2) && d < bd) { b = n.s; bd = d; }
   }
-  return best;
+  return b;
+}
+function pickLane(mx, my) {
+  if (!opts.lane) return null;
+  for (const it of laneItems) {
+    const y = sy(it.wy), xa = Math.min(sx(it.xa), sx(it.xb)), xb = Math.max(sx(it.xa), sx(it.xb));
+    if (Math.abs(my - y) < 6.5 && mx > xa - 80 && mx < xb + 6) return it;
+  }
+  return null;
 }
 let drag = null;
 canvas.addEventListener('mousedown', (e) => { drag = { x: e.clientX, y: e.clientY, tx: view.tx, ty: view.ty, moved: false }; });
 window.addEventListener('mouseup', (e) => {
-  if (drag && !drag.moved) {
-    const r = canvas.getBoundingClientRect();
-    const s = pick(e.clientX - r.left, e.clientY - r.top);
-    if (e.target === canvas) select(s);
+  if (drag && !drag.moved && e.target === canvas) {
+    const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    const it = pickLane(mx, my);
+    select(it ? it.s : pick(mx, my));
   }
   drag = null;
 });
+function tipFor(s, it) {
+  const est = sefariaText(sefariaFor(s));
+  let h = `<b>${esc(s.l)}</b> <span class="s">${esc(s.en || '')}</span><br>`
+    + `${TYPE_HE[s.at] || s.at}${s.ag ? ` · דור ${esc(s.ag)}` : ' · אין דור'}${s.genKind && KIND_HE[s.genKind] ? ` (${KIND_HE[s.genKind]})` : ''} <span class="s">(ווקסמן)</span>`
+    + (s.g ? `<br><span class="s">${esc(s.g)}</span>` : '')
+    + (est && opts.years ? `<br><span class="s">שיעור לפי ספריא: ${esc(est)}</span>` : '');
+  if (it?.kind === 'hyman') h += `<br><span class="hy"><bdi>${esc(it.ev.ceDisplay)}</bdi> · ${esc(it.ev.eventKind || '')} · ${esc(cert(it.ev.certainty))} (היימן)</span>`;
+  if (it?.kind === 'wikidata') h += `<br><span class="wd">${it.y0 != null ? `נולד ${yr(it.y0)}` : ''}${it.y0 != null && it.y1 != null ? ' · ' : ''}${it.y1 != null ? `נפטר ${yr(it.y1)}` : ''} (ויקידאטה, התאמה מוצעת לפי שם)</span>`;
+  if (it?.mismatch) h += `<br><span class="bad">השנה נופלת מחוץ לטווח הדור שווקסמן נתן לו (לפי שיעור ספריא)</span>`;
+  return h;
+}
 canvas.addEventListener('mousemove', (e) => {
   const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
   if (drag) {
@@ -280,32 +489,31 @@ canvas.addEventListener('mousemove', (e) => {
     if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
     view.tx = drag.tx + dx; view.ty = drag.ty + dy; draw(); return;
   }
-  const s = pick(mx, my);
-  if (s !== hover) { hover = s; draw(); }
+  const it = pickLane(mx, my);
+  const s = it ? it.s : pick(mx, my);
+  if (s !== hover || it !== hoverItem) { hover = s; hoverItem = it; draw(); }
   const tip = $('#tl-tip');
   if (!s) { tip.hidden = true; canvas.style.cursor = 'grab'; return; }
   canvas.style.cursor = 'pointer';
-  const est = sefariaText(sefariaFor(s));
-  tip.innerHTML = `<b>${esc(s.l)}</b> <span class="s">${esc(s.en || '')}</span><br>`
-    + `${TYPE_HE[s.at] || s.at}${s.ag ? ` · דור ${esc(s.ag)}` : ' · אין דור'}${s.genKind && KIND_HE[s.genKind] ? ` (${KIND_HE[s.genKind]})` : ''}`
-    + (s.g ? `<br><span class="s">${esc(s.g)}</span>` : '')
-    + (est && opts.years ? `<br><span class="s">שיעור לפי ספריא: ${esc(est)}</span>` : '');
+  tip.innerHTML = tipFor(s, it);
   tip.hidden = false;
   const tw = tip.offsetWidth;
-  tip.style.left = Math.min(cw - tw - 8, mx + 14) + 'px'; tip.style.top = (my + 14) + 'px';
+  tip.style.left = Math.max(8, Math.min(cw - tw - 8, mx + 14)) + 'px';
+  tip.style.top = Math.min(ch - tip.offsetHeight - 70, my + 14) + 'px';
 });
-canvas.addEventListener('mouseleave', () => { hover = null; $('#tl-tip').hidden = true; draw(); });
+canvas.addEventListener('mouseleave', () => { hover = null; hoverItem = null; $('#tl-tip').hidden = true; draw(); });
 canvas.addEventListener('wheel', (e) => {
   e.preventDefault();
   const r = canvas.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
-  const f = Math.exp(-e.deltaY * 0.0015), k = Math.max(0.2, Math.min(12, view.k * f));
+  if (e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) { view.tx -= (e.deltaX || e.deltaY); draw(); return; }
+  const f = Math.exp(-e.deltaY * 0.0015), k = Math.max(0.15, Math.min(14, view.k * f));
   view.tx = mx - (mx - view.tx) * (k / view.k); view.ty = my - (my - view.ty) * (k / view.k); view.k = k;
   draw();
 }, { passive: false });
 
 function focusOn(s) {
   const n = s._n, k = Math.max(view.k, 2.2);
-  view.k = k; view.tx = cw / 2 - n.x * k; view.ty = (HEAD + ch) / 2 - n.y * k;
+  view.k = k; view.tx = cw / 2 - n.x * k; view.ty = (HEAD + ch - FOOT - RULER) / 2 - n.y * k;
 }
 function select(s, { focus = false } = {}) {
   sel = s || null;
@@ -322,14 +530,17 @@ $('#tl-search').addEventListener('input', (e) => {
 });
 $('#tl-search').addEventListener('keydown', (e) => {
   if (e.key !== 'Enter' || !matches?.size) return;
-  const best = [...matches].map((id) => BY_ID.get(id)).sort((a, b) => (b.d || 0) - (a.d || 0))[0];
-  select(best, { focus: true });
+  const b = [...matches].map((id) => BY_ID.get(id)).sort((a, c) => (c.d || 0) - (a.d || 0))[0];
+  select(b, { focus: true });
 });
 $('#tl-color').addEventListener('change', (e) => { opts.color = e.target.value; draw(); if (!sel) renderSide(); });
 $('#tl-size').addEventListener('change', (e) => { opts.size = e.target.value; layout(); draw(); });
 $('#tl-years').addEventListener('change', (e) => { opts.years = e.target.checked; draw(); renderSide(); });
 $('#tl-links').addEventListener('change', (e) => { opts.links = e.target.checked; draw(); });
-$('#tl-reset').addEventListener('click', () => { fit(); draw(); });
+$('#tl-lane').addEventListener('change', (e) => { opts.lane = e.target.checked; draw(); });
+$('#tl-wd').addEventListener('change', (e) => { opts.wd = e.target.checked; layoutLane(); draw(); });
+$('#tl-reset').addEventListener('click', () => { fit(true); draw(); });
+$('#tl-wide').addEventListener('click', () => { fit(false); draw(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement?.id !== 'tl-search') select(null); });
 
 // ---- side panel ----
@@ -348,76 +559,121 @@ function legendHtml() {
   return `<ul class="lg">${LEGEND[opts.color].map(([k, t]) => {
     const n = SAGES.filter((s) => colorKey(s, opts.color) === k).length;
     return `<li><span class="sw" style="background:${COLORS[opts.color][k]}"></span>${t} <span class="s">${n}</span></li>`;
-  }).join('')}<li><span class="sw hollow"></span>דור כתוב כטווח או כספק, מוצב בין הדורות <span class="s">${SAGES.filter((s) => s.genKind === 'range' || s.genKind === 'either').length}</span></li></ul>`;
+  }).join('')}<li><span class="sw hollow"></span>דור כתוב כטווח או כספק, מוצב בין הדורות <span class="s">${SAGES.filter((s) => s.genKind === 'range' || s.genKind === 'either').length}</span></li>
+  <li><span class="sw dia"></span>נתיב השנים: אירוע מתוארך אצל היימן <span class="s">${LANE.filter((i) => i.kind === 'hyman').length}</span></li>
+  <li><span class="sw bar"></span>נתיב השנים: לידה–פטירה בוויקידאטה; מקווקו כשיש רק אחד מהם <span class="s">${LANE.filter((i) => i.kind === 'wikidata').length}</span></li>
+  <li><span class="sw box"></span>השנה מחוץ לטווח הדור לפי ספריא <span class="s">${LANE.filter((i) => i.mismatch).length}</span></li></ul>`;
 }
-
+const cert = (c) => c === 'reported' ? 'מדווח' : c === 'inferred' ? 'מוסק' : c;
 function datedList() {
   const rows = [];
   for (const s of SAGES) for (const ev of datedOf(s)) rows.push({ s, ev });
   rows.sort((a, b) => (a.ev.yearNumeric ?? 0) - (b.ev.yearNumeric ?? 0));
-  const cert = (c) => c === 'reported' ? 'מדווח' : c === 'inferred' ? 'מוסק' : c;
   return `<ul class="ev">${rows.map(({ s, ev }) => {
     const meta = [ev.yearLabelHebrew && `${ev.yearLabelHebrew} לשטרות`, ev.eventKind, cert(ev.certainty), ev.source].filter(Boolean).map(esc).join(' · ');
     return `<li>${sageLink(s.id)}${ev.ceDisplay ? ` · <bdi>${esc(ev.ceDisplay)}</bdi>` : ''}<br><span class="s">${meta}</span></li>`;
   }).join('')}</ul>`;
 }
+function crossHtml() {
+  if (!xw) return '<p class="s">קובץ ההצלבה לא נטען.</p>';
+  const st = xw.stats, gc = xw.generationCheck || {};
+  const sum = (pre) => Object.entries(st).filter(([k]) => k.startsWith(pre)).reduce((a, [, v]) => a + v, 0);
+  const dis = xw.generationDisagreements || [];
+  return `<p>מספריא נבדקו ${sum('sefaria_').toLocaleString()} דמויות תלמודיות ומוויקידאטה ${sum('wikidata_')} פריטים. הותאמו לחכם של ווקסמן ${xw.bestMatches?.sefaria ?? '?'} מספריא ו־${xw.bestMatches?.wikidata ?? '?'} מוויקידאטה. ההתאמה לפי שם עברי בלבד, ולכן היא הצעה ולא זיהוי (D21).</p>
+    <table class="mx"><tr><th>הדור אצל ווקסמן מול ספריא</th><td class="n">${gc.same || 0}</td><td>זהה</td></tr>
+    <tr><th></th><td class="n">${gc.overlap || 0}</td><td>חפיפה חלקית</td></tr>
+    <tr><th></th><td class="n">${gc.different || 0}</td><td>שונה</td></tr></table>
+    <p class="s">אי־ההתאמות הן ממצא, לא תיקון. חלקן מחלוקת על הדור, חלקן התאמה לאדם אחר באותו שם, וחלקן הבדל בחלוקה (אצל ווקסמן "תנאים 1" כולל גם את הזוגות).</p>
+    <ul class="ev">${dis.map((d) => `<li>${sageLink(d.id)} · ווקסמן: ${esc(TYPE_HE[d.waxmanType] || d.waxmanType)} ${esc(d.waxman || 'בלי דור')} · ספריא: <a href="https://www.sefaria.org/topics/${encodeURIComponent(d.slug)}" target="_blank" rel="noopener">${esc(d.sefaria)}</a> <span class="s">(${CHECK_HE[d.check] || d.check})</span></li>`).join('')}</ul>`;
+}
 
 function renderHome() {
   const c = data.counts, noGen = SAGES.filter((s) => slotOf(s) === NOGEN).length;
-  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20'].includes(d.id));
+  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23'].includes(d.id));
   $('#tl-side').innerHTML = `
     <h1>ציר הזמן של החכמים</h1>
     <p>כל ${c.sages.toLocaleString()} הדמויות שבגרף החכמים של ווקסמן, מסודרות לפי הדור שהוא נותן להן ולא לפי מסכת או דף. מימין התנאים הקדומים, משמאל האמוראים האחרונים, ובקצה עמודה של ${noGen} דמויות שאין להן דור בנתונים שלו. אף דמות לא הושמטה.</p>
-    <p>לחיצה על כדור פותחת את כל מה שיש עליו: הדור כפי שנכתב, ההערה של ווקסמן, השיעור של ספריא, תאריכים מתועדים, מקומות, הקשרים בגרף, והביוגרפיה מתוך היימן עם המקורות. גלגלת מקרבת, גרירה מזיזה.</p>
+    <p>בתוך כל דור מסומנים עשורים לפי טווח השנים שספריא נותנת לדור, בשנה לספירה ובשנה העברית. מעל העננים עובר נתיב השנים: מי שיש לו שנה במקור כלשהו מופיע שם בעשור שלו, וקו מקווקו מקשר אותו לדורו. גלגלת מקרבת, Shift עם גלגלת או גרירה מזיזים.</p>
     <h2>רבדים ומקורות</h2>
     <p class="layer"><b>דור, תנא/אמורא, כינויים, הערה</b> · ווקסמן, kg/explorerGraph.json. המקור הקובע.</p>
     <p class="layer"><b>קשרים</b> (${c.edges.toLocaleString()} בין חכמים, ${c.edgesOther.toLocaleString()} למקומות, משרות ודמויות לא מזוהות) · הגרף של ווקסמן.</p>
-    <p class="layer"><b>ביוגרפיה, מקומות, תאריכים</b> · היימן, תולדות תנאים ואמוראים, כפי שווקסמן חילץ (bio/, hyman/).</p>
-    <p class="layer"><b>סדר הדורות</b> · יש אצל ווקסמן 3,601 ערכים, אבל בנתונים שפרסם הם לא מקושרים למזהי החכמים, ולכן לא חוברו כאן. לא נעשתה התאמה שמית משלנו.</p>
-    <p class="layer"><b>שנים משוערות לכל דור</b> · ספריא. שיעור בלבד, שכבה נפרדת שאפשר לכבות ולהחליף (data/people/sefaria-periods.json). לאמוראים דור 8 אין תקופה בספריא, ולכן אין שם שנים.</p>
+    <p class="layer"><b>ביוגרפיה, מקומות, תאריכים מתועדים</b> · היימן, תולדות תנאים ואמוראים, כפי שווקסמן חילץ (bio/, hyman/). כל תאריך מסומן מדווח או מוסק, עם המקור.</p>
+    <p class="layer"><b>שנים משוערות לכל דור</b> · ספריא, תקופות הזמן. שיעור בלבד, שכבה שאפשר לכבות ולהחליף (data/people/sefaria-periods.json). לאמוראים דור 8 אין תקופה בספריא.</p>
+    <p class="layer"><b>הצלבה</b> · ספריא (דור, תיאור, קישורי ויקיפדיה ואנציקלופדיה) וויקידאטה (לידה ופטירה עם דיוק, מקומות, רבנים ותלמידים), בהתאמה מוצעת לפי שם.</p>
+    <p class="layer"><b>סדר הדורות</b> · יש אצל ווקסמן 3,601 ערכים, אבל בנתונים שפרסם הם לא מקושרים למזהי החכמים, ולכן לא חוברו כאן.</p>
     <h2>מקרא</h2>${legendHtml()}
     <p class="s">${matches ? `${matches.size} תוצאות לחיפוש. Enter פותח את הבולטת שבהן.` : ''}</p>
+    <h2>הצלבה בין המקורות</h2>${crossHtml()}
     <h2>אירועים מתוארכים אצל היימן (${SAGES.reduce((n, s) => n + datedOf(s).length, 0)})</h2>
-    <p class="s">התאריכים היחידים בנתונים שאינם שיעור: שנה במניין שטרות, עם המקור ומידת הוודאות שהוא מציין.</p>
+    <p class="s">התאריכים היחידים בנתונים של ווקסמן שאינם שיעור: שנה במניין שטרות, עם המקור ומידת הוודאות שהוא מציין.</p>
     ${datedList()}
     <h2>החלטות שלנו בדף הזה</h2>
     ${decs.map((d) => `<div class="finding"><b>${d.id}</b> ${esc(d.what)}<span class="src">${esc(d.keeps || '')}</span></div>`).join('')}
-    <p class="s">Girsology, פרופ' יהושע ווקסמן, שימוש אקדמי. נתונים שנגזרו מעותק מקומי, נוצר ${esc(data.generated)}.</p>`;
+    <p class="s">Girsology, פרופ' יהושע ווקסמן, שימוש אקדמי. Sefaria. Wikidata (CC0). נוצר ${esc(data.generated)}.</p>`;
 }
 
 const PLACE_HE = { cameFrom: 'בא מ', residedIn: 'ישב ב', activeIn: 'פעל ב', bornInPlace: 'נולד ב', diedInPlace: 'נפטר ב', burialPlace: 'נקבר ב' };
 
 function relationsHtml(s) {
-  const short = esc(s.l.replace(/[\u0591-\u05C7]/g, ''));
-  const group = (list, keyIdx, otherIdx) => {
+  const short = esc(bare(s.l));
+  const group = (list) => {
     const g = new Map();
-    for (const e of list) (g.get(e[2]) || g.set(e[2], []).get(e[2])).push(e);
+    for (const e of list) push(g, e[2], e);
     return [...g].sort((a, b) => b[1].length - a[1].length);
   };
   const out = group(OUT.get(s.id) || []), inn = group(IN.get(s.id) || []);
   const oth = OTHER.get(s.id) || [];
   if (!out.length && !inn.length && !oth.length) return '<p class="s">אין קשרים לדמות הזאת בגרף של ווקסמן.</p>';
   const sw = (p) => `<span class="sw" style="background:${FAMILY_COLOR[FAMILY_OF(p)]}"></span>`;
-  let h = '<ul class="rel">';
   const kin = (p) => /^has/.test(p);
   const outLab = (p) => kin(p) ? `${PRED_HE[p]} של ${short}` : `${short} ${PRED_HE[p] || p}`;
   const inLab = (p) => kin(p) ? `${short} ${PRED_HE[p]} של` : `${PRED_HE[p] || p} ${short}`;
+  let h = '<ul class="rel">';
   for (const [p, es] of out) h += `<li>${sw(p)}<b>${outLab(p)}:</b> ${es.map((e) => `<span title="ערך רביעי בקשת אצל ווקסמן: ${e[3]}">${sageLink(e[1])}</span>`).join(', ')}</li>`;
   for (const [p, es] of inn) h += `<li>${sw(p)}<b>${inLab(p)}:</b> ${es.map((e) => `<span title="ערך רביעי בקשת אצל ווקסמן: ${e[3]}">${sageLink(e[0])}</span>`).join(', ')}</li>`;
   const og = new Map();
-  for (const e of oth) { const k = `${e[1]}|${e[2]}`; (og.get(k) || og.set(k, []).get(k)).push(e); }
+  for (const e of oth) push(og, `${e[1]}|${e[2]}`, e);
   for (const [k, es] of og) {
     const [dir, p] = k.split('|');
-    const lab = dir === 'out' ? `${short} ${PRED_HE[p] || p}` : `${PRED_HE[p] || p} ${short}`;
+    const lab = dir === 'out' ? outLab(p) : inLab(p);
     h += `<li>${sw(p)}<b>${lab}:</b> ${es.map((e) => `<span class="other" title="${esc(e[6] === 'p' ? 'מקום' : e[6] === 'o' ? 'משרה או מוסד' : e[6] === 'a' ? 'ישיבה' : 'דמות בגרף שאינה מזוהה כחכם')} · ${esc(e[4])}">${esc(e[5])}</span>`).join(', ')}</li>`;
   }
   return h + '</ul>';
+}
+
+function matchNote(r) {
+  const on = (r.matchedOn || []).map(bare).join(' / ');
+  return `התאמה מוצעת לפי ${r.tier === 'label' ? 'השם הראשי של ווקסמן' : 'כינוי אצל ווקסמן (חלשה)'}: "${esc(on)}"${r.shared ? ' · כמה ישויות נפלו על אותו חכם' : ''}${r.unique ? '' : ' · השם מתאים לכמה חכמים של ווקסמן'}`;
+}
+function sourcesHtml(s) {
+  const m = XW[s.id];
+  if (!m || (!m.sefaria.length && !m.wikidata.length)) return '<p class="s">לא נמצאה התאמה לפי שם בספריא או בוויקידאטה.</p>';
+  let h = '';
+  for (const r of m.sefaria) {
+    const tp = r.timePeriod;
+    h += `<div class="xs ${r.best ? '' : 'weak'}"><b>ספריא</b> · <a href="https://www.sefaria.org/topics/${encodeURIComponent(r.slug)}" target="_blank" rel="noopener">${esc(r.he?.[0] || r.slug)}</a>${r.best ? '' : ' <span class="s">(מועמד, לא נבחר)</span>'}<br>
+      ${r.generation ? `דור: ${esc(r.generation)}${tp ? ` · ${esc(tp.name?.he)} <bdi>${esc(tp.yearRange?.en || '')}</bdi>` : ''}${r.generationCheck ? ` · <span class="${r.generationCheck === 'same' ? 'ok' : 'bad'}">מול ווקסמן: ${CHECK_HE[r.generationCheck] || r.generationCheck}</span>` : ''}` : '<span class="s">אין דור בספריא</span>'}
+      ${r.description ? `<br><span class="s">${esc(String(r.description).slice(0, 400))}</span>` : ''}
+      ${Object.keys(r.links || {}).length ? `<br>${Object.entries(r.links).map(([k, v]) => `<a href="${esc(v)}" target="_blank" rel="noopener">${esc({ heWikiLink: 'ויקיפדיה', enWikiLink: 'Wikipedia', jeLink: 'Jewish Encyclopedia' }[k] || k)}</a>`).join(' · ')}` : ''}
+      <br><span class="s">${matchNote(r)}</span></div>`;
+  }
+  for (const r of m.wikidata) {
+    const yrs = (k) => wdYears(r, k).map((x) => `${yr(x.y)} <span class="s">(דיוק: ${PREC_HE[x.prec] || x.prec})</span>`).join(', ');
+    const f = (k, lab) => r[k]?.length ? `<br>${lab}: ${r[k].map(esc).join(', ')}` : '';
+    h += `<div class="xs ${r.best ? '' : 'weak'}"><b>ויקידאטה</b> · <a href="https://www.wikidata.org/wiki/${esc(r.qid)}" target="_blank" rel="noopener">${esc(r.he?.[0] || r.qid)}</a> <span class="s">${esc(r.qid)}</span>${r.best ? '' : ' <span class="s">(מועמד, לא נבחר)</span>'}
+      ${r.birth?.length ? `<br>לידה: ${yrs('birth')}` : ''}${r.death?.length ? `<br>פטירה: ${yrs('death')}` : ''}
+      ${f('occupation', 'עיסוק')}${f('birthPlace', 'מקום לידה')}${f('deathPlace', 'מקום פטירה')}${f('workPlace', 'מקום פעילות')}${f('teacher', 'רבותיו')}${f('student', 'תלמידיו')}${f('father', 'אביו')}
+      ${r.hewiki?.length ? `<br><a href="${esc(r.hewiki[0])}" target="_blank" rel="noopener">ויקיפדיה</a>` : ''}
+      <br><span class="s">${matchNote(r)}</span></div>`;
+  }
+  return h;
 }
 
 async function renderSage(s) {
   const est = sefariaFor(s), estText = sefariaText(est);
   const evs = datedOf(s), places = s.bio?.places || {};
   const placeRows = Object.entries(places).filter(([, v]) => v?.length);
+  const off = LANE.filter((i) => i.s === s && i.mismatch);
   const side = $('#tl-side');
   side.innerHTML = `
     <p class="back"><a href="#" id="tl-home">כל החכמים</a></p>
@@ -431,9 +687,12 @@ async function renderSage(s) {
       ${s.al.length ? `<tr><th>כינויים</th><td>${s.al.map(esc).join(' · ')}</td><td class="src">ווקסמן</td></tr>` : ''}
       ${placeRows.map(([k, v]) => `<tr><th>${PLACE_HE[k] || esc(k)}</th><td>${v.map(esc).join(', ')}</td><td class="src">היימן</td></tr>`).join('')}
     </table>
-    ${evs.length ? `<h2>תאריכים מתועדים</h2><ul class="ev">${evs.map((ev) => `<li><b>${esc(ev.ceDisplay || '')}</b> · ${esc(ev.yearLabelHebrew || '')} (${esc(ev.yearNumeric)}) לשטרות · ${esc(ev.eventKind || '')} · ${ev.certainty === 'reported' ? 'מדווח' : ev.certainty === 'inferred' ? 'מוסק' : esc(ev.certainty || '')}<span class="s"><br>מקור: ${esc(ev.source || '')}${ev.basisText ? `<br>"${esc(ev.basisText)}"` : ''}${ev.note ? `<br>${esc(ev.note)}` : ''}</span></li>`).join('')}</ul>` : ''}
+    ${off.length ? `<p class="bad">יש שנה במקור שנופלת מחוץ לטווח הדור שווקסמן נתן לו (לפי שיעור ספריא).</p>` : ''}
+    ${evs.length ? `<h2>תאריכים מתועדים (היימן)</h2><ul class="ev">${evs.map((ev) => `<li><b><bdi>${esc(ev.ceDisplay || '')}</bdi></b> · ${esc(ev.yearLabelHebrew || '')} (${esc(ev.yearNumeric)}) לשטרות · ${esc(ev.eventKind || '')} · ${esc(cert(ev.certainty) || '')}<span class="s"><br>מקור: ${esc(ev.source || '')}${ev.basisText ? `<br>"${esc(ev.basisText)}"` : ''}${ev.note ? `<br>${esc(ev.note)}` : ''}</span></li>`).join('')}</ul>` : ''}
     <p class="dl">${s.bio?.slug ? `<a href="https://www.girsology.com/bio/${encodeURIComponent(s.bio.slug)}" target="_blank" rel="noopener">הדף שלו ב־Girsology</a>` : ''}${s.hyman ? `<a href="https://he.wikisource.org/wiki/${encodeURIComponent('תולדות_תנאים_ואמוראים')}" target="_blank" rel="noopener" title="ערכים: ${esc(s.hyman.map((h) => h.name).join(' · '))}">היימן בוויקיטקסט</a>` : ''}</p>
     ${s.hyman ? `<p class="s">ערכים אצל היימן: ${s.hyman.map((h) => esc(h.name)).join(' · ')}</p>` : ''}
+    <h2>הצלבה: ספריא וויקידאטה</h2>
+    ${sourcesHtml(s)}
     <h2>קשרים בגרף של ווקסמן</h2>
     ${relationsHtml(s)}
     <div id="tl-bio"><h2>ביוגרפיה (היימן)</h2><p class="s">${s.bio ? 'טוען…' : 'אין כרטיס ביוגרפיה לדמות הזאת בנתונים של ווקסמן.'}</p></div>`;
@@ -458,8 +717,8 @@ async function renderSage(s) {
 function renderSide() { sel ? renderSage(sel) : renderHome(); }
 
 // ---- start ----
-resize(); layout(); fit();
+resize(); layout(); fit(false);
 const m = location.hash.match(/id=([^&]+)/);
 if (m && BY_ID.has(decodeURIComponent(m[1]))) select(BY_ID.get(decodeURIComponent(m[1])), { focus: true });
 else { draw(); renderSide(); }
-window.addEventListener('resize', () => { resize(); fit(); draw(); });
+window.addEventListener('resize', () => { resize(); fit(false); draw(); });

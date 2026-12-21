@@ -77,3 +77,7 @@ d3-force (רישיון ISC) כלול ב-`src/vendor/` ומשמש את קריאת
 
     python tools/build_people.py --root girsology_resources/_scan/girsology_resources-main \
       --periods data/people/sefaria-periods.json --out data/people
+
+הצלבה (D21–D23): `data/people/sources/` שומר את הרשומות של ספריא (talmudic-people) ושל ויקידאטה כפי שנמשכו, ו־`tools/build_crosswalk.py` מציע התאמות לפי שם עברי לחכמי ווקסמן ובודק את הדור מול ספריא:
+
+    python tools/build_crosswalk.py
