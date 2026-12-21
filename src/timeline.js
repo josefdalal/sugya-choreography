@@ -11,9 +11,10 @@ const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const plain = (s) => String(s ?? '').replace(/[\u0591-\u05C7]/g, '').replace(/['"׳״]/g, '').toLowerCase().trim();
 const bare = (s) => String(s ?? '').replace(/[\u0591-\u05C7]/g, '');
 
-const [data, xw] = await Promise.all([
+const [data, xw, sdh] = await Promise.all([
   fetch('data/people/sages.json').then((r) => r.json()),
   fetch('data/people/crosswalk.json').then((r) => r.json()).catch(() => null),
+  fetch('data/people/seder-hadorot.json').then((r) => r.json()).catch(() => null),
 ]);
 let decisions = null;
 try { decisions = await (await fetch('data/decisions.json')).json(); } catch {}
@@ -120,6 +121,15 @@ function hymanYear(ev) {
 }
 const datedOf = (s) => s.bio?.chronology?.datedEvents || [];
 
+// Seder HaDorot (Heilprin), Almanac: the year is Heilprin's, the sage is a proposal (D25)
+const SDH_BY = new Map();
+for (const e of sdh?.entries || []) for (const id of e.proposal?.ids || []) {
+  if (!SDH_BY.has(id)) SDH_BY.set(id, []);
+  SDH_BY.get(id).push(e);
+}
+const sdhSure = (e) => e.proposal && !e.proposal.ambiguous && !e.proposal.partial;
+const SDH_EV_HE = { death: 'פטירה', birth: 'לידה', reign: 'ראשות / מלכות', appointment: 'מינוי', received: 'קבלה', moved: 'מעבר', mentioned: 'נזכר בשנה זו' };
+
 // Items for the year lane: Hyman's dated events (documented, via Waxman) and Wikidata lives (proposed match)
 const LANE = [];
 for (const s of SAGES) {
@@ -127,6 +137,7 @@ for (const s of SAGES) {
     const y = hymanYear(ev); if (y == null) continue;
     LANE.push({ s, kind: 'hyman', y0: y, y1: y, lo: y, hi: y, ev });
   }
+  for (const e of SDH_BY.get(s.id) || []) if (sdhSure(e)) LANE.push({ s, kind: 'sdh', y0: e.ce, y1: e.ce, lo: e.ce, hi: e.ce, e });
   const w = best(s, 'wikidata');
   if (w) {
     const b = wdYears(w, 'birth').filter((x) => x.prec >= 8), d = wdYears(w, 'death').filter((x) => x.prec >= 8);
@@ -194,7 +205,7 @@ for (const e of data.edges) { push(OUT, e[0], e); push(IN, e[1], e); }
 for (const e of data.edgesOther) push(OTHER, e[0], e);
 
 // ---- state ----
-const opts = { color: 'region', size: 'degree', years: true, links: true, lane: true, wd: true };
+const opts = { color: 'region', size: 'degree', years: true, links: true, lane: true, wd: true, sdh: true };
 let sel = null, hover = null, hoverItem = null, query = '', matches = null;
 const canvas = $('#tl-board'), ctx = canvas.getContext('2d');
 let dpr = 1, cw = 0, ch = 0;
@@ -265,7 +276,7 @@ function layout() {
 }
 // year lane rows above the clouds: greedy rows by x extent, leaving room for the name on the left
 function layoutLane() {
-  const items = LANE.filter((i) => opts.wd || i.kind !== 'wikidata');
+  const items = LANE.filter((i) => (opts.wd || i.kind !== 'wikidata') && (opts.sdh || i.kind !== 'sdh'));
   for (const it of items) {
     const a = yearP(it.lo), b = yearP(it.hi);
     it.xa = xOf(a.p); it.xb = xOf(b.p); it.out = a.out || b.out;
@@ -405,8 +416,10 @@ function drawLane(dim) {
     if (Math.max(xa, xb) < -100 || Math.min(xa, xb) > cw + 100 || y < HEAD) continue;
     const faded = dim(it.s) && it !== hoverItem;
     ctx.globalAlpha = faded ? 0.18 : 1;
-    const c = it.kind === 'hyman' ? '#ff8a6a' : '#7fc6e0';
-    if (it.kind === 'hyman') {
+    const c = it.kind === 'hyman' ? '#ff8a6a' : it.kind === 'sdh' ? '#d9b85c' : '#7fc6e0';
+    if (it.kind === 'sdh') {
+      ctx.fillStyle = c; ctx.fillRect(xa - 3.5, y - 3.5, 7, 7);
+    } else if (it.kind === 'hyman') {
       ctx.fillStyle = c; ctx.beginPath(); ctx.moveTo(xa, y - 4.5); ctx.lineTo(xa + 4.5, y); ctx.lineTo(xa, y + 4.5); ctx.lineTo(xa - 4.5, y); ctx.fill();
     } else {
       ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.setLineDash(it.y0 != null && it.y1 != null ? [] : [3, 3]);
@@ -419,7 +432,7 @@ function drawLane(dim) {
     if (view.k > 0.85 || it === hoverItem || it.s === sel) {
       // name + the years the line stands for; if the line's end is off screen, the label rides on the
       // visible part of the line so every line on screen says whose it is
-      const yrs = it.kind === 'wikidata' ? ` · \u2066${it.y0 != null ? yr(it.y0) : '?'}–${it.y1 != null ? yr(it.y1) : '?'}\u2069 (ויקידאטה)` : '';
+      const yrs = it.kind === 'sdh' ? ` · ${heYear(it.e.ce)} (סדר הדורות)` : it.kind === 'wikidata' ? ` · \u2066${it.y0 != null ? yr(it.y0) : '?'}–${it.y1 != null ? yr(it.y1) : '?'}\u2069 (ויקידאטה)` : '';
       const label = bare(it.s.l) + yrs, w = ctx.measureText(label).width;
       let lx = Math.min(xa, xb) - 8;
       if (lx - w < 0) {
@@ -534,6 +547,7 @@ function tipFor(s, it) {
     + `${TYPE_HE[s.at] || s.at}${s.ag ? ` · דור ${esc(s.ag)}` : ' · אין דור'}${s.genKind && KIND_HE[s.genKind] ? ` (${KIND_HE[s.genKind]})` : ''} <span class="s">(ווקסמן)</span>`
     + (s.g ? `<br><span class="s">${esc(s.g)}</span>` : '')
     + (est && opts.years ? `<br><span class="s">שיעור לפי ספריא: ${esc(est)}</span>` : '');
+  if (it?.kind === 'sdh') h += `<br><span class="hy">${esc(heYear(it.e.ce))} · ${esc(SDH_EV_HE[it.e.proposal.event] || '')} (סדר הדורות, היילפרין)<br>${esc(it.e.text.slice(0, 140))}${it.e.text.length > 140 ? '…' : ''}</span>`;
   if (it?.kind === 'hyman') h += `<br><span class="hy"><bdi>${esc(it.ev.ceDisplay)}</bdi> · ${esc(it.ev.eventKind || '')} · ${esc(cert(it.ev.certainty))} (היימן)</span>`;
   if (it?.kind === 'wikidata') h += `<br><span class="wd">${it.y0 != null ? `נולד ${yr(it.y0)}` : ''}${it.y0 != null && it.y1 != null ? ' · ' : ''}${it.y1 != null ? `נפטר ${yr(it.y1)}` : ''} (ויקידאטה, התאמה מוצעת לפי שם)</span>`;
   if (it?.mismatch) h += `<br><span class="bad">השנה נופלת מחוץ לטווח הדור שווקסמן נתן לו (לפי שיעור ספריא)</span>`;
@@ -596,6 +610,7 @@ $('#tl-years').addEventListener('change', (e) => { opts.years = e.target.checked
 $('#tl-links').addEventListener('change', (e) => { opts.links = e.target.checked; draw(); });
 $('#tl-lane').addEventListener('change', (e) => { opts.lane = e.target.checked; draw(); });
 $('#tl-wd').addEventListener('change', (e) => { opts.wd = e.target.checked; layoutLane(); draw(); });
+$('#tl-sdh').addEventListener('change', (e) => { opts.sdh = e.target.checked; layoutLane(); draw(); });
 $('#tl-reset').addEventListener('click', () => { fit(true); draw(); });
 $('#tl-wide').addEventListener('click', () => { fit(false); draw(); });
 window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && document.activeElement?.id !== 'tl-search') select(null); });
@@ -617,6 +632,7 @@ function legendHtml() {
     const n = SAGES.filter((s) => colorKey(s, opts.color) === k).length;
     return `<li><span class="sw" style="background:${COLORS[opts.color][k]}"></span>${t} <span class="s">${n}</span></li>`;
   }).join('')}<li><span class="sw hollow"></span>דור כתוב כטווח או כספק, מוצב בין הדורות <span class="s">${SAGES.filter((s) => s.genKind === 'range' || s.genKind === 'either').length}</span></li>
+  <li><span class="sw sq"></span>נתיב השנים: שנה אצל סדר הדורות (היילפרין), הצעה <span class="s">${LANE.filter((i) => i.kind === 'sdh').length}</span></li>
   <li><span class="sw dia"></span>נתיב השנים: אירוע מתוארך אצל היימן <span class="s">${LANE.filter((i) => i.kind === 'hyman').length}</span></li>
   <li><span class="sw bar"></span>נתיב השנים: לידה–פטירה בוויקידאטה; מקווקו כשיש רק אחד מהם <span class="s">${LANE.filter((i) => i.kind === 'wikidata').length}</span></li>
   <li><span class="sw box"></span>השנה מחוץ לטווח הדור לפי ספריא <span class="s">${LANE.filter((i) => i.mismatch).length}</span></li></ul>`;
@@ -646,7 +662,7 @@ function crossHtml() {
 
 function renderHome() {
   const c = data.counts, noGen = SAGES.filter((s) => slotOf(s) === NOGEN).length;
-  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23', 'D24'].includes(d.id));
+  const decs = (decisions?.decisions || []).filter((d) => ['D18', 'D19', 'D20', 'D21', 'D22', 'D23', 'D24', 'D25'].includes(d.id));
   $('#tl-side').innerHTML = `
     <h1>ציר הזמן של החכמים</h1>
     <p>כל ${c.sages.toLocaleString()} הדמויות שבגרף החכמים של ווקסמן, מסודרות לפי הדור שהוא נותן להן ולא לפי מסכת או דף. מימין התנאים הקדומים, משמאל האמוראים האחרונים, ובקצה עמודה של ${noGen} דמויות שאין להן דור בנתונים שלו. אף דמות לא הושמטה.</p>
@@ -654,6 +670,7 @@ function renderHome() {
     <h2>רבדים ומקורות</h2>
     <p class="layer"><b>דור, תנא/אמורא, כינויים, הערה</b> · ווקסמן, kg/explorerGraph.json. המקור הקובע.</p>
     <p class="layer"><b>קשרים</b> (${c.edges.toLocaleString()} בין חכמים, ${c.edgesOther.toLocaleString()} למקומות, משרות ודמויות לא מזוהות) · הגרף של ווקסמן.</p>
+    <p class="layer"><b>סדר הדורות</b> · יחיאל היילפרין, חלק "סדר ימות עולם", דרך ה־API של ספריא (מהדורת ורשה). ${sdh ? `${sdh.counts.paragraphs} פסקאות ב־${sdh.counts.years} שנים; ל־${sdh.counts.proposed} הוצע חכם לפי פתיחת הפסקה, ${LANE.filter((i) => i.kind === 'sdh').length} חד־משמעיות מוצגות בנתיב השנים` : 'לא נטען'}. השנה היא של היילפרין, החכם הוא הצעה.</p>
     <p class="layer"><b>ביוגרפיה, מקומות, תאריכים מתועדים</b> · היימן, תולדות תנאים ואמוראים, כפי שווקסמן חילץ (bio/, hyman/). כל תאריך מסומן מדווח או מוסק, עם המקור.</p>
     <p class="layer"><b>שנים משוערות לכל דור</b> · ספריא, תקופות הזמן. שיעור בלבד, שכבה שאפשר לכבות ולהחליף (data/people/sefaria-periods.json). לאמוראים דור 8 אין תקופה בספריא.</p>
     <p class="layer"><b>הצלבה</b> · ספריא (דור, תיאור, קישורי ויקיפדיה ואנציקלופדיה) וויקידאטה (לידה ופטירה עם דיוק, מקומות, רבנים ותלמידים), בהתאמה מוצעת לפי שם.</p>
@@ -726,6 +743,16 @@ function sourcesHtml(s) {
   return h;
 }
 
+function sdhHtml(s) {
+  const list = SDH_BY.get(s.id) || [];
+  if (!list.length) return '';
+  const flag = (p) => p.ambiguous ? `<span class="bad">השם מתאים לכמה חכמים אצל ווקסמן (${p.ids.map((id) => esc(bare(BY_ID.get(id)?.l || id))).join(' / ')})</span>`
+    : p.partial ? `<span class="bad">הטקסט ממשיך ("${esc(p.nextWord)}"), אולי חכם אחר</span>` : '';
+  return `<h2>סדר הדורות (היילפרין), סדר ימות עולם</h2>
+    <p class="s">השנה היא של היילפרין. הקישור לחכם הוא הצעה לפי פתיחת הפסקה מול השמות של ווקסמן (D25).</p>
+    <ul class="ev">${list.map((e) => `<li><b>${esc(heYear(e.ce))}</b> <span class="s">(${esc(yr(e.ce))} לספירה בערך)</span> · ${esc(SDH_EV_HE[e.proposal.event] || '')} ${flag(e.proposal)}<span class="s"><br>"${esc(e.text)}"<br><a href="https://www.sefaria.org/${encodeURIComponent(e.ref.replace(/ /g, '_'))}" target="_blank" rel="noopener">${esc(e.ref)}</a></span></li>`).join('')}</ul>`;
+}
+
 async function renderSage(s) {
   const est = sefariaFor(s), estText = sefariaText(est);
   const evs = datedOf(s), places = s.bio?.places || {};
@@ -748,6 +775,7 @@ async function renderSage(s) {
     ${evs.length ? `<h2>תאריכים מתועדים (היימן)</h2><ul class="ev">${evs.map((ev) => `<li><b><bdi>${esc(ev.ceDisplay || '')}</bdi></b> · ${esc(ev.yearLabelHebrew || '')} (${esc(ev.yearNumeric)}) לשטרות · ${esc(ev.eventKind || '')} · ${esc(cert(ev.certainty) || '')}<span class="s"><br>מקור: ${esc(ev.source || '')}${ev.basisText ? `<br>"${esc(ev.basisText)}"` : ''}${ev.note ? `<br>${esc(ev.note)}` : ''}</span></li>`).join('')}</ul>` : ''}
     <p class="dl">${s.bio?.slug ? `<a href="https://www.girsology.com/bio/${encodeURIComponent(s.bio.slug)}" target="_blank" rel="noopener">הדף שלו ב־Girsology</a>` : ''}${s.hyman ? `<a href="https://he.wikisource.org/wiki/${encodeURIComponent('תולדות_תנאים_ואמוראים')}" target="_blank" rel="noopener" title="ערכים: ${esc(s.hyman.map((h) => h.name).join(' · '))}">היימן בוויקיטקסט</a>` : ''}</p>
     ${s.hyman ? `<p class="s">ערכים אצל היימן: ${s.hyman.map((h) => esc(h.name)).join(' · ')}</p>` : ''}
+    ${sdhHtml(s)}
     <h2>הצלבה: ספריא וויקידאטה</h2>
     ${sourcesHtml(s)}
     <h2>קשרים בגרף של ווקסמן</h2>
