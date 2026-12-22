@@ -192,6 +192,7 @@ function highlightBeat() {
   const key = `${si}|${live?.id}|${t >= (timeline.end ?? timeline.duration)}`;
   if (key !== lastNow) {
     lastNow = key;
+    captionDirty = true;
     markLegend($('#legend'), { beat: live, index: scene.beats.indexOf(live), total: scene.beats.length,
       seg, segIndex: si, segTotal: scene.segments?.length || 0, voiceName, ended: t >= (timeline.end ?? timeline.duration) });
   }
@@ -209,6 +210,19 @@ function highlightBeat() {
   } else {
     $('#cap-meta').textContent = t >= timeline.rakeStart ? 'מגרפה' : seg ? 'קריאה' : '';
     $('#cap-text').textContent = seg?.plain || '';
+  }
+  if (captionDirty) { captionDirty = false; fitCaption(); }
+}
+// In the full view a long segment is set smaller, so that all of it is on screen (it scrolls below 12px).
+let captionDirty = false;
+function fitCaption() {
+  const box = $('#caption'), text = $('#cap-text');
+  text.style.fontSize = '';
+  if (!document.body.classList.contains('full')) return;
+  box.scrollTop = 0;
+  for (let px = 22; px >= 12; px--) {
+    text.style.fontSize = px + 'px';
+    if (box.scrollHeight <= box.clientHeight) break;
   }
 }
 
@@ -365,7 +379,36 @@ window.addEventListener('keydown', (e) => {
   if (e.target.closest('input, select, textarea')) return;
   if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }
 });
-window.addEventListener('resize', () => board.resize());
+window.addEventListener('resize', () => { board.resize(); captionDirty = true; });
+
+// ---------- full view
+// The page itself hides everything but the board and the text; the browser's own fullscreen is added
+// where it exists (iPhone Safari has none for a page). The controls fade, a touch brings them back.
+const root = document.documentElement;
+let idleTimer = null;
+const isFull = () => document.body.classList.contains('full');
+function wake() {
+  document.body.classList.remove('idle');
+  clearTimeout(idleTimer);
+  if (isFull()) idleTimer = setTimeout(() => document.body.classList.add('idle'), 3000);
+}
+function setFull(on) {
+  if (on === isFull()) return;
+  document.body.classList.toggle('full', on);
+  $('#full-exit').hidden = !on;
+  if (on) root.requestFullscreen?.({ navigationUI: 'hide' })?.catch(() => {});
+  else if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+  $(on ? '#full-exit' : '#full-enter').focus({ preventScroll: true });
+  wake();
+  board.resize(); captionDirty = true;
+}
+$('#full-enter').addEventListener('click', () => setFull(true));
+$('#full-exit').addEventListener('click', () => setFull(false));
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) setFull(false); });
+window.addEventListener('keydown', (e) => { if (e.key === 'Escape') setFull(false); });
+for (const ev of ['pointermove', 'pointerdown', 'keydown', 'input']) window.addEventListener(ev, () => { if (isFull()) wake(); });
+// On a phone the description covers the board and its controls, so it starts folded; its button opens it.
+if (matchMedia('(max-width: 860px)').matches) $('#desc').classList.add('closed');
 
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 function frame(now) {

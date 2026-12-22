@@ -118,3 +118,35 @@ td small { display: block; color: #6d685e; font-size: 11px; direction: ltr; text
 .lg-links a, #scene-links a { color: #9fd3ff; }
 #tab-legend .now { background: rgba(255,214,102,.13); box-shadow: inset 3px 0 0 rgba(255,214,102,.9); }
 #scene-links { font-size: 12px; margin: 4px 0 0; }
+
+/* full view: only the board, the balls and the text being read */
+#full-enter { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; }
+@media (max-width: 860px) {
+  #full-enter span { display: none; }
+  #full-enter { padding: 8px 10px; }
+  #transport { gap: 8px; }
+  #transport #scrub { min-width: 0; }
+}
+#full-exit { position: absolute; top: 12px; inset-inline-end: 12px; z-index: 3; background: rgba(19,19,18,.8); padding: 9px 14px; transition: opacity .4s; }
+#full-exit[hidden] { display: none; }
+body.full { overflow: hidden; }
+body.full nav.views, body.full #panel, body.full #layers, body.full #desc, body.full #full-enter { display: none; }
+body.full #stage { position: fixed; inset: 0; height: 100vh; height: 100dvh; z-index: 10; background: var(--bg); }
+body.full #transport { z-index: 2; bottom: 0; inset-inline: 0; padding: 12px 20px 14px; background: rgba(11,11,10,.88); transition: opacity .4s; }
+body.full.idle #transport { opacity: 0; pointer-events: none; }
+body.full.idle #full-exit { opacity: .4; }
+body.full.idle #full-exit:hover, body.full.idle #full-exit:focus-visible { opacity: 1; }
+body.full #caption { display: grid; align-content: safe center; overflow-y: auto; min-height: 0; }
+/* squarish window: text under the board */
+body.full #board { inset: 0; height: calc(100% - 200px); }
+body.full #caption { bottom: 60px; height: 136px; }
+/* upright phone: the board takes the full width, text under it */
+@media (max-aspect-ratio: 3/4) {
+  body.full #board { height: max(100vw, calc(100% - 320px)); }
+  body.full #caption { top: max(100vw, calc(100% - 320px)); bottom: 60px; height: auto; align-content: start; inset-inline: 18px; }
+}
+/* wide screen or phone on its side: the board takes the full height, text beside it */
+@media (min-aspect-ratio: 3/2) {
+  body.full #board { height: 100%; }
+  body.full #caption { top: 60px; bottom: 60px; height: auto; inset-inline: 20px auto; width: calc((100vw - 92vh) / 2 - 36px); max-width: 420px; }
+}
