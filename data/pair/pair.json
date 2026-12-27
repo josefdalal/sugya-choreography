@@ -1,0 +1,78 @@
+{
+ "format": "sugya-choreography/pair@1",
+ "about": "שתי סוגיות של בת קול באותו דקדוק תנועה: עירובין יג ע\"ב (הכרעה) ובבא מציעא נט ע\"ב (דחייה). הקידוד של ווקסמן נשאר בסצנות המלאות ולא השתנה; כאן כל תנועה מציינת מאיפה בא הסיווג שלה. ראו D31, D32.",
+ "board": { "radius_mm": 1200, "ball_mm": 150 },
+ "line": {
+  "explicit": "המילים שבגמרא אומרות את הפעולה",
+  "interpretation": "הפעולה מוסקת, והגמרא לא אומרת אותה באותו מקום"
+ },
+ "phases": [
+  { "id": "dispute", "name": "המחלוקת" },
+  { "id": "voice", "name": "בת הקול" },
+  { "id": "reply", "name": "התגובה" },
+  { "id": "after", "name": "מה נשאר" }
+ ],
+ "scenes": [
+  {
+   "id": "eruvin", "scene": "eruvin-13b-elu-veelu", "title": "אלו ואלו", "ref": "עירובין יג ע\"ב", "verdict": "הקול מכריע",
+   "segments": ["eruvin.13b.10", "eruvin.13b.11"],
+   "omitted": "מעשה הסוכה והברייתא השנייה (eruvin.13b.12–14), ורבי אבא ושמואל שמוסרים את המעשה, אינם בזוג. כולם בסצנה המלאה.",
+   "voices": [
+    { "id": "hillel", "name": "בית הלל", "home": [0.5, 0] },
+    { "id": "shammai", "name": "בית שמאי", "home": [-0.5, 0] },
+    { "id": "voice", "name": "בת קול", "home": [0, -0.86], "light": true },
+    { "id": "below", "name": "סתמא", "home": [0, 0.8] }
+   ],
+   "steps": [
+    { "id": "e1", "phase": "dispute", "segment": "eruvin.13b.10", "words": "שלש שנים נחלקו בית שמאי ובית הלל", "act": "חולקים", "motion": "round", "who": ["hillel", "shammai"], "turns": 3, "dur": 15,
+      "line": "explicit", "by": "ווקסמן", "edges": [68], "note": "הקפה לכל שנה. מספר ההקפות הוא תרגום שלנו של \"שלש שנים\"." },
+    { "id": "e2", "phase": "voice", "segment": "eruvin.13b.10", "words": "יצאה בת קול ואמרה: אלו ואלו דברי אלהים חיים הן", "act": "מקיפה את שני הצדדים", "motion": "embrace", "who": ["voice", "shammai", "hillel"], "dur": 11,
+      "line": "explicit", "by": "אנחנו", "edges": [69], "note": "אצל ווקסמן \"אלו ואלו\" נמצא רק בהערה של קשת הפסיקה, ואין לו קשת אל בית שמאי." },
+    { "id": "e3", "phase": "voice", "segment": "eruvin.13b.10", "words": "והלכה כבית הלל", "act": "פוסקת", "motion": "rule", "who": ["voice", "hillel"], "dur": 5,
+      "line": "explicit", "by": "ווקסמן", "edges": [69], "note": "" },
+    { "id": "e4", "phase": "reply", "segment": "eruvin.13b.11", "words": "מפני מה זכו בית הלל לקבוע הלכה כמותן", "act": "שואל לטעם", "motion": "ask", "who": ["below"], "dur": 4,
+      "line": "explicit", "by": "ווקסמן", "edges": [70], "note": "השאלה היא על הטעם. ההכרעה עצמה אינה מותקפת." },
+    { "id": "e5", "phase": "reply", "segment": "eruvin.13b.11", "words": "ושונין דבריהן ודברי בית שמאי", "act": "הולכים אל דברי הצד השני וחוזרים", "motion": "carry", "who": ["hillel", "shammai"], "dur": 6,
+      "line": "explicit", "by": "אנחנו", "edges": [], "note": "אצל ווקסמן התשובה מקודדת רק דרך הדוגמה מהמשנה בסוכה (קשת 72)." },
+    { "id": "e6", "phase": "after", "segment": null, "words": "", "act": "ההכרעה מתקבלת", "motion": "settle", "who": ["voice"], "dur": 7,
+      "line": "interpretation", "by": "אנחנו", "edges": [], "note": "הגמרא לא אומרת שקיבלו את בת הקול. מסיקים זאת מכך ששאלו רק על הטעם. קריאה אחרת, בפסחים קיד ע\"א: \"ורבי יהושע היא, דאמר אין משגיחין בבת קול\"." }
+   ]
+  },
+  {
+   "id": "achnai", "scene": "bm-59b-achnai", "title": "תנורו של עכנאי", "ref": "בבא מציעא נט ע\"ב", "verdict": "הקול נדחה",
+   "segments": ["bava_metzia.59a.12", "bava_metzia.59b.2", "bava_metzia.59b.3", "bava_metzia.59b.4", "bava_metzia.59b.5"],
+   "omitted": "ביאור השם עכנאי (bava_metzia.59b.1), ורב יהודה, שמואל, רבי נתן ואליהו, אינם בזוג. כולם בסצנה המלאה.",
+   "voices": [
+    { "id": "eliezer", "name": "רבי אליעזר", "home": [0.5, 0] },
+    { "id": "sages", "name": "חכמים", "home": [-0.5, 0] },
+    { "id": "voice", "name": "בת קול", "home": [0, -0.86], "light": true },
+    { "id": "below", "name": "רבי יהושע", "home": [0, 0.8] },
+    { "id": "yirmeya", "name": "רבי ירמיה", "home": [-0.66, -0.58] }
+   ],
+   "steps": [
+    { "id": "a1", "phase": "dispute", "segment": "bava_metzia.59a.12", "words": "רבי אליעזר מטהר, וחכמים מטמאין", "act": "חולקים", "motion": "round", "who": ["eliezer", "sages"], "turns": 1, "dur": 6,
+      "line": "explicit", "by": "ווקסמן", "edges": [52], "note": "" },
+    { "id": "a2", "phase": "dispute", "segment": "bava_metzia.59b.2", "words": "חרוב זה יוכיח", "act": "מביא אות ונהדף", "motion": "sign", "lane": 1, "who": ["eliezer", "sages"], "dur": 6,
+      "line": "explicit", "by": "ווקסמן", "edges": [58, 59], "note": "ווקסמן סימן \"מתריס כלפי\", והציע בהערה פועל חדש: מביא אות." },
+    { "id": "a3", "phase": "dispute", "segment": "bava_metzia.59b.2", "words": "אמת המים יוכיחו", "act": "מביא אות ונהדף", "motion": "sign", "lane": 2, "who": ["eliezer", "sages"], "dur": 6,
+      "line": "explicit", "by": "ווקסמן", "edges": [60, 61], "note": "" },
+    { "id": "a4", "phase": "dispute", "segment": "bava_metzia.59b.3", "words": "כותלי בית המדרש יוכיחו", "act": "מביא אות", "motion": "sign", "lane": 3, "who": ["eliezer", "sages"], "dur": 6,
+      "line": "explicit", "by": "ווקסמן", "edges": [62], "note": "" },
+    { "id": "a5", "phase": "dispute", "segment": "bava_metzia.59b.3", "words": "גער בהם רבי יהושע", "act": "גוער", "motion": "rebuke", "who": ["below", "eliezer"], "dur": 5,
+      "line": "interpretation", "by": "ווקסמן", "edges": [63], "note": "בגמרא הוא גוער בכתלים. ווקסמן סימן את הגערה כדחייה של רבי אליעזר, בוודאות \"חזק\" ולא \"מפורש\"." },
+    { "id": "a6", "phase": "voice", "segment": "bava_metzia.59b.4", "words": "יצאתה בת קול ואמרה: מה לכם אצל רבי אליעזר", "act": "מקיפה צד אחד", "motion": "embrace", "who": ["voice", "eliezer"], "dur": 7,
+      "line": "explicit", "by": "אנחנו", "edges": [65], "note": "היא פונה אל החכמים ומדברת על רבי אליעזר. התנועה מראה על מי, לא אל מי." },
+    { "id": "a7", "phase": "voice", "segment": "bava_metzia.59b.4", "words": "שהלכה כמותו בכל מקום", "act": "פוסקת", "motion": "rule", "who": ["voice", "eliezer"], "dur": 5,
+      "line": "explicit", "by": "ווקסמן", "edges": [65], "note": "אותה תנועה בדיוק כמו \"והלכה כבית הלל\"." },
+    { "id": "a8", "phase": "reply", "segment": "bava_metzia.59b.5", "words": "עמד רבי יהושע על רגליו ואמר: לא בשמים היא", "act": "מקשה על בת הקול", "motion": "confront", "who": ["below", "voice"], "dur": 4,
+      "line": "explicit", "by": "ווקסמן", "edges": [66], "note": "" },
+    { "id": "a9", "phase": "reply", "segment": "bava_metzia.59b.5", "words": "לא בשמים היא", "act": "הקול נהדף והכרעתו מתבטלת", "motion": "expel", "who": ["below", "voice", "eliezer"], "dur": 6,
+      "line": "interpretation", "by": "אנחנו", "edges": [], "note": "ווקסמן סימן קושיה, לא דחייה. בשלב הזה הגמרא עוד שואלת \"מאי לא בשמים היא\"." },
+    { "id": "a10", "phase": "after", "segment": "bava_metzia.59b.5", "words": "אין אנו משגיחין בבת קול", "act": "הדחייה נאמרת במפורש", "motion": "confirm", "who": ["yirmeya", "voice"], "dur": 5,
+      "line": "explicit", "by": "אנחנו", "edges": [69], "note": "רבי ירמיה, אמורא, אומר זאת דורות אחרי המעשה. ווקסמן סימן את דבריו כפירוש לרבי יהושע." },
+    { "id": "a11", "phase": "after", "segment": "bava_metzia.59b.5", "words": "אחרי רבים להטת", "act": "הרבים נכנסים למקום ההכרעה", "motion": "enter", "who": ["sages"], "dur": 5,
+      "line": "interpretation", "by": "אנחנו", "edges": [70], "note": "הגמרא מביאה את הכלל ולא אומרת כאן \"הלכה כחכמים\"." }
+   ]
+  }
+ ]
+}

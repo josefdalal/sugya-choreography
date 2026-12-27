@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הכרעה מול דחייה – בת קול בשתי סוגיות</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/views.css">
+<link rel="stylesheet" href="css/pair.css">
+<!-- stamp:begin (tools/stamp.py) -->
+<script type="importmap">{"imports":{"./src/atlas.js":"./src/atlas.js?v=4d6ffb4e","./src/audio.js":"./src/audio.js?v=06bf699a","./src/board.js":"./src/board.js?v=276d4130","./src/editor.js":"./src/editor.js?v=22bdeb8f","./src/entity.js":"./src/entity.js?v=da5913e1","./src/geometry.js":"./src/geometry.js?v=fde77391","./src/layout.js":"./src/layout.js?v=4ddbfa80","./src/legend.js":"./src/legend.js?v=e131b885","./src/main.js":"./src/main.js?v=e99e0187","./src/motion.js":"./src/motion.js?v=f066f797","./src/pair-board.js":"./src/pair-board.js?v=dd378fa1","./src/pair-motion.js":"./src/pair-motion.js?v=2bfc58b3","./src/pair.js":"./src/pair.js?v=7aa03ef0","./src/scene.js":"./src/scene.js?v=cc12fc23","./src/timeline.js":"./src/timeline.js?v=1b826d64","./src/vendor/d3-force.js":"./src/vendor/d3-force.js?v=8fc8ec8f"}}</script>
+<!-- stamp:end -->
+</head>
+<body class="pair">
+<nav class="views"><a href="index.html">לוח הסצנה</a><a href="pair.html" class="on">הכרעה מול דחייה</a><a href="entity.html">ישות: בת קול</a><a href="atlas.html">אטלס הסיומות</a><a href="timeline.html">ציר הזמן</a></nav>
+<main>
+  <header id="intro">
+    <h1>אותו קול. פעם הוא מכריע, פעם הוא נדחה.</h1>
+    <p>שתי סוגיות באותו דקדוק תנועה. מה שהגמרא אומרת במפורש משאיר עקבה רציפה, ומה שנשען על פרשנות משאיר עקבה מקווקוות.</p>
+  </header>
+  <div id="bar">
+    <div class="seg" role="group" aria-label="איזה לוח" id="views">
+      <button data-view="both">זו לצד זו</button>
+      <button data-view="eruvin">עירובין</button>
+      <button data-view="achnai">עכנאי</button>
+    </div>
+    <div class="seg" role="group" aria-label="מילים" id="words">
+      <button data-words="0">בלי מילים</button>
+      <button data-words="1">עם מילים</button>
+    </div>
+    <a id="to-test" href="#test">מצב בדיקה</a>
+  </div>
+  <div id="boards"></div>
+  <div id="transport2">
+    <button id="play" aria-label="נגן">▶</button>
+    <input id="scrub" type="range" min="0" max="1000" value="0" aria-label="ציר זמן">
+    <span id="clock">0:00</span>
+    <button id="leave-test" hidden>יציאה</button>
+  </div>
+  <section id="who">
+    <h2>מי סימן כל תנועה</h2>
+    <p class="key"><svg width="70" height="12" aria-hidden="true"><line x1="4" y1="6" x2="66" y2="6"/></svg> עקבה רציפה: המילים שבגמרא אומרות את הפעולה.
+    <svg width="70" height="12" aria-hidden="true"><line x1="4" y1="6" x2="66" y2="6" stroke-dasharray="12 9"/></svg> עקבה מקווקוות: הפעולה מוסקת, ואפשר לקרוא אחרת. המספרים הם מספרי הקשתות בקידוד של ווקסמן.</p>
+    <div id="tables"></div>
+  </section>
+</main>
+<script type="module" src="src/pair.js?v=7aa03ef0"></script>
+</body>
+</html>
