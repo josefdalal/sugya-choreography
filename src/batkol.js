@@ -122,7 +122,7 @@ function go(at, told = false) {
 
 function welcome() {
   run++; turn = keys[0].turn; shown = { key: keys[0], time: 0, names: false }; draw();
-  panel(`<h1>כוריאוגרפיה של שיח</h1><p>ארבע תנועות קצרות. אחרי כל אחת נעצור ונשאל מה ראית. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו.</p>
+  panel(`<h1>כוריאוגרפיה של שיח</h1><p>ארבע תנועות קצרות. אחרי כל אחת נעצור ונשאל שאלה אחת. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו.</p>
     <div class="row"><button class="main" id="next">התחלה</button></div>`);
   on('#next', () => go(0));
 }
@@ -137,7 +137,7 @@ function watch(at) {
   play(keys[at], () => ask(at));
 }
 function ask(at) {
-  panel(`<h2><label for="answer">מה קרה כאן, לדעתך?</label></h2><textarea id="answer" maxlength="400" placeholder="במילים שלך"></textarea>
+  panel(`<h2><label for="answer">${esc(keys[at].ask)}</label></h2><textarea id="answer" maxlength="400" placeholder="במילים שלך"></textarea>
     <div class="row"><button class="main" id="send" disabled>המשך</button><button id="unsure">${UNSURE}</button><button id="again">שוב</button></div>`);
   const box = $('#answer');
   box.value = state.draft || '';
@@ -156,8 +156,8 @@ function explain(at) {
   on('#next', () => go(at + 1));
 }
 function summary() {
-  const text = ['כוריאוגרפיה של שיח, מה ראיתי:', ...keys.map((k, i) => `${i + 1}. ${k.words}: ${state.answers[i]}`)].join('\n');
-  panel(`<h1>מה ראית</h1><ol class="sum">${keys.map((k, i) => `<li><p class="quote">${esc(k.words)}</p><p><b>ראית:</b> ${esc(state.answers[i])}</p><p><b>קרה:</b> ${esc(k.happened)}</p></li>`).join('')}</ol>
+  const text = ['כוריאוגרפיה של שיח, מה ראיתי:', ...keys.map((k, i) => `${i + 1}. ${k.ask} ${state.answers[i]}`)].join('\n');
+  panel(`<h1>מה ראית</h1><ol class="sum">${keys.map((k, i) => `<li><p class="quote">${esc(k.words)}</p><p><b>${esc(k.ask)}</b> ${esc(state.answers[i])}</p><p><b>קרה:</b> ${esc(k.happened)}</p></li>`).join('')}</ol>
     <div id="deliver"></div><p class="small"><a href="vocab.html">לאוצר התנועות המלא</a></p>`);
   deliver(text);
 }
