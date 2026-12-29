@@ -1,7 +1,7 @@
 {
  "format": "sugya-choreography/keys@2",
  "about": "הפריימים של עמוד הניסוי batkol.html (D35-D37), ארבעה מעירובין וחמישה מעכנאי. steps הם מספרי הצעדים ב-stage() של אוצר התנועות, turn הוא הסיבוב של העיגול בפוסטר המודפס. השליחה נפרדת לכל סוגיה.",
- "collect": "",
+ "collect": "https://script.google.com/macros/s/AKfycbwYffHqN_aFthMkSS20QlCTAzJ4-7dy9rQ2-4m6TtXf7VqPVC-XeVccy6sfZfo7wqiYQw/exec",
  "keys": [
   {"scene": "eruvin-13b-elu-veelu", "steps": [0], "turn": -90, "ask": "מה קורה בין שני הכדורים שזזים?", "words": "שלש שנים נחלקו", "ref": "עירובין יג ע\"ב", "happened": "בית שמאי ובית הלל חולקים, ואין הכרעה.", "done": "שני הצדדים מקיפים את המרכז זה מול זה. המרכז נשאר ריק."},
   {"scene": "eruvin-13b-elu-veelu", "steps": [1, 2], "turn": -90, "ask": "מי או מה הוא הכדור הלבן, לפי מה שעשה?", "words": "אלו ואלו דברי אלהים חיים הן", "ref": "עירובין יג ע\"ב", "happened": "בת קול, קול מן השמים, אומרת על דברי שני הצדדים שהם דברי אלהים חיים.", "done": "הכדור הלבן הוא בת הקול. היא יוצאת אל כל צד ומקיפה אותו בטבעת."},
