@@ -11,11 +11,12 @@ const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 const json = async (u) => (await fetch(u, { cache: 'no-cache' })).json();
 const VOICE = 'unnamed:בת קול';
 const RATE = 1.7, BALL = 0.083, LINE = 0.062;
-// disc, everyone's lines, names, and an edge that keeps the white ball white where the ground is light
+// The page, the disc, everyone's lines, the names, and an edge that keeps the voice's ball white
+// where the ground is light. The ball stays white in every tone: the questions call it by its colour.
 const TONES = {
-  pink: { page: '#e947a1', disc: '#e947a1', line: '#fbc6d8', name: '#fff' },
-  brown: { page: '#ead9c0', disc: '#b98d63', line: '#e6cfb1', name: '#1c0d05', edge: '#000' },
-  mono: { page: '#fff', disc: '#d9d9d9', line: '#9b9b9b', name: '#000', edge: '#000' },
+  pink: { title: 'ורוד', page: '#e947a1', disc: '#e947a1', line: '#fbc6d8', name: '#fff' },
+  brown: { title: 'חום', page: '#ead9c0', disc: '#b98d63', line: '#e6cfb1', name: '#1c0d05', edge: '#000' },
+  mono: { title: 'שחור לבן', page: '#fff', disc: '#d9d9d9', line: '#9b9b9b', name: '#000', edge: '#000' },
 };
 let tone = TONES.pink;
 const UNSURE = 'לא הבנתי';
@@ -89,7 +90,7 @@ function draw() {
   if (!names) return balls();
   const labels = [];
   const size = Math.max(R * 0.1, 16 * (window.devicePixelRatio || 1));
-  g.font = `500 ${size}px "Heebo", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
+  g.font = `700 ${size}px "Noto Sans Hebrew", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
   const ringed = new Set(tl.steps.filter((q) => q.motion === 'enclose' && (past.has(q.id) || q.id === part.step)).map((q) => q.patient));
   for (const o of voices) {
     const name = o.id.startsWith('stam:') ? 'קול הגמרא' : o.name;
@@ -128,7 +129,7 @@ const groups = [...new Set(keys.map((k) => k.start))].map((start) => ({ start, k
 const pages = groups.flatMap((q, n) => [...q.keys.map((k, i) => ({ n, i, key: k, at: q.start + i })), { n, sum: true }]);
 // a random mark joins the two sendings of one visit; it says nothing about the visitor
 const mark = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => (x % 36).toString(36)).join('');
-const fresh = () => ({ visit: mark(), at: -1, answers: [], sent: [], told: false });
+const fresh = () => ({ visit: mark(), at: -1, answers: [], tones: [], sent: [], told: false });
 const STORE = 'batkol-2';
 let state = (() => { try { return JSON.parse(sessionStorage.getItem(STORE)); } catch { return null; } })() || fresh();
 const keep = () => { try { sessionStorage.setItem(STORE, JSON.stringify(state)); } catch { /* private window */ } };
@@ -140,6 +141,7 @@ function go(at, told = false) {
   const page = pages[at], group = groups[page?.n ?? 0];
   const now = page ? page.sum ? group.keys.length : page.i : -1;
   $('#dots').innerHTML = group.keys.map((_, i) => `<li class="${i < now ? 'done' : i === now ? 'now' : ''}"${i === now ? ' aria-current="step"' : ''}><span hidden>${i + 1}</span></li>`).join('');
+  document.body.classList.toggle('told', told);
   $('#board').hidden = !!page?.sum;
   window.scrollTo(0, 0);
   if (!page) return welcome();
@@ -150,7 +152,8 @@ function go(at, told = false) {
 
 function welcome() {
   run++; turn = keys[0].turn; shown = { key: keys[0], time: 0, names: false }; draw();
-  panel(`<h1>כוריאוגרפיה של שיח</h1><p>שתי סוגיות, בתנועות קצרות. אחרי כל תנועה נעצור ונשאל שאלה אחת. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו. אפשר לשלוח ולסיים כבר אחרי הסוגיה הראשונה.</p>
+  panel(`<h1 class="title">כוריאוגרפיה של שיח</h1><p>שתי סוגיות, בתנועות קצרות. אחרי כל תנועה נעצור ונשאל שאלה אחת. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו. אפשר לשלוח לנו בסוף, וגם כבר אחרי הסוגיה הראשונה.</p>
+    <p><b>תודה מראש, יוסף והקלוד שלו</b></p>
     <div class="row"><button class="main" id="next">התחלה</button></div>`);
   on('#next', () => go(0));
 }
@@ -172,7 +175,7 @@ function ask(page) {
   const ready = () => { $('#send').disabled = !box.value.trim(); };
   box.addEventListener('input', () => { state.draft = box.value; keep(); ready(); });
   ready();
-  const done = (text) => { state.answers[page.at] = text; state.draft = ''; go(state.at, true); };
+  const done = (text) => { state.answers[page.at] = text; (state.tones ??= [])[page.at] = tone.title; state.draft = ''; go(state.at, true); };
   on('#send', () => done(box.value.trim()));
   on('#unsure', () => done(UNSURE));
   on('#again', () => watch(page));
@@ -198,7 +201,7 @@ function deliver(n, failed = false) {
   const on_ = more ? `<button${sent ? ' class="main"' : ''} id="onward">${sent || !collect ? 'לסוגיה השנייה' : 'להמשיך בלי לשלוח'}</button>` : '<button id="reset">מבקר חדש</button>';
   const row = (...x) => `<div class="row">${x.join('')}${on_}</div>`;
   $('#deliver').innerHTML = sent ? `<p class="quote">התשובות נשלחו, תודה</p>${row()}`
-    : collect && !failed ? `<p class="small">נשמרות רק התשובות, בלי שם. מספר אקראי מחבר בין שתי השליחות.</p>${row('<button class="main" id="send">שליחה</button>')}`
+    : collect && !failed ? `<p class="small">נשמרות רק התשובות והצבע שבחרת, בלי שם. מספר אקראי מחבר בין שתי השליחות.</p>${row('<button class="main" id="send">שליחה</button>')}`
     : collect ? `<p><b>התשובות לא נשלחו.</b> הן עדיין בטלפון הזה.</p>${row('<button class="main" id="send">לנסות שוב</button>', '<button id="copy">העתקה</button>')}`
     : `<p class="small">התשובות נמצאות רק בטלפון הזה.</p>${row('<button id="copy">העתקה</button>')}`;
   const when = (sel, f) => { if ($(sel)) on(sel, f); };
@@ -208,9 +211,11 @@ function deliver(n, failed = false) {
     let ok = false;
     try {
       // a plain text body keeps this a simple request, which the script can answer across sites
-      const body = JSON.stringify({ visit: state.visit, start, answers: own.map((_, i) => state.answers[start + i]) });
-      const res = await fetch(collect, { method: 'POST', body, signal: AbortSignal.timeout?.(20000) });
+      const post = (from, cells) => fetch(collect, { method: 'POST', body: JSON.stringify({ visit: mine.visit, start: from, answers: cells }), signal: AbortSignal.timeout?.(20000) });
+      const res = await post(start, own.map((_, i) => mine.answers[start + i]));
       ok = res.ok && (await res.json()).saved === true;
+      // the colours the answers were given in go to the column after the last question; nice to have, never waited for
+      if (ok) post(keys.length, [[...new Set((mine.tones || []).filter(Boolean))].join(', ')]).catch(() => {});
     } catch { /* told to the visitor below */ }
     if (ok) { mine.sent[n] = true; keep(); }
     // the visitor may have moved on while the answers were on their way
@@ -230,15 +235,30 @@ function paint(name) {
   tone = TONES[id];
   document.documentElement.dataset.tone = id;
   $('meta[name="theme-color"]').content = tone.page;
-  for (const b of document.querySelectorAll('#tones button')) b.setAttribute('aria-pressed', b.dataset.tone === id);
+  for (const b of document.querySelectorAll('#tones [data-tone]')) b.setAttribute('aria-pressed', b.dataset.tone === id);
   draw();
 }
-for (const b of document.querySelectorAll('#tones button')) b.addEventListener('click', () => {
+for (const b of document.querySelectorAll('#tones [data-tone]')) b.addEventListener('click', () => {
   paint(b.dataset.tone);
   try { localStorage.setItem('batkol-tone', b.dataset.tone); } catch { /* private window */ }
 });
 paint(document.documentElement.dataset.tone);
 
+// ---------- a new visit, on the newest version of the page
+async function restart() {
+  state = fresh(); keep();
+  // the page is taken from the server past the browser's own copy; scripts and styles carry their version
+  try { await fetch(location.pathname, { cache: 'reload', signal: AbortSignal.timeout?.(5000) }); } catch { /* offline: the copy will do */ }
+  location.reload();
+}
+const unsent = () => !!state.draft || groups.some((q, n) => !state.sent[n] && q.keys.some((_, i) => state.answers[q.start + i]));
+$('#restart').addEventListener('click', () => {
+  if (!unsent()) return restart();
+  $('#sure').returnValue = 'no';
+  $('#sure').showModal();
+});
+$('#sure').addEventListener('close', (e) => { if (e.currentTarget.returnValue === 'yes') restart(); });
+
 window.addEventListener('resize', draw);
-await Promise.race([document.fonts?.load('500 20px "Heebo"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
+await Promise.race([document.fonts?.load('700 20px "Noto Sans Hebrew"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
 go(state.at < pages.length ? state.at : -1, state.told);
