@@ -7,10 +7,11 @@ import { easeInOut } from './geometry.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-const json = async (u) => (await fetch(u)).json();
+// always asks the server, so nobody meets old questions or an old address for the answers
+const json = async (u) => (await fetch(u, { cache: 'no-cache' })).json();
 const VOICE = 'unnamed:בת קול';
 const RATE = 1.7, BALL = 0.083, LINE = 0.062;
-const GROUND = '#e41186';
+const GROUND = '#e947a1';
 const UNSURE = 'לא הבנתי';
 
 const [vocab, { keys, collect }] = await Promise.all([json('data/vocab/vocab.json'), json('data/vocab/keys.json')]);
@@ -60,7 +61,7 @@ function draw() {
     const n = Math.max(1, Math.round((m.pts.length - 1) * u));
     g.beginPath();
     for (let i = 0; i <= n; i++) g[i ? 'lineTo' : 'moveTo'](...at(m.pts[i]));
-    g.strokeStyle = lit ? '#000' : '#f8a7c1'; g.stroke();
+    g.strokeStyle = lit ? '#000' : '#fbc6d8'; g.stroke();
   }
   g.beginPath(); g.arc(c, c, R * 0.985, 0, 7); g.lineWidth = R * 0.045; g.strokeStyle = '#000'; g.stroke();
 
@@ -76,7 +77,7 @@ function draw() {
     g.fillStyle = o.light ? '#fff' : '#000'; g.fill();
   }
   if (!names) return;
-  const size = Math.max(R * 0.125, 17 * (window.devicePixelRatio || 1));
+  const size = Math.max(R * 0.125, 19 * (window.devicePixelRatio || 1));
   g.font = `700 ${size}px "Karantina", "Heebo", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
   const ringed = new Set(tl.steps.filter((q) => q.motion === 'enclose' && (past.has(q.id) || q.id === part.step)).map((q) => q.patient));
   for (const o of voices) {
@@ -184,7 +185,7 @@ function deliver(n, failed = false) {
   $('#deliver').innerHTML = sent ? `<p class="quote">התשובות נשלחו, תודה</p>${row()}`
     : collect && !failed ? `<p class="small">נשמרות רק התשובות, בלי שם. מספר אקראי מחבר בין שתי השליחות.</p>${row('<button class="main" id="send">שליחה</button>')}`
     : collect ? `<p><b>התשובות לא נשלחו.</b> הן עדיין בטלפון הזה.</p>${row('<button class="main" id="send">לנסות שוב</button>', '<button id="copy">העתקה</button>')}`
-    : `<p class="small">התשובות נמצאות רק בטלפון הזה. הן יגיעו אלינו רק אם תבחרו לשלוח אותן.</p>${row(navigator.share ? '<button class="main" id="share">שליחה</button>' : '', '<button id="copy">העתקה</button>')}`;
+    : `<p class="small">התשובות נמצאות רק בטלפון הזה.</p>${row('<button id="copy">העתקה</button>')}`;
   const when = (sel, f) => { if ($(sel)) on(sel, f); };
   when('#send', async (e) => {
     const b = e.currentTarget, mine = state;
@@ -200,7 +201,6 @@ function deliver(n, failed = false) {
     // the visitor may have moved on while the answers were on their way
     if (state === mine && pages[state.at]?.sum && pages[state.at].n === n) deliver(n, !ok);
   });
-  when('#share', () => navigator.share({ text }).catch(() => {}));
   when('#copy', async (e) => {
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(text); b.textContent = 'הועתק'; } catch { b.textContent = 'ההעתקה נחסמה'; }
