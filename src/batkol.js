@@ -11,7 +11,7 @@ const VOICE = 'unnamed:בת קול';
 const RATE = 1.7, BALL = 0.083, LINE = 0.062;
 const UNSURE = 'לא הבנתי';
 
-const [vocab, { keys }] = await Promise.all([json('data/vocab/vocab.json'), json('data/vocab/keys.json')]);
+const [vocab, { keys, collect }] = await Promise.all([json('data/vocab/vocab.json'), json('data/vocab/keys.json')]);
 const scenes = {};
 for (const id of new Set(keys.map((k) => k.scene))) {
   const staged = stage(await json(`data/scenes/${id}.json`), vocab);
@@ -158,15 +158,35 @@ function explain(at) {
 function summary() {
   const text = ['כוריאוגרפיה של שיח, מה ראיתי:', ...keys.map((k, i) => `${i + 1}. ${k.words}: ${state.answers[i]}`)].join('\n');
   panel(`<h1>מה ראית</h1><ol class="sum">${keys.map((k, i) => `<li><p class="quote">${esc(k.words)}</p><p><b>ראית:</b> ${esc(state.answers[i])}</p><p><b>קרה:</b> ${esc(k.happened)}</p></li>`).join('')}</ol>
-    <p class="small">התשובות נמצאות רק בטלפון הזה. הן יגיעו אלינו רק אם תבחרו לשלוח אותן.</p>
-    <div class="row">${navigator.share ? '<button class="main" id="share">שליחת התשובות</button>' : ''}<button id="copy"${navigator.share ? '' : ' class="main"'}>העתקה</button><button id="reset">מבקר חדש</button></div>
-    <p class="small"><a href="vocab.html">לאוצר התנועות המלא</a></p>`);
-  if (navigator.share) on('#share', () => navigator.share({ text }).catch(() => {}));
-  on('#copy', async (e) => {
+    <div id="deliver"></div><p class="small"><a href="vocab.html">לאוצר התנועות המלא</a></p>`);
+  deliver(text);
+}
+// The answers go to the sheet behind `collect`, with no name and nothing that identifies the visitor.
+// "Sent" is shown only once the sheet has confirmed the row; until then the answers stay here.
+function deliver(text, failed = false) {
+  const reset = '<button id="reset">מבקר חדש</button>';
+  const share = `${navigator.share ? '<button class="main" id="share">שליחת התשובות</button>' : ''}<button id="copy"${navigator.share ? '' : ' class="main"'}>העתקה</button>`;
+  $('#deliver').innerHTML = state.sent ? `<h2 class="quote">התשובות נשלחו, תודה</h2><div class="row">${reset}</div>`
+    : collect && !failed ? `<p class="small">נשמרות רק התשובות, בלי שם.</p><div class="row"><button class="main" id="send">שליחה</button></div>`
+    : collect ? `<p><b>התשובות לא נשלחו.</b> הן עדיין בטלפון הזה.</p><div class="row"><button class="main" id="send">לנסות שוב</button><button id="copy">העתקה</button></div>`
+    : `<p class="small">התשובות נמצאות רק בטלפון הזה. הן יגיעו אלינו רק אם תבחרו לשלוח אותן.</p><div class="row">${share}${reset}</div>`;
+  const when = (sel, f) => { if ($(sel)) on(sel, f); };
+  when('#send', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true; b.textContent = 'שולח';
+    try {
+      // a plain text body keeps this a simple request, which the script can answer across sites
+      const res = await fetch(collect, { method: 'POST', body: JSON.stringify({ answers: state.answers }), signal: AbortSignal.timeout?.(20000) });
+      if (!res.ok || !(await res.json()).saved) throw new Error('not saved');
+      state.sent = true; keep(); deliver(text);
+    } catch { deliver(text, true); }
+  });
+  when('#share', () => navigator.share({ text }).catch(() => {}));
+  when('#copy', async (e) => {
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(text); b.textContent = 'הועתק'; } catch { b.textContent = 'ההעתקה נחסמה'; }
   });
-  on('#reset', () => { state.answers = []; state.draft = ''; go(-1); });
+  when('#reset', () => { state.answers = []; state.draft = ''; state.sent = false; go(-1); });
 }
 
 window.addEventListener('resize', draw);

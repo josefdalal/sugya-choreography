@@ -1,6 +1,7 @@
 {
  "format": "sugya-choreography/keys@1",
  "about": "ארבעת הרגעים שבפוסטר, לעמוד הניסוי batkol.html (D35). steps הם מספרי הצעדים ב-stage() של אוצר התנועות, turn הוא הסיבוב של העיגול בפוסטר המודפס.",
+ "collect": "",
  "keys": [
   { "scene": "eruvin-13b-elu-veelu", "steps": [0], "turn": -90, "words": "שלש שנים נחלקו", "ref": "עירובין יג ע\"ב",
     "happened": "בית שמאי ובית הלל חולקים, ואין הכרעה.",
