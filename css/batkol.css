@@ -50,5 +50,5 @@ main:has(textarea:focus) + #tones { display: none; }
 dialog { margin: auto; width: min(340px, calc(100% - 40px)); padding: 20px; color: var(--ink); background: var(--bg); border: 2.5px solid var(--ink); }
 dialog .row { margin-top: 16px; }
 dialog::backdrop { background: rgb(0 0 0 / .45); }
-.told #board { width: min(100%, 36vh); width: min(100%, 36svh); }
+.told #board { width: min(100%, 33vh); width: min(100%, 33svh); }
 .told dd { line-height: 1.38; }

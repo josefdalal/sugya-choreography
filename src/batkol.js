@@ -141,7 +141,7 @@ function go(at, told = false) {
   const page = pages[at], group = groups[page?.n ?? 0];
   const now = page ? page.sum ? group.keys.length : page.i : -1;
   $('#dots').innerHTML = group.keys.map((_, i) => `<li class="${i < now ? 'done' : i === now ? 'now' : ''}"${i === now ? ' aria-current="step"' : ''}><span hidden>${i + 1}</span></li>`).join('');
-  document.body.classList.toggle('told', told);
+  document.body.classList.toggle('told', told || at < 0);
   $('#board').hidden = !!page?.sum;
   window.scrollTo(0, 0);
   if (!page) return welcome();
