@@ -77,8 +77,8 @@ function draw() {
     g.fillStyle = o.light ? '#fff' : '#000'; g.fill();
   }
   if (!names) return;
-  const size = Math.max(R * 0.125, 19 * (window.devicePixelRatio || 1));
-  g.font = `700 ${size}px "Karantina", "Heebo", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
+  const size = Math.max(R * 0.1, 16 * (window.devicePixelRatio || 1));
+  g.font = `500 ${size}px "Heebo", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
   const ringed = new Set(tl.steps.filter((q) => q.motion === 'enclose' && (past.has(q.id) || q.id === part.step)).map((q) => q.patient));
   for (const o of voices) {
     const name = o.id.startsWith('stam:') ? 'קול הגמרא' : o.name;
@@ -86,7 +86,7 @@ function draw() {
     const inRing = ringed.has(o.id) && Math.hypot(pos[o.id].x - tl.home[o.id].x, pos[o.id].y - tl.home[o.id].y) < 0.01;
     const ty = y + up * ((inRing ? 0.17 + LINE / 2 : BALL) * R + size * 0.62), half = Math.sqrt(Math.max(0, (R * 0.94) ** 2 - (Math.abs(ty - c) + size / 2) ** 2));
     const tx = Math.max(c - half + w, Math.min(c + half - w, x));
-    g.lineWidth = size * 0.3; g.strokeStyle = GROUND; g.strokeText(name, tx, ty);
+    g.lineWidth = size * 0.5; g.strokeStyle = GROUND; g.strokeText(name, tx, ty);
     g.fillStyle = '#fff'; g.fillText(name, tx, ty);
   }
 }
@@ -210,5 +210,5 @@ function deliver(n, failed = false) {
 }
 
 window.addEventListener('resize', draw);
-await Promise.race([document.fonts?.load('700 20px "Karantina"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
+await Promise.race([document.fonts?.load('500 20px "Heebo"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
 go(state.at < pages.length ? state.at : -1, state.told);

@@ -9,26 +9,26 @@ main { width: 100%; max-width: 460px; min-height: 100dvh; margin: 0 auto; paddin
 #dots li.done { background: var(--ink); }
 #dots li.now { background: #fff; }
 #board { display: block; width: min(100%, 46dvh); aspect-ratio: 1; margin: 14px auto 12px; }
-h1, h2 { font: 700 46px/1 "Karantina", "Heebo", sans-serif; }
-h1 { font-size: 56px; }
-h2 { font-size: 38px; }
+/* Karantina Light for the title and the quotes only; whatever has to be read fast is Heebo */
+h1 { font: 300 64px/1 "Karantina", "Heebo", sans-serif; }
+h2 { font: 500 24px/1.3 "Heebo", system-ui, Arial, sans-serif; }
 #board[hidden] { display: none; }
 #panel { padding-top: 4px; }
 #panel > * + * { margin-top: 12px; }
 .ref { font-size: 15px; font-weight: 500; }
-.quote { font: 700 38px/1.05 "Karantina", "Heebo", sans-serif; color: #fff; }
+.quote { font: 300 46px/1 "Karantina", "Heebo", sans-serif; color: #fff; }
 dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; }
-dt { font: 700 23px/1.2 "Karantina", "Heebo", sans-serif; white-space: nowrap; }
+dt { font-weight: 500; line-height: 1.45; white-space: nowrap; }
 dd { margin: 0; line-height: 1.45; }
 textarea { display: block; width: 100%; min-height: 84px; padding: 10px 12px; font: inherit; color: var(--ink); background: #fff; border: 2.5px solid var(--ink); border-radius: 0; resize: vertical; }
 .row { display: flex; gap: 10px; flex-wrap: wrap; }
-button { font: 700 27px/1 "Karantina", "Heebo", sans-serif; min-height: 52px; padding: 8px 20px; color: var(--ink); background: none; border: 2.5px solid var(--ink); border-radius: 0; cursor: pointer; touch-action: manipulation; }
+button { font: 500 19px/1.2 "Heebo", system-ui, Arial, sans-serif; min-height: 52px; padding: 8px 16px; color: var(--ink); background: none; border: 2.5px solid var(--ink); border-radius: 0; cursor: pointer; touch-action: manipulation; }
 button.main { background: var(--ink); color: #fff; flex: 1; }
 button:disabled { opacity: .4; cursor: default; }
 button:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 .sum { list-style: none; padding: 0; }
 .sum li { border-top: 2.5px solid var(--ink); padding: 10px 0 14px; }
-.sum .quote { font-size: 28px; }
+.sum .quote { font-size: 36px; }
 .sum p + p { margin-top: 4px; }
 .small { font-size: 15px; }
 a { color: var(--ink); }
