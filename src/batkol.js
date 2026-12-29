@@ -72,11 +72,14 @@ function draw() {
     const k = (2 * BALL + 0.01) / d;
     pos[part.agent] = { x: v.x + (s.x - v.x) * k, y: v.y + (s.y - v.y) * k };
   }
-  for (const o of voices) {
-    g.beginPath(); g.arc(...at(pos[o.id]), BALL * R, 0, 7);
-    g.fillStyle = o.light ? '#fff' : '#000'; g.fill();
-  }
-  if (!names) return;
+  const balls = () => {
+    for (const o of voices) {
+      g.beginPath(); g.arc(...at(pos[o.id]), BALL * R, 0, 7);
+      g.fillStyle = o.light ? '#fff' : '#000'; g.fill();
+    }
+  };
+  if (!names) return balls();
+  const labels = [];
   const size = Math.max(R * 0.1, 16 * (window.devicePixelRatio || 1));
   g.font = `500 ${size}px "Heebo", sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.direction = 'rtl';
   const ringed = new Set(tl.steps.filter((q) => q.motion === 'enclose' && (past.has(q.id) || q.id === part.step)).map((q) => q.patient));
@@ -87,8 +90,12 @@ function draw() {
     const ty = y + up * ((inRing ? 0.17 + LINE / 2 : BALL) * R + size * 0.62), half = Math.sqrt(Math.max(0, (R * 0.94) ** 2 - (Math.abs(ty - c) + size / 2) ** 2));
     const tx = Math.max(c - half + w, Math.min(c + half - w, x));
     g.lineWidth = size * 0.5; g.strokeStyle = GROUND; g.strokeText(name, tx, ty);
-    g.fillStyle = '#fff'; g.fillText(name, tx, ty);
+    labels.push([name, tx, ty]);
   }
+  // the balls go over the names' outline, so that no ball looks bitten
+  balls();
+  g.fillStyle = '#fff';
+  for (const l of labels) g.fillText(...l);
 }
 
 let run = 0;
