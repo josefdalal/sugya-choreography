@@ -1,5 +1,5 @@
 /* the visitor's page behind the poster's QR: one column, for a phone held upright */
-:root { --bg: #da4b8b; --ink: #1d0418; --disc: #d82e84; }
+:root { --bg: #e41186; --ink: #14000f; }
 * { box-sizing: border-box; margin: 0; }
 html { background: var(--bg); -webkit-text-size-adjust: 100%; }
 body { font: 400 18px/1.5 "Heebo", system-ui, Arial, sans-serif; color: var(--ink); }

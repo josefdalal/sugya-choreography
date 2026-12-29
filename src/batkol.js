@@ -1,5 +1,6 @@
-// The page behind the poster's QR (D35). Four moments; each one plays, stops, and asks what the
-// visitor saw. The explanation and the names come only after an answer, or the test tests nothing.
+// The page behind the poster's QR (D35, D37). Two sugyot, one motion to a frame; each frame plays,
+// stops, and asks one question. The answers of each sugya are sent apart, so half a visit counts.
+// The explanation and the names come only after an answer, or the test tests nothing.
 import { stage, compile } from './vocab-motion.js';
 import { ballAt } from './pair-motion.js';
 import { easeInOut } from './geometry.js';
@@ -9,6 +10,7 @@ const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 const json = async (u) => (await fetch(u)).json();
 const VOICE = 'unnamed:בת קול';
 const RATE = 1.7, BALL = 0.083, LINE = 0.062;
+const GROUND = '#e41186';
 const UNSURE = 'לא הבנתי';
 
 const [vocab, { keys, collect }] = await Promise.all([json('data/vocab/vocab.json'), json('data/vocab/keys.json')]);
@@ -18,18 +20,21 @@ for (const id of new Set(keys.map((k) => k.scene))) {
   scenes[id] = { ...staged, tl: compile(staged) };
 }
 // A key is a few stretches of its scene's timeline, one after the other. A step that was left out
-// begins and ends with everyone in place, so the cut does not show.
+// begins and ends with everyone in place, so the cut does not show. A push stops at the rim, as on
+// the poster; the way back opens the next frame.
 for (const [i, k] of keys.entries()) {
   const { tl } = scenes[k.scene];
   let at = 0;
+  const last = keys[i - 1]?.parts.at(-1);
   k.parts = k.steps.map((n) => {
     const s = tl.steps[n];
     const pushed = s.motion === 'push' ? tl.moves.filter((m) => m.step === n && m.who !== s.agent).at(-1) : null;
-    const part = { step: n, agent: s.agent, t0: s.t0, t1: pushed ? pushed.t1 : s.t1, at };
+    const part = { step: n, agent: s.agent, t0: last?.cut && n === last.step + 1 ? last.t1 : s.t0, cut: !!pushed, t1: pushed ? pushed.t1 : s.t1, at };
     at += part.t1 - part.t0 + 0.7;
     return part;
   });
   k.length = at - 0.7;
+  k.start = keys.findIndex((q) => q.scene === k.scene);
   // what the earlier moments of the same sugya left on the board
   k.before_ = keys.slice(0, i).filter((q) => q.scene === k.scene).flatMap((q) => q.steps);
 }
@@ -46,7 +51,7 @@ function draw() {
   const at = (p) => [c + (p.x * Math.cos(a) - p.y * Math.sin(a)) * R, c + (p.x * Math.sin(a) + p.y * Math.cos(a)) * R];
   const part = key.parts.filter((p) => time >= p.at).at(-1), t = Math.min(part.t1, part.t0 + time - part.at);
   g.clearRect(0, 0, px, px);
-  g.beginPath(); g.arc(c, c, R, 0, 7); g.fillStyle = '#d82e84'; g.fill();
+  g.beginPath(); g.arc(c, c, R, 0, 7); g.fillStyle = GROUND; g.fill();
   g.lineCap = g.lineJoin = 'round'; g.lineWidth = LINE * R;
   const past = new Set([...key.before_, ...key.parts.filter((p) => p.at < part.at).map((p) => p.step)]);
   const lines = tl.moves.filter((m) => m.line && (past.has(m.step) || (m.step === part.step && t > m.t0)));
@@ -55,7 +60,7 @@ function draw() {
     const n = Math.max(1, Math.round((m.pts.length - 1) * u));
     g.beginPath();
     for (let i = 0; i <= n; i++) g[i ? 'lineTo' : 'moveTo'](...at(m.pts[i]));
-    g.strokeStyle = lit ? '#000' : '#f2b7c1'; g.stroke();
+    g.strokeStyle = lit ? '#000' : '#f8a7c1'; g.stroke();
   }
   g.beginPath(); g.arc(c, c, R * 0.985, 0, 7); g.lineWidth = R * 0.045; g.strokeStyle = '#000'; g.stroke();
 
@@ -80,7 +85,7 @@ function draw() {
     const inRing = ringed.has(o.id) && Math.hypot(pos[o.id].x - tl.home[o.id].x, pos[o.id].y - tl.home[o.id].y) < 0.01;
     const ty = y + up * ((inRing ? 0.17 + LINE / 2 : BALL) * R + size * 0.62), half = Math.sqrt(Math.max(0, (R * 0.94) ** 2 - (Math.abs(ty - c) + size / 2) ** 2));
     const tx = Math.max(c - half + w, Math.min(c + half - w, x));
-    g.lineWidth = size * 0.3; g.strokeStyle = '#d82e84'; g.strokeText(name, tx, ty);
+    g.lineWidth = size * 0.3; g.strokeStyle = GROUND; g.strokeText(name, tx, ty);
     g.fillStyle = '#fff'; g.fillText(name, tx, ty);
   }
 }
@@ -103,92 +108,107 @@ function play(key, then) {
 function still(key, names) { run++; turn = key.turn; shown = { key, time: key.length, names }; draw(); }
 
 // ---------- the visit
-const saved = (() => { try { return JSON.parse(sessionStorage.getItem('batkol')); } catch { return null; } })();
-const state = saved?.answers ? saved : { at: -1, answers: [], told: false };
-const keep = () => { try { sessionStorage.setItem('batkol', JSON.stringify(state)); } catch { /* private window */ } };
+const groups = [...new Set(keys.map((k) => k.start))].map((start) => ({ start, keys: keys.filter((k) => k.start === start) }));
+const pages = groups.flatMap((q, n) => [...q.keys.map((k, i) => ({ n, i, key: k, at: q.start + i })), { n, sum: true }]);
+// a random mark joins the two sendings of one visit; it says nothing about the visitor
+const mark = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (x) => (x % 36).toString(36)).join('');
+const fresh = () => ({ visit: mark(), at: -1, answers: [], sent: [], told: false });
+const STORE = 'batkol-2';
+let state = (() => { try { return JSON.parse(sessionStorage.getItem(STORE)); } catch { return null; } })() || fresh();
+const keep = () => { try { sessionStorage.setItem(STORE, JSON.stringify(state)); } catch { /* private window */ } };
 const panel = (html) => { $('#panel').innerHTML = html; };
 const on = (sel, f) => $(sel).addEventListener('click', f);
 
 function go(at, told = false) {
   state.at = at; state.told = told; keep();
-  $('#dots').innerHTML = keys.map((_, i) => `<li class="${i < at ? 'done' : i === at ? 'now' : ''}"${i === at ? ' aria-current="step"' : ''}><span hidden>${i + 1}</span></li>`).join('');
-  $('#board').hidden = at >= keys.length;
+  const page = pages[at], group = groups[page?.n ?? 0];
+  const now = page ? page.sum ? group.keys.length : page.i : -1;
+  $('#dots').innerHTML = group.keys.map((_, i) => `<li class="${i < now ? 'done' : i === now ? 'now' : ''}"${i === now ? ' aria-current="step"' : ''}><span hidden>${i + 1}</span></li>`).join('');
+  $('#board').hidden = !!page?.sum;
   window.scrollTo(0, 0);
-  if (at < 0) return welcome();
-  if (at >= keys.length) return summary();
-  if (told) { still(keys[at], true); return explain(at); }
-  return keys[at].before ? doorway(at) : watch(at);
+  if (!page) return welcome();
+  if (page.sum) return summary(page.n);
+  if (told) { still(page.key, true); return explain(page); }
+  return page.key.before ? doorway(page) : watch(page);
 }
 
 function welcome() {
   run++; turn = keys[0].turn; shown = { key: keys[0], time: 0, names: false }; draw();
-  panel(`<h1>כוריאוגרפיה של שיח</h1><p>ארבע תנועות קצרות. אחרי כל אחת נעצור ונשאל שאלה אחת. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו.</p>
+  panel(`<h1>כוריאוגרפיה של שיח</h1><p>שתי סוגיות, בתנועות קצרות. אחרי כל תנועה נעצור ונשאל שאלה אחת. אין תשובה נכונה, וזה לא מבחן שלך אלא שלנו. אפשר לשלוח ולסיים כבר אחרי הסוגיה הראשונה.</p>
     <div class="row"><button class="main" id="next">התחלה</button></div>`);
   on('#next', () => go(0));
 }
-function doorway(at) {
-  const k = keys[at];
+function doorway(page) {
+  const k = page.key;
   run++; turn = k.turn; shown = { key: k, time: 0, names: false }; draw();
   panel(`<h2>${esc(k.before)}</h2><p>${esc(k.beforeText)}</p><div class="row"><button class="main" id="next">להמשיך</button></div>`);
-  on('#next', () => watch(at));
+  on('#next', () => watch(page));
 }
-function watch(at) {
-  panel(`<h2>תנועה ${at + 1}</h2><p>להסתכל עד שהכדורים נעצרים.</p>`);
-  play(keys[at], () => ask(at));
+function watch(page) {
+  panel(`<h2>תנועה ${page.i + 1}</h2><p>להסתכל עד שהכדורים נעצרים.</p>`);
+  play(page.key, () => ask(page));
 }
-function ask(at) {
-  panel(`<h2><label for="answer">${esc(keys[at].ask)}</label></h2><textarea id="answer" maxlength="400" placeholder="במילים שלך"></textarea>
+function ask(page) {
+  panel(`<h2><label for="answer">${esc(page.key.ask)}</label></h2><textarea id="answer" maxlength="400" placeholder="במילים שלך"></textarea>
     <div class="row"><button class="main" id="send" disabled>המשך</button><button id="unsure">${UNSURE}</button><button id="again">שוב</button></div>`);
   const box = $('#answer');
   box.value = state.draft || '';
   const ready = () => { $('#send').disabled = !box.value.trim(); };
   box.addEventListener('input', () => { state.draft = box.value; keep(); ready(); });
   ready();
-  const done = (text) => { state.answers[at] = text; state.draft = ''; go(at, true); };
+  const done = (text) => { state.answers[page.at] = text; state.draft = ''; go(state.at, true); };
   on('#send', () => done(box.value.trim()));
   on('#unsure', () => done(UNSURE));
-  on('#again', () => watch(at));
+  on('#again', () => watch(page));
 }
-const what = (k) => `<p class="quote">${esc(k.words)}</p><p class="ref">${esc(k.ref)}</p>
-  <dl><dt>מה קרה</dt><dd>${esc(k.happened)}</dd><dt>מה נעשה</dt><dd>${esc(k.done)}</dd></dl>`;
-function explain(at) {
-  panel(`${what(keys[at])}<div class="row"><button class="main" id="next">${at + 1 < keys.length ? 'לתנועה הבאה' : 'לסיכום'}</button></div>`);
-  on('#next', () => go(at + 1));
+function explain(page) {
+  const k = page.key;
+  panel(`<p class="quote">${esc(k.words)}</p><p class="ref">${esc(k.ref)}</p>
+    <dl><dt>מה קרה</dt><dd>${esc(k.happened)}</dd><dt>מה נעשה</dt><dd>${esc(k.done)}</dd></dl>
+    <div class="row"><button class="main" id="next">${pages[state.at + 1].sum ? 'לסיכום' : 'לתנועה הבאה'}</button></div>`);
+  on('#next', () => go(state.at + 1));
 }
-function summary() {
-  const text = ['כוריאוגרפיה של שיח, מה ראיתי:', ...keys.map((k, i) => `${i + 1}. ${k.ask} ${state.answers[i]}`)].join('\n');
-  panel(`<h1>מה ראית</h1><ol class="sum">${keys.map((k, i) => `<li><p class="quote">${esc(k.words)}</p><p><b>${esc(k.ask)}</b> ${esc(state.answers[i])}</p><p><b>קרה:</b> ${esc(k.happened)}</p></li>`).join('')}</ol>
-    <div id="deliver"></div><p class="small"><a href="vocab.html">לאוצר התנועות המלא</a></p>`);
-  deliver(text);
+function summary(n) {
+  const { start, keys: own } = groups[n];
+  panel(`<h1>מה ראית</h1><div id="deliver"></div><ol class="sum">${own.map((k, i) => `<li><p class="quote">${esc(k.words)}</p><p><b>${esc(k.ask)}</b> ${esc(state.answers[start + i])}</p><p><b>קרה:</b> ${esc(k.happened)}</p></li>`).join('')}</ol>
+    ${n + 1 < groups.length ? '' : '<p class="small"><a href="vocab.html">לאוצר התנועות המלא</a></p>'}`);
+  deliver(n);
 }
 // The answers go to the sheet behind `collect`, with no name and nothing that identifies the visitor.
 // "Sent" is shown only once the sheet has confirmed the row; until then the answers stay here.
-function deliver(text, failed = false) {
-  const reset = '<button id="reset">מבקר חדש</button>';
-  const share = `${navigator.share ? '<button class="main" id="share">שליחת התשובות</button>' : ''}<button id="copy"${navigator.share ? '' : ' class="main"'}>העתקה</button>`;
-  $('#deliver').innerHTML = state.sent ? `<h2 class="quote">התשובות נשלחו, תודה</h2><div class="row">${reset}</div>`
-    : collect && !failed ? `<p class="small">נשמרות רק התשובות, בלי שם.</p><div class="row"><button class="main" id="send">שליחה</button></div>`
-    : collect ? `<p><b>התשובות לא נשלחו.</b> הן עדיין בטלפון הזה.</p><div class="row"><button class="main" id="send">לנסות שוב</button><button id="copy">העתקה</button></div>`
-    : `<p class="small">התשובות נמצאות רק בטלפון הזה. הן יגיעו אלינו רק אם תבחרו לשלוח אותן.</p><div class="row">${share}${reset}</div>`;
+function deliver(n, failed = false) {
+  const { start, keys: own } = groups[n], more = n + 1 < groups.length, sent = !!state.sent[n];
+  const text = ['כוריאוגרפיה של שיח, מה ראיתי:', ...own.map((k, i) => `${i + 1}. ${k.ask} ${state.answers[start + i]}`)].join('\n');
+  const on_ = more ? `<button${sent ? ' class="main"' : ''} id="onward">${sent || !collect ? 'לסוגיה השנייה' : 'להמשיך בלי לשלוח'}</button>` : '<button id="reset">מבקר חדש</button>';
+  const row = (...x) => `<div class="row">${x.join('')}${on_}</div>`;
+  $('#deliver').innerHTML = sent ? `<p class="quote">התשובות נשלחו, תודה</p>${row()}`
+    : collect && !failed ? `<p class="small">נשמרות רק התשובות, בלי שם. מספר אקראי מחבר בין שתי השליחות.</p>${row('<button class="main" id="send">שליחה</button>')}`
+    : collect ? `<p><b>התשובות לא נשלחו.</b> הן עדיין בטלפון הזה.</p>${row('<button class="main" id="send">לנסות שוב</button>', '<button id="copy">העתקה</button>')}`
+    : `<p class="small">התשובות נמצאות רק בטלפון הזה. הן יגיעו אלינו רק אם תבחרו לשלוח אותן.</p>${row(navigator.share ? '<button class="main" id="share">שליחה</button>' : '', '<button id="copy">העתקה</button>')}`;
   const when = (sel, f) => { if ($(sel)) on(sel, f); };
   when('#send', async (e) => {
-    const b = e.currentTarget;
+    const b = e.currentTarget, mine = state;
     b.disabled = true; b.textContent = 'שולח';
+    let ok = false;
     try {
       // a plain text body keeps this a simple request, which the script can answer across sites
-      const res = await fetch(collect, { method: 'POST', body: JSON.stringify({ answers: state.answers }), signal: AbortSignal.timeout?.(20000) });
-      if (!res.ok || !(await res.json()).saved) throw new Error('not saved');
-      state.sent = true; keep(); deliver(text);
-    } catch { deliver(text, true); }
+      const body = JSON.stringify({ visit: state.visit, start, answers: own.map((_, i) => state.answers[start + i]) });
+      const res = await fetch(collect, { method: 'POST', body, signal: AbortSignal.timeout?.(20000) });
+      ok = res.ok && (await res.json()).saved === true;
+    } catch { /* told to the visitor below */ }
+    if (ok) { mine.sent[n] = true; keep(); }
+    // the visitor may have moved on while the answers were on their way
+    if (state === mine && pages[state.at]?.sum && pages[state.at].n === n) deliver(n, !ok);
   });
   when('#share', () => navigator.share({ text }).catch(() => {}));
   when('#copy', async (e) => {
     const b = e.currentTarget;
     try { await navigator.clipboard.writeText(text); b.textContent = 'הועתק'; } catch { b.textContent = 'ההעתקה נחסמה'; }
   });
-  when('#reset', () => { state.answers = []; state.draft = ''; state.sent = false; go(-1); });
+  when('#onward', () => go(state.at + 1));
+  when('#reset', () => { state = fresh(); go(-1); });
 }
 
 window.addEventListener('resize', draw);
 await Promise.race([document.fonts?.load('700 20px "Karantina"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
-go(Math.min(state.at, keys.length), state.told);
+go(state.at < pages.length ? state.at : -1, state.told);
