@@ -11,7 +11,13 @@ const esc = (x) => String(x ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 const json = async (u) => (await fetch(u, { cache: 'no-cache' })).json();
 const VOICE = 'unnamed:בת קול';
 const RATE = 1.7, BALL = 0.083, LINE = 0.062;
-const GROUND = '#e947a1';
+// disc, everyone's lines, names, and an edge that keeps the white ball white where the ground is light
+const TONES = {
+  pink: { page: '#e947a1', disc: '#e947a1', line: '#fbc6d8', name: '#fff' },
+  brown: { page: '#ead9c0', disc: '#b98d63', line: '#e6cfb1', name: '#1c0d05', edge: '#000' },
+  mono: { page: '#fff', disc: '#d9d9d9', line: '#9b9b9b', name: '#000', edge: '#000' },
+};
+let tone = TONES.pink;
 const UNSURE = 'לא הבנתי';
 
 const [vocab, { keys, collect }] = await Promise.all([json('data/vocab/vocab.json'), json('data/vocab/keys.json')]);
@@ -52,7 +58,7 @@ function draw() {
   const at = (p) => [c + (p.x * Math.cos(a) - p.y * Math.sin(a)) * R, c + (p.x * Math.sin(a) + p.y * Math.cos(a)) * R];
   const part = key.parts.filter((p) => time >= p.at).at(-1), t = Math.min(part.t1, part.t0 + time - part.at);
   g.clearRect(0, 0, px, px);
-  g.beginPath(); g.arc(c, c, R, 0, 7); g.fillStyle = GROUND; g.fill();
+  g.beginPath(); g.arc(c, c, R, 0, 7); g.fillStyle = tone.disc; g.fill();
   g.lineCap = g.lineJoin = 'round'; g.lineWidth = LINE * R;
   const past = new Set([...key.before_, ...key.parts.filter((p) => p.at < part.at).map((p) => p.step)]);
   const lines = tl.moves.filter((m) => m.line && (past.has(m.step) || (m.step === part.step && t > m.t0)));
@@ -61,7 +67,7 @@ function draw() {
     const n = Math.max(1, Math.round((m.pts.length - 1) * u));
     g.beginPath();
     for (let i = 0; i <= n; i++) g[i ? 'lineTo' : 'moveTo'](...at(m.pts[i]));
-    g.strokeStyle = lit ? '#000' : '#fbc6d8'; g.stroke();
+    g.strokeStyle = lit ? '#000' : tone.line; g.stroke();
   }
   g.beginPath(); g.arc(c, c, R * 0.985, 0, 7); g.lineWidth = R * 0.045; g.strokeStyle = '#000'; g.stroke();
 
@@ -74,8 +80,10 @@ function draw() {
   }
   const balls = () => {
     for (const o of voices) {
-      g.beginPath(); g.arc(...at(pos[o.id]), BALL * R, 0, 7);
+      const edge = o.light && tone.edge ? R * 0.022 : 0;
+      g.beginPath(); g.arc(...at(pos[o.id]), BALL * R - edge / 2, 0, 7);
       g.fillStyle = o.light ? '#fff' : '#000'; g.fill();
+      if (edge) { g.lineWidth = edge; g.strokeStyle = tone.edge; g.stroke(); }
     }
   };
   if (!names) return balls();
@@ -89,12 +97,12 @@ function draw() {
     const inRing = ringed.has(o.id) && Math.hypot(pos[o.id].x - tl.home[o.id].x, pos[o.id].y - tl.home[o.id].y) < 0.01;
     const ty = y + up * ((inRing ? 0.17 + LINE / 2 : BALL) * R + size * 0.62), half = Math.sqrt(Math.max(0, (R * 0.94) ** 2 - (Math.abs(ty - c) + size / 2) ** 2));
     const tx = Math.max(c - half + w, Math.min(c + half - w, x));
-    g.lineWidth = size * 0.5; g.strokeStyle = GROUND; g.strokeText(name, tx, ty);
+    g.lineWidth = size * 0.5; g.strokeStyle = tone.disc; g.strokeText(name, tx, ty);
     labels.push([name, tx, ty]);
   }
   // the balls go over the names' outline, so that no ball looks bitten
   balls();
-  g.fillStyle = '#fff';
+  g.fillStyle = tone.name;
   for (const l of labels) g.fillText(...l);
 }
 
@@ -215,6 +223,21 @@ function deliver(n, failed = false) {
   when('#onward', () => go(state.at + 1));
   when('#reset', () => { state = fresh(); go(-1); });
 }
+
+// ---------- the ground
+function paint(name) {
+  const id = TONES[name] ? name : 'pink';
+  tone = TONES[id];
+  document.documentElement.dataset.tone = id;
+  $('meta[name="theme-color"]').content = tone.page;
+  for (const b of document.querySelectorAll('#tones button')) b.setAttribute('aria-pressed', b.dataset.tone === id);
+  draw();
+}
+for (const b of document.querySelectorAll('#tones button')) b.addEventListener('click', () => {
+  paint(b.dataset.tone);
+  try { localStorage.setItem('batkol-tone', b.dataset.tone); } catch { /* private window */ }
+});
+paint(document.documentElement.dataset.tone);
 
 window.addEventListener('resize', draw);
 await Promise.race([document.fonts?.load('500 20px "Heebo"', 'אבג'), new Promise((r) => setTimeout(r, 1500))]).catch(() => {});
