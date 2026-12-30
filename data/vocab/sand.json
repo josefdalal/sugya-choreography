@@ -13,8 +13,8 @@
   "shammai": { "name": "בית שמאי", "home": [-0.5, 0] },
   "eliezer": { "name": "רבי אליעזר", "home": [0.5, 0] },
   "sages": { "name": "חכמים", "home": [-0.5, 0] },
-  "yehoshua": { "name": "רבי יהושע", "home": [-0.3, 0.66] },
-  "yirmeya": { "name": "רבי ירמיה", "home": [0.3, 0.66] },
+  "yehoshua": { "name": "רבי יהושע", "home": [-0.38, 0.6] },
+  "yirmeya": { "name": "רבי ירמיה", "home": [0.38, 0.6] },
   "verse": { "name": "הפסוק", "home": [1.17, 0.1], "tablet": true }
  },
  "sugyot": [
