@@ -1,0 +1,18 @@
+/* The atlas of forms (D41). Colours measured from the user's print PDF. */
+* { box-sizing: border-box; margin: 0; }
+html { background: #e41186; -webkit-text-size-adjust: 100%; }
+body { color: #fff; font: 500 16px/1.5 "Noto Sans Hebrew", system-ui, Arial, sans-serif; padding: clamp(24px, 3vw, 64px) clamp(20px, 3.3vw, 72px) 72px; }
+h1, h2 { font-family: "Karantina", "Noto Sans Hebrew", sans-serif; font-weight: 700; line-height: 1; }
+h1 { font-size: clamp(44px, 5.8vw, 128px); }
+h2 { font-size: clamp(28px, 2.5vw, 56px); margin-top: 12px; }
+#forms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.9vw, 64px); margin-top: clamp(32px, 3.75vw, 80px); }
+figcaption { text-align: center; margin-top: 18px; }
+button { display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: 50%; cursor: pointer; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+svg { display: block; width: 100%; }
+.ring { stroke: #261421; }
+.line { stroke: #f8a7c1; }
+.line.voice { stroke: #781c4a; }
+.shade { fill: #2d0426; opacity: .42; }
+#defs { position: absolute; width: 0; height: 0; }
+@media (max-width: 800px) { #forms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
