@@ -16,3 +16,4 @@ svg { display: block; width: 100%; }
 .shade { fill: #2d0426; opacity: .42; }
 #defs { position: absolute; width: 0; height: 0; }
 @media (max-width: 800px) { #forms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.text { fill: #261421; }

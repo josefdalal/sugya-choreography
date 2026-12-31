@@ -9,6 +9,7 @@ const CLEAR = BALL * 2 + 0.004;          // no passing ball comes nearer than th
 const GAP = 0.3;                         // where an address stops
 const BESIDE = 0.3;                      // how far from the centre whoever ruled stands
 const RIM = 0.82;
+const SEATS = 0.66;                      // the circle everyone stands on when the whole sugya is staged
 const SPEED = 0.3;                       // board radii per second, the same for every motion
 const CENTRE = { x: 0, y: 0 };
 // `plain` (D41, the printed look) draws the same acts with simpler ways: the same two always share one
@@ -31,7 +32,7 @@ export function motionOf(predicate, vocab) {
 }
 
 // ---------- who stands on the board, which edges are staged, and what stays outside
-export function stage(scene, vocab, { plain = false } = {}) {
+export function stage(scene, vocab, { plain = false, all = false } = {}) {
   const edges = [];
   const extra = [...(vocab.additions[scene.id] || [])];
   // one Bat Kol, however the coding spells her (chullin.87a has her without the "unnamed:" mark)
@@ -43,6 +44,7 @@ export function stage(scene, vocab, { plain = false } = {}) {
   }
   const segs = scene.waxman.segments.map((s) => s.id);
   const segOf = (e) => e.segmentIds.filter((s) => segs.includes(s)).pop();
+  if (all) return everyone(edges, segs, segOf, scene, vocab);
   const on = new Set([VOICE]);
   const meets = edges.filter((e) => e.agent === VOICE || e.patient === VOICE);
   for (const e of meets) { on.add(e.agent); on.add(e.patient); }
@@ -62,6 +64,73 @@ export function stage(scene, vocab, { plain = false } = {}) {
     else acts.push({ ...e, motion, segment: segOf(e) });
   }
   return { voices: seat(on, acts, scene, plain), acts, off, segments: segs.slice(0, last + 1) };
+}
+
+// The whole sugya (D42): everyone the coding names is on the board, and every edge between two of them is
+// staged. People stand on one circle, so a straight line between any two passes nobody; a cited text is a
+// dot on the rim beside whoever cites it first.
+function everyone(edges, segs, segOf, scene, vocab) {
+  const texts = new Set(scene.voices.filter((v) => v.type === 'text').flatMap((v) => [v.id, v.name]));
+  const isText = (id) => id.startsWith('text:') || texts.has(id);
+  const acts = [], off = [];
+  for (const e of edges) {
+    const motion = motionOf(e.predicate, vocab), why = e.agent === e.patient ? 'self' : !motion ? 'motion' : null;
+    if (why) off.push({ ...e, why }); else acts.push({ ...e, motion, segment: segOf(e) });
+  }
+  const ids = [...new Set([VOICE, ...edges.flatMap((e) => [e.agent, e.patient])])];
+  const people = ids.filter((id) => !isText(id)), n = people.length;
+  const between = {};
+  for (const a of acts) if (!isText(a.agent) && !isText(a.patient)) {
+    const k = [people.indexOf(a.agent), people.indexOf(a.patient)].sort((x, y) => x - y).join();
+    between[k] = { ends: k.split(',').map(Number), rivals: between[k]?.rivals || a.motion === 'circle' };
+  }
+  const pairs = Object.values(between);
+  // order[i] is the seat of person i; Bat Kol keeps the first. Fewest crossings, rivals face to
+  // face, whoever meets Bat Kol across the board from her, and lines long enough to be seen.
+  const cost = (order) => {
+    const ends = pairs.map((p) => p.ends.map((i) => order[i]).sort((x, y) => x - y));
+    let c = 0;
+    ends.forEach(([a, b], i) => {
+      const apart = Math.min(b - a, n - b + a);
+      if (pairs[i].rivals) c += 1.5 * (Math.floor(n / 2) - apart);
+      if (apart === 1 && n > 3) c += 0.8;
+      if (pairs[i].ends[0] === 0) c += 1.2 * (Math.floor(n / 2) - apart);
+      for (const [x, y] of ends.slice(i + 1)) if ((a < x && x < b && b < y) || (x < a && a < y && y < b)) c += 1;
+    });
+    return c;
+  };
+  let best = null;
+  for (let turn = 0; turn < Math.max(1, n - 1); turn++) {
+    const order = people.map((_, i) => (i ? 1 + ((i - 1 + turn) % (n - 1)) : 0));
+    let c = cost(order);
+    for (let again = true; again;) {
+      again = false;
+      for (let i = 1; i < n; i++) for (let j = i + 1; j < n; j++) {
+        [order[i], order[j]] = [order[j], order[i]];
+        const k = cost(order);
+        if (k < c - 1e-9) { c = k; again = true; } else [order[i], order[j]] = [order[j], order[i]];
+      }
+    }
+    if (!best || c < best.c - 1e-9) best = { c, order };
+  }
+  const angle = (i) => -Math.PI / 2 + (best.order[i] / n) * Math.PI * 2;
+  const home = Object.fromEntries(people.map((id, i) => [id, polar(i ? SEATS : RIM, angle(i))]));
+  const cited = {};
+  for (const id of ids.filter(isText)) {
+    const near = (t) => acts.filter((x) => x.patient === t || x.agent === t).map((x) => (x.agent === t ? x.patient : x.agent));
+    const by = near(id).find((x) => home[x]) || near(id).flatMap(near).find((x) => home[x]); // a text cited only by a text
+    if (by) (cited[by] ||= []).push(id);
+  }
+  for (const [by, list] of Object.entries(cited)) {
+    const a0 = angle(people.indexOf(by)), step = Math.min(0.17, (Math.PI * 1.7) / n / list.length);
+    list.forEach((id, i) => {
+      // Bat Kol stands at the rim herself, so her texts go to her sides
+      const turn = by === VOICE ? (i % 2 ? -1 : 1) * (0.27 + (i >> 1) * 0.13) : (i - (list.length - 1) / 2) * step;
+      home[id] = polar(0.93, a0 + turn);
+    });
+  }
+  const name = (id) => (id === VOICE ? 'בת קול' : id.startsWith('stam:') ? 'סתמא' : scene.voices.find((v) => v.name === id || v.id === id)?.name || id);
+  return { all: true, acts, off, segments: segs, voices: ids.filter((id) => home[id]).map((id) => ({ id, name: name(id), home: home[id], light: id === VOICE, text: isText(id) })) };
 }
 
 // Bat Kol comes from above. The first two who dispute face each other, the side it rules for (or
@@ -95,16 +164,21 @@ export function compile(staged, texts = {}, { audio = null, plain = false } = {}
   const home = Object.fromEntries(staged.voices.map((v) => [v.id, v.home]));
   const place = { ...home };              // where a voice returns to after it acts
   const pos = { ...home };
+  const text = new Set(staged.voices.filter((v) => v.text).map((v) => v.id));
   const raised = {};                      // whoever ruled -> whom it raised
   const used = {};                        // how many times a line between the same two was taken
+  const rounds = {};                      // each pair that disputes has a circle of its own, when all are staged
   const ways = {};                        // the lines each voice has made, to stop on
   const moves = [], steps = [], segments = [], blocked = [];
   let t = 1.2, seg = null, at = 0;
 
+  // everyone on one circle: a straight line passes nobody, until someone is raised to the centre
+  const raisedAny = () => Object.keys(raised).length > 0;
   // A way from a to b that keeps clear of everyone who stands still. A repeated act takes a lane
   // of its own, so that two acts never hide in one groove.
   const route = (a, b, moving, lane = 0) => {
-    const others = Object.keys(pos).filter((id) => !moving.includes(id)).map((id) => pos[id]);
+    if (staged.all && !raisedAny()) return samplePath([a, b], false, 90);
+    const others = Object.keys(pos).filter((id) => !moving.includes(id) && !text.has(id)).map((id) => pos[id]);
     const n = perp(norm(sub(b, a))), first = (lane % 2 ? 1 : -1) * Math.ceil(lane / 2) * 0.16;
     const bends = [first, ...[0, 0.16, -0.16, 0.3, -0.3, 0.45, -0.45, 0.6, -0.6].map((k) => first + k)];
     let best = null;
@@ -158,14 +232,20 @@ export function compile(staged, texts = {}, { audio = null, plain = false } = {}
     if (s.motion === 'circle') {
       const spin = (id, r) => {
         const a = Math.atan2(pos[id].y, pos[id].x), r0 = len(pos[id]);
+        if (staged.all) {
+          const way = samplePath([pos[id], polar(r, a)], false, 12);
+          return [...way, ...Array.from({ length: 121 }, (_, i) => polar(r, a - (i / 120) * Math.PI * 2)), ...[...way].reverse()];
+        }
         return Array.from({ length: 121 }, (_, i) => {
           const u = i / 120, w = Math.min(1, Math.min(u, 1 - u) / 0.12);
           return polar(r0 + (r - r0) * w * w * (3 - 2 * w), a - u * Math.PI * 2);
         });
       };
-      const others = Object.keys(pos).filter((id) => id !== S && id !== T).map((id) => pos[id]);
+      const others = Object.keys(pos).filter((id) => id !== S && id !== T && !text.has(id)).map((id) => pos[id]);
       let best = null;
-      for (const r of [0.5, 0.42, 0.34, 0.62, 0.72]) {
+      const pairKey = [S, T].sort().join('|');
+      if (!(pairKey in rounds)) rounds[pairKey] = Object.keys(rounds).length;
+      for (const r of staged.all ? [Math.max(0.2, 0.42 - 0.11 * rounds[pairKey])] : [0.5, 0.42, 0.34, 0.62, 0.72]) {
         const A = spin(S, r), B = spin(T, r);
         const room = Math.min(...A.map((p, i) => Math.min(dist(p, B[i]), ...others.map((o) => Math.min(dist(p, o), dist(B[i], o))))));
         if (!best || room > best.room + 1e-9) best = { A, B, room };
@@ -175,7 +255,7 @@ export function compile(staged, texts = {}, { audio = null, plain = false } = {}
       const dur = Math.max(length(best.A), length(best.B)) / SPEED / 1.6;
       go(T, best.B, t, { dur }); t = go(S, best.A, t, { dur });
     } else if (s.motion === 'approach' || s.motion === 'touch') {
-      const way = towards(s.motion === 'touch' ? TOUCH : GAP);
+      const way = towards(s.motion === 'touch' ? TOUCH : text.has(T) ? 0.02 : staged.all ? Math.max(0.19, Math.min(0.24, dist(pos[S], pos[T]) * 0.45)) : GAP);
       t = back(S, way, go(S, way, t) + 0.5);
     } else if (s.motion === 'enclose') {
       const r = 0.17, way = towards(r), a = Math.atan2(pos[T].y - way.at(-1).y, pos[T].x - way.at(-1).x) + Math.PI;
