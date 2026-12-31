@@ -8,7 +8,9 @@ const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
 const LINE = 0.07, BALL = 0.135, RING = 0.034, TURN = -40.35;
 const MOVING = 0.0625;                   // while it plays a ball has the engine's true size, so that a touch is a touch
 const LIGHT = [248, 167, 193], VOICE = 'unnamed:בת קול';
-const PACE = 2.2;
+const PACE = 2.2, DOT = 0.034;
+// approved as they are: the first is the poster itself
+const PRINTED = ['eruvin-13b-elu-veelu', 'bm-59b-achnai'];
 // the same sugyot as the first two, in the automatic coding window; they stay on the other pages
 const SAME = ['bk-eruvin-sugya025', 'bk-bava-metzia-sugya240'];
 const ORDER = ['ברכות', 'שבת', 'עירובין', 'פסחים', 'יומא', 'ראש השנה', 'תענית', 'מגילה', 'כתובות', 'גיטין', 'בבא מציעא', 'בבא בתרא', 'סנהדרין', 'עבודה זרה', 'חולין', 'כריתות'];
@@ -30,7 +32,7 @@ const tone = (n) => `rgb(${LIGHT.map((v) => Math.round(v + (255 - v) * Math.min(
 const d = (pts) => `M${pts.map((p) => `${p.x.toFixed(4)} ${p.y.toFixed(4)}`).join('L')}`;
 
 function board(scene, vocab, uid) {
-  const staged = stage(scene, vocab, { plain: true }), tl = compile(staged, {}, { plain: true });
+  const staged = stage(scene, vocab, { plain: true, all: !PRINTED.includes(scene.id) }), tl = compile(staged, {}, { plain: true });
   const groups = {};
   for (const m of tl.moves) {
     if (!m.line) continue;
@@ -44,11 +46,13 @@ function board(scene, vocab, uid) {
   const sorted = Object.values(groups).sort((a, b) => a.voice - b.voice || a.steps.size - b.steps.size);
   const paths = (cls) => sorted.map((g, i) => g.moves.map((m, j) => `<path class="${cls}" data-k="${i} ${j}" d="${d(m.pts)}"${g.solid ? '' : ` stroke-dasharray="${LINE * 0.25} ${LINE * 1.45}"`}/>`).join('')).join('');
   let dark = 0;
-  const balls = staged.voices.map((v) => ({ id: v.id, src: v.light ? 'light' : (dark++ % 3) + 1 }));
+  const dots = staged.voices.filter((v) => v.text);
+  const balls = staged.voices.filter((v) => !v.text).map((v) => ({ id: v.id, src: v.light ? 'light' : (dark++ % 3) + 1 }));
   const svg = `<svg viewBox="-1.04 -1.04 2.08 2.08" aria-hidden="true"><g transform="rotate(${TURN})" fill="none" stroke-width="${LINE}" stroke-linecap="round" stroke-linejoin="round">
 <circle class="ring" r="1.02" stroke-width="${RING}"/>${paths('line')}
 <mask id="on-${uid}" maskUnits="userSpaceOnUse" x="-1.1" y="-1.1" width="2.2" height="2.2"><g stroke="#fff">${paths('cut')}</g></mask>
 <g mask="url(#on-${uid})">${balls.map(() => '<circle class="shade" filter="url(#soft)"/>').join('')}</g>
+${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
 ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>`;
 
   return { svg, tl, bind(root) {
@@ -83,10 +87,11 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
       get playing() { return !!run; },
       play(done) {
         const start = performance.now(), end = Math.max(...tl.moves.map((m) => m.t1)) + 0.4;
+        const pace = Math.max(PACE, end / 24); // a crowded sugya plays faster, never longer than about 25 seconds
         const step = (now) => {
-          const t = (now - start) / 1000 * PACE;
+          const t = (now - start) / 1000 * pace;
           // the balls grow back to the size of the print once the last act is over
-          const grow = Math.min(1, Math.max(0, (t - end) / 1.2));
+          const grow = Math.min(1, Math.max(0, (t - end) / (pace * 0.55)));
           draw(t, MOVING + (BALL - MOVING) * grow * (2 - grow));
           if (grow < 1) run = requestAnimationFrame(step); else { run = 0; done(); }
         };
