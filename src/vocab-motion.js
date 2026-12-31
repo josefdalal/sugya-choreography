@@ -113,7 +113,14 @@ function everyone(edges, segs, segOf, scene, vocab) {
     }
     if (!best || c < best.c - 1e-9) best = { c, order };
   }
-  const angle = (i) => -Math.PI / 2 + (best.order[i] / n) * Math.PI * 2;
+  // whoever is enclosed gets room on both sides for the other to pass around; the rest share what is left
+  const held = new Set(acts.filter((a) => a.motion === 'enclose').map((a) => best.order[people.indexOf(a.patient)]));
+  const wide = Array.from({ length: n }, (_, k) => held.has(k) || held.has((k + 1) % n));
+  const even = (Math.PI * 2) / n, need = 0.85, w = wide.filter(Boolean).length;
+  const rest = w && w < n && even < need ? Math.max(0.43, (Math.PI * 2 - w * need) / (n - w)) : even;
+  const gaps = wide.map((x) => (rest === even ? even : x ? (Math.PI * 2 - rest * (n - w)) / w : rest));
+  const turns = gaps.map((_, k) => gaps.slice(0, k).reduce((x, y) => x + y, 0));
+  const angle = (i) => -Math.PI / 2 + turns[best.order[i]];
   const home = Object.fromEntries(people.map((id, i) => [id, polar(i ? SEATS : RIM, angle(i))]));
   const cited = {};
   for (const id of ids.filter(isText)) {

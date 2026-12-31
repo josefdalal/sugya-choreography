@@ -1,12 +1,11 @@
 // The atlas of forms (D41): every Bat Kol sugya in the look of the printed poster, all from the one motion
 // engine (vocab-motion.js + data/vocab/vocab.json). A change to a motion there changes every board here.
 import { stage, compile } from './vocab-motion.js';
-import { ballAt } from './pair-motion.js';
+import { solid } from './solid.js';
 
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
 // measured from the print PDF, as fractions of the board radius
 const LINE = 0.07, BALL = 0.135, RING = 0.034, TURN = -40.35;
-const MOVING = 0.0625;                   // while it plays a ball has the engine's true size, so that a touch is a touch
 const LIGHT = [248, 167, 193], VOICE = 'unnamed:בת קול';
 const PACE = 2.2, DOT = 0.034;
 // approved as they are: the first is the poster itself
@@ -45,6 +44,7 @@ function board(scene, vocab, uid) {
   }
   const sorted = Object.values(groups).sort((a, b) => a.voice - b.voice || a.steps.size - b.steps.size);
   const paths = (cls) => sorted.map((g, i) => g.moves.map((m, j) => `<path class="${cls}" data-k="${i} ${j}" d="${d(m.pts)}"${g.solid ? '' : ` stroke-dasharray="${LINE * 0.25} ${LINE * 1.45}"`}/>`).join('')).join('');
+  const at = solid(tl, BALL, staged.voices.filter((v) => !v.text).map((v) => v.id));
   let dark = 0;
   const dots = staged.voices.filter((v) => v.text);
   const balls = staged.voices.filter((v) => !v.text).map((v) => ({ id: v.id, src: v.light ? 'light' : (dark++ % 3) + 1 }));
@@ -59,7 +59,7 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
     const all = (sel) => [...root.querySelectorAll(sel)];
     const lines = all('.line'), cuts = all('.cut'), shades = all('.shade'), images = all('image');
     const of = lines.map((el) => { const [i, j] = el.dataset.k.split(' '); return { g: sorted[i], m: sorted[i].moves[j] }; });
-    const draw = (t, r) => {
+    const draw = (t) => {
       of.forEach(({ g, m }, i) => {
         const on = t > m.t0;
         for (const el of [lines[i], cuts[i]]) el.style.display = on ? '' : 'none';
@@ -74,26 +74,24 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
         lines[i].classList.toggle('voice', g.voice);
       });
       balls.forEach((b, i) => {
-        const p = ballAt(tl, b.id, t), k = r / BALL;
+        const p = at(b.id, t);
         const set = (el, o) => { for (const [n, v] of Object.entries(o)) el.setAttribute(n, v); };
-        set(shades[i], { cx: p.x + 0.045 * k, cy: p.y + 0.055 * k, r });
-        set(images[i], { x: p.x - r * 1.05, y: p.y - r * 1.05, width: r * 2.1, height: r * 2.1 });
+        set(shades[i], { cx: p.x + 0.045, cy: p.y + 0.055, r: BALL });
+        set(images[i], { x: p.x - BALL * 1.05, y: p.y - BALL * 1.05, width: BALL * 2.1, height: BALL * 2.1 });
       });
     };
-    draw(Infinity, BALL);
+    draw(Infinity);
     let run = 0;
     return {
-      stop() { cancelAnimationFrame(run); run = 0; draw(Infinity, BALL); for (const [i, { m }] of of.entries()) { lines[i].setAttribute('d', d(m.pts)); cuts[i].setAttribute('d', d(m.pts)); delete lines[i].dataset.part; } },
+      stop() { cancelAnimationFrame(run); run = 0; draw(Infinity); for (const [i, { m }] of of.entries()) { lines[i].setAttribute('d', d(m.pts)); cuts[i].setAttribute('d', d(m.pts)); delete lines[i].dataset.part; } },
       get playing() { return !!run; },
       play(done) {
         const start = performance.now(), end = Math.max(...tl.moves.map((m) => m.t1)) + 0.4;
         const pace = Math.max(PACE, end / 24); // a crowded sugya plays faster, never longer than about 25 seconds
         const step = (now) => {
           const t = (now - start) / 1000 * pace;
-          // the balls grow back to the size of the print once the last act is over
-          const grow = Math.min(1, Math.max(0, (t - end) / (pace * 0.55)));
-          draw(t, MOVING + (BALL - MOVING) * grow * (2 - grow));
-          if (grow < 1) run = requestAnimationFrame(step); else { run = 0; done(); }
+          draw(t);
+          if (t < end) run = requestAnimationFrame(step); else { run = 0; done(); }
         };
         run = requestAnimationFrame(step);
       },
