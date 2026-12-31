@@ -11,6 +11,9 @@ const BESIDE = 0.3;                      // how far from the centre whoever rule
 const RIM = 0.82;
 const SPEED = 0.3;                       // board radii per second, the same for every motion
 const CENTRE = { x: 0, y: 0 };
+// `plain` (D41, the printed look) draws the same acts with simpler ways: the same two always share one
+// line, whoever pushes only touches, and whoever rules stops on a line already made. Off by default,
+// so the pages that came before stage exactly as they did.
 const VOICE = 'unnamed:בת קול';
 const SLOTS = [[0, 0.8], [-0.62, 0.56], [0.62, 0.56], [-0.62, -0.56], [0.62, -0.56], [-0.32, 0.76], [0.32, 0.76], [-0.36, -0.76], [0.36, -0.76], [-0.84, 0], [0.84, 0]];
 
@@ -28,7 +31,7 @@ export function motionOf(predicate, vocab) {
 }
 
 // ---------- who stands on the board, which edges are staged, and what stays outside
-export function stage(scene, vocab) {
+export function stage(scene, vocab, { plain = false } = {}) {
   const edges = [];
   const extra = [...(vocab.additions[scene.id] || [])];
   // one Bat Kol, however the coding spells her (chullin.87a has her without the "unnamed:" mark)
@@ -58,12 +61,12 @@ export function stage(scene, vocab) {
     if (why) off.push({ ...e, why });
     else acts.push({ ...e, motion, segment: segOf(e) });
   }
-  return { voices: seat(on, acts, scene), acts, off, segments: segs.slice(0, last + 1) };
+  return { voices: seat(on, acts, scene, plain), acts, off, segments: segs.slice(0, last + 1) };
 }
 
 // Bat Kol comes from above. The first two who dispute face each other, the side it rules for (or
 // the first named) on the right. Everyone else is seated from the bottom, in order of appearance.
-function seat(on, acts, scene) {
+function seat(on, acts, scene, plain) {
   const home = { [VOICE]: { x: 0, y: -RIM } };
   const pair = acts.find((a) => a.motion === 'circle' && a.agent !== VOICE && a.patient !== VOICE);
   if (pair) {
@@ -72,7 +75,9 @@ function seat(on, acts, scene) {
     home[right] = { x: 0.5, y: 0 };
     home[right === pair.agent ? pair.patient : pair.agent] = { x: -0.5, y: 0 };
   }
-  const free = [...SLOTS];
+  const left = [...on].filter((id) => !home[id]).length;
+  const sides = SLOTS.slice(1, 3).reverse();
+  const free = plain && left > 1 ? [...sides, ...SLOTS.filter((s) => !SLOTS.slice(1, 3).includes(s))] : [...SLOTS];
   for (const id of new Set([...acts.flatMap((a) => [a.agent, a.patient]), ...on])) {
     if (home[id]) continue;
     const s = free.shift();
@@ -86,12 +91,13 @@ function seat(on, acts, scene) {
 const strip = (x) => (x || '').replace(/[\u0591-\u05C7]/g, '').replace(/[^\u05D0-\u05EA ]/g, ' ').replace(/\s+/g, ' ').trim();
 const length = (pts) => pts.reduce((s, p, i) => (i ? s + dist(p, pts[i - 1]) : 0), 0);
 
-export function compile(staged, texts = {}, { audio = null } = {}) {
+export function compile(staged, texts = {}, { audio = null, plain = false } = {}) {
   const home = Object.fromEntries(staged.voices.map((v) => [v.id, v.home]));
   const place = { ...home };              // where a voice returns to after it acts
   const pos = { ...home };
   const raised = {};                      // whoever ruled -> whom it raised
   const used = {};                        // how many times a line between the same two was taken
+  const ways = {};                        // the lines each voice has made, to stop on
   const moves = [], steps = [], segments = [], blocked = [];
   let t = 1.2, seg = null, at = 0;
 
@@ -131,10 +137,10 @@ export function compile(staged, texts = {}, { audio = null } = {}) {
       for (let n = words.length; n && i < 0; n--) i = text.indexOf(words.slice(0, n).join(' '), at);
       if (i >= 0) { at = i; t = Math.max(t, seg.t0 + (i / text.length) * seg.dur); }
     }
-    const t0 = t, key = `${s.motion}|${S}|${T}`, lane = used[key] = (used[key] ?? -1) + 1;
+    const t0 = t, key = `${s.motion}|${S}|${T}`, lane = used[key] = plain ? 0 : (used[key] ?? -1) + 1;
     const go = (who, pts, start, opts = {}) => {
       const dur = opts.dur ?? Math.max(0.6, length(pts) / SPEED);
-      moves.push({ who, pts, t0: start, t1: start + dur, step: k, line: opts.quiet ? null : s.line });
+      moves.push({ who, pts, t0: start, t1: start + dur, step: k, line: opts.quiet ? null : s.line, ...(opts.slide && { slide: true }) });
       pos[who] = pts[pts.length - 1];
       return start + dur;
     };
@@ -184,7 +190,9 @@ export function compile(staged, texts = {}, { audio = null } = {}) {
       if (before) { place[before] = home[before]; t = go(before, route(pos[before], home[before], [before]), t, { quiet: true }); }
       // stands on its own side of the centre, or on the nearest free one
       const a0 = Math.atan2(pos[S].y, pos[S].x), others = Object.keys(pos).filter((id) => id !== S && id !== T).map((id) => pos[id]);
-      const spot = [0, 0.5, -0.5, 1, -1, 1.5, -1.5, 2, -2].map((d) => polar(BESIDE, a0 + d)).find((p) => others.every((o) => dist(o, p) >= CLEAR));
+      const made = plain && (ways[S] || []).filter((w) => dist(w[0], pos[S]) < 1e-6).map((w) => w.find((p) => len(p) <= BESIDE))
+        .find((p) => p && others.every((o) => dist(o, p) >= CLEAR));
+      const spot = made || [0, 0.5, -0.5, 1, -1, 1.5, -1.5, 2, -2].map((d) => polar(BESIDE, a0 + d)).find((p) => others.every((o) => dist(o, p) >= CLEAR));
       const up = route(pos[T], CENTRE, [S, T]);
       const end = go(T, up, t);
       place[T] = pos[T] = CENTRE;
@@ -195,13 +203,14 @@ export function compile(staged, texts = {}, { audio = null } = {}) {
       const centred = len(pos[T]) < 1e-6;
       const out = norm(centred ? home[T] : pos[T]);
       const hit = sub(pos[T], mul(out, TOUCH)), rim = mul(out, RIM);
-      const way = route(pos[S], hit, [S], lane);
+      const way = plain ? towards(TOUCH) : route(pos[S], hit, [S], lane);
+      (ways[S] ||= []).push(way);
       t = go(S, way, t);
       const from = pos[T], n = 60, slide = (a, b) => Array.from({ length: n + 1 }, (_, i) => add(a, mul(sub(b, a), i / n)));
       if (dist(from, rim) > 0.02) {
         const dur = Math.max(0.8, dist(from, rim) / SPEED);
-        go(S, slide(hit, sub(rim, mul(out, TOUCH))), t, { dur, quiet: true });
-        t = go(T, slide(from, rim), t, { dur });
+        if (!plain) go(S, slide(hit, sub(rim, mul(out, TOUCH))), t, { dur, quiet: true });
+        t = go(T, slide(from, rim), t, { dur, slide: plain });
       }
       place[T] = home[T];
       const x = raised[T];
@@ -209,7 +218,7 @@ export function compile(staged, texts = {}, { audio = null } = {}) {
       delete raised[T];
       // the way back runs over the push and then along the way that was made
       const same = dist(way[0], place[S]) < 1e-6;
-      t = go(S, same ? [...slide(pos[S], hit), ...[...way].reverse()] : route(pos[S], place[S], [S]), t + 0.4, { quiet: same });
+      t = go(S, same ? [...(plain ? [] : slide(pos[S], hit)), ...[...way].reverse()] : route(pos[S], place[S], [S]), t + 0.4, { quiet: same });
     }
     steps.push({ ...s, id: k, who: [S, T], t0, t1: t });
     t += 0.7;
