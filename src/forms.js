@@ -8,7 +8,7 @@ import { kindOf, nameOn, placeKinds, wordWidth } from './labels.js';
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
 // measured from the print PDF, as fractions of the board radius
 const LINE = 0.07, BALL = 0.135, RING = 0.034, TURN = -40.35;
-const LIGHT = [251, 198, 216], VOICE = 'unnamed:בת קול';
+const VOICE = 'unnamed:בת קול';
 const PACE = 1.6, DOT = 0.034;
 // approved as they are: the first is the poster itself
 const PRINTED = ['eruvin-13b-elu-veelu', 'bm-59b-achnai'];
@@ -28,8 +28,12 @@ const place = (x) => {
   return { masechet, n: +n, side };
 };
 const caption = (p) => `${p.masechet} ${daf(p.n)} ${p.side === 'a' ? 'ע״א' : 'ע״ב'}`;
-// a line gone over again keeps its thickness and turns lighter; from five times on it is white
-const tone = (n) => `rgb(${LIGHT.map((v) => Math.round(v + (255 - v) * Math.min(1, (n - 1) / 4)))})`;
+// a line gone over again keeps its thickness and turns lighter; from five times on it is white (--strong)
+const tone = (n) => `color-mix(in srgb, var(--strong) ${Math.min(1, (n - 1) / 4) * 100}%, var(--line))`;
+// the page's colours (D47) are in css/forms.css; only the dark balls are pictures of their own
+const PAGES = { pink: '#e947a1', brown: '#ead9c0', mono: '#fff' };
+const look = () => (PAGES[document.documentElement.dataset.tone] ? document.documentElement.dataset.tone : 'pink');
+const ballOf = (src) => `img/ball-${src}${src === 'light' || look() === 'pink' ? '' : '-dark'}.webp`;
 const d = (pts) => `M${pts.map((p) => `${p.x.toFixed(4)} ${p.y.toFixed(4)}`).join('L')}`;
 
 function board(scene, vocab, uid, words = false) {
@@ -57,13 +61,14 @@ function board(scene, vocab, uid, words = false) {
 <mask id="on-${uid}" maskUnits="userSpaceOnUse" x="-1.1" y="-1.1" width="2.2" height="2.2"><g stroke="#fff">${paths('cut')}</g></mask>
 <g mask="url(#on-${uid})">${balls.map(() => '<circle class="shade" filter="url(#soft)"/>').join('')}</g>
 <g class="kinds"></g>${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
-${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="names">${words ? balls.map((b) => `<g class="${b.src === 'light' ? 'dark' : ''}">${nameOn(b.name, BALL, b.id)}</g>`).join('') : ''}</g></g></svg>`;
+${balls.map((b) => `<image data-src="${b.src}" href="${ballOf(b.src)}"/>`).join('')}<circle class="rim" r="${BALL - 0.006}"/><g class="names">${words ? balls.map((b) => `<g class="${b.src === 'light' ? 'dark' : ''}">${nameOn(b.name, BALL, b.id)}</g>`).join('') : ''}</g></g></svg>`;
 
   return { svg, tl, staged, bind(root) {
     const all = (sel) => [...root.querySelectorAll(sel)];
     const lines = all('.line'), cuts = all('.cut'), shades = all('.shade'), images = all('image');
     const of = lines.map((el) => { const [i, j] = el.dataset.k.split(' '); return { g: sorted[i], m: sorted[i].moves[j] }; });
-    const names = all('.names > g');
+    const names = all('.names > g'), rim = root.querySelector('.rim'), white = balls.findIndex((b) => b.src === 'light');
+    if (white < 0) rim.remove();
     const kinds = words ? labels(root.querySelector('.kinds')) : () => {};
     const draw = (t) => {
       kinds(t);
@@ -85,6 +90,7 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="
         const set = (el, o) => { for (const [n, v] of Object.entries(o)) el.setAttribute(n, v); };
         names[i]?.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${-TURN})`);
         set(shades[i], { cx: p.x + 0.045, cy: p.y + 0.055, r: BALL });
+        if (i === white) set(rim, { cx: p.x, cy: p.y });
         set(images[i], { x: p.x - BALL * 1.05, y: p.y - BALL * 1.05, width: BALL * 2.1, height: BALL * 2.1 });
       });
     };
@@ -121,6 +127,7 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="
         if (rect) { const w = wordWidth(word, o.size); rect.setAttribute('x', -w / 2); rect.setAttribute('width', w); }
       }
       if (rect && !o.g.voice) rect.style.fill = tone(past.length);
+      els[i].classList.toggle('deep', o.g.g.steps.size >= 4 && [...o.g.g.steps.values()].filter((x) => x < t).length >= 4);
     });
   }
 }
@@ -230,5 +237,18 @@ let idle = 0;
 $('#show').addEventListener('pointermove', () => {
   box.classList.add('near'); clearTimeout(idle); idle = setTimeout(() => box.classList.remove('near'), 1600);
 });
+
+// ---------- the colour of the page (D47): the same three as on the visitor's page, kept for the next visit
+function paint(name) {
+  document.documentElement.dataset.tone = PAGES[name] ? name : 'pink';
+  $('meta[name="theme-color"]').content = PAGES[look()];
+  for (const b of document.querySelectorAll('.tones [data-tone]')) b.setAttribute('aria-pressed', b.dataset.tone === look());
+  for (const el of document.querySelectorAll('image[data-src]')) el.setAttribute('href', ballOf(el.dataset.src));
+}
+for (const b of document.querySelectorAll('.tones [data-tone]')) b.addEventListener('click', () => {
+  paint(b.dataset.tone);
+  try { localStorage.setItem('forms-tone', b.dataset.tone); } catch { /* private window */ }
+});
+paint(look());
 document.body.dataset.ready = list.length;
 follow();
