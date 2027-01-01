@@ -3,12 +3,12 @@
 // the two touch, or rolls around whoever stands in its way.
 
 export function solid(tl, r, ids) {
-  const gap = r * 2;
+  const AIR = 0.03;                       // what is left between a ball and whoever it only passes (D50)
   const clear = (p, others) => {
     for (let k = 0; k < 6; k++) {
       let hit = false;
       for (const q of others) {
-        const x = p.x - q.x, y = p.y - q.y, l = Math.hypot(x, y);
+        const gap = q.gap, x = p.x - q.x, y = p.y - q.y, l = Math.hypot(x, y);
         if (l >= gap - 1e-6 || l < 1e-6) continue;
         p = { x: q.x + (x / l) * gap, y: q.y + (y / l) * gap }; hit = true;
       }
@@ -30,12 +30,12 @@ export function solid(tl, r, ids) {
       if (last && Math.hypot(p.x - last.x, p.y - last.y) > 0.05) {
         const mid = { x: (p.x + last.x) / 2, y: (p.y + last.y) / 2 };
         const far = (q) => Math.hypot(q.x - mid.x, q.y - mid.y);
-        const c = others.reduce((a, b) => (far(b) < far(a) ? b : a));
+        const c = others.reduce((a, b) => (far(b) < far(a) ? b : a)), gap = c.gap;
         const a0 = Math.atan2(last.y - c.y, last.x - c.x), turn = Math.atan2(p.y - c.y, p.x - c.x) - a0;
         const short = Math.atan2(Math.sin(turn), Math.cos(turn));
         const arc = (by) => Array.from({ length: 23 }, (_, k) => ({ x: c.x + Math.cos(a0 + by * (k + 1) / 24) * gap, y: c.y + Math.sin(a0 + by * (k + 1) / 24) * gap }));
         // the side with more room: away from the others and from the rim
-        const room = (w) => Math.min(...w.map((q) => Math.min(1 - r - Math.hypot(q.x, q.y), ...others.filter((o) => o !== c).map((o) => Math.hypot(o.x - q.x, o.y - q.y) - gap))));
+        const room = (w) => Math.min(...w.map((q) => Math.min(1 - r - Math.hypot(q.x, q.y), ...others.filter((o) => o !== c).map((o) => Math.hypot(o.x - q.x, o.y - q.y) - o.gap))));
         const A = arc(short), B = arc(short - Math.sign(short) * Math.PI * 2);
         way.push(...(room(A) >= Math.min(0, room(B)) ? A : B));
       }
@@ -56,7 +56,7 @@ export function solid(tl, r, ids) {
   const before = (id, t) => moves.filter((m) => m.who === id && m.t1 <= t + 1e-9).at(-1);
   for (const m of moves) {
     const busy = new Set(moves.filter((o) => o.t0 < m.t1 - 1e-9 && o.t1 > m.t0 + 1e-9).map((o) => o.who));
-    m.others = known.filter((id) => !busy.has(id)).map((id) => before(id, m.t0)?.rest || tl.home[id]);
+    m.others = known.filter((id) => !busy.has(id)).map((id) => ({ ...(before(id, m.t0)?.rest || tl.home[id]), gap: r * 2 + (tl.steps.find((s) => s.id === m.step)?.who.includes(id) ? 0 : AIR) }));
     const way = roll(m.pts, m.others), from = before(m.who, m.t0)?.rest || tl.home[m.who], w0 = way(0);
     // sets out from where the ball really stopped, not from where its line did
     m.way = (u) => { const p = way(u), k = Math.max(0, 1 - u / 0.4) ** 2; return { x: p.x + (from.x - w0.x) * k, y: p.y + (from.y - w0.y) * k }; };

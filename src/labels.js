@@ -97,10 +97,13 @@ export function placeKinds(groups, balls, texts, { ball, turn }) {
     const word = g.kinds.join(' · ');
     if (!word) continue;
     if (g.cites && long(g) < 0.4) { // beyond the rim, once for all that one voice cites side by side
-      const t = texts[g.cites], a = Math.atan2(t.y, t.x), r = 1.075;
-      const size = SIZE * 0.9, spot = { x: Math.cos(a) * r, y: Math.sin(a) * r };
-      const twin = out.find((o) => o.rim && o.word === word && gap(o, spot) < 0.4);
-      if (twin) twin.also.push(g); else put({ ...spot, angle: a * 180 / Math.PI + 90, size, w: width(word, 700) * size, rim: true }, word, g);
+      const t = texts[g.cites], a0 = Math.atan2(t.y, t.x), r = 1.075;
+      const size = SIZE * 0.9, w = width(word, 700) * size;
+      // at its text, or a little along the rim where another word already stands there
+      const spots = [0, 1, -1, 2, -2, 3, -3, 4, -4, 5, -5].map((k) => a0 + k * 0.07).map((a) => ({ x: Math.cos(a) * r, y: Math.sin(a) * r, angle: a * 180 / Math.PI + 90 }));
+      const spot = spots.find((p) => !crowd(p, p.angle, w)) || spots[0];
+      const twin = out.find((o) => o.rim && o.word === word && gap(o, spots[0]) < 0.4);
+      if (twin) twin.also.push(g); else put({ ...spot, size, w, rim: true }, word, g);
       continue;
     }
     const clear = (p) => g.voice || dark.every((q) => gap(p, q) > 0.062); // Bat Kol's lines run over the others
