@@ -73,17 +73,20 @@ button { border: 0; padding: 0; cursor: pointer; }
 :root:is([data-tone="brown"], [data-tone="mono"]) #seek::-webkit-slider-thumb { border-width: 4px; }
 :root:is([data-tone="brown"], [data-tone="mono"]) #seek::-moz-range-thumb { border-width: 4px; }
 
-/* the colour switch: afloat at the foot of the page as on the visitor's page, and under the tools in the window */
-.tones { display: flex; }
-.tones button { width: 46px; height: 46px; background: none; }
-.tones i { display: block; width: 24px; height: 24px; margin: auto; border: 2px solid var(--ink); border-radius: 50%; }
-.tones [data-tone="pink"] i { background: #e947a1; }
-.tones [data-tone="brown"] i { background: #b98d63; }
-.tones [data-tone="mono"] i { background: linear-gradient(90deg, #000 50%, #fff 50%); }
+/* the colour: one button that opens to a choice, at the foot of the page and under the tools in the window */
+.tones { z-index: 2; }
+.tones button { width: 48px; height: 48px; background: none; }
+.tones i { display: block; width: 26px; height: 26px; margin: auto; border: 2px solid var(--ink); border-radius: 50%; }
+.tones [data-tone="pink"] i, [data-tone="pink"] .pick i { background: #e947a1; }
+.tones [data-tone="brown"] i, [data-tone="brown"] .pick i { background: #b98d63; }
+.tones [data-tone="mono"] i, [data-tone="mono"] .pick i { background: linear-gradient(90deg, #000 50%, #fff 50%); }
 .tones [aria-pressed="true"] i { box-shadow: 0 0 0 2.5px var(--page), 0 0 0 5px var(--ink); }
-body > .tones { position: fixed; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); padding: 0 6px; background: var(--page); border: 2.5px solid var(--ink); border-radius: 26px; }
-#show .tones { position: absolute; top: 212px; left: 20px; z-index: 1; flex-direction: column; }
-#show .tones button { width: 48px; height: 42px; }
+.tones .pick, .tones [role] { background: var(--page); border: 2.5px solid var(--ink); border-radius: 26px; }
+.tones [role] { position: absolute; top: 0; left: 56px; display: flex; padding: 0 4px; }
+.tones [role] button { height: 43px; }
+.tones [hidden] { display: none; }
+body > .tones { position: fixed; bottom: max(20px, env(safe-area-inset-bottom)); left: clamp(16px, 2vw, 40px); }
+#show .tones { position: absolute; top: 212px; left: 20px; }
 
 @media (max-width: 800px) {
   #forms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -96,6 +99,6 @@ body > .tones { position: fixed; bottom: max(14px, env(safe-area-inset-bottom));
   #close { top: 8px; left: 8px; }
   #tools { top: 58px; left: 8px; gap: 4px; }
   #tools button { width: 40px; height: 40px; padding: 8px; }
-  #show .tones { top: 8px; left: auto; right: 8px; flex-direction: row; }
-  #show .tones button { width: 40px; height: 48px; }
+  #show .tones { top: 8px; left: auto; right: 8px; }
+  #show .tones [role] { left: auto; right: 56px; }
 }
