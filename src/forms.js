@@ -2,12 +2,13 @@
 // engine (vocab-motion.js + data/vocab/vocab.json). A change to a motion there changes every board here.
 import { stage, compile } from './vocab-motion.js';
 import { solid } from './solid.js';
+import { readings } from './source.js';
 
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
 // measured from the print PDF, as fractions of the board radius
 const LINE = 0.07, BALL = 0.135, RING = 0.034, TURN = -40.35;
-const LIGHT = [248, 167, 193], VOICE = 'unnamed:בת קול';
-const PACE = 2.2, DOT = 0.034;
+const LIGHT = [251, 198, 216], VOICE = 'unnamed:בת קול';
+const PACE = 1.6, DOT = 0.034;
 // approved as they are: the first is the poster itself
 const PRINTED = ['eruvin-13b-elu-veelu', 'bm-59b-achnai'];
 // the same sugyot as the first two, in the automatic coding window; they stay on the other pages
@@ -55,7 +56,7 @@ function board(scene, vocab, uid) {
 ${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
 ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>`;
 
-  return { svg, tl, bind(root) {
+  return { svg, tl, staged, bind(root) {
     const all = (sel) => [...root.querySelectorAll(sel)];
     const lines = all('.line'), cuts = all('.cut'), shades = all('.shade'), images = all('image');
     const of = lines.map((el) => { const [i, j] = el.dataset.k.split(' '); return { g: sorted[i], m: sorted[i].moves[j] }; });
@@ -81,21 +82,7 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
       });
     };
     draw(Infinity);
-    let run = 0;
-    return {
-      stop() { cancelAnimationFrame(run); run = 0; draw(Infinity); for (const [i, { m }] of of.entries()) { lines[i].setAttribute('d', d(m.pts)); cuts[i].setAttribute('d', d(m.pts)); delete lines[i].dataset.part; } },
-      get playing() { return !!run; },
-      play(done) {
-        const start = performance.now(), end = Math.max(...tl.moves.map((m) => m.t1)) + 0.4;
-        const pace = Math.max(PACE, end / 24); // a crowded sugya plays faster, never longer than about 25 seconds
-        const step = (now) => {
-          const t = (now - start) / 1000 * pace;
-          draw(t);
-          if (t < end) run = requestAnimationFrame(step); else { run = 0; done(); }
-        };
-        run = requestAnimationFrame(step);
-      },
-    };
+    return draw;
   } };
 }
 
@@ -105,18 +92,100 @@ const list = index.filter((x) => !SAME.includes(x.id));
 list.splice(2, Infinity, ...list.slice(2).sort((a, b) => rank(a) - rank(b)));
 const scenes = await Promise.all(list.map((x) => get(`data/scenes/${x.file}`)));
 const grid = document.querySelector('#forms');
-let current = null;
 list.forEach((x, i) => {
   const name = caption(place(x)), b = board(scenes[i], vocab, i);
   const fig = document.createElement('figure');
-  fig.id = x.id;
-  fig.innerHTML = `<button type="button" aria-label="${name}, ניגון התנועה">${b.svg}</button><figcaption>${name}</figcaption>`;
+  fig.innerHTML = `<a href="#${x.id}" aria-label="${name}, פתיחת הסצנה">${b.svg}</a><figcaption>${name}</figcaption>`;
   grid.append(fig);
-  const act = b.bind(fig);
-  fig.querySelector('button').addEventListener('click', () => {
-    const was = act.playing;
-    current?.stop(); current = null;
-    if (!was) { current = act; act.play(() => { act.stop(); if (current === act) current = null; }); }
+  b.bind(fig);
+});
+
+// ---------- the scene in a window: its words on the right third, the board on the other two (D44)
+const $ = (sel) => document.querySelector(sel);
+const box = $('#scene'), stageEl = $('#stage'), bar = $('#seek'), toggle = $('#play'), words = $('#source');
+let now = null;                          // the open scene: { draw, end, t, run, ... }
+
+function mark(t) {
+  const { steps, parts, spans } = now;
+  const k = t === Infinity ? -1 : steps.findLastIndex((s) => s.t0 <= t);
+  for (const row of spans) for (const el of row) el.className = '';
+  steps.slice(0, k + 1).forEach((s, i) => {
+    const p = parts[s.id];
+    if (!p) return;
+    // the marker runs along the part while the ball is on its way
+    const u = i < k ? 1 : Math.min(1, (t - s.t0) / ((s.t1 - s.t0) * 0.6));
+    const to = p.from + Math.ceil(u * (p.to - p.from));
+    spans[p.seg].slice(p.from, i < k ? p.to : to).forEach((el) => { el.className = i < k ? 'read' : 'now'; });
   });
+  if (k !== now.k) {
+    now.k = k;
+    const p = k >= 0 && parts[steps[k].id], el = p && spans[p.seg][p.from];
+    if (el) {
+      const a = el.getBoundingClientRect(), w = words.getBoundingClientRect();
+      if (a.top < w.top + 20 || a.bottom > w.bottom - w.height * 0.3) words.scrollTo({ top: words.scrollTop + a.top - w.top - w.height * 0.3, behavior: 'smooth' });
+    }
+  }
+}
+function show(t) {
+  now.t = t;
+  now.draw(t); mark(t);
+  bar.value = t === Infinity ? 0 : Math.round((t / now.end) * 1000);
+}
+function pause() {
+  cancelAnimationFrame(now.run); now.run = 0;
+  box.classList.remove('playing'); toggle.setAttribute('aria-label', 'נגן');
+}
+function play() {
+  const from = now.t === Infinity || now.t >= now.end ? 0 : now.t, start = performance.now(), it = now;
+  box.classList.add('playing'); toggle.setAttribute('aria-label', 'עצור');
+  const step = (at) => {
+    if (now !== it) return;
+    const t = from + Math.max(0, at - start) / 1000 * PACE;
+    if (t >= now.end) { pause(); show(Infinity); return; } // back to the finished form, as on the page
+    show(t);
+    now.run = requestAnimationFrame(step);
+  };
+  now.run = requestAnimationFrame(step);
+}
+const flip = () => (now.run ? pause() : play());
+
+function open(id) {
+  const i = list.findIndex((x) => x.id === id);
+  if (i < 0) return;
+  if (now) pause();
+  const s = scenes[i], b = board(s, vocab, 'open');
+  const { segments, parts } = readings(s.waxman.segments, b.staged.acts);
+  $('#title').textContent = caption(place(list[i]));
+  words.innerHTML = segments.map((g) => `<p>${g.words.map((w) => `<span>${w.replace(/&/g, '&amp;').replace(/</g, '&lt;')} </span>`).join('')}</p>`).join('');
+  words.scrollTop = 0;
+  stageEl.innerHTML = b.svg;
+  now = { draw: b.bind(stageEl), end: Math.max(...b.tl.moves.map((m) => m.t1)) + 0.4, steps: b.tl.steps, parts, run: 0, k: -1,
+    spans: [...words.children].map((el) => [...el.children]) };
+  show(Infinity);
+  if (!box.open) box.showModal();
+  toggle.focus();
+}
+function shut() {
+  if (now) pause();
+  now = null;
+  if (location.hash) history.pushState(null, '', location.pathname + location.search);
+}
+const follow = () => { const id = location.hash.slice(1); if (id) open(id); else if (box.open) box.close(); };
+addEventListener('hashchange', follow);
+addEventListener('popstate', follow);
+box.addEventListener('close', shut);      // Esc, the X and a click outside all end here
+box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+$('#close').addEventListener('click', () => box.close());
+toggle.addEventListener('click', flip);
+stageEl.addEventListener('click', flip);
+bar.addEventListener('input', () => { pause(); show((bar.value / 1000) * now.end); });
+box.addEventListener('keydown', (e) => {
+  if (e.key === ' ' && e.target !== toggle && e.target.id !== 'close') { e.preventDefault(); flip(); }
+});
+// while it plays the button steps aside, and comes back with the pointer
+let idle = 0;
+$('#show').addEventListener('pointermove', () => {
+  box.classList.add('near'); clearTimeout(idle); idle = setTimeout(() => box.classList.remove('near'), 1600);
 });
 document.body.dataset.ready = list.length;
+follow();

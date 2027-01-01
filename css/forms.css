@@ -1,19 +1,60 @@
-/* The atlas of forms (D41). Colours measured from the user's print PDF. */
+/* The atlas of forms (D41). The print's magenta with its hue kept and its tone softened for the screen (D44). */
+:root { --page: #e947a1; --ink: #261421; --line: #fbc6d8; }
 * { box-sizing: border-box; margin: 0; }
-html { background: #e41186; -webkit-text-size-adjust: 100%; }
-body { color: #fff; font: 500 16px/1.5 "Noto Sans Hebrew", system-ui, Arial, sans-serif; padding: clamp(24px, 3vw, 64px) clamp(20px, 3.3vw, 72px) 72px; }
-h1, h2 { font-family: "Karantina", "Noto Sans Hebrew", sans-serif; font-weight: 700; line-height: 1; }
+html { background: var(--page); -webkit-text-size-adjust: 100%; }
+body { color: #fff; font: 700 16px/1.5 "Noto Sans Hebrew", system-ui, Arial, sans-serif; padding: clamp(24px, 3vw, 64px) clamp(20px, 3.3vw, 72px) 72px; }
+h1, h2, h3 { font-family: "Karantina", "Noto Sans Hebrew", sans-serif; font-weight: 700; line-height: 1; }
 h1 { font-size: clamp(44px, 5.8vw, 128px); }
 h2 { font-size: clamp(28px, 2.5vw, 56px); margin-top: 12px; }
 #forms { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(20px, 2.9vw, 64px); margin-top: clamp(32px, 3.75vw, 80px); }
 figcaption { text-align: center; margin-top: 18px; }
-button { display: block; width: 100%; padding: 0; border: 0; background: none; border-radius: 50%; cursor: pointer; }
-button:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
+figure a { display: block; border-radius: 50%; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
 svg { display: block; width: 100%; }
-.ring { stroke: #261421; }
-.line { stroke: #f8a7c1; }
+.ring { stroke: var(--ink); }
+.line { stroke: var(--line); }
 .line.voice { stroke: #781c4a; }
 .shade { fill: #2d0426; opacity: .42; }
+.text { fill: var(--ink); }
 #defs { position: absolute; width: 0; height: 0; }
-@media (max-width: 800px) { #forms { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.text { fill: #261421; }
+
+/* the scene's window: a third for the words, two thirds for the board */
+#scene { width: min(1680px, 94vw); height: 92vh; max-width: none; max-height: none; margin: auto; padding: 0; border: 0; border-radius: 6px; overflow: hidden; background: var(--page); color: var(--ink); }
+#scene[open] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+#scene::backdrop { background: rgb(38 20 33 / .72); }
+#text { display: flex; flex-direction: column; min-height: 0; padding: 40px 36px 20px; background: #fbd9e6; }
+h3 { font-size: clamp(40px, 3.4vw, 68px); }
+#source { flex: 1; min-height: 0; overflow-y: auto; margin: 24px 0 16px; padding-left: 12px; font-weight: 500; font-size: clamp(18px, 1.25vw, 23px); line-height: 1.95; scrollbar-width: thin; scrollbar-color: var(--page) transparent; }
+#source p + p { margin-top: .7em; }
+#source span { padding: .12em 0; }
+#source .read { background: rgb(255 255 255 / .55); }
+#source .now { background: #f68fc6; }
+#credit { font-weight: 500; font-size: 13px; }
+#show { position: relative; display: flex; flex-direction: column; min-height: 0; padding: 28px 32px 24px; }
+#screen { position: relative; flex: 1; min-height: 0; }
+#stage { height: 100%; cursor: pointer; }
+#stage svg { height: 100%; }
+button { border: 0; padding: 0; cursor: pointer; }
+#close { position: absolute; top: 20px; left: 20px; z-index: 1; width: 48px; height: 48px; padding: 10px; background: none; }
+#close path { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+#play { position: absolute; inset: 0; margin: auto; width: 96px; height: 96px; padding: 17px; border-radius: 50%; background: #fff; transition: opacity .2s; }
+#play path { fill: var(--ink); }
+.halt, .playing .go { display: none; }
+.playing .halt { display: inline; }
+.playing:not(.near) #play:not(:focus-visible) { opacity: 0; }
+#seek { appearance: none; width: 100%; height: 24px; margin: 14px 0 0; background: none; cursor: pointer; }
+#seek::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--ink); }
+#seek::-moz-range-track { height: 6px; border-radius: 3px; background: var(--ink); }
+#seek::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; margin-top: -8px; border-radius: 50%; background: #fff; }
+#seek::-moz-range-thumb { width: 22px; height: 22px; border: 0; border-radius: 50%; background: #fff; }
+
+@media (max-width: 800px) {
+  #forms { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #scene { width: 100vw; height: 100dvh; border-radius: 0; }
+  #scene[open] { grid-template: minmax(0, 54fr) minmax(0, 46fr) / 1fr; }
+  #show { order: -1; padding: 16px 16px 8px; }
+  #text { padding: 20px 20px 10px; }
+  #source { margin: 12px 0 8px; }
+  #play { width: 72px; height: 72px; padding: 12px; }
+  #close { top: 8px; left: 8px; }
+}
