@@ -32,7 +32,7 @@ const caption = (p) => `${p.masechet} ${daf(p.n)} ${p.side === 'a' ? 'ע״א' : 
 const tone = (n) => `color-mix(in srgb, var(--strong) ${Math.min(1, (n - 1) / 4) * 100}%, var(--line))`;
 // the page's colours (D47) are in css/forms.css; only the dark balls are pictures of their own
 const PAGES = { pink: '#e947a1', brown: '#ead9c0', mono: '#fff' };
-const look = () => (PAGES[document.documentElement.dataset.tone] ? document.documentElement.dataset.tone : 'pink');
+const look = () => (PAGES[document.documentElement.dataset.tone] ? document.documentElement.dataset.tone : 'brown');
 const ballOf = (src) => `img/ball-${src}${src === 'light' || look() === 'pink' ? '' : '-dark'}.webp`;
 const d = (pts) => `M${pts.map((p) => `${p.x.toFixed(4)} ${p.y.toFixed(4)}`).join('L')}`;
 
@@ -240,15 +240,30 @@ $('#show').addEventListener('pointermove', () => {
 
 // ---------- the colour of the page (D47): the same three as on the visitor's page, kept for the next visit
 function paint(name) {
-  document.documentElement.dataset.tone = PAGES[name] ? name : 'pink';
+  document.documentElement.dataset.tone = PAGES[name] ? name : 'brown';
   $('meta[name="theme-color"]').content = PAGES[look()];
   for (const b of document.querySelectorAll('.tones [data-tone]')) b.setAttribute('aria-pressed', b.dataset.tone === look());
   for (const el of document.querySelectorAll('image[data-src]')) el.setAttribute('href', ballOf(el.dataset.src));
 }
 for (const b of document.querySelectorAll('.tones [data-tone]')) b.addEventListener('click', () => {
   paint(b.dataset.tone);
-  try { localStorage.setItem('forms-tone', b.dataset.tone); } catch { /* private window */ }
+  try { localStorage.setItem('forms-colour', b.dataset.tone); } catch { /* private window */ }
+  unfold(null);
 });
+function unfold(one) {                    // one menu open at most; null closes them
+  for (const el of document.querySelectorAll('.tones')) {
+    el.querySelector('[role]').hidden = el !== one;
+    el.querySelector('.pick').setAttribute('aria-expanded', el === one);
+  }
+}
+addEventListener('click', (e) => {
+  const pick = e.target.closest?.('.pick');
+  unfold(pick && pick.getAttribute('aria-expanded') === 'false' ? pick.parentElement : null);
+});
+addEventListener('keydown', (e) => {      // Esc closes the menu first, and only then the window
+  const open = e.key === 'Escape' && document.querySelector('.pick[aria-expanded="true"]');
+  if (open) { e.preventDefault(); unfold(null); open.focus(); }
+}, true);
 paint(look());
 document.body.dataset.ready = list.length;
 follow();

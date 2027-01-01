@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#e947a1">
-<script>try { document.documentElement.dataset.tone = localStorage.getItem('forms-tone') || 'pink'; } catch { /* private window */ }</script>
+<meta name="theme-color" content="#ead9c0">
+<script>try { document.documentElement.dataset.tone = localStorage.getItem('forms-colour') || 'brown'; } catch { document.documentElement.dataset.tone = 'brown'; }</script>
 <title>אטלס צורני לתנועת שיח תלמודי – סוגיות בת קול</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Noto+Sans+Hebrew:wght@500;700&display=swap">
-<link rel="stylesheet" href="css/forms.css?v=6d1f10a1">
+<link rel="stylesheet" href="css/forms.css?v=d3f9a28b">
 <!-- stamp:begin (tools/stamp.py) -->
-<script type="importmap">{"imports":{"./src/atlas.js":"./src/atlas.js?v=4d6ffb4e","./src/audio.js":"./src/audio.js?v=06bf699a","./src/batkol.js":"./src/batkol.js?v=cee2bb02","./src/board.js":"./src/board.js?v=276d4130","./src/editor.js":"./src/editor.js?v=22bdeb8f","./src/entity.js":"./src/entity.js?v=da5913e1","./src/forms.js":"./src/forms.js?v=c447673e","./src/geometry.js":"./src/geometry.js?v=fde77391","./src/labels.js":"./src/labels.js?v=6097fb4d","./src/layout.js":"./src/layout.js?v=4ddbfa80","./src/legend.js":"./src/legend.js?v=e131b885","./src/main.js":"./src/main.js?v=e99e0187","./src/motion.js":"./src/motion.js?v=f066f797","./src/pair-board.js":"./src/pair-board.js?v=dd378fa1","./src/pair-motion.js":"./src/pair-motion.js?v=2bfc58b3","./src/pair.js":"./src/pair.js?v=7aa03ef0","./src/sand-board.js":"./src/sand-board.js?v=9ca54383","./src/sand.js":"./src/sand.js?v=296367de","./src/scene.js":"./src/scene.js?v=cc12fc23","./src/solid.js":"./src/solid.js?v=ce491ff8","./src/source.js":"./src/source.js?v=af901776","./src/timeline.js":"./src/timeline.js?v=1b826d64","./src/vendor/d3-force.js":"./src/vendor/d3-force.js?v=8fc8ec8f","./src/vocab-motion.js":"./src/vocab-motion.js?v=24e4b350","./src/vocab.js":"./src/vocab.js?v=a37e7ee1"}}</script>
+<script type="importmap">{"imports":{"./src/atlas.js":"./src/atlas.js?v=4d6ffb4e","./src/audio.js":"./src/audio.js?v=06bf699a","./src/batkol.js":"./src/batkol.js?v=cee2bb02","./src/board.js":"./src/board.js?v=276d4130","./src/editor.js":"./src/editor.js?v=22bdeb8f","./src/entity.js":"./src/entity.js?v=da5913e1","./src/forms.js":"./src/forms.js?v=df62a23f","./src/geometry.js":"./src/geometry.js?v=fde77391","./src/labels.js":"./src/labels.js?v=6097fb4d","./src/layout.js":"./src/layout.js?v=4ddbfa80","./src/legend.js":"./src/legend.js?v=e131b885","./src/main.js":"./src/main.js?v=e99e0187","./src/motion.js":"./src/motion.js?v=f066f797","./src/pair-board.js":"./src/pair-board.js?v=dd378fa1","./src/pair-motion.js":"./src/pair-motion.js?v=2bfc58b3","./src/pair.js":"./src/pair.js?v=7aa03ef0","./src/sand-board.js":"./src/sand-board.js?v=9ca54383","./src/sand.js":"./src/sand.js?v=296367de","./src/scene.js":"./src/scene.js?v=cc12fc23","./src/solid.js":"./src/solid.js?v=ce491ff8","./src/source.js":"./src/source.js?v=af901776","./src/timeline.js":"./src/timeline.js?v=1b826d64","./src/vendor/d3-force.js":"./src/vendor/d3-force.js?v=8fc8ec8f","./src/vocab-motion.js":"./src/vocab-motion.js?v=24e4b350","./src/vocab.js":"./src/vocab.js?v=a37e7ee1"}}</script>
 <!-- stamp:end -->
 </head>
 <body>
@@ -22,10 +22,13 @@
   <h2>סוגיות בת קול</h2>
 </header>
 <main id="forms"></main>
-<div class="tones" role="group" aria-label="צבע">
-  <button type="button" data-tone="pink" aria-label="ורוד" title="ורוד"><i></i></button>
-  <button type="button" data-tone="brown" aria-label="חום" title="חום"><i></i></button>
-  <button type="button" data-tone="mono" aria-label="שחור לבן" title="שחור לבן"><i></i></button>
+<div class="tones">
+  <button type="button" class="pick" aria-expanded="false" aria-label="צבע" title="צבע"><i></i></button>
+  <div role="group" aria-label="צבע" hidden>
+    <button type="button" data-tone="brown" aria-label="חום" title="חום"><i></i></button>
+    <button type="button" data-tone="pink" aria-label="ורוד" title="ורוד"><i></i></button>
+    <button type="button" data-tone="mono" aria-label="שחור לבן" title="שחור לבן"><i></i></button>
+  </div>
 </div>
 <dialog id="scene" aria-labelledby="title">
   <section id="text">
@@ -39,10 +42,13 @@
       <button type="button" id="who" aria-pressed="false" aria-label="שמות המשתתפים" title="שמות המשתתפים"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M2.5 19.5c0-4 2.8-6.4 6.5-6.4s6.5 2.4 6.5 6.4z"/><circle cx="16.8" cy="8.8" r="2.7"/><path d="M16.9 13.2c2.8.1 4.8 2 4.8 5.3h-4.4c-.1-2.1-.8-3.9-2.1-5.1.5-.1 1.100-.2 1.700-.2z"/></svg></button>
       <button type="button" id="what" aria-pressed="false" aria-label="סוג הקשר על הקו" title="סוג הקשר על הקו"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 7.500h14a4.500 4.500 0 0 1 0 9H5a4.500 4.500 0 0 1 0-9zM6 11v2h3v-2zm4.500 0v2h3v-2zm4.500 0v2h3v-2z"/></svg></button>
     </div>
-    <div class="tones" role="group" aria-label="צבע">
-      <button type="button" data-tone="pink" aria-label="ורוד" title="ורוד"><i></i></button>
-      <button type="button" data-tone="brown" aria-label="חום" title="חום"><i></i></button>
-      <button type="button" data-tone="mono" aria-label="שחור לבן" title="שחור לבן"><i></i></button>
+    <div class="tones">
+      <button type="button" class="pick" aria-expanded="false" aria-label="צבע" title="צבע"><i></i></button>
+      <div role="group" aria-label="צבע" hidden>
+        <button type="button" data-tone="brown" aria-label="חום" title="חום"><i></i></button>
+        <button type="button" data-tone="pink" aria-label="ורוד" title="ורוד"><i></i></button>
+        <button type="button" data-tone="mono" aria-label="שחור לבן" title="שחור לבן"><i></i></button>
+      </div>
     </div>
     <div id="screen">
       <div id="stage"></div>
@@ -51,6 +57,6 @@
     <input type="range" id="seek" min="0" max="1000" value="0" dir="ltr" aria-label="מיקום בסצנה">
   </section>
 </dialog>
-<script type="module" src="src/forms.js?v=c447673e"></script>
+<script type="module" src="src/forms.js?v=df62a23f"></script>
 </body>
 </html>
