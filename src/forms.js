@@ -6,8 +6,8 @@ import { readings } from './source.js';
 import { kindOf, nameOn, placeKinds, wordWidth } from './labels.js';
 
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
-// measured from the print PDF, as fractions of the board radius
-const LINE = 0.07, BALL = 0.135, RING = 0.034, TURN = -40.35;
+// measured from the print PDF, as fractions of the board radius; the balls are 5% smaller than there (.135, D49)
+const LINE = 0.07, BALL = 0.12825, RING = 0.034, TURN = -40.35;
 const VOICE = 'unnamed:בת קול';
 const PACE = 1.6, DOT = 0.034;
 // approved as they are: the first is the poster itself
