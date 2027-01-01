@@ -6,8 +6,9 @@ import { readings } from './source.js';
 import { kindOf, nameOn, placeKinds, wordWidth } from './labels.js';
 
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
-// measured from the print PDF, as fractions of the board radius; the balls are 5% smaller than there (.135, D49)
-const LINE = 0.07, BALL = 0.12825, RING = 0.034, TURN = -40.35;
+// measured from the print PDF, as fractions of the board radius; the balls are smaller than there (.135),
+// the largest at which nobody brushes past anybody on the most crowded board (D50)
+const LINE = 0.07, BALL = 0.115, RING = 0.034, TURN = -40.35;
 const VOICE = 'unnamed:בת קול';
 const PACE = 1.6, DOT = 0.034;
 // approved as they are: the first is the poster itself
@@ -37,7 +38,7 @@ const ballOf = (src) => `img/ball-${src}${src === 'light' || look() === 'pink' ?
 const d = (pts) => `M${pts.map((p) => `${p.x.toFixed(4)} ${p.y.toFixed(4)}`).join('L')}`;
 
 function board(scene, vocab, uid, words = false) {
-  const staged = stage(scene, vocab, { plain: true, all: !PRINTED.includes(scene.id) }), tl = compile(staged, {}, { plain: true });
+  const staged = stage(scene, vocab, { plain: true, all: !PRINTED.includes(scene.id), ball: BALL }), tl = compile(staged, {}, { plain: true, ball: BALL });
   const groups = {};
   for (const m of tl.moves) {
     if (!m.line) continue;
