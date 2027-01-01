@@ -9,14 +9,16 @@ const KINDS = {
 export const kindOf = (predicate) => KINDS[predicate] || KINDS[predicate.split('.')[0]] || '';
 // two voices the coding names only in English
 const HEBREW = { 'elder with myrtle bundles': 'ההוא סבא', 'the Roman government': 'המלכות' };
+// the two anonymous voices are not one: the Gemara's editorial layer and the Mishna without a named speaker
+const STAM = { 'stam:gemara': 'סתמא דגמרא', 'stam:mishna': 'סתם משנה' };
 
 const pen = document.createElement('canvas').getContext('2d');
 const width = (text, weight) => { pen.font = `${weight} 100px "Noto Sans Hebrew", sans-serif`; return pen.measureText(text).width / 100; };
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 // the name in up to three lines, as large as the ball allows
-export function nameOn(name, r) {
-  const words = (HEBREW[name] || name).split(' ');
+export function nameOn(name, r, id) {
+  const words = (STAM[id] || HEBREW[name] || name).split(' ');
   let best = { size: 0 };
   const split = (from, lines) => {
     if (from === words.length) {

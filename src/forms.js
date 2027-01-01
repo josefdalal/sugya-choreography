@@ -57,7 +57,7 @@ function board(scene, vocab, uid, words = false) {
 <mask id="on-${uid}" maskUnits="userSpaceOnUse" x="-1.1" y="-1.1" width="2.2" height="2.2"><g stroke="#fff">${paths('cut')}</g></mask>
 <g mask="url(#on-${uid})">${balls.map(() => '<circle class="shade" filter="url(#soft)"/>').join('')}</g>
 <g class="kinds"></g>${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
-${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="names">${words ? balls.map((b) => `<g class="${b.src === 'light' ? 'dark' : ''}">${nameOn(b.name, BALL)}</g>`).join('') : ''}</g></g></svg>`;
+${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="names">${words ? balls.map((b) => `<g class="${b.src === 'light' ? 'dark' : ''}">${nameOn(b.name, BALL, b.id)}</g>`).join('') : ''}</g></g></svg>`;
 
   return { svg, tl, staged, bind(root) {
     const all = (sel) => [...root.querySelectorAll(sel)];
