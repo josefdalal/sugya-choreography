@@ -3,6 +3,7 @@
 import { stage, compile } from './vocab-motion.js';
 import { solid } from './solid.js';
 import { readings } from './source.js';
+import { kindOf, nameOn, placeKinds, wordWidth } from './labels.js';
 
 const get = async (f) => (await fetch(f, { cache: 'no-cache' })).json();
 // measured from the print PDF, as fractions of the board radius
@@ -31,15 +32,16 @@ const caption = (p) => `${p.masechet} ${daf(p.n)} ${p.side === 'a' ? 'ע״א' : 
 const tone = (n) => `rgb(${LIGHT.map((v) => Math.round(v + (255 - v) * Math.min(1, (n - 1) / 4)))})`;
 const d = (pts) => `M${pts.map((p) => `${p.x.toFixed(4)} ${p.y.toFixed(4)}`).join('L')}`;
 
-function board(scene, vocab, uid) {
+function board(scene, vocab, uid, words = false) {
   const staged = stage(scene, vocab, { plain: true, all: !PRINTED.includes(scene.id) }), tl = compile(staged, {}, { plain: true });
   const groups = {};
   for (const m of tl.moves) {
     if (!m.line) continue;
     const a = staged.acts[m.step], voice = m.who === VOICE;
     const key = ['circle', 'raise'].includes(a.motion) ? `${m.step} ${m.who}` : `${[a.agent, a.patient].sort().join('|')}|${voice}`;
-    const g = groups[key] ||= { steps: new Map(), solid: false, moves: [], voice };
+    const g = groups[key] ||= { steps: new Map(), kinds: new Map(), solid: false, moves: [], voice };
     g.steps.set(m.step, Math.min(m.t0, g.steps.get(m.step) ?? Infinity));
+    g.kinds.set(m.step, kindOf(a.predicate));
     g.solid ||= m.line === 'explicit';
     g.moves.push(m);
   }
@@ -48,19 +50,23 @@ function board(scene, vocab, uid) {
   const at = solid(tl, BALL, staged.voices.filter((v) => !v.text).map((v) => v.id));
   let dark = 0;
   const dots = staged.voices.filter((v) => v.text);
-  const balls = staged.voices.filter((v) => !v.text).map((v) => ({ id: v.id, src: v.light ? 'light' : (dark++ % 3) + 1 }));
-  const svg = `<svg viewBox="-1.04 -1.04 2.08 2.08" aria-hidden="true"><g transform="rotate(${TURN})" fill="none" stroke-width="${LINE}" stroke-linecap="round" stroke-linejoin="round">
+  const balls = staged.voices.filter((v) => !v.text).map((v) => ({ id: v.id, name: v.name, src: v.light ? 'light' : (dark++ % 3) + 1 }));
+  const edge = words ? 1.13 : 1.04;          // room beyond the rim for words
+  const svg = `<svg viewBox="${-edge} ${-edge} ${edge * 2} ${edge * 2}" aria-hidden="true"><g transform="rotate(${TURN})" fill="none" stroke-width="${LINE}" stroke-linecap="round" stroke-linejoin="round">
 <circle class="ring" r="1.02" stroke-width="${RING}"/>${paths('line')}
 <mask id="on-${uid}" maskUnits="userSpaceOnUse" x="-1.1" y="-1.1" width="2.2" height="2.2"><g stroke="#fff">${paths('cut')}</g></mask>
 <g mask="url(#on-${uid})">${balls.map(() => '<circle class="shade" filter="url(#soft)"/>').join('')}</g>
-${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
-${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>`;
+<g class="kinds"></g>${dots.map((v) => `<circle class="text" cx="${v.home.x}" cy="${v.home.y}" r="${DOT}"/>`).join('')}
+${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}<g class="names">${words ? balls.map((b) => `<g class="${b.src === 'light' ? 'dark' : ''}">${nameOn(b.name, BALL)}</g>`).join('') : ''}</g></g></svg>`;
 
   return { svg, tl, staged, bind(root) {
     const all = (sel) => [...root.querySelectorAll(sel)];
     const lines = all('.line'), cuts = all('.cut'), shades = all('.shade'), images = all('image');
     const of = lines.map((el) => { const [i, j] = el.dataset.k.split(' '); return { g: sorted[i], m: sorted[i].moves[j] }; });
+    const names = all('.names > g');
+    const kinds = words ? labels(root.querySelector('.kinds')) : () => {};
     const draw = (t) => {
+      kinds(t);
       of.forEach(({ g, m }, i) => {
         const on = t > m.t0;
         for (const el of [lines[i], cuts[i]]) el.style.display = on ? '' : 'none';
@@ -77,6 +83,7 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
       balls.forEach((b, i) => {
         const p = at(b.id, t);
         const set = (el, o) => { for (const [n, v] of Object.entries(o)) el.setAttribute(n, v); };
+        names[i]?.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${-TURN})`);
         set(shades[i], { cx: p.x + 0.045, cy: p.y + 0.055, r: BALL });
         set(images[i], { x: p.x - BALL * 1.05, y: p.y - BALL * 1.05, width: BALL * 2.1, height: BALL * 2.1 });
       });
@@ -84,6 +91,38 @@ ${balls.map((b) => `<image href="img/ball-${b.src}.webp"/>`).join('')}</g></svg>
     draw(Infinity);
     return draw;
   } };
+
+  function labels(layer) {
+    const seen = new Set(), citing = Object.fromEntries(dots.map((v) => [v.id, v.home]));
+    const groups = sorted.filter((g) => {
+      const a = staged.acts[g.moves[0].step];
+      // the word stands on the line of whoever acts, not of whoever is moved
+      if (g.moves.every((m) => m.slide) || (a.motion === 'raise' && g.moves[0].who !== a.agent)) return false;
+      if (a.motion !== 'circle') return true;
+      return !seen.has(g.moves[0].step) && seen.add(g.moves[0].step); // both who circle share one word
+    }).map((g) => {
+      const a = staged.acts[g.moves[0].step];
+      return { g, voice: g.voice, ways: g.moves.filter((m) => !m.slide).map((m) => m.pts), cites: citing[a.patient] ? a.patient : citing[a.agent] ? a.agent : null, kinds: [...new Set(g.kinds.values())] };
+    });
+    const at0 = staged.voices.filter((v) => !v.text).map((v) => at(v.id, Infinity));
+    const spots = placeKinds(groups, at0, citing, { ball: BALL, turn: TURN });
+    layer.innerHTML = spots.map((o) => `<g transform="translate(${o.x} ${o.y}) rotate(${o.angle})" class="${o.on ? 'on' : 'off'}${o.g.voice ? ' voice' : ''}">${o.on && !o.g.g.solid ? `<rect y="${-LINE / 2}" height="${LINE}"/>` : ''}<text y="${o.size * 0.34}" font-size="${o.size}"></text></g>`).join('');
+    const els = [...layer.children];
+    return (t) => spots.forEach((o, i) => {
+      // during an act its own kind; otherwise all that passed along this line so far
+      const all = [o.g, ...o.also].flatMap(({ g }) => [...g.kinds].map(([step, kind]) => ({ kind, t0: g.steps.get(step), step }))).filter((k) => !o.only || k.kind === o.only);
+      const past = all.filter((k) => k.t0 < t), act = past.find((k) => t <= (tl.steps.find((s) => s.id === k.step)?.t1 ?? 0));
+      const word = act ? act.kind : [...new Set(past.map((k) => k.kind))].join(' · ');
+      els[i].style.display = word ? '' : 'none';
+      if (!word) return;
+      const text = els[i].querySelector('text'), rect = els[i].querySelector('rect');
+      if (text.textContent !== word) {
+        text.textContent = word;
+        if (rect) { const w = wordWidth(word, o.size); rect.setAttribute('x', -w / 2); rect.setAttribute('width', w); }
+      }
+      if (rect && !o.g.voice) rect.style.fill = tone(past.length);
+    });
+  }
 }
 
 const [index, vocab] = await Promise.all([get('data/scenes/index.json'), get('data/vocab/vocab.json')]);
@@ -153,7 +192,7 @@ function open(id) {
   const i = list.findIndex((x) => x.id === id);
   if (i < 0) return;
   if (now) pause();
-  const s = scenes[i], b = board(s, vocab, 'open');
+  const s = scenes[i], b = board(s, vocab, 'open', true);
   const { segments, parts } = readings(s.waxman.segments, b.staged.acts);
   $('#title').textContent = caption(place(list[i]));
   words.innerHTML = segments.map((g) => `<p>${g.words.map((w) => `<span>${w.replace(/&/g, '&amp;').replace(/</g, '&lt;')} </span>`).join('')}</p>`).join('');
@@ -180,9 +219,13 @@ toggle.addEventListener('click', flip);
 stageEl.addEventListener('click', flip);
 bar.addEventListener('input', () => { pause(); show((bar.value / 1000) * now.end); });
 box.addEventListener('keydown', (e) => {
-  if (e.key === ' ' && e.target !== toggle && e.target.id !== 'close') { e.preventDefault(); flip(); }
+  if (e.key === ' ' && e.target !== toggle && !e.target.closest('button')) { e.preventDefault(); flip(); }
 });
 // while it plays the button steps aside, and comes back with the pointer
+for (const [id, name] of [['#who', 'names'], ['#what', 'kinds']]) $(id).addEventListener('click', (e) => {
+  const on = box.classList.toggle(`show-${name}`);
+  e.currentTarget.setAttribute('aria-pressed', on);
+});
 let idle = 0;
 $('#show').addEventListener('pointermove', () => {
   box.classList.add('near'); clearTimeout(idle); idle = setTimeout(() => box.classList.remove('near'), 1600);
